@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fijian-kokoda",
+    "name": "Kokoda (Fijian Lime & Coconut Fish)",
+    "description": "Very fresh fish 'cooked' in lime, then folded through coconut milk and crunchy veg.",
+    "cuisine": "Pacific Islander",
+    "mealType": ["lunch", "snack"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 0,
+    "difficulty": "medium",
+    "spice": 1,
+    "emoji": "🐟",
+    "tip": "Use the freshest fish you can buy and keep everything well chilled.",
+    "tags": ["no-cook", "summer", "fresh"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 500, "unit": "g", "note": "sashimi-grade, skinless" },
+      { "item": "lime", "qty": 4, "unit": "whole" },
+      { "item": "coconut-milk", "qty": 1, "unit": "cup" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "white-fish": ["salmon"], "lime": ["lemon"] },
+    "steps": [
+      "Cut the fish into 1.5 cm cubes. Put them in a glass bowl with the lime juice and salt, stir, cover and chill for 15 minutes until the outside turns white.",
+      "Meanwhile, finely dice the onion, tomato (seeds removed), cucumber and chilli.",
+      "Drain off most of the lime juice. Fold in the coconut milk and vegetables.",
+      "Taste for salt, scatter with coriander and serve straight away, well chilled."
+    ]
+  },
+  {
+    "id": "samoan-panikeke",
+    "name": "Samoan Panikeke",
+    "description": "Fluffy fried dough balls, golden outside and soft inside. Banana makes them extra good.",
+    "cuisine": "Pacific Islander",
+    "mealType": ["snack", "dessert", "breakfast"],
+    "servings": 20,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍩",
+    "tip": "Drop the batter off one spoon with another for nice round balls.",
+    "tags": ["party", "kid-friendly", "deep-fried"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "banana", "qty": 2, "unit": "whole", "note": "very ripe, mashed", "optional": true },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Mix the flour, sugar and baking powder. Stir in the water (and the banana and vanilla, if using) to make a thick, sticky batter. Rest for 5 minutes.",
+      "Heat the oil in a deep saucepan to about 170°C, until a drop of batter sizzles and rises steadily.",
+      "Drop in heaped teaspoons of batter, a few at a time. Fry for 4 to 5 minutes, turning, until deep golden and cooked through.",
+      "Drain on paper towel and eat warm."
+    ]
+  }
+]

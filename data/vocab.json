@@ -43,7 +43,7 @@
     },
     "gluten-free": {
       "categories": ["bakery"],
-      "items": ["plain-flour", "self-raising-flour", "spaghetti", "short-pasta", "egg-noodles", "udon", "couscous", "breadcrumbs", "panko", "soy-sauce", "oyster-sauce", "hoisin-sauce", "worcestershire-sauce", "rolled-oats", "puff-pastry", "savoiardi", "bbq-sauce", "beef-stock"],
+      "items": ["plain-flour", "self-raising-flour", "spaghetti", "short-pasta", "egg-noodles", "udon", "couscous", "breadcrumbs", "panko", "soy-sauce", "oyster-sauce", "hoisin-sauce", "worcestershire-sauce", "rolled-oats", "puff-pastry", "savoiardi", "bbq-sauce", "beef-stock", "kecap-manis", "hundreds-and-thousands"],
       "exceptItems": []
     },
     "dairy-free": {

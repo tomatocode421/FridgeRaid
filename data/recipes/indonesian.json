@@ -1,0 +1,78 @@
+[
+  {
+    "id": "nasi-goreng",
+    "name": "Nasi Goreng with Fried Egg",
+    "description": "Indonesia's sweet-savoury fried rice, crowned with a crispy egg.",
+    "cuisine": "Indonesian",
+    "mealType": ["dinner", "lunch", "breakfast"],
+    "servings": 2,
+    "prepMins": 10,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍛",
+    "tip": "Like all fried rice, it's best with cold leftover rice.",
+    "tags": ["quick", "leftovers", "street-food"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "cooked and cold" },
+      { "item": "kecap-manis", "qty": 2, "unit": "tbsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "cucumber", "qty": 0.5, "unit": "whole" },
+      { "item": "tomato", "qty": 1, "unit": "whole" },
+      { "item": "chicken-thigh", "qty": 200, "unit": "g", "optional": true },
+      { "item": "spring-onion", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "red-onion": ["eschalot", "brown-onion"] },
+    "steps": [
+      "Blitz or very finely chop the garlic, onion and chilli into a paste.",
+      "Heat 1 tablespoon of oil in a wok over high heat. Fry the paste for 1 minute, then add the diced chicken (if using) and cook for 4 minutes.",
+      "Add the rice and stir-fry for 3 minutes. Add the kecap manis and toss until every grain is coated and toasty.",
+      "In another pan, fry the eggs in the rest of the oil until crispy at the edges.",
+      "Serve the rice topped with an egg, with sliced cucumber and tomato on the side and spring onion over the top."
+    ]
+  },
+  {
+    "id": "gado-gado",
+    "name": "Gado-Gado with Peanut Dressing",
+    "description": "A colourful salad of veg, egg and tofu under a punchy peanut sauce.",
+    "cuisine": "Indonesian",
+    "mealType": ["lunch", "dinner"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥗",
+    "tip": "Make a double batch of the peanut sauce. It's great on noodles and grilled chicken all week.",
+    "tags": ["salad", "fresh", "family"],
+    "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 400, "unit": "g" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "green-beans", "qty": 200, "unit": "g" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "firm-tofu", "qty": 200, "unit": "g" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "peanut-butter", "qty": 0.5, "unit": "cup" },
+      { "item": "kecap-manis", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "coconut-milk", "qty": 0.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "cabbage": ["wombok", "lettuce"], "green-beans": ["snow-peas", "broccoli"] },
+    "steps": [
+      "Boil the potatoes, cut into chunks, for 12 minutes. Add the eggs for the last 8 minutes and the beans for the last 3. Drain, cool the eggs in cold water and peel.",
+      "Cube the tofu, pat dry and fry in the oil for 6 minutes until golden on all sides.",
+      "For the dressing, whisk the peanut butter, coconut milk, kecap manis, crushed garlic, chilli flakes and lime juice with a splash of hot water until pourable.",
+      "Arrange the shredded cabbage, potatoes, beans, halved eggs, tofu, sliced cucumber and bean sprouts on a platter. Pour over the dressing."
+    ]
+  }
+]

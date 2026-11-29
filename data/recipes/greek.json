@@ -10,6 +10,8 @@
     "cookMins": 0,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥗",
+    "tip": "Salt the tomatoes a few minutes early to draw out their juice for the dressing.",
     "tags": ["no-cook", "summer", "salad"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -42,6 +44,8 @@
     "cookMins": 15,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥙",
+    "tip": "Thigh stays juicier than breast on a hot grill.",
     "tags": ["bbq", "family", "marinate"],
     "diet": [],
     "ingredients": [
@@ -65,6 +69,74 @@
       "Thread the chicken onto skewers (soak wooden ones in water first) or leave it loose.",
       "Cook on a hot barbecue or griddle pan for 10 to 12 minutes, turning, until charred and cooked through.",
       "Warm the pita, spread with the sauce and fill with chicken, sliced tomato and onion. Roll up and serve with lemon wedges."
+    ]
+  },
+  {
+    "id": "spinach-feta-pie",
+    "name": "Spinach & Feta Pie",
+    "description": "A golden, flaky pie filled with spinach, feta and dill, inspired by Greek spanakopita.",
+    "cuisine": "Greek",
+    "mealType": ["dinner", "lunch"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 40,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥧",
+    "tip": "Squeeze the cooked spinach really dry in a clean tea towel, or the base goes soggy.",
+    "tags": ["picnic", "make-ahead", "family"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 3, "unit": "sheet" },
+      { "item": "spinach", "qty": 500, "unit": "g" },
+      { "item": "feta", "qty": 200, "unit": "g" },
+      { "item": "ricotta", "qty": 250, "unit": "g" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "plus 1 for brushing" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole" },
+      { "item": "dill", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-nutmeg", "unit": "pinch" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "dill": ["parsley", "mint"], "ricotta": ["cream-cheese"], "spinach": ["kale"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Wilt the spinach in a large pan with the oil for 3 minutes. Cool, then squeeze out as much water as you can and chop.",
+      "Mix the spinach with crumbled feta, ricotta, 3 beaten eggs, sliced spring onion, dill, nutmeg, pepper and a little lemon zest.",
+      "Line a greased 23 cm pie dish with 2 sheets of pastry, overlapping them. Spoon in the filling.",
+      "Cover with the last sheet, trim and crimp the edges. Brush with beaten egg and cut a few slits in the top.",
+      "Bake for 35 to 40 minutes until deep golden. Rest for 10 minutes before slicing."
+    ]
+  },
+  {
+    "id": "greek-lemon-potatoes",
+    "name": "Greek Lemon Potatoes",
+    "description": "Roast potatoes that soak up lemon, garlic and oregano and go sticky at the edges.",
+    "cuisine": "Greek",
+    "mealType": ["side"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 60,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍋",
+    "tip": "It looks like too much liquid at first. Trust it: the potatoes drink it all up.",
+    "tags": ["roast", "sunday"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1.5, "unit": "kg" },
+      { "item": "lemon", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "vegetable-stock", "qty": 1, "unit": "cup" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" }
+    ],
+    "swaps": { "vegetable-stock": ["chicken-stock"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Peel the potatoes and cut into thick wedges.",
+      "In a roasting tin, toss the potatoes with the lemon juice, crushed garlic, oregano, oil and salt. Pour in the stock.",
+      "Roast for 1 hour, turning every 20 minutes, until the liquid is absorbed and the edges are golden and crisp."
     ]
   }
 ]

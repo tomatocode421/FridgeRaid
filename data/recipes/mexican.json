@@ -10,6 +10,8 @@
     "cookMins": 15,
     "difficulty": "easy",
     "spice": 1,
+    "emoji": "🌮",
+    "tip": "Char the tortillas over a gas flame for a few seconds for extra smoky flavour.",
     "tags": ["quick", "kid-friendly", "family"],
     "diet": [],
     "ingredients": [
@@ -46,6 +48,8 @@
     "cookMins": 20,
     "difficulty": "easy",
     "spice": 1,
+    "emoji": "🍳",
+    "tip": "Lid on is the secret to set whites and runny yolks.",
     "tags": ["brunch", "one-pan"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -68,6 +72,111 @@
       "Add the tomatoes and beans, season, and simmer for 8 minutes until thickened.",
       "Make four hollows in the sauce and crack an egg into each. Cover with a lid and cook for 5 minutes, until the whites are set but the yolks are still runny.",
       "Warm the tortillas. Scatter the eggs with coriander and crumbled feta and serve straight from the pan."
+    ]
+  },
+  {
+    "id": "big-batch-chilli-con-carne",
+    "name": "Big-Batch Chilli Con Carne",
+    "description": "A rich, smoky beef and bean chilli. Freeze portions for nights you can't be bothered cooking.",
+    "cuisine": "Mexican",
+    "mealType": ["dinner"],
+    "servings": 8,
+    "prepMins": 15,
+    "cookMins": 75,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🌶️",
+    "tip": "A square of dark chocolate stirred in at the end makes it extra rich.",
+    "tags": ["batch-cook", "freezer-friendly", "comfort"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 1, "unit": "kg" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "chilli-powder", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "canned-kidney-beans", "qty": 2, "unit": "can", "note": "drained" },
+      { "item": "chicken-stock", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 2, "unit": "cup" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "dark-chocolate", "qty": 10, "unit": "g", "optional": true }
+    ],
+    "swaps": { "canned-kidney-beans": ["canned-black-beans"], "chicken-stock": ["vegetable-stock"] },
+    "steps": [
+      "Heat the oil in a big heavy pot and brown the mince in batches over high heat, about 8 minutes in total.",
+      "Add the diced onion and capsicum and cook for 6 minutes. Add the garlic, chilli powder, cumin, paprika and oregano and stir for 1 minute.",
+      "Stir in the tomato paste, then the tinned tomatoes, beans and stock. Season, bring to a simmer, then cook on low, partly covered, for 1 hour, stirring now and then.",
+      "About 20 minutes before it's ready, rinse the rice and simmer it with 3 cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Stir the chocolate into the chilli if using. Serve over rice with sour cream."
+    ]
+  },
+  {
+    "id": "chunky-guacamole",
+    "name": "Chunky Guacamole",
+    "description": "Ripe avo, lime, onion and chilli, mashed just enough. Grab the corn chips.",
+    "cuisine": "Mexican",
+    "mealType": ["snack", "side"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥑",
+    "tip": "Press plastic wrap right onto the surface to stop it browning if you're making it ahead.",
+    "tags": ["no-cook", "party", "dip"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "avocado", "qty": 3, "unit": "whole" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.25, "unit": "whole" },
+      { "item": "tomato", "qty": 1, "unit": "whole" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "lime": ["lemon"], "green-chilli": ["red-chilli", "chilli-flakes"] },
+    "steps": [
+      "Very finely chop the onion and chilli. Put them in a bowl with the lime juice and a good pinch of salt and leave for 2 minutes.",
+      "Add the avocado flesh and mash roughly with a fork, keeping some chunks.",
+      "Fold in the diced tomato (seeds removed) and chopped coriander. Taste and add more salt or lime."
+    ]
+  },
+  {
+    "id": "mexican-street-corn",
+    "name": "Mexican Street Corn",
+    "description": "Charred corn cobs slathered in creamy, tangy sauce, cheese and chilli.",
+    "cuisine": "Mexican",
+    "mealType": ["side", "snack"],
+    "servings": 4,
+    "prepMins": 5,
+    "cookMins": 12,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🌽",
+    "tip": "Feta is a great stand-in for the traditional Mexican cotija cheese.",
+    "tags": ["bbq", "summer", "party"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "corn", "qty": 4, "unit": "whole", "note": "cobs" },
+      { "item": "mayonnaise", "qty": 3, "unit": "tbsp" },
+      { "item": "feta", "qty": 60, "unit": "g" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "mayonnaise": ["sour-cream", "plain-yoghurt"], "chilli-powder": ["smoked-paprika"] },
+    "steps": [
+      "Cook the corn on a hot barbecue or griddle pan for 10 to 12 minutes, turning, until charred in spots.",
+      "Mix the mayonnaise with a squeeze of lime.",
+      "Brush the hot corn with the lime mayo, then roll in crumbled feta.",
+      "Dust with chilli powder, scatter with coriander and serve with lime wedges."
     ]
   }
 ]

@@ -10,6 +10,8 @@
     "cookMins": 5,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥑",
+    "tip": "A squeeze of lemon stops the avo going brown if you're making it ahead.",
     "tags": ["quick", "brunch"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -40,6 +42,8 @@
     "cookMins": 15,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🍪",
+    "tip": "Take them out when they still look a little soft. They crisp up on the tray.",
     "tags": ["batch-cook", "lunchbox", "egg-free"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -73,6 +77,8 @@
     "cookMins": 20,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🌭",
+    "tip": "Onions on first, snags second. The onions need the head start.",
     "tags": ["party", "bbq", "kid-friendly"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -103,6 +109,8 @@
     "cookMins": 35,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🎃",
+    "tip": "Spread the pumpkin out. Crowded trays steam instead of roast.",
     "tags": ["roast", "salad"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -134,6 +142,8 @@
     "cookMins": 100,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🍖",
+    "tip": "Don't skip the rest. It keeps the juices in the meat, not on the board.",
     "tags": ["roast", "weekend", "comfort"],
     "diet": ["gluten-free", "dairy-free"],
     "ingredients": [
@@ -167,6 +177,8 @@
     "cookMins": 15,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🧀",
+    "tip": "Cut straight down with the cutter. Twisting seals the edges and stops the rise.",
     "tags": ["morning-tea", "lunchbox"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -198,6 +210,8 @@
     "cookMins": 90,
     "difficulty": "hard",
     "spice": 0,
+    "emoji": "🍓",
+    "tip": "A cracked pav is a homemade pav. The cream hides everything.",
     "tags": ["party", "christmas", "weekend"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -220,6 +234,175 @@
       "Spoon the meringue onto the circle, building up the sides slightly higher than the middle.",
       "Bake for 1 hour 30 minutes, then turn the oven off and leave the pavlova inside with the door shut until completely cool (a few hours, or overnight).",
       "Just before serving, whip the cream to soft peaks, spread it over the top and pile on sliced strawberries, kiwifruit and passionfruit pulp."
+    ]
+  },
+  {
+    "id": "aussie-party-pies",
+    "name": "Little Aussie Party Pies",
+    "description": "Bite-sized beef pies with flaky pastry lids. Makes 24, and every party needs them.",
+    "cuisine": "Australian",
+    "mealType": ["snack", "dinner"],
+    "servings": 24,
+    "prepMins": 30,
+    "cookMins": 40,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥧",
+    "tip": "Cool the filling completely before filling the cases, or the pastry goes soggy.",
+    "tags": ["party", "kid-friendly", "freezer-friendly", "footy"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 5, "unit": "sheet" },
+      { "item": "beef-mince", "qty": 500, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "beef-stock", "qty": 1, "unit": "cup" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "tomato-sauce", "qty": 2, "unit": "tbsp", "note": "plus extra to serve" },
+      { "item": "cornflour", "qty": 1.5, "unit": "tbsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "beef-stock": ["chicken-stock", "vegetable-stock"] },
+    "steps": [
+      "Brown the mince and finely diced onion in the oil for 8 minutes. Add the stock, Worcestershire and tomato sauce and simmer for 10 minutes.",
+      "Mix the cornflour with 2 tablespoons of water, stir it in and simmer for 2 minutes until thick. Season and cool completely.",
+      "Heat the oven to 200°C fan-forced and grease two 12-hole patty pans. Cut 24 rounds of pastry to line the holes and 24 smaller rounds for lids.",
+      "Fill each case with a heaped tablespoon of mince. Top with lids, press the edges and brush with egg. Cut a tiny slit in each.",
+      "Bake for 20 minutes until puffed and golden. Serve with lots of tomato sauce."
+    ]
+  },
+  {
+    "id": "one-bowl-banana-bread",
+    "name": "One-Bowl Banana Bread",
+    "description": "Moist, golden and the best use for spotty bananas. Toast a slice with butter.",
+    "cuisine": "Australian",
+    "mealType": ["baking", "breakfast", "snack"],
+    "servings": 10,
+    "prepMins": 15,
+    "cookMins": 55,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍌",
+    "tip": "The blacker the bananas, the sweeter the bread. Freeze overripe ones until you're ready.",
+    "tags": ["cafe-style", "lunchbox", "freezer-friendly"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "banana", "qty": 3, "unit": "whole", "note": "very ripe" },
+      { "item": "self-raising-flour", "qty": 2, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "butter", "qty": 100, "unit": "g", "note": "melted" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "almonds", "qty": 0.5, "unit": "cup", "note": "chopped", "optional": true }
+    ],
+    "swaps": { "brown-sugar": ["white-sugar"], "butter": ["vegetable-oil"] },
+    "steps": [
+      "Heat the oven to 160°C fan-forced. Grease and line a loaf tin.",
+      "Mash the bananas in a big bowl. Mix in the melted butter, sugar, eggs and vanilla.",
+      "Stir in the flour and cinnamon until just combined, then fold in the nuts.",
+      "Pour into the tin and bake for 50 to 55 minutes, until a skewer comes out clean. Cool for 10 minutes before turning out."
+    ]
+  },
+  {
+    "id": "classic-fairy-bread",
+    "name": "Classic Fairy Bread",
+    "description": "Buttered white bread and hundreds and thousands. Every Aussie kid's party, ever.",
+    "cuisine": "Australian",
+    "mealType": ["snack"],
+    "servings": 12,
+    "prepMins": 10,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🌈",
+    "tip": "Press the buttered bread face-down into a plate of sprinkles for full coverage.",
+    "tags": ["party", "kid-friendly", "no-cook", "birthday"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-bread", "qty": 6, "unit": "slice" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "softened" },
+      { "item": "hundreds-and-thousands", "qty": 0.5, "unit": "cup" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Spread each slice of bread right to the edges with soft butter.",
+      "Tip the hundreds and thousands onto a plate and press each slice in, butter side down.",
+      "Cut into triangles and serve straight away."
+    ]
+  },
+  {
+    "id": "pub-chicken-parmi",
+    "name": "Pub-Style Chicken Parmi",
+    "description": "Crumbed chicken under tomato sauce and bubbling melted cheese. A pub legend.",
+    "cuisine": "Australian",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍗",
+    "tip": "Slice the breasts in half horizontally so they cook evenly and fast.",
+    "tags": ["pub-classic", "family", "comfort"],
+    "diet": [],
+    "ingredients": [
+      { "item": "chicken-breast", "qty": 2, "unit": "whole", "note": "large" },
+      { "item": "plain-flour", "qty": 0.33, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "breadcrumbs", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "passata or crushed" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "mozzarella", "qty": 1.5, "unit": "cup", "note": "grated" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "ham", "qty": 4, "unit": "slice", "optional": true },
+      { "item": "lettuce", "qty": 2, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "breadcrumbs": ["panko"], "mozzarella": ["tasty-cheese"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Slice each breast in half through the middle to make 4 thin fillets and season.",
+      "Coat in flour, then beaten egg, then breadcrumbs.",
+      "Fry in the oil in a large pan for 3 minutes each side until golden. Move to a lined tray.",
+      "Simmer the tomatoes with the oregano and a pinch of salt for 5 minutes. Spoon over the chicken, add a slice of ham, then top with cheese.",
+      "Bake for 12 minutes until the cheese bubbles. Serve with chips and salad."
+    ]
+  },
+  {
+    "id": "sticky-date-pudding",
+    "name": "Sticky Date Pudding",
+    "description": "Soft date sponge drowned in hot butterscotch sauce. Pure winter comfort.",
+    "cuisine": "Australian",
+    "mealType": ["dessert"],
+    "servings": 8,
+    "prepMins": 20,
+    "cookMins": 35,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🍮",
+    "tip": "Poke holes in the warm pudding and pour over some sauce so it soaks right in.",
+    "tags": ["comfort", "dinner-party", "winter"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dates", "qty": 200, "unit": "g", "note": "pitted, chopped" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "boiling" },
+      { "item": "butter", "qty": 160, "unit": "g", "note": "divided" },
+      { "item": "brown-sugar", "qty": 1.5, "unit": "cup", "note": "divided" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "self-raising-flour", "qty": 1, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "vanilla-ice-cream", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Heat the oven to 170°C fan-forced and grease a 20 cm square tin. Pour the boiling water over the dates and bicarb and leave for 10 minutes.",
+      "Beat 60 g butter with ½ cup brown sugar until pale. Beat in the eggs, then fold in the flour and the date mixture.",
+      "Pour into the tin and bake for 35 minutes until a skewer comes out clean.",
+      "For the sauce, melt the remaining butter and sugar with the cream and simmer for 4 minutes until glossy.",
+      "Cut the pudding into squares, pour over the hot sauce and serve with ice cream."
     ]
   }
 ]

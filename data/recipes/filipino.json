@@ -1,0 +1,77 @@
+[
+  {
+    "id": "chicken-adobo",
+    "name": "Chicken Adobo",
+    "description": "Tender chicken braised in soy, vinegar, garlic and bay. Tangy, savoury and deeply comforting.",
+    "cuisine": "Filipino",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 45,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍗",
+    "tip": "Don't stir for the first few minutes after adding the vinegar. It lets the sharpness cook off.",
+    "tags": ["comfort", "one-pot", "budget"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "bone-in if you can" },
+      { "item": "soy-sauce", "qty": 0.33, "unit": "cup" },
+      { "item": "white-vinegar", "qty": 0.33, "unit": "cup" },
+      { "item": "garlic", "qty": 8, "unit": "clove" },
+      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "cracked" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "water", "qty": 0.5, "unit": "cup" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-drumsticks", "pork-belly"], "white-vinegar": ["apple-cider-vinegar", "rice-vinegar"] },
+    "steps": [
+      "Heat the oil in a heavy pot over medium-high heat. Brown the chicken skin-side down for 5 minutes, then turn. Add the smashed garlic and cook for 1 minute.",
+      "Pour in the vinegar and let it bubble for 3 minutes without stirring.",
+      "Add the soy sauce, water, bay leaves, pepper and sugar. Cover and simmer on low for 30 minutes.",
+      "Meanwhile, rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Uncover the chicken and simmer for 8 minutes more until the sauce is glossy and reduced. Serve over rice with sliced spring onion."
+    ]
+  },
+  {
+    "id": "pancit-bihon",
+    "name": "Pancit Bihon",
+    "description": "Thin rice noodles stir-fried with chicken and crunchy veg. A birthday and party staple.",
+    "cuisine": "Filipino",
+    "mealType": ["dinner", "lunch"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍜",
+    "tip": "In the Philippines, long noodles mean long life, so don't cut them too short.",
+    "tags": ["party", "family", "stir-fry"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "rice-vermicelli", "qty": 250, "unit": "g" },
+      { "item": "chicken-breast", "qty": 400, "unit": "g" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "item": "oyster-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "snow-peas", "qty": 100, "unit": "g", "optional": true }
+    ],
+    "swaps": { "chicken-breast": ["chicken-thigh", "prawns", "pork-loin"], "cabbage": ["wombok"] },
+    "steps": [
+      "Soak the noodles in warm water for 10 minutes until pliable, then drain.",
+      "Heat the oil in a large wok. Fry the sliced onion and garlic for 2 minutes, then add the thinly sliced chicken and cook for 4 minutes.",
+      "Add the carrot matchsticks, shredded cabbage and snow peas. Stir-fry for 2 minutes.",
+      "Pour in the stock, soy and oyster sauce. Bring to a simmer, add the noodles and toss for 3 to 4 minutes until they soak up the liquid.",
+      "Serve with lemon wedges to squeeze over."
+    ]
+  }
+]

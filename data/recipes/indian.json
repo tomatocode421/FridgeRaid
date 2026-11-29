@@ -10,6 +10,8 @@
     "cookMins": 35,
     "difficulty": "medium",
     "spice": 1,
+    "emoji": "🍛",
+    "tip": "Marinate it in the morning and dinner is 25 minutes away.",
     "tags": ["comfort", "kid-friendly", "curry"],
     "diet": ["gluten-free"],
     "ingredients": [
@@ -49,6 +51,8 @@
     "cookMins": 30,
     "difficulty": "easy",
     "spice": 2,
+    "emoji": "🫘",
+    "tip": "Really brown the onions. It's what makes it taste like it simmered all day.",
     "tags": ["batch-cook", "budget", "freezer-friendly", "curry"],
     "diet": ["vegan", "gluten-free", "dairy-free"],
     "ingredients": [
@@ -88,6 +92,8 @@
     "cookMins": 0,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥭",
+    "tip": "Frozen mango works brilliantly and makes it extra thick.",
     "tags": ["no-cook", "quick", "summer"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -103,6 +109,118 @@
       "Peel the mango and cut the flesh off the stone.",
       "Blend the mango, yoghurt, milk, honey, ice and cardamom until completely smooth, about 30 seconds.",
       "Taste and add more honey if your mango wasn't very sweet. Pour into two glasses."
+    ]
+  },
+  {
+    "id": "aloo-gobi",
+    "name": "Aloo Gobi",
+    "description": "Potato and cauliflower roasted golden in warm spices. A brilliant side or a meal with rice.",
+    "cuisine": "Indian",
+    "mealType": ["dinner", "side"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 30,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥔",
+    "tip": "Don't stir too often. Letting the veg sit gives it those golden, toasty edges.",
+    "tags": ["budget", "curry", "one-pan"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 500, "unit": "g" },
+      { "item": "cauliflower", "qty": 0.5, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "tomato": ["canned-tomatoes"], "green-chilli": ["chilli-powder", "red-chilli"] },
+    "steps": [
+      "Cut the potatoes into 2 cm cubes and the cauliflower into small florets.",
+      "Heat the oil in a large lidded frying pan. Cook the diced onion for 5 minutes, then add the garlic, ginger, chilli and all the ground spices except the garam masala. Stir for 1 minute.",
+      "Add the potatoes, cauliflower, a good pinch of salt and 3 tablespoons of water. Cover and cook on medium-low for 15 minutes, stirring occasionally.",
+      "Add the chopped tomatoes and cook uncovered for 8 minutes until the veg is tender and golden.",
+      "Sprinkle with garam masala and coriander and serve."
+    ]
+  },
+  {
+    "id": "masala-chai",
+    "name": "Masala Chai",
+    "description": "Milky spiced tea simmered on the stove with ginger, cardamom and cinnamon.",
+    "cuisine": "Indian",
+    "mealType": ["drink", "breakfast"],
+    "servings": 2,
+    "prepMins": 2,
+    "cookMins": 8,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🫖",
+    "tip": "Let it rise up the pan and settle back down twice. That's how the tea gets strong and creamy.",
+    "tags": ["cosy", "quick"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "black-tea", "qty": 2, "unit": "tsp", "note": "or 2 tea bags" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "ground-cardamom", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-cinnamon", "unit": "pinch" },
+      { "item": "white-sugar", "qty": 2, "unit": "tsp" }
+    ],
+    "swaps": { "white-sugar": ["honey", "brown-sugar"] },
+    "steps": [
+      "Bring the water, ginger, cardamom and cinnamon to the boil in a small saucepan and simmer for 2 minutes.",
+      "Add the tea and sugar and simmer for 1 minute.",
+      "Pour in the milk and bring up to the boil until it rises, then lower the heat. Repeat once more.",
+      "Strain into cups and drink hot."
+    ]
+  },
+  {
+    "id": "keema-matar",
+    "name": "Keema Matar (Spiced Mince & Peas)",
+    "description": "Fragrant spiced mince with sweet peas. A 30-minute weeknight curry the whole family loves.",
+    "cuisine": "Indian",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍛",
+    "tip": "Leftovers make an amazing toasted sandwich filling.",
+    "tags": ["quick", "family", "curry", "freezer-friendly"],
+    "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "lamb-mince", "qty": 500, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "garam-masala", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "frozen-peas", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "lamb-mince": ["beef-mince"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Heat the oil in a deep pan and cook the diced onion for 6 minutes until golden. Add the garlic and ginger for 1 minute, then all the spices for 30 seconds.",
+      "Add the mince and cook for 6 minutes, breaking it up, until browned.",
+      "Add the tomatoes and a pinch of salt and simmer for 10 minutes. Stir in the peas and cook for 3 minutes more.",
+      "Serve with rice and a spoonful of yoghurt."
     ]
   }
 ]

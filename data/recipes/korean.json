@@ -10,6 +10,8 @@
     "cookMins": 10,
     "difficulty": "easy",
     "spice": 2,
+    "emoji": "🌶️",
+    "tip": "Older, sourer kimchi is best here.",
     "tags": ["quick", "leftovers", "spicy"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -44,6 +46,8 @@
     "cookMins": 10,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🥩",
+    "tip": "Half-frozen beef slices paper thin.",
     "tags": ["marinate", "bbq", "family"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -67,6 +71,82 @@
       "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
       "Heat a large frying pan or barbecue plate until smoking hot with the oil. Cook the beef in batches for 2 minutes each, spreading it out so it sears rather than stews.",
       "Serve with rice and lettuce leaves for wrapping, topped with the rest of the spring onion and sesame seeds."
+    ]
+  },
+  {
+    "id": "beef-bibimbap",
+    "name": "Beef Bibimbap",
+    "description": "A colourful rice bowl of seasoned veg, beef and a fried egg, all stirred through with gochujang.",
+    "cuisine": "Korean",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 25,
+    "cookMins": 20,
+    "difficulty": "medium",
+    "spice": 2,
+    "emoji": "🍚",
+    "tip": "Cook each veg separately in the same pan. It's quick and keeps the colours bright.",
+    "tags": ["rice-bowl", "colourful"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "beef-mince", "qty": 400, "unit": "g" },
+      { "item": "spinach", "qty": 2, "unit": "handful" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "zucchini", "qty": 1, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "gochujang", "qty": 3, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "beef-mince": ["pork-mince", "beef-rump", "firm-tofu"], "zucchini": ["mushrooms"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Brown the mince in 1 tablespoon of oil for 5 minutes. Add 2 garlic cloves, 2 tablespoons of soy and the sugar and cook for 2 minutes. Set aside.",
+      "In the same pan, quickly cook the carrot and zucchini matchsticks (2 minutes each), then the bean sprouts and spinach (1 minute each) with the last garlic clove. Season each with a few drops of sesame oil and soy.",
+      "Fry the eggs in the remaining oil until the whites are set.",
+      "Divide the rice between bowls, arrange the beef and vegetables in sections, top with an egg and add a spoonful of gochujang mixed with the rest of the sesame oil. Stir it all together to eat."
+    ]
+  },
+  {
+    "id": "korean-sticky-wings",
+    "name": "Sticky Korean-Style Wings",
+    "description": "Crispy oven-baked wings in a sweet, garlicky gochujang glaze. Have napkins ready.",
+    "cuisine": "Korean",
+    "mealType": ["snack", "dinner"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 45,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍗",
+    "tip": "Tossing the wings in cornflour before baking makes them crisp without deep frying.",
+    "tags": ["party", "game-day"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 1.5, "unit": "kg", "note": "wings or drumettes" },
+      { "item": "cornflour", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "gochujang", "qty": 3, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "honey", "qty": 3, "unit": "tbsp" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "gochujang": ["sriracha"], "honey": ["brown-sugar", "maple-syrup"] },
+    "steps": [
+      "Heat the oven to 220°C fan-forced. Pat the wings very dry, toss with the cornflour and salt and spread on a rack over a lined tray.",
+      "Bake for 40 to 45 minutes, turning halfway, until crisp and golden.",
+      "Meanwhile, simmer the gochujang, soy, honey, crushed garlic, ginger and sesame oil in a small pan for 2 minutes until glossy.",
+      "Toss the hot wings in the glaze and scatter with sesame seeds and spring onion."
     ]
   }
 ]

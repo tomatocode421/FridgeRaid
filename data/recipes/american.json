@@ -10,6 +10,8 @@
     "cookMins": 10,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🍔",
+    "tip": "Press hard and only once. Pressing again squeezes the juice out.",
     "tags": ["quick", "kid-friendly", "bbq"],
     "diet": [],
     "ingredients": [
@@ -45,6 +47,8 @@
     "cookMins": 20,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥞",
+    "tip": "Lumpy batter makes fluffy pancakes. Stop stirring early.",
     "tags": ["brunch", "kid-friendly", "weekend"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -66,6 +70,116 @@
       "In another bowl, whisk the eggs, buttermilk and melted butter. Pour into the dry ingredients and stir until just combined. Lumps are fine, and overmixing makes tough pancakes.",
       "Heat a frying pan over medium-low heat and grease it lightly with butter. Pour in ⅓ cup of batter per pancake and scatter on a few blueberries if using.",
       "Cook for 2 minutes until bubbles cover the surface, flip and cook for 1 minute more. Keep warm while you cook the rest. Serve stacked with maple syrup."
+    ]
+  },
+  {
+    "id": "stovetop-mac-and-cheese",
+    "name": "Creamy Stovetop Mac & Cheese",
+    "description": "Proper cheese sauce, no packet. Twenty minutes to the cosiest bowl around.",
+    "cuisine": "American",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 5,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🧀",
+    "tip": "Take the sauce off the heat before adding the cheese so it melts smoothly instead of going grainy.",
+    "tags": ["comfort", "kid-friendly", "budget"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "short-pasta", "qty": 400, "unit": "g", "note": "macaroni or spirals" },
+      { "item": "butter", "qty": 40, "unit": "g" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "milk", "qty": 3, "unit": "cup" },
+      { "item": "tasty-cheese", "qty": 2, "unit": "cup", "note": "grated" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "parmesan", "qty": 30, "unit": "g", "optional": true },
+      { "item": "breadcrumbs", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "tasty-cheese": ["gruyere", "mozzarella"] },
+    "steps": [
+      "Cook the pasta in salted boiling water for 2 minutes less than the packet says, then drain.",
+      "Melt the butter in the same pot, stir in the flour and cook for 1 minute.",
+      "Whisk in the milk a little at a time, then simmer for 4 minutes, stirring, until it coats the back of a spoon.",
+      "Take off the heat and stir in the cheese and mustard until smooth. Season.",
+      "Stir in the pasta. For a crunchy top, tip it into a dish, scatter with breadcrumbs and parmesan and grill for 3 minutes."
+    ]
+  },
+  {
+    "id": "chewy-choc-chip-cookies",
+    "name": "Chewy Choc Chip Cookies",
+    "description": "Golden edges, gooey middles and big puddles of chocolate. Makes about 20.",
+    "cuisine": "American",
+    "mealType": ["baking", "snack", "dessert"],
+    "servings": 20,
+    "prepMins": 15,
+    "cookMins": 12,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍪",
+    "tip": "Chill the dough for 30 minutes if you can. The cookies spread less and taste more caramelly.",
+    "tags": ["lunchbox", "kid-friendly", "batch-cook"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 125, "unit": "g", "note": "melted" },
+      { "item": "brown-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.25, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 1.75, "unit": "cup" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "dark-chocolate", "qty": 200, "unit": "g", "note": "chopped" }
+    ],
+    "swaps": { "brown-sugar": ["white-sugar"] },
+    "steps": [
+      "Heat the oven to 170°C fan-forced and line two trays.",
+      "Whisk the melted butter with both sugars, then the egg and vanilla, until glossy.",
+      "Stir in the flour, bicarb and salt, then the chocolate.",
+      "Roll into walnut-sized balls and space them well apart on the trays.",
+      "Bake for 10 to 12 minutes until golden at the edges but still soft in the middle. Cool on the trays for 10 minutes."
+    ]
+  },
+  {
+    "id": "pulled-pork-sliders",
+    "name": "Pulled Pork Sliders with Slaw",
+    "description": "Slow-roasted, smoky pork piled into soft rolls with crunchy slaw. Feeds a crowd.",
+    "cuisine": "American",
+    "mealType": ["dinner", "lunch"],
+    "servings": 12,
+    "prepMins": 20,
+    "cookMins": 240,
+    "difficulty": "medium",
+    "spice": 1,
+    "emoji": "🍔",
+    "tip": "Put it in the oven after lunch and it's ready for dinner. It almost cooks itself.",
+    "tags": ["party", "weekend", "slow", "batch-cook"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-shoulder", "qty": 2, "unit": "kg", "note": "boneless" },
+      { "item": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "apple-cider-vinegar", "qty": 0.33, "unit": "cup" },
+      { "item": "bbq-sauce", "qty": 1, "unit": "cup" },
+      { "item": "burger-buns", "qty": 12, "unit": "whole", "note": "slider-sized" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup" },
+      { "item": "pickles", "qty": 12, "unit": "slice", "optional": true }
+    ],
+    "swaps": { "pork-shoulder": ["pork-belly"], "apple-cider-vinegar": ["white-vinegar"] },
+    "steps": [
+      "Heat the oven to 150°C fan-forced. Mix the sugar, paprika, cumin, chilli powder, crushed garlic and salt, and rub it all over the pork.",
+      "Put the pork in a roasting dish with the vinegar and 1 cup of water. Cover tightly with foil and roast for 4 hours, until it falls apart when pushed with a fork.",
+      "Shred the pork with two forks in the cooking juices, then stir through the BBQ sauce.",
+      "For the slaw, toss the finely shredded cabbage and grated carrot with the mayonnaise and a pinch of salt.",
+      "Pile the pork into the split rolls with slaw and pickles."
     ]
   }
 ]

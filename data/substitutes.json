@@ -45,11 +45,9 @@
     "honey": ["maple-syrup", "golden-syrup"],
     "maple-syrup": ["honey", "golden-syrup"],
     "golden-syrup": ["honey", "maple-syrup"],
-    "self-raising-flour": ["plain-flour"],
     "buttermilk": ["milk"],
     "sour-cream": ["plain-yoghurt"],
     "plain-yoghurt": ["sour-cream"],
-    "thickened-cream": ["coconut-milk"],
     "tasty-cheese": ["mozzarella", "gruyere"],
     "gruyere": ["tasty-cheese"],
     "mozzarella": ["tasty-cheese"],
@@ -92,6 +90,12 @@
     "ham": ["bacon"],
     "prawns": ["white-fish"],
     "salmon": ["white-fish"],
-    "white-fish": ["salmon"]
+    "white-fish": ["salmon"],
+    "kecap-manis": ["soy-sauce"],
+    "pork-shoulder": ["pork-belly"],
+    "pork-belly": ["pork-shoulder"],
+    "makrut-lime-leaves": ["lime"],
+    "vanilla-ice-cream": ["thickened-cream"],
+    "strawberry-jam": ["honey"]
   }
 }

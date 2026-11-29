@@ -3,23 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Tell it what's in your fridge and get meal ideas. Works offline.">
-  <meta name="theme-color" content="#2f7d4f">
+  <meta name="description" content="Tell it what's in your fridge and get home-cooked meal ideas. Works offline.">
+  <meta name="theme-color" content="#c4472d">
   <title>Fridge Raid</title>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#/pantry"><span aria-hidden="true">🥬</span> Fridge Raid</a>
+    <div class="topbar-inner">
+      <a class="brand" href="#kitchen"><span class="pot" aria-hidden="true">●</span> Fridge Raid</a>
+      <span class="kitchen-of" id="kitchen-of"></span>
+    </div>
   </header>
 
   <main id="app" class="container" tabindex="-1">
-    <p class="loading">Loading recipes…</p>
+    <p class="loading">Warming up the kitchen…</p>
   </main>
 
   <nav class="nav" aria-label="Main">
-    <a href="#/pantry" data-view="pantry"><span class="nav-icon" aria-hidden="true">🧺</span><span>My kitchen</span></a>
-    <a href="#/meals" data-view="meals"><span class="nav-icon" aria-hidden="true">🍽️</span><span>Meals</span></a>
+    <a href="#kitchen" data-view="kitchen"><span class="nav-icon" aria-hidden="true">🧺</span><span>My kitchen</span></a>
+    <a href="#meals" data-view="meals"><span class="nav-icon" aria-hidden="true">🍲</span><span>What to cook</span></a>
   </nav>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

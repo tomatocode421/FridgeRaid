@@ -10,6 +10,8 @@
     "cookMins": 0,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🥙",
+    "tip": "The ice cubes really are the trick to fluffy hummus.",
     "tags": ["no-cook", "party", "dip"],
     "diet": ["vegan", "gluten-free", "dairy-free"],
     "ingredients": [
@@ -43,6 +45,8 @@
     "cookMins": 25,
     "difficulty": "easy",
     "spice": 1,
+    "emoji": "🍅",
+    "tip": "Serve straight from the pan with plenty of bread for mopping.",
     "tags": ["brunch", "one-pan", "budget"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -67,6 +71,114 @@
       "Add the tomatoes, season well and simmer for 8 minutes until thick.",
       "Make six hollows and crack an egg into each. Cover and cook on low for 6 minutes, until the whites are set and the yolks are still soft.",
       "Top with crumbled feta and parsley and serve from the pan with toasted bread."
+    ]
+  },
+  {
+    "id": "herby-baked-falafel",
+    "name": "Herby Falafel Wraps",
+    "description": "Crisp, green-flecked chickpea patties in warm pita with tahini sauce.",
+    "cuisine": "Middle Eastern",
+    "mealType": ["lunch", "dinner"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 15,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🧆",
+    "tip": "Chill the mixture for 15 minutes before shaping and the patties hold together much better.",
+    "tags": ["family", "meat-free"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 2, "unit": "can", "note": "drained and patted dry" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "coriander", "qty": 0.5, "unit": "bunch" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "baking-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "tahini", "qty": 0.25, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "optional": true },
+      { "item": "lettuce", "qty": 2, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "coriander": ["mint", "parsley"] },
+    "steps": [
+      "Pulse the chickpeas, onion, garlic, herbs, spices and salt in a food processor until finely chopped but not a paste. Stir in the flour and baking powder. Chill for 15 minutes.",
+      "Shape into 16 small patties.",
+      "Shallow-fry in the oil over medium heat for 3 minutes each side until deep golden and crisp. Drain on paper towel.",
+      "Whisk the tahini with the lemon juice, a pinch of salt and enough water to make it pourable.",
+      "Fill warm pita with lettuce, tomato and falafel, and drizzle with tahini sauce."
+    ]
+  },
+  {
+    "id": "herby-couscous-salad",
+    "name": "Lemony Herb Couscous Salad",
+    "description": "Fluffy couscous tossed with heaps of herbs, tomato and cucumber. Ready in 10 minutes.",
+    "cuisine": "Middle Eastern",
+    "mealType": ["side", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 5,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥗",
+    "tip": "Fluff the couscous with a fork, not a spoon, to keep the grains separate.",
+    "tags": ["quick", "picnic", "salad"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "couscous", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "boiling" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "mint", "qty": 0.5, "unit": "bunch" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "canned-chickpeas", "qty": 1, "unit": "can", "optional": true },
+      { "item": "feta", "qty": 80, "unit": "g", "optional": true }
+    ],
+    "swaps": { "couscous": ["quinoa"], "spring-onion": ["red-onion"] },
+    "steps": [
+      "Put the couscous in a bowl with a pinch of salt and 1 tablespoon of oil. Pour over the boiling water, cover and leave for 5 minutes. Fluff with a fork.",
+      "Finely chop the herbs and dice the tomato and cucumber. Slice the spring onion.",
+      "Toss everything together with the lemon juice and remaining oil. Add chickpeas and crumbled feta if you like. Season well."
+    ]
+  },
+  {
+    "id": "date-tahini-smoothie",
+    "name": "Date & Tahini Smoothie",
+    "description": "Thick, caramel-sweet and nutty, like a milkshake that's actually filling.",
+    "cuisine": "Middle Eastern",
+    "mealType": ["drink", "breakfast"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥤",
+    "tip": "Freeze the banana in chunks the night before for an ice-cold, extra-thick smoothie.",
+    "tags": ["no-cook", "quick"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "dates", "qty": 4, "unit": "whole", "note": "pitted" },
+      { "item": "tahini", "qty": 2, "unit": "tbsp" },
+      { "item": "banana", "qty": 1, "unit": "whole" },
+      { "item": "milk", "qty": 1.5, "unit": "cup" },
+      { "item": "ice", "qty": 1, "unit": "handful" },
+      { "item": "ground-cinnamon", "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "tahini": ["peanut-butter"], "milk": ["coconut-milk"] },
+    "steps": [
+      "If your dates are firm, soak them in hot water for 5 minutes, then drain.",
+      "Blend everything until completely smooth, about 1 minute.",
+      "Pour into glasses and dust with cinnamon."
     ]
   }
 ]

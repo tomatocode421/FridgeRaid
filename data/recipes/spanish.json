@@ -1,0 +1,138 @@
+[
+  {
+    "id": "crispy-patatas-bravas",
+    "name": "Crispy Patatas Bravas",
+    "description": "Golden roast potato chunks with a smoky, spicy tomato sauce. Tapas night starts here.",
+    "cuisine": "Spanish",
+    "mealType": ["snack", "side"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 40,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥔",
+    "tip": "Par-boiling the potatoes and roughing them up in the colander gives the crunchiest edges.",
+    "tags": ["tapas", "party", "budget"],
+    "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup", "optional": true },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chilli-powder": ["chilli-flakes"] },
+    "steps": [
+      "Heat the oven to 220°C fan-forced. Cut the potatoes into 3 cm chunks and boil in salted water for 8 minutes. Drain and shake them in the colander to rough up the edges.",
+      "Toss with 3 tablespoons of oil and a good pinch of salt on a tray. Roast for 30 minutes, turning once, until deep golden and crisp.",
+      "Meanwhile, fry the crushed garlic in the remaining oil for 1 minute. Add the paprika and chilli powder, then the tomatoes. Simmer for 15 minutes until thick, and season.",
+      "Pile the potatoes on a plate, spoon over the sauce, and add dollops of mayonnaise mixed with a little crushed garlic if you like. Scatter with parsley."
+    ]
+  },
+  {
+    "id": "chorizo-chickpea-stew",
+    "name": "Chorizo & Chickpea Stew",
+    "description": "A smoky one-pot stew with spinach. Great with crusty bread on a cool night.",
+    "cuisine": "Spanish",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥘",
+    "tip": "Let the chorizo release its red oil before adding anything else. That oil is the flavour.",
+    "tags": ["one-pot", "comfort", "freezer-friendly"],
+    "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chorizo", "qty": 200, "unit": "g" },
+      { "item": "canned-chickpeas", "qty": 2, "unit": "can", "note": "drained" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "chicken-stock", "qty": 1, "unit": "cup" },
+      { "item": "spinach", "qty": 2, "unit": "handful" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "sourdough-bread", "qty": 4, "unit": "slice", "optional": true }
+    ],
+    "swaps": { "chorizo": ["bacon"], "spinach": ["kale"] },
+    "steps": [
+      "Slice the chorizo into rounds and fry in the oil in a deep pan over medium heat for 4 minutes until crisp and the oil turns red.",
+      "Add the diced onion and cook for 5 minutes. Add the garlic and paprika and stir for 1 minute.",
+      "Add the tomatoes, stock and chickpeas. Simmer for 12 minutes until slightly thickened.",
+      "Stir through the spinach until it wilts, season, and serve with bread."
+    ]
+  },
+  {
+    "id": "spanish-potato-tortilla",
+    "name": "Spanish Potato Tortilla",
+    "description": "A thick, golden omelette of slow-cooked potato and onion. Lovely warm or cold.",
+    "cuisine": "Spanish",
+    "mealType": ["lunch", "breakfast", "snack"],
+    "servings": 6,
+    "prepMins": 15,
+    "cookMins": 35,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🍳",
+    "tip": "Flip it with confidence onto a plate. Hesitating is how tortillas end up on the floor.",
+    "tags": ["picnic", "make-ahead", "budget"],
+    "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 600, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "eggs", "qty": 6, "unit": "whole" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "brown-onion": ["red-onion"] },
+    "steps": [
+      "Peel and thinly slice the potatoes and onion. Heat the oil in a 24 cm non-stick frying pan over medium-low heat.",
+      "Add the potatoes, onion and salt. Cook gently for 20 minutes, turning now and then, until completely soft but not browned.",
+      "Beat the eggs in a large bowl. Drain the potatoes (keep the oil), then stir them into the eggs and leave for 5 minutes.",
+      "Heat 2 tablespoons of the saved oil in the pan. Pour in the mixture and cook on low for 8 minutes until the edges set.",
+      "Put a large plate over the pan, flip the tortilla onto it, then slide it back in. Cook for 4 minutes more. Rest for 5 minutes before slicing."
+    ]
+  },
+  {
+    "id": "cinnamon-churros-chocolate",
+    "name": "Cinnamon Churros with Chocolate Sauce",
+    "description": "Crisp, sugary piped doughnuts with a thick dipping chocolate. Makes about 20.",
+    "cuisine": "Spanish",
+    "mealType": ["dessert", "snack"],
+    "servings": 6,
+    "prepMins": 15,
+    "cookMins": 20,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🍫",
+    "tip": "Keep the oil at a steady medium heat. Too hot and they brown before the middle cooks.",
+    "tags": ["party", "weekend", "deep-fried"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "dark-chocolate", "qty": 150, "unit": "g" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "salt", "unit": "pinch" }
+    ],
+    "swaps": { "thickened-cream": ["milk"] },
+    "steps": [
+      "Bring the water, butter, 1 tablespoon of sugar and the salt to the boil. Tip in the flour all at once and beat with a wooden spoon for 1 minute into a smooth ball. Cool for 5 minutes.",
+      "Spoon the dough into a piping bag with a star nozzle (or a zip-lock bag with the corner snipped).",
+      "Heat the oil in a deep saucepan to 180°C, or until a cube of bread browns in 30 seconds. Pipe 10 cm lengths straight into the oil, snipping with scissors. Fry for 3 minutes, turning, until golden.",
+      "Drain on paper towel and roll in the remaining sugar mixed with the cinnamon.",
+      "Heat the cream until steaming, pour it over the chopped chocolate, wait 2 minutes, then stir until smooth. Dip and enjoy."
+    ]
+  }
+]

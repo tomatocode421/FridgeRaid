@@ -1,0 +1,75 @@
+[
+  {
+    "id": "pork-schnitzel-potato-salad",
+    "name": "Pork Schnitzel with Warm Potato Salad",
+    "description": "Thin, crisp schnitzel and a tangy mustard potato salad. A German pub favourite.",
+    "cuisine": "German",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 25,
+    "cookMins": 25,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥩",
+    "tip": "Pound the pork thin between two sheets of baking paper with a rolling pin. Thin means crisp and quick.",
+    "tags": ["pub-classic", "family"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 4, "unit": "whole", "note": "steaks" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "breadcrumbs", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "potatoes", "qty": 800, "unit": "g" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp" },
+      { "item": "white-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "pickles", "qty": 4, "unit": "whole", "optional": true },
+      { "item": "chives", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "pork-loin": ["chicken-breast"], "breadcrumbs": ["panko"], "white-vinegar": ["apple-cider-vinegar"] },
+    "steps": [
+      "Boil the potatoes, halved, in salted water for 15 minutes until tender.",
+      "While they cook, whisk the mustard, vinegar, olive oil and a pinch of salt. Finely chop the onion and pickles.",
+      "Drain the potatoes, slice them while hot and toss with the dressing, onion, pickles and chives. Set aside.",
+      "Pound the pork to 5 mm thick. Season, then coat in flour, beaten egg and breadcrumbs.",
+      "Heat the vegetable oil in a large frying pan over medium-high heat. Fry the schnitzels for 3 minutes on each side until deep golden. Drain on paper towel and serve with lemon wedges and the potato salad."
+    ]
+  },
+  {
+    "id": "apple-cinnamon-turnovers",
+    "name": "Apple & Cinnamon Turnovers",
+    "description": "Flaky pastry pockets of spiced apple, inspired by strudel but much easier.",
+    "cuisine": "German",
+    "mealType": ["dessert", "baking"],
+    "servings": 8,
+    "prepMins": 20,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍎",
+    "tip": "Cool the apple filling before filling the pastry, or the butter melts and the pastry won't puff.",
+    "tags": ["afternoon-tea", "kid-friendly"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 2, "unit": "sheet" },
+      { "item": "apple", "qty": 3, "unit": "whole" },
+      { "item": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 20, "unit": "g" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten, for brushing" },
+      { "item": "sultanas", "qty": 0.25, "unit": "cup", "optional": true },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "apple": ["pear"], "brown-sugar": ["white-sugar"] },
+    "steps": [
+      "Peel, core and dice the apples. Cook in the butter with the sugar, cinnamon and sultanas for 6 minutes until just soft. Cool completely.",
+      "Heat the oven to 200°C fan-forced and line a tray. Cut each pastry sheet into four squares.",
+      "Spoon filling onto one half of each square, fold into a triangle and press the edges with a fork. Cut a small slit in the top.",
+      "Brush with egg and bake for 20 minutes until puffed and golden. Dust with icing sugar."
+    ]
+  }
+]

@@ -10,6 +10,8 @@
     "cookMins": 5,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🥢",
+    "tip": "Don't over-soak the rice paper. It keeps softening as you fill it.",
     "tags": ["party", "fresh", "no-oven"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -46,6 +48,8 @@
     "cookMins": 0,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🧋",
+    "tip": "Make it stronger than you think. The ice dilutes it.",
     "tags": ["quick", "summer", "caffeine"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -59,6 +63,87 @@
       "Make a very strong coffee with the hot water.",
       "Put the condensed milk in the bottom of a glass and pour the hot coffee over it. Stir until mixed.",
       "Fill the glass with ice, stir again and drink straight away."
+    ]
+  },
+  {
+    "id": "pork-banh-mi",
+    "name": "Caramelised Pork Banh Mi",
+    "description": "Crusty roll stuffed with sticky pork, quick-pickled carrot, cucumber and fresh herbs.",
+    "cuisine": "Vietnamese",
+    "mealType": ["lunch", "dinner"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥖",
+    "tip": "Pickle the carrot first. Even 15 minutes in the vinegar makes a big difference.",
+    "tags": ["street-food", "lunch"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "baguette", "qty": 2, "unit": "whole", "note": "or 4 crusty rolls" },
+      { "item": "pork-mince", "qty": 400, "unit": "g" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "white-vinegar", "qty": 0.5, "unit": "cup" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "coriander", "qty": 1, "unit": "bunch" },
+      { "item": "mayonnaise", "qty": 4, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "pinch" }
+    ],
+    "swaps": { "pork-mince": ["chicken-thigh", "firm-tofu"], "white-vinegar": ["rice-vinegar"] },
+    "steps": [
+      "Cut the carrot into matchsticks and mix with the vinegar, white sugar and salt. Leave to pickle while you cook.",
+      "Fry the mince in the oil over high heat for 5 minutes. Add the garlic, fish sauce and brown sugar and cook for 2 minutes more until sticky and caramelised.",
+      "Split the bread and warm it in the oven for 3 minutes until crisp.",
+      "Spread with mayonnaise and fill with pork, drained pickled carrot, cucumber ribbons, coriander and sliced chilli."
+    ]
+  },
+  {
+    "id": "weekend-beef-pho",
+    "name": "Weekend Beef Pho",
+    "description": "A spiced, aromatic broth poured over rice noodles and paper-thin beef. A slow weekend project.",
+    "cuisine": "Vietnamese",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 60,
+    "difficulty": "hard",
+    "spice": 1,
+    "emoji": "🍲",
+    "tip": "Charring the onion and ginger first is what gives pho its deep, smoky sweetness.",
+    "tags": ["weekend", "soup", "slow"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-stock", "qty": 2, "unit": "l" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "ginger", "qty": 5, "unit": "slice", "note": "thick" },
+      { "item": "star-anise", "qty": 4, "unit": "whole" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "fish-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "beef-rump", "qty": 300, "unit": "g", "note": "very thinly sliced" },
+      { "item": "rice-vermicelli", "qty": 300, "unit": "g", "note": "flat pho noodles are best" },
+      { "item": "bean-sprouts", "qty": 2, "unit": "cup" },
+      { "item": "basil", "qty": 1, "unit": "bunch" },
+      { "item": "mint", "qty": 1, "unit": "bunch" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "hoisin-sauce", "qty": 2, "unit": "tbsp", "optional": true },
+      { "item": "sriracha", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "beef-rump": ["beef-scotch-fillet", "chicken-breast"], "beef-stock": ["chicken-stock"] },
+    "steps": [
+      "Halve the onion. Char the onion and ginger directly over a gas flame or in a dry frying pan for 5 minutes until blackened in spots.",
+      "Put them in a big pot with the stock, star anise, cinnamon, fish sauce and sugar. Simmer gently, partly covered, for 45 minutes. Strain and keep hot.",
+      "Meanwhile, soak the noodles in boiling water until soft, about 8 minutes, then drain and divide between big bowls.",
+      "Lay the raw beef slices over the noodles. Ladle over the boiling broth. It will cook the beef in seconds.",
+      "Serve with a plate of bean sprouts, herbs, lime wedges and sliced chilli, plus hoisin and sriracha for everyone to add their own."
     ]
   }
 ]

@@ -6,6 +6,11 @@ import { matchRecipes, surprise, totalMins, buildHave, scoreRecipe, skippedForSp
 import { formatQty, formatMins, escapeHtml as h } from './format.js';
 
 const DEFAULT_FILTERS = { meal: '', cuisine: '', maxTime: 0, difficulty: '', scale: '', diet: '', maxSpice: -1 };
+const CAT_EMOJI = {
+  produce: '🥕', herb: '🌿', meat: '🥩', seafood: '🐟', dairy: '🧀', bakery: '🍞', grain: '🍚', canned: '🥫',
+  sauce: '🍶', spice: '🧂', baking: '🧁', pantry: '🍯', nuts: '🥜', frozen: '🧊', drink: '☕',
+};
+const MEAL_EMOJI = { breakfast: '🍳', lunch: '🥪', dinner: '🍲', snack: '🥨', side: '🥗', dessert: '🍰', baking: '🧁', drink: '🥤' };
 const app = document.getElementById('app');
 
 const state = {
@@ -15,9 +20,14 @@ const state = {
   staples: [],
   filters: { ...DEFAULT_FILTERS },
   spiceLevel: 'normal',
+  cook: '',
+  askedName: false,
+  editingName: false,
   openCats: new Set(),
   staplesOpen: false,
   filtersOpen: false,
+  confirmClear: false,
+  currentRecipe: null,
   navCount: 0,
 };
 
@@ -25,13 +35,17 @@ const state = {
 const name = (id) => state.data.ingById.get(id)?.name || id;
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const plural = (n, word, many = word + 's') => `${n} ${n === 1 ? word : many}`;
-const chillies = (n) => (n > 0 ? `<span class="chilli" aria-label="${h(state.data.vocab.spiceRatings[n])}">${'🌶'.repeat(n)}</span>` : '');
+const chillies = (n) => (n > 0 ? `<span class="chilli" aria-label="${h(state.data.vocab.spiceRatings[n])}">${'🌶️'.repeat(n)}</span>` : '');
+const dishEmoji = (r) => r.emoji || MEAL_EMOJI[r.mealType[0]] || '🍽️';
+const possessive = (n) => (/s$/i.test(n) ? `${n}'` : `${n}'s`);
 
 function persist() {
   save('pantry', state.pantry);
   save('staples', state.staples);
   save('filters', state.filters);
   save('spice', state.spiceLevel);
+  save('cook', state.cook);
+  save('askedName', state.askedName);
 }
 
 function matchCtx() {
@@ -56,12 +70,24 @@ function dietOk(diet, ingId) {
   return !rule.categories.includes(state.data.ingById.get(ingId)?.category);
 }
 
+/** Which part of the day it is, for greetings and "Tonight's pick". */
+function mealMoment(d = new Date()) {
+  const hr = d.getHours();
+  if (hr >= 5 && hr < 11) return { meal: 'breakfast', pick: "This morning's pick", hello: 'Morning' };
+  if (hr >= 11 && hr < 15) return { meal: 'lunch', pick: "Today's lunch pick", hello: 'Lunchtime' };
+  if (hr >= 15 && hr < 17) return { meal: 'snack', pick: 'Arvo snack pick', hello: 'Afternoon' };
+  if (hr >= 17 && hr < 22) return { meal: 'dinner', pick: "Tonight's pick", hello: 'Evening' };
+  return { meal: 'dessert', pick: 'Late-night pick', hello: 'Late-night raid' };
+}
+
+function renderKitchenOf() {
+  const el = document.getElementById('kitchen-of');
+  if (el) el.textContent = state.cook ? `${possessive(state.cook)} kitchen` : '';
+}
+
 // ---------- pantry actions ----------
 function addToPantry(id) {
-  if (!state.pantry.includes(id)) {
-    state.pantry.push(id);
-    persist();
-  }
+  if (!state.pantry.includes(id)) { state.pantry.push(id); persist(); }
 }
 function removeFromPantry(id) {
   state.pantry = state.pantry.filter((x) => x !== id);
@@ -73,40 +99,65 @@ function toggleStaple(id) {
   persist();
 }
 
-// ---------- routing ----------
+// ---------- routing (#kitchen, #meals, #recipe-<id>) ----------
 function route() {
   state.navCount++;
-  const hash = location.hash || '#/pantry';
-  const [, view, param] = hash.split('/');
+  const hash = decodeURIComponent(location.hash.slice(1)) || 'kitchen';
+  const view = hash.startsWith('recipe-') ? 'recipe' : hash === 'meals' ? 'meals' : 'kitchen';
   document.querySelectorAll('.nav a').forEach((a) => {
     const on = a.dataset.view === view || (view === 'recipe' && a.dataset.view === 'meals');
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   if (view === 'meals') renderMeals();
-  else if (view === 'recipe' && param) renderRecipe(decodeURIComponent(param));
+  else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
   else renderPantry();
   window.scrollTo(0, 0);
 }
+const recipeHref = (id) => '#recipe-' + encodeURIComponent(id);
 
 // =====================================================================
-// PANTRY SCREEN
+// MY KITCHEN SCREEN
 // =====================================================================
+function nameCardHtml() {
+  if (state.cook && !state.editingName) return '';
+  if (!state.editingName && state.askedName) return '';
+  return `<section class="card-paper name-card">
+      <h2>Whose kitchen is this?</h2>
+      <p class="muted" style="margin:0">Add your name and the app will feel a bit more like home. It's only kept on this device.</p>
+      <form class="row" data-form="name">
+        <label class="sr-only" for="cook-name">Your name</label>
+        <input id="cook-name" class="text-input" maxlength="24" autocomplete="given-name" placeholder="e.g. Sam" value="${h(state.cook)}">
+        <button class="btn btn-primary" type="submit">Save</button>
+        <button class="btn btn-ghost" type="button" data-action="skip-name">${state.cook ? 'Cancel' : 'Skip'}</button>
+      </form>
+    </section>`;
+}
+
 function renderPantry() {
   document.title = 'Fridge Raid';
+  const m = mealMoment();
+  const who = state.cook ? `, ${h(state.cook)}` : '';
+  const ask = m.meal === 'dinner' ? `What's for dinner tonight${who}?` : `${m.hello}${who}! What's in the fridge?`;
   app.innerHTML = `
-    <section class="panel">
-      <h1 class="page-title">What's in your kitchen?</h1>
+    <div class="greeting">
+      <h1>${ask}</h1>
+      <p>Tell me what you've got and I'll find something good to cook.
+        ${state.cook ? `<button class="link-btn" data-action="edit-name" style="min-height:auto">Not ${h(state.cook)}?</button>` : ''}</p>
+    </div>
+    <div id="name-slot">${nameCardHtml()}</div>
+    <section class="card-paper">
       <div class="search-wrap">
         <label class="sr-only" for="q">Search for an ingredient to add</label>
         <input id="q" class="search-input" type="search" enterkeyhint="done" autocomplete="off"
-          autocapitalize="none" spellcheck="false" placeholder="Type an ingredient, e.g. chicken">
+          autocapitalize="none" spellcheck="false" placeholder="Add an ingredient, e.g. chicken">
         <ul id="suggest" class="suggest" aria-live="polite"></ul>
       </div>
     </section>
-    <section class="panel" id="mine"></section>
-    <section class="panel" id="quick"></section>
-    <section class="panel" id="staples"></section>
+    <section class="card-paper" id="mine"></section>
+    <section class="card-paper" id="quick"></section>
+    <section class="card-paper" id="staples"></section>
+    <p class="footer"><span class="hand">Cooked up in Brisbane.</span><br>No eggplant was harmed (or used) in this app.</p>
     <div class="cta-bar" id="cta"></div>`;
 
   const q = document.getElementById('q');
@@ -114,8 +165,7 @@ function renderPantry() {
   q.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
       e.preventDefault();
-      const first = document.querySelector('#suggest [data-id]');
-      if (first) first.click();
+      document.querySelector('#suggest [data-id]')?.click();
     } else if (e.key === 'Escape') {
       q.value = '';
       renderSuggest('', 'suggest', 'add');
@@ -156,22 +206,20 @@ function renderSuggest(query, listId, action) {
 function refreshPantryParts() {
   const { ingredients, vocab, ingById } = state.data;
 
-  // In my kitchen
   const mine = document.getElementById('mine');
   if (mine) {
     const sorted = [...state.pantry].sort((a, b) => name(a).localeCompare(name(b)));
     mine.innerHTML = `
       <div class="section-head">
-        <h2>In my kitchen <span class="count">${state.pantry.length}</span></h2>
-        ${state.pantry.length ? `<button class="link-btn" data-action="clear-pantry">Clear all</button>` : ''}
+        <h2>On the bench <span class="count">${state.pantry.length}</span></h2>
+        ${state.pantry.length ? `<button class="link-btn danger" data-action="clear-pantry">${state.confirmClear ? 'Tap again to clear' : 'Clear all'}</button>` : ''}
       </div>
       ${sorted.length
         ? `<div class="chips">${sorted.map((id) => `<button class="chip chip-on" data-action="remove" data-id="${h(id)}" aria-label="Remove ${h(name(id))}">${h(name(id))}<span class="x" aria-hidden="true">×</span></button>`).join('')}</div>
-           <p class="hint">Tap an item to remove it.</p>`
-        : `<p class="empty">Nothing here yet. Search above, or tap items in Quick add below.</p>`}`;
+           <p class="hint">Tap something to put it away.</p>`
+        : `<p class="empty">The bench is empty. Search above, or open a shelf below and tap what you've got.</p>`}`;
   }
 
-  // Quick add by category
   const quick = document.getElementById('quick');
   if (quick) {
     const parts = Object.entries(vocab.categories).map(([cat, label]) => {
@@ -181,26 +229,25 @@ function refreshPantryParts() {
       if (!items.length) return '';
       const picked = items.filter((i) => state.pantry.includes(i.id)).length;
       return `<details class="cat" data-cat="${cat}" ${state.openCats.has(cat) ? 'open' : ''}>
-          <summary><span>${h(label)}</span>${picked ? `<span class="count">${picked}</span>` : ''}</summary>
+          <summary><span class="cat-emoji" aria-hidden="true">${CAT_EMOJI[cat] || '•'}</span><span>${h(label)}</span>${picked ? `<span class="count">${picked}</span>` : ''}</summary>
           <div class="chips">${items.map((i) => {
             const on = state.pantry.includes(i.id);
             return `<button class="chip ${on ? 'chip-on' : ''}" data-action="toggle" data-id="${h(i.id)}" aria-pressed="${on}">${h(i.name)}</button>`;
           }).join('')}</div>
         </details>`;
     });
-    quick.innerHTML = `<h2>Quick add</h2>${parts.join('')}`;
+    quick.innerHTML = `<h2>Raid the shelves</h2>${parts.join('')}`;
   }
 
-  // Staples
   const staples = document.getElementById('staples');
   if (staples) {
     const pool = new Set([...ingredients.filter((i) => (i.staple || i.suggestStaple) && !i.always).map((i) => i.id), ...state.staples]);
     const list = [...pool].filter((id) => ingById.has(id)).sort((a, b) => name(a).localeCompare(name(b)));
     staples.innerHTML = `
       <details id="staples-details" ${state.staplesOpen ? 'open' : ''}>
-        <summary><span>My staples</span><span class="count">${state.staples.length}</span></summary>
-        <p class="hint">Things you always keep in the house. The app assumes you have these, so you don't need to add them each time. Tap to switch one on or off.</p>
-        <div class="chips">${list.map((id) => {
+        <summary><span>Always in the cupboard</span><span class="count">${state.staples.length}</span></summary>
+        <p class="hint">Your staples. I'll assume you always have these, so you don't need to add them each time. Tap to switch one on or off.</p>
+        <div class="chips" style="margin-top:10px">${list.map((id) => {
           const on = state.staples.includes(id);
           return `<button class="chip ${on ? 'chip-on' : ''}" data-action="staple-toggle" data-id="${h(id)}" aria-pressed="${on}">${h(name(id))}</button>`;
         }).join('')}</div>
@@ -217,17 +264,18 @@ function refreshPantryParts() {
     });
   }
 
-  // Call to action
   const cta = document.getElementById('cta');
   if (cta) {
     const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
-    const extra = g.one.length ? `, ${g.one.length} missing 1` : '';
-    cta.innerHTML = `<a class="btn btn-primary btn-block" href="#/meals">See meals: ${g.now.length} ready${extra} →</a>`;
+    const text = g.now.length
+      ? `Let's cook: ${plural(g.now.length, 'idea')} ready`
+      : g.one.length ? `See ideas: ${g.one.length} just 1 item short` : 'See meal ideas';
+    cta.innerHTML = `<a class="btn btn-primary btn-block" href="#meals">${text} →</a>`;
   }
 }
 
 // =====================================================================
-// MEALS (RESULTS) SCREEN
+// WHAT TO COOK (RESULTS) SCREEN
 // =====================================================================
 function filterCount() {
   return Object.entries(state.filters).filter(([k, v]) => v !== DEFAULT_FILTERS[k]).length;
@@ -235,7 +283,7 @@ function filterCount() {
 
 function select(id, label, options, value) {
   return `<label class="field"><span>${label}</span>
-    <select data-filter="${id}">
+    <select id="f-${id}" data-filter="${id}">
       ${options.map(([v, t]) => `<option value="${h(v)}" ${String(v) === String(value) ? 'selected' : ''}>${h(t)}</option>`).join('')}
     </select></label>`;
 }
@@ -253,51 +301,83 @@ function renderFilters() {
     ${select('diet', 'Diet', [['', 'No preference'], ...vocab.diets.map((d) => [d, cap(d)])], f.diet)}
     ${select('maxSpice', 'Spice', [[-1, 'Any heat'], [0, 'Not spicy'], [1, 'Mild at most'], [2, 'Medium at most']], f.maxSpice)}
     ${select('spiceLevel', 'My chilli level', vocab.spiceLevels.map((l) => [l.id, l.label]), state.spiceLevel)}
-    <button class="btn btn-quiet" data-action="reset-filters">Reset filters</button>
+    <button class="btn btn-ghost" data-action="reset-filters">Reset filters</button>
   </div>`;
+}
+
+function noteLines(m) {
+  const need = m.missing.map((x) => {
+    const opts = x.options.length ? ` <span class="muted">(or ${x.options.map((o) => h(name(o))).join(' / ')})</span>` : '';
+    return `<div class="rcard-note need">Need: <b>${h(name(x.item))}</b>${opts}</div>`;
+  }).join('');
+  const swaps = m.swaps.map((s) => `<div class="rcard-note swap">↔ Use <b>${h(name(s.use))}</b> instead of ${h(name(s.item))}</div>`).join('');
+  return need + swaps;
 }
 
 function card(m) {
   const r = m.recipe;
-  const need = m.missing.map((x) => {
-    const opts = x.options.length ? ` <span class="muted">(or ${x.options.map((o) => h(name(o))).join(' / ')})</span>` : '';
-    return `<div class="need">Need: <b>${h(name(x.item))}</b>${opts}</div>`;
-  }).join('');
-  const swaps = m.swaps.map((s) => `<div class="swap">↔ Use <b>${h(name(s.use))}</b> instead of ${h(name(s.item))}</div>`).join('');
-  return `<a class="card" href="#/recipe/${encodeURIComponent(r.id)}">
-      <div class="card-title">${h(r.name)}</div>
-      <div class="card-meta">${h(r.cuisine)} · ${formatMins(totalMins(r))} · ${cap(r.difficulty)} · Serves ${r.servings} ${chillies(r.spice)}</div>
-      ${need}${swaps}
+  return `<a class="rcard" href="${recipeHref(r.id)}">
+      <span class="plate" aria-hidden="true">${dishEmoji(r)}</span>
+      <span class="rcard-body">
+        <span class="rcard-title">${h(r.name)}</span>
+        <div class="rcard-meta">${h(r.cuisine)} · ${formatMins(totalMins(r))} · ${cap(r.difficulty)} · Serves ${r.servings} ${chillies(r.spice)}</div>
+        ${noteLines(m)}
+      </span>
+    </a>`;
+}
+
+function pickCard(m, label) {
+  const r = m.recipe;
+  return `<a class="pick" href="${recipeHref(r.id)}">
+      <span class="pick-label">${h(label)}</span>
+      <span class="plate" aria-hidden="true">${dishEmoji(r)}</span>
+      <div class="pick-title">${h(r.name)}</div>
+      <div class="pick-desc">${h(r.description || '')}</div>
+      <div class="rcard-meta">${h(r.cuisine)} · ${formatMins(totalMins(r))} · Serves ${r.servings} ${chillies(r.spice)}</div>
+      ${noteLines(m)}
     </a>`;
 }
 
 function renderMeals() {
-  document.title = 'Meals · Fridge Raid';
+  document.title = 'What to cook · Fridge Raid';
   const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
   const fc = filterCount();
-  const title = g.now.length ? `${plural(g.now.length, 'meal')} you can make now` : 'Meal ideas';
+  const moment = mealMoment();
   const nothing = !g.now.length && !g.one.length && !g.few.length;
 
+  // Featured pick: the best "make it now" that suits this time of day (unless a meal filter is on)
+  let pick = null;
+  let rest = g.now;
+  if (g.now.length > 1) {
+    pick = (!state.filters.meal && g.now.find((m) => m.recipe.mealType.includes(moment.meal))) || g.now[0];
+    rest = g.now.filter((m) => m !== pick);
+  }
+
+  const title = g.now.length
+    ? `You could cook ${plural(g.now.length, 'thing')} right now`
+    : g.one.length ? "So close! You're one item short on these" : 'Meal ideas';
+
   app.innerHTML = `
-    <section class="panel">
+    <section class="card-paper">
       <h1 class="page-title">${title}</h1>
-      <p class="sub">${plural(state.pantry.length, 'ingredient')} in your kitchen, plus ${plural(state.staples.length, 'staple')} · <a href="#/pantry">Edit</a></p>
+      <p class="sub">Using ${plural(state.pantry.length, 'thing')} on the bench and ${plural(state.staples.length, 'staple')} · <a href="#kitchen">Edit</a></p>
       <div class="row">
-        <button class="btn" data-action="toggle-filters" aria-expanded="${state.filtersOpen}" aria-controls="filters">Filters${fc ? ` (${fc})` : ''}</button>
-        <button class="btn btn-accent" data-action="surprise">🎲 Surprise me</button>
+        <button class="btn" data-action="toggle-filters" aria-expanded="${state.filtersOpen}" aria-controls="filters">⚙️ Filters${fc ? ` (${fc})` : ''}</button>
+        <button class="btn btn-primary" data-action="surprise">🎲 Surprise me</button>
       </div>
       ${renderFilters()}
     </section>
 
-    ${nothing ? `<section class="panel empty-state">
+    ${nothing ? `<section class="card-paper empty-state">
         <p class="big">🥕</p>
-        <p>${state.pantry.length ? 'No matches with these filters yet.' : 'Add a few ingredients and meal ideas will show up here.'}</p>
-        ${fc ? `<button class="btn" data-action="reset-filters">Reset filters</button>` : `<a class="btn btn-primary" href="#/pantry">Add ingredients</a>`}
+        <p class="hand">${state.pantry.length ? 'Nothing matches those filters yet.' : 'Pop a few things on the bench and ideas will appear here.'}</p>
+        ${fc ? `<button class="btn" data-action="reset-filters">Reset filters</button>` : `<a class="btn btn-primary" href="#kitchen">Add ingredients</a>`}
       </section>` : ''}
 
-    ${g.now.length ? `<section class="group"><h2>Make it now ✅</h2>${g.now.map(card).join('')}</section>` : ''}
-    ${g.one.length ? `<section class="group"><h2>Missing just 1</h2>${g.one.map(card).join('')}</section>` : ''}
-    ${g.few.length ? `<section class="group"><details><summary><h2>Missing 2–3 <span class="count">${g.few.length}</span></h2></summary>${g.few.map(card).join('')}</details></section>` : ''}
+    ${pick ? `<section class="group">${pickCard(pick, moment.pick)}</section>` : ''}
+    ${rest.length ? `<section class="group"><div class="group-title"><h2>Ready to cook</h2><span class="hand">you've got everything</span></div><div class="cards">${rest.map(card).join('')}</div></section>` : ''}
+    ${g.one.length ? `<section class="group"><div class="group-title"><h2>Just one thing short</h2><span class="hand">grab it on the way home</span></div><div class="cards">${g.one.map(card).join('')}</div></section>` : ''}
+    ${g.few.length ? `<section class="group"><details><summary><div class="group-title" style="margin:0"><h2>A few things short</h2><span class="count">${g.few.length}</span></div></summary><div class="cards" style="margin-top:10px">${g.few.map(card).join('')}</div></details></section>` : ''}
   `;
 }
 
@@ -311,8 +391,9 @@ function heatFactor(ing) {
 
 function renderRecipe(id) {
   const r = state.data.recipeById.get(id);
+  state.currentRecipe = id;
   if (!r) {
-    app.innerHTML = `<section class="panel empty-state"><p>Recipe not found.</p><a class="btn" href="#/meals">Back to meals</a></section>`;
+    app.innerHTML = `<section class="card-paper empty-state"><p class="hand">Hmm, I can't find that recipe.</p><a class="btn" href="#meals">Back to ideas</a></section>`;
     return;
   }
   document.title = `${r.name} · Fridge Raid`;
@@ -326,8 +407,8 @@ function renderRecipe(id) {
   const spiceLvl = vocab.spiceLevels.find((l) => l.id === state.spiceLevel);
 
   const status = m.missing.length === 0
-    ? `<div class="banner ok">✅ You can make this now${m.swaps.length ? ` (with ${plural(m.swaps.length, 'swap')})` : ''}.</div>`
-    : `<div class="banner warn">Missing ${m.missing.length}: ${m.missing.map((x) => h(name(x.item))).join(', ')}</div>`;
+    ? `<div class="banner ok">✅ You've got everything${m.swaps.length ? ` (with ${plural(m.swaps.length, 'swap')})` : ''}. Let's cook!</div>`
+    : `<div class="banner warn">Still need ${m.missing.length}: ${m.missing.map((x) => h(name(x.item))).join(', ')}</div>`;
 
   const lines = r.ingredients.map((l) => {
     const ing = ingById.get(l.item) || {};
@@ -358,38 +439,52 @@ function renderRecipe(id) {
 
   const spiceControl = hasHeat ? `
     <div class="spice-control">
-      <div class="label">Spice level ${spiceLvl && spiceLvl.id !== 'normal' ? `<span class="muted">(chilli amounts adjusted)</span>` : ''}</div>
+      <div class="label">How hot? ${spiceLvl && spiceLvl.id !== 'normal' ? `<span class="muted">(chilli amounts adjusted)</span>` : ''}</div>
       <div class="segmented" role="group" aria-label="Spice level">
         ${vocab.spiceLevels.map((l) => `<button data-action="spice" data-level="${l.id}" aria-pressed="${l.id === state.spiceLevel}">${h(l.label)}</button>`).join('')}
       </div>
     </div>` : '';
 
   app.innerHTML = `
-    <article class="recipe panel">
+    <article class="recipe card-paper">
       <button class="back-btn" data-action="back">‹ Back</button>
-      <h1 class="page-title">${h(r.name)}</h1>
-      <p class="desc">${h(r.description || '')}</p>
-      <div class="meta-chips">
+      <header class="recipe-hero">
+        <span class="plate" aria-hidden="true">${dishEmoji(r)}</span>
+        <h1>${h(r.name)}</h1>
+        <p class="desc">${h(r.description || '')}</p>
+      </header>
+      <div class="facts">
+        <div><span class="k">Serves</span><span class="v">${r.servings}</span></div>
+        <div><span class="k">Prep</span><span class="v">${formatMins(r.prepMins)}</span></div>
+        <div><span class="k">Cook</span><span class="v">${formatMins(r.cookMins)}</span></div>
+        <div><span class="k">Level</span><span class="v">${cap(r.difficulty)}</span></div>
+      </div>
+      <div class="tagline">
         <span>${h(r.cuisine)}</span>
-        <span>⏱ ${formatMins(totalMins(r))}</span>
-        <span>${cap(r.difficulty)}</span>
-        <span>Serves ${r.servings}</span>
         <span>${r.spice ? chillies(r.spice) + ' ' + h(vocab.spiceRatings[r.spice]) : 'Not spicy'}</span>
         ${(r.diet || []).map((d) => `<span class="diet">${h(cap(d))}</span>`).join('')}
       </div>
-      <p class="times muted">Prep ${formatMins(r.prepMins)} · Cook ${formatMins(r.cookMins)}</p>
       ${status}
-      ${spiceControl}
-      <h2>Ingredients</h2>
-      <ul class="ing-list">${lines}</ul>
-      <h2>Method</h2>
-      <ol class="steps">${r.steps.map((s) => `<li>${h(s)}</li>`).join('')}</ol>
+      <div class="recipe-layout">
+        <div>
+          <h2>You'll need</h2>
+          ${spiceControl}
+          <ul class="ing-list">${lines}</ul>
+        </div>
+        <div>
+          <h2>How to make it</h2>
+          <ol class="steps">${r.steps.map((s) => `<li><span>${h(s)}</span></li>`).join('')}</ol>
+          ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
+          <p class="sign-off">Enjoy${state.cook ? `, ${h(state.cook)}` : ''}! ♥</p>
+        </div>
+      </div>
     </article>`;
 }
 
 // =====================================================================
 // TAPS & CHANGES (one listener for the whole app)
 // =====================================================================
+let clearTimer;
 app.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-action]');
   if (!btn) return;
@@ -399,7 +494,7 @@ app.addEventListener('click', (e) => {
       addToPantry(id);
       const q = document.getElementById('q');
       if (q) { q.value = ''; renderSuggest('', 'suggest', 'add'); q.focus(); }
-      toast(`Added ${name(id)}`);
+      toast(`${name(id)} is on the bench`);
       refreshPantryParts();
       break;
     }
@@ -415,19 +510,36 @@ app.addEventListener('click', (e) => {
       toggleStaple(id);
       refreshPantryParts();
       break;
-    case 'add-staple': {
+    case 'add-staple':
       if (!state.staples.includes(id)) toggleStaple(id);
       toast(`${name(id)} is now a staple`);
       refreshPantryParts();
       document.getElementById('sq')?.focus();
       break;
-    }
     case 'clear-pantry':
-      if (confirm('Remove everything from your kitchen list? (Your staples stay.)')) {
+      // two taps instead of a pop-up box (pop-ups don't work everywhere)
+      if (state.confirmClear) {
         state.pantry = [];
+        state.confirmClear = false;
         persist();
-        refreshPantryParts();
+        toast('Bench cleared');
+      } else {
+        state.confirmClear = true;
+        clearTimeout(clearTimer);
+        clearTimer = setTimeout(() => { state.confirmClear = false; refreshPantryParts(); }, 3000);
       }
+      refreshPantryParts();
+      break;
+    case 'edit-name':
+      state.editingName = true;
+      document.getElementById('name-slot').innerHTML = nameCardHtml();
+      document.getElementById('cook-name')?.focus();
+      break;
+    case 'skip-name':
+      state.askedName = true;
+      state.editingName = false;
+      persist();
+      document.getElementById('name-slot').innerHTML = '';
       break;
     case 'toggle-filters':
       state.filtersOpen = !state.filtersOpen;
@@ -440,19 +552,33 @@ app.addEventListener('click', (e) => {
       break;
     case 'surprise': {
       const pick = surprise(matchRecipes(state.data.recipes, matchCtx(), state.filters));
-      if (pick) location.hash = '#/recipe/' + encodeURIComponent(pick.recipe.id);
+      if (pick) location.hash = recipeHref(pick.recipe.id);
       else toast('Nothing to pick from yet. Add more ingredients or loosen the filters.');
       break;
     }
     case 'spice':
       state.spiceLevel = btn.dataset.level;
       persist();
-      renderRecipe(decodeURIComponent(location.hash.split('/')[2] || ''));
+      renderRecipe(state.currentRecipe);
       break;
     case 'back':
-      if (state.navCount > 1) history.back(); else location.hash = '#/meals';
+      if (state.navCount > 1) history.back(); else location.hash = '#meals';
       break;
   }
+});
+
+app.addEventListener('submit', (e) => {
+  const form = e.target.closest('[data-form="name"]');
+  if (!form) return;
+  e.preventDefault();
+  const v = document.getElementById('cook-name').value.trim().slice(0, 24);
+  state.cook = v;
+  state.askedName = true;
+  state.editingName = false;
+  persist();
+  renderKitchenOf();
+  renderPantry();
+  if (v) toast(`Welcome to your kitchen, ${v}!`);
 });
 
 app.addEventListener('change', (e) => {
@@ -461,11 +587,9 @@ app.addEventListener('change', (e) => {
   const key = sel.dataset.filter;
   if (key === 'spiceLevel') {
     state.spiceLevel = sel.value;
-    persist();
-    renderMeals();
-    return;
+  } else {
+    state.filters[key] = ['maxTime', 'maxSpice'].includes(key) ? Number(sel.value) : sel.value;
   }
-  state.filters[key] =['maxTime', 'maxSpice'].includes(key) ? Number(sel.value) : sel.value;
   persist();
   renderMeals();
 });
@@ -488,9 +612,9 @@ async function init() {
     state.data = await loadData();
   } catch (err) {
     const fileMode = location.protocol === 'file:';
-    app.innerHTML = `<section class="panel empty-state">
+    app.innerHTML = `<section class="card-paper empty-state">
       <p class="big">😕</p>
-      <p><b>Couldn't load the recipes.</b></p>
+      <p><b>I couldn't load the recipes.</b></p>
       <p>${fileMode
         ? 'It looks like the page was opened straight from the folder. Start the app by double-clicking <b>Start Fridge Raid.cmd</b> instead.'
         : h(err.message)}</p></section>`;
@@ -505,6 +629,14 @@ async function init() {
     : ingredients.filter((i) => i.staple && !i.always).map((i) => i.id);
   state.filters = { ...DEFAULT_FILTERS, ...load('filters', {}) };
   state.spiceLevel = load('spice', 'normal');
+  state.cook = String(load('cook', '') || '');
+  state.askedName = !!load('askedName', false);
+  // old-style links (#/meals) from the first version still work
+  if (location.hash.startsWith('#/')) {
+    const [, v, p] = location.hash.split('/');
+    history.replaceState(null, '', v === 'recipe' && p ? recipeHref(decodeURIComponent(p)) : v === 'meals' ? '#meals' : '#kitchen');
+  }
+  renderKitchenOf();
   window.addEventListener('hashchange', route);
   route();
 }

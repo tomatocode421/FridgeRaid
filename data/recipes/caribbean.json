@@ -10,6 +10,8 @@
     "cookMins": 45,
     "difficulty": "medium",
     "spice": 3,
+    "emoji": "🍗",
+    "tip": "Wear gloves when blending the chillies, or wash your hands well after.",
     "tags": ["bbq", "marinate", "spicy", "party"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -46,6 +48,8 @@
     "cookMins": 0,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🍉",
+    "tip": "Freeze some watermelon cubes to use as ice.",
     "tags": ["no-cook", "summer", "party", "kid-friendly"],
     "diet": ["vegan", "gluten-free", "dairy-free"],
     "ingredients": [
@@ -62,6 +66,69 @@
       "Blend the watermelon with the lime juice and half the mint until smooth. Strain through a sieve if you want it very smooth.",
       "Taste and add a little sugar if needed.",
       "Fill a jug with ice and the rest of the mint, pour in the watermelon juice and top up with soda water if you like."
+    ]
+  },
+  {
+    "id": "jamaican-rice-and-peas",
+    "name": "Coconut Rice & Peas",
+    "description": "Fluffy rice cooked in coconut milk with kidney beans, thyme and allspice.",
+    "cuisine": "Caribbean",
+    "mealType": ["side", "dinner"],
+    "servings": 6,
+    "prepMins": 5,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🍚",
+    "tip": "In Jamaica the 'peas' are actually beans. Kidney beans are the classic.",
+    "tags": ["one-pot", "budget"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "long grain, rinsed" },
+      { "item": "canned-kidney-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "water", "qty": 1.25, "unit": "cup" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "left whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "canned-kidney-beans": ["canned-black-beans"], "dried-thyme": ["thyme"] },
+    "steps": [
+      "Put the coconut milk, water, crushed garlic, sliced spring onion, thyme, allspice, salt and whole chilli in a pot and bring to the boil.",
+      "Stir in the rice and beans. Cover tightly and cook on the lowest heat for 20 minutes.",
+      "Turn off the heat and leave covered for 5 minutes. Remove the chilli and fluff with a fork."
+    ]
+  },
+  {
+    "id": "pineapple-coconut-smoothie",
+    "name": "Pineapple Coconut Smoothie",
+    "description": "Tropical, creamy and cold. Tastes like a holiday in a glass.",
+    "cuisine": "Caribbean",
+    "mealType": ["drink", "breakfast"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍍",
+    "tip": "Tinned pineapple works fine. Drain it well first.",
+    "tags": ["no-cook", "summer", "quick"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "pineapple", "qty": 2, "unit": "cup", "note": "chunks" },
+      { "item": "coconut-milk", "qty": 1, "unit": "cup" },
+      { "item": "banana", "qty": 1, "unit": "whole" },
+      { "item": "lime", "qty": 0.5, "unit": "whole" },
+      { "item": "ice", "qty": 1, "unit": "handful" },
+      { "item": "maple-syrup", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "pineapple": ["mango"], "lime": ["lemon"] },
+    "steps": [
+      "Blend everything until smooth and frothy, about 1 minute.",
+      "Taste and add a little maple syrup if it needs it. Pour and serve."
     ]
   }
 ]

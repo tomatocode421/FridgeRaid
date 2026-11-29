@@ -224,5 +224,13 @@
   { "id": "red-wine", "name": "Red wine", "aliases": ["shiraz", "cabernet", "merlot"], "category": "drink", "staple": false },
   { "id": "white-wine", "name": "White wine", "aliases": ["dry white wine", "sauvignon blanc", "chardonnay"], "category": "drink", "staple": false },
   { "id": "black-tea", "name": "Black tea", "aliases": ["tea bags", "tea", "english breakfast"], "category": "drink", "staple": false },
+  { "id": "strawberry-jam", "name": "Jam", "aliases": ["strawberry jam", "raspberry jam", "apricot jam", "jam"], "category": "pantry", "staple": false },
+  { "id": "hundreds-and-thousands", "name": "Hundreds and thousands", "aliases": ["sprinkles", "nonpareils"], "category": "baking", "staple": false },
+  { "id": "glutinous-rice", "name": "Glutinous rice", "aliases": ["sticky rice", "sweet rice"], "category": "grain", "staple": false },
+  { "id": "star-anise", "name": "Star anise", "aliases": [], "category": "spice", "staple": false },
+  { "id": "pork-shoulder", "name": "Pork shoulder", "aliases": ["pork scotch", "pork neck", "pork butt"], "category": "meat", "staple": false },
+  { "id": "kecap-manis", "name": "Kecap manis", "aliases": ["sweet soy sauce", "ketjap manis"], "category": "sauce", "staple": false },
+  { "id": "vanilla-ice-cream", "name": "Vanilla ice cream", "aliases": ["ice cream", "gelato"], "category": "dairy", "staple": false },
+  { "id": "makrut-lime-leaves", "name": "Makrut lime leaves", "aliases": ["lime leaves", "kaffir lime leaves"], "category": "herb", "staple": false },
   { "id": "soda-water", "name": "Soda water", "aliases": ["sparkling water", "mineral water", "club soda"], "category": "drink", "staple": false }
 ]

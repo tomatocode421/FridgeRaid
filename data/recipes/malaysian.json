@@ -1,0 +1,79 @@
+[
+  {
+    "id": "chicken-satay-skewers",
+    "name": "Chicken Satay with Peanut Sauce",
+    "description": "Turmeric-marinated skewers, charred on the grill, with a rich coconut peanut sauce.",
+    "cuisine": "Malaysian",
+    "mealType": ["dinner", "snack"],
+    "servings": 4,
+    "prepMins": 25,
+    "cookMins": 15,
+    "difficulty": "medium",
+    "spice": 1,
+    "emoji": "🍢",
+    "tip": "Soak wooden skewers in water for 30 minutes so they don't burn.",
+    "tags": ["bbq", "party", "marinate"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 700, "unit": "g" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "peanut-butter", "qty": 0.5, "unit": "cup" },
+      { "item": "coconut-milk", "qty": 1, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "beef-rump", "firm-tofu"], "brown-sugar": ["white-sugar"] },
+    "steps": [
+      "Cut the chicken into long strips. Mix with the turmeric, cumin, coriander, 1 tablespoon each of sugar and soy, and the oil. Marinate for at least 20 minutes.",
+      "Thread onto skewers.",
+      "For the sauce, simmer the peanut butter, coconut milk, chilli flakes and the rest of the sugar and soy in a small pan for 5 minutes, stirring, until thick. Add a squeeze of lime.",
+      "Cook the skewers on a hot barbecue or griddle for 8 to 10 minutes, turning, until charred and cooked through.",
+      "Serve with the sauce, cucumber chunks and sliced red onion."
+    ]
+  },
+  {
+    "id": "mee-goreng",
+    "name": "Mee Goreng",
+    "description": "Sweet, spicy fried noodles with egg and greens. Hawker-stall flavour in 20 minutes.",
+    "cuisine": "Malaysian",
+    "mealType": ["dinner", "lunch"],
+    "servings": 2,
+    "prepMins": 10,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍜",
+    "tip": "Loosen the noodles in hot water first so they don't break up in the wok.",
+    "tags": ["quick", "street-food", "stir-fry"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "egg-noodles", "qty": 400, "unit": "g" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "kecap-manis", "qty": 3, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "sriracha", "qty": 1, "unit": "tbsp" },
+      { "item": "bok-choy", "qty": 2, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup", "optional": true },
+      { "item": "prawns", "qty": 200, "unit": "g", "optional": true }
+    ],
+    "swaps": { "bok-choy": ["wombok", "spinach"], "sriracha": ["chilli-flakes", "red-chilli"] },
+    "steps": [
+      "Cover the noodles with hot water for 1 minute to loosen, then drain. Mix the kecap manis, soy, tomato sauce and sriracha in a cup.",
+      "Heat the oil in a wok over high heat. Stir-fry the garlic, and the prawns if using, for 2 minutes.",
+      "Push everything to one side, crack in the eggs and scramble for 30 seconds.",
+      "Add the noodles, chopped bok choy and the sauce. Toss for 3 minutes until glossy and the greens wilt. Add the bean sprouts for the last 30 seconds.",
+      "Serve with lime wedges."
+    ]
+  }
+]

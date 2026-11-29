@@ -135,6 +135,9 @@ foreach ($file in $listed) {
     if ($difficulties -notcontains $r.difficulty) { Add-Problem ($where + ": unknown difficulty '" + $r.difficulty + "'") }
     if (-not ($r.spice -is [int]) -or $r.spice -lt 0 -or $r.spice -gt 3) { Add-Problem ($where + ": spice must be 0, 1, 2 or 3") }
     foreach ($d in @($r.diet)) { if ($diets -notcontains $d) { Add-Problem ($where + ": unknown diet '" + $d + "'") } }
+    if ((Test-Has $r 'emoji') -and (-not ($r.emoji -is [string]) -or $r.emoji.Length -gt 12)) { Add-Problem ($where + ": emoji should be a single emoji") }
+    if (-not (Test-Has $r 'emoji')) { Add-Warning ($where + ": no emoji (the app will use a generic plate)") }
+    if ((Test-Has $r 'tip') -and (-not ($r.tip -is [string]) -or $r.tip.Trim().Length -lt 5)) { Add-Problem ($where + ": tip is empty or too short") }
 
     $ings = @($r.ingredients)
     if ($ings.Count -lt 2) { Add-Problem ($where + ": needs at least 2 ingredients") }

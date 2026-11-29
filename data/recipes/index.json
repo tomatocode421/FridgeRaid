@@ -16,6 +16,16 @@
     "american.json",
     "african.json",
     "caribbean.json",
-    "south-american.json"
+    "south-american.json",
+    "british.json",
+    "filipino.json",
+    "fusion.json",
+    "german.json",
+    "indonesian.json",
+    "malaysian.json",
+    "pacific-islander.json",
+    "spanish.json",
+    "sri-lankan.json",
+    "turkish.json"
   ]
 }

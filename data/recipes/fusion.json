@@ -1,0 +1,68 @@
+[
+  {
+    "id": "kimchi-cheese-toastie",
+    "name": "Kimchi Cheese Toastie",
+    "description": "Tangy kimchi and melted cheese in buttery toast. Weirdly perfect.",
+    "cuisine": "Fusion",
+    "mealType": ["lunch", "snack"],
+    "servings": 1,
+    "prepMins": 5,
+    "cookMins": 8,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥪",
+    "tip": "Squeeze the kimchi a little first so the toast doesn't go soggy.",
+    "tags": ["quick", "comfort"],
+    "diet": [],
+    "ingredients": [
+      { "item": "sourdough-bread", "qty": 2, "unit": "slice" },
+      { "item": "kimchi", "qty": 0.33, "unit": "cup" },
+      { "item": "tasty-cheese", "qty": 0.75, "unit": "cup", "note": "grated" },
+      { "item": "butter", "qty": 15, "unit": "g" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "sourdough-bread": ["white-bread"], "tasty-cheese": ["mozzarella"] },
+    "steps": [
+      "Chop the kimchi and squeeze out some of the juice.",
+      "Butter the outside of both slices. Layer cheese, kimchi, spring onion and more cheese on the unbuttered side of one slice, then top with the other.",
+      "Cook in a frying pan over medium-low heat for 3 to 4 minutes on each side, pressing down, until crisp and oozing."
+    ]
+  },
+  {
+    "id": "teriyaki-salmon-tacos",
+    "name": "Teriyaki Salmon Tacos",
+    "description": "Sticky glazed salmon, crunchy slaw and sriracha mayo in soft tortillas.",
+    "cuisine": "Fusion",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🌮",
+    "tip": "Salmon is done when it flakes easily but is still a little pink in the very middle.",
+    "tags": ["quick", "date-night"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 500, "unit": "g" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "mirin", "qty": 2, "unit": "tbsp" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "tortillas", "qty": 8, "unit": "whole" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup" },
+      { "item": "sriracha", "qty": 1, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "optional": true },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "salmon": ["white-fish", "chicken-thigh"], "cabbage": ["wombok", "lettuce"], "mirin": ["honey"] },
+    "steps": [
+      "Mix the soy, mirin and honey. Cut the salmon into strips.",
+      "Shred the cabbage finely and toss with a squeeze of lime and a pinch of salt. Mix the mayonnaise with the sriracha.",
+      "Heat the oil in a frying pan over medium-high heat. Cook the salmon for 2 minutes on each side, then pour in the sauce and let it bubble for 1 minute until sticky.",
+      "Warm the tortillas. Fill with slaw, salmon and a drizzle of sriracha mayo. Top with spring onion and sesame seeds."
+    ]
+  }
+]

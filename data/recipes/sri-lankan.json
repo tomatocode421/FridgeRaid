@@ -1,0 +1,74 @@
+[
+  {
+    "id": "coconut-dhal",
+    "name": "Golden Coconut Dhal",
+    "description": "Silky red lentils simmered in coconut milk with turmeric. Cheap, filling and so soothing.",
+    "cuisine": "Sri Lankan",
+    "mealType": ["dinner", "lunch"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🍲",
+    "tip": "Finish with a spoonful of hot oil fried with garlic and chilli poured over the top for extra flavour.",
+    "tags": ["batch-cook", "budget", "freezer-friendly", "curry"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 1.5, "unit": "cup" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "curry-powder", "qty": 2, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole" },
+      { "item": "tomato", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 3, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 2, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "green-chilli": ["red-chilli", "chilli-flakes"] },
+    "steps": [
+      "Rinse the lentils until the water runs clear.",
+      "Heat the oil in a pot and cook the diced onion for 6 minutes. Add the garlic, ginger, sliced chilli, turmeric and curry powder and stir for 1 minute.",
+      "Add the lentils, chopped tomato and water. Simmer for 15 minutes, stirring often, until the lentils collapse.",
+      "Meanwhile, rinse the rice and simmer it with 3 cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Stir the coconut milk into the dhal and simmer for 5 minutes. Season with salt and a squeeze of lime. Serve with rice."
+    ]
+  },
+  {
+    "id": "coconut-pol-roti",
+    "name": "Coconut Pol Roti",
+    "description": "Rustic coconut flatbreads flecked with onion and chilli. Perfect for scooping up curry.",
+    "cuisine": "Sri Lankan",
+    "mealType": ["side", "breakfast", "snack"],
+    "servings": 8,
+    "prepMins": 15,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🫓",
+    "tip": "Wet your hands to pat the dough out. It stops it sticking.",
+    "tags": ["bread", "budget"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 0.75, "unit": "cup", "note": "warm" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "swaps": { "red-onion": ["brown-onion", "spring-onion"], "green-chilli": ["chilli-flakes"] },
+    "steps": [
+      "Mix the flour, coconut, salt, finely chopped onion and chilli in a bowl.",
+      "Add the warm water a little at a time and knead into a soft, slightly sticky dough. Rest for 5 minutes.",
+      "Divide into 8 balls. Pat each into a 1 cm thick round on baking paper with wet hands.",
+      "Cook in a lightly oiled frying pan over medium heat for 3 minutes on each side until golden spots appear."
+    ]
+  }
+]

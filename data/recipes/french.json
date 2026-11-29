@@ -10,6 +10,8 @@
     "cookMins": 3,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🥚",
+    "tip": "Take it off the heat while it still looks a little too soft.",
     "tags": ["quick", "technique"],
     "diet": ["vegetarian", "gluten-free"],
     "ingredients": [
@@ -40,6 +42,8 @@
     "cookMins": 85,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🧅",
+    "tip": "Patience is the main ingredient. Dark golden onions mean big flavour.",
     "tags": ["weekend", "comfort", "soup"],
     "diet": [],
     "ingredients": [
@@ -74,6 +78,8 @@
     "cookMins": 20,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🥞",
+    "tip": "The first crêpe is always a dud. That one's the cook's.",
     "tags": ["kid-friendly", "brunch"],
     "diet": ["vegetarian"],
     "ingredients": [
@@ -92,6 +98,73 @@
       "Heat a non-stick frying pan over medium heat and wipe it with a little butter. Pour in about 3 tablespoons of batter, swirling the pan so it coats the base thinly.",
       "Cook for 1 minute until the edges lift, flip and cook for 30 seconds more. Stack on a plate and repeat with the rest.",
       "Sprinkle each crêpe with sugar and a squeeze of lemon, then fold into quarters."
+    ]
+  },
+  {
+    "id": "quiche-lorraine",
+    "name": "Quiche Lorraine",
+    "description": "Silky egg custard with smoky bacon and gruyère in a crisp pastry shell.",
+    "cuisine": "French",
+    "mealType": ["lunch", "dinner"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 45,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥧",
+    "tip": "Bake it until there's just a slight wobble in the centre. It sets as it cools.",
+    "tags": ["picnic", "make-ahead", "brunch"],
+    "diet": [],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 2, "unit": "sheet", "note": "shortcrust works too" },
+      { "item": "bacon", "qty": 200, "unit": "g" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "gruyere", "qty": 100, "unit": "g", "note": "grated" },
+      { "item": "ground-nutmeg", "unit": "pinch" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "gruyere": ["tasty-cheese"], "bacon": ["ham"] },
+    "steps": [
+      "Heat the oven to 190°C fan-forced. Line a greased 23 cm tart tin with the pastry, prick the base and bake for 12 minutes until lightly golden.",
+      "Fry the chopped bacon (and finely sliced onion) for 5 minutes until crisp.",
+      "Whisk the eggs, cream, milk, nutmeg and plenty of pepper.",
+      "Scatter the bacon and cheese over the pastry and pour in the custard.",
+      "Turn the oven down to 160°C and bake for 30 minutes until just set. Cool for 15 minutes before slicing."
+    ]
+  },
+  {
+    "id": "dark-chocolate-mousse",
+    "name": "Dark Chocolate Mousse",
+    "description": "Light, airy and deeply chocolatey. Only four main ingredients.",
+    "cuisine": "French",
+    "mealType": ["dessert"],
+    "servings": 6,
+    "prepMins": 25,
+    "cookMins": 5,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🍫",
+    "tip": "Fold the egg whites in gently with a big metal spoon. Stirring knocks out the air.",
+    "tags": ["make-ahead", "dinner-party"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "dark-chocolate", "qty": 200, "unit": "g" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated, very fresh" },
+      { "item": "caster-sugar", "qty": 0.25, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "strawberries", "qty": 6, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"] },
+    "steps": [
+      "Melt the chocolate in a heatproof bowl over a pan of barely simmering water. Cool for 5 minutes, then stir in the egg yolks one at a time.",
+      "Whip the cream to soft peaks and fold it into the chocolate.",
+      "In a clean bowl, beat the egg whites with the salt until soft peaks form, then gradually beat in the sugar until glossy.",
+      "Fold the whites into the chocolate in three lots until no streaks remain.",
+      "Spoon into glasses and chill for at least 3 hours. Top with strawberries. (Contains raw egg, so skip it for anyone pregnant or very young.)"
     ]
   }
 ]

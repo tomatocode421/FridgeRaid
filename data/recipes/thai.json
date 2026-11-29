@@ -10,6 +10,8 @@
     "cookMins": 20,
     "difficulty": "easy",
     "spice": 2,
+    "emoji": "🍲",
+    "tip": "Taste at the end and balance: more fish sauce for salt, sugar for sweet, lime for zing.",
     "tags": ["curry", "family", "one-pan"],
     "diet": ["gluten-free", "dairy-free"],
     "ingredients": [
@@ -46,6 +48,8 @@
     "cookMins": 10,
     "difficulty": "easy",
     "spice": 3,
+    "emoji": "🌿",
+    "tip": "A crispy fried egg on top is non-negotiable.",
     "tags": ["quick", "spicy", "street-food"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -70,6 +74,114 @@
       "Add the remaining oil, then the garlic and chilli, and stir for 20 seconds. Add the pork and chopped beans and stir-fry for 4 minutes, breaking up the mince.",
       "Pour in the sauce and toss for 1 minute. Turn off the heat and stir through the basil leaves until they wilt.",
       "Serve over rice with a fried egg on top."
+    ]
+  },
+  {
+    "id": "weeknight-pad-thai",
+    "name": "Weeknight Pad Thai",
+    "description": "Sweet, sour and salty noodles with prawns, egg, crunchy sprouts and peanuts.",
+    "cuisine": "Thai",
+    "mealType": ["dinner"],
+    "servings": 2,
+    "prepMins": 15,
+    "cookMins": 10,
+    "difficulty": "medium",
+    "spice": 1,
+    "emoji": "🍜",
+    "tip": "Have every ingredient lined up beside the stove. Once the wok is hot it's all over in 5 minutes.",
+    "tags": ["stir-fry", "street-food"],
+    "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "rice-vermicelli", "qty": 200, "unit": "g", "note": "flat rice noodles are best" },
+      { "item": "prawns", "qty": 250, "unit": "g", "note": "raw, peeled" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "peanuts", "qty": 0.33, "unit": "cup", "note": "chopped" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "firm-tofu", "qty": 100, "unit": "g", "optional": true }
+    ],
+    "swaps": { "prawns": ["chicken-thigh", "firm-tofu"], "peanuts": ["cashews"] },
+    "steps": [
+      "Soak the noodles in hot water for 8 minutes until just soft, then drain. Mix the fish sauce, sugar and juice of 1 lime.",
+      "Heat the oil in a wok over high heat. Stir-fry the garlic and prawns (and cubed tofu) for 2 minutes until the prawns turn pink.",
+      "Push to one side, crack in the eggs and scramble until just set.",
+      "Add the noodles and sauce and toss for 2 minutes. Add the bean sprouts and spring onion for the last 30 seconds.",
+      "Serve topped with peanuts, chilli flakes and lime wedges."
+    ]
+  },
+  {
+    "id": "tom-kha-gai",
+    "name": "Tom Kha Gai (Coconut Chicken Soup)",
+    "description": "A fragrant, creamy coconut soup with lemongrass, lime and tender chicken.",
+    "cuisine": "Thai",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🥥",
+    "tip": "Bruise the lemongrass with the back of a knife to release its flavour.",
+    "tags": ["soup", "fragrant"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "coconut-milk", "qty": 2, "unit": "can" },
+      { "item": "chicken-stock", "qty": 2, "unit": "cup" },
+      { "item": "chicken-thigh", "qty": 400, "unit": "g" },
+      { "item": "mushrooms", "qty": 200, "unit": "g" },
+      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "stalks" },
+      { "item": "ginger", "qty": 5, "unit": "slice" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "makrut-lime-leaves", "qty": 4, "unit": "whole", "optional": true },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["prawns", "firm-tofu"], "chicken-stock": ["vegetable-stock"] },
+    "steps": [
+      "Cut the lemongrass into 5 cm lengths and bruise them. Put in a pot with the stock, coconut milk, ginger slices and torn lime leaves. Simmer gently for 5 minutes.",
+      "Add the thinly sliced chicken and sliced mushrooms and simmer for 10 minutes until cooked.",
+      "Stir in the fish sauce, sugar, juice of 1½ limes and sliced chilli. Taste: it should be creamy, sour and salty.",
+      "Ladle into bowls (leave the lemongrass and ginger behind) and top with coriander and lime wedges."
+    ]
+  },
+  {
+    "id": "mango-sticky-rice",
+    "name": "Mango Sticky Rice",
+    "description": "Warm coconut-soaked sticky rice with ripe mango. Queensland summer in a bowl.",
+    "cuisine": "Thai",
+    "mealType": ["dessert"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥭",
+    "tip": "Soak the rice for at least 2 hours, or overnight, for the best chewy texture.",
+    "tags": ["summer", "make-ahead"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "glutinous-rice", "qty": 1, "unit": "cup", "note": "soaked" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "mango", "qty": 2, "unit": "whole" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Soak the rice in cold water for at least 2 hours, then drain.",
+      "Steam the rice in a sieve over a pot of simmering water, covered, for 20 to 25 minutes until tender and sticky.",
+      "Meanwhile, warm three-quarters of the coconut milk with the sugar and salt until dissolved. Don't boil.",
+      "Stir the hot rice into the sweet coconut milk, cover and leave for 15 minutes to soak it up.",
+      "Serve with sliced mango, drizzled with the remaining coconut milk and sprinkled with sesame seeds."
     ]
   }
 ]

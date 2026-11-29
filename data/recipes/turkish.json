@@ -1,0 +1,76 @@
+[
+  {
+    "id": "turkish-eggs-cilbir",
+    "name": "Turkish Eggs with Chilli Butter",
+    "description": "Soft poached eggs on garlicky yoghurt with sizzling paprika butter. Brunch royalty.",
+    "cuisine": "Turkish",
+    "mealType": ["breakfast", "lunch"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "medium",
+    "spice": 1,
+    "emoji": "🍳",
+    "tip": "Very fresh eggs poach best. A splash of vinegar in the water helps the whites hold together.",
+    "tags": ["brunch", "quick"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "butter", "qty": 40, "unit": "g" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "white-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "sourdough-bread", "qty": 4, "unit": "slice" },
+      { "item": "dill", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "dill": ["mint", "parsley"], "sourdough-bread": ["pita-bread"] },
+    "steps": [
+      "Mix the yoghurt with the crushed garlic and a pinch of salt. Spread it over two plates.",
+      "Bring a wide pan of water to a gentle simmer with the vinegar. Crack the eggs into cups, slide them in and poach for 3 minutes. Lift out with a slotted spoon.",
+      "Melt the butter until foaming, then stir in the chilli flakes and paprika for 30 seconds.",
+      "Set the eggs on the yoghurt, spoon over the red butter, scatter with dill and serve with toasted bread."
+    ]
+  },
+  {
+    "id": "lamb-kofta-yoghurt",
+    "name": "Lamb Kofta with Garlic Yoghurt",
+    "description": "Spiced lamb skewers, warm flatbread and a cool, garlicky sauce.",
+    "cuisine": "Turkish",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 12,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥙",
+    "tip": "Wet your hands before shaping the kofta so the mince doesn't stick.",
+    "tags": ["bbq", "family"],
+    "diet": [],
+    "ingredients": [
+      { "item": "lamb-mince", "qty": 600, "unit": "g" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "grated" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "lamb-mince": ["beef-mince"], "parsley": ["mint", "coriander"] },
+    "steps": [
+      "Mix the mince, grated onion, 2 crushed garlic cloves, cumin, coriander, cinnamon, chopped parsley and salt with your hands for 1 minute.",
+      "Shape into 12 sausages around skewers, or just as logs.",
+      "Mix the yoghurt with the last garlic clove, crushed, and a squeeze of lemon.",
+      "Cook the kofta on a hot barbecue or griddle pan for 10 to 12 minutes, turning, until browned and cooked through.",
+      "Serve in warm pita with chopped tomato, cucumber and the yoghurt sauce."
+    ]
+  }
+]

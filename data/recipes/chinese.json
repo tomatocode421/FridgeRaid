@@ -10,6 +10,8 @@
     "cookMins": 10,
     "difficulty": "easy",
     "spice": 0,
+    "emoji": "🍚",
+    "tip": "Fresh rice goes mushy. Day-old rice from the fridge is what you want.",
     "tags": ["quick", "leftovers", "budget", "one-pan"],
     "diet": ["vegetarian", "dairy-free"],
     "ingredients": [
@@ -43,6 +45,8 @@
     "cookMins": 10,
     "difficulty": "medium",
     "spice": 0,
+    "emoji": "🥦",
+    "tip": "Have everything chopped before the wok goes on. It all moves fast.",
     "tags": ["quick", "stir-fry"],
     "diet": ["dairy-free"],
     "ingredients": [
@@ -65,6 +69,109 @@
       "Heat 1 tablespoon of oil in a wok over very high heat. Stir-fry the beef in two batches, 1 minute each, until just browned. Set aside.",
       "Add the remaining oil, the garlic, ginger and broccoli with a splash of water. Stir-fry for 3 minutes until the broccoli is bright green and just tender.",
       "Return the beef, pour in the sauce and toss for 1 minute until glossy. Serve over rice."
+    ]
+  },
+  {
+    "id": "san-choy-bow",
+    "name": "San Choy Bow",
+    "description": "Savoury pork mince served in crisp lettuce cups. Fun to eat with your hands.",
+    "cuisine": "Chinese",
+    "mealType": ["dinner", "lunch", "snack"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥬",
+    "tip": "Run the lettuce under cold water to help the leaves come away whole.",
+    "tags": ["quick", "fresh", "family"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-mince", "qty": 500, "unit": "g" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "iceberg, leaves separated" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "oyster-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "pork-mince": ["chicken-thigh", "beef-mince"], "oyster-sauce": ["hoisin-sauce"] },
+    "steps": [
+      "Heat the oil in a wok over high heat. Stir-fry the garlic and ginger for 30 seconds.",
+      "Add the mince and stir-fry for 5 minutes, breaking it up, until browned.",
+      "Add the grated carrot and sliced spring onion and cook for 1 minute. Stir in the oyster sauce, soy and sesame oil.",
+      "Spoon into lettuce cups and top with bean sprouts."
+    ]
+  },
+  {
+    "id": "scallion-pancakes",
+    "name": "Flaky Spring Onion Pancakes",
+    "description": "Chewy, crispy, layered flatbreads full of spring onion. Great with a soy dipping sauce.",
+    "cuisine": "Chinese",
+    "mealType": ["snack", "side", "breakfast"],
+    "servings": 4,
+    "prepMins": 30,
+    "cookMins": 15,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥞",
+    "tip": "Rolling the dough into a snail and flattening it again is what makes the flaky layers.",
+    "tags": ["weekend", "street-food"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 0.75, "unit": "cup", "note": "just boiled" },
+      { "item": "spring-onion", "qty": 5, "unit": "whole" },
+      { "item": "sesame-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp", "note": "for dipping" },
+      { "item": "rice-vinegar", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "spring-onion": ["chives"] },
+    "steps": [
+      "Stir the hot water into the flour with chopsticks, then knead for 5 minutes into a smooth dough. Cover and rest for 20 minutes.",
+      "Divide into 4. Roll one piece into a thin rectangle, brush with sesame oil, sprinkle with salt and lots of sliced spring onion.",
+      "Roll it up like a cigar, then coil it into a snail. Flatten and roll it out again to about 18 cm.",
+      "Fry in 1 tablespoon of vegetable oil over medium heat for 3 minutes each side until golden and crisp. Repeat with the rest.",
+      "Cut into wedges and serve with soy sauce mixed with rice vinegar."
+    ]
+  },
+  {
+    "id": "tomato-egg-stir-fry",
+    "name": "Tomato & Egg Stir-Fry",
+    "description": "Silky scrambled eggs in a sweet-savoury tomato sauce. A Chinese home-cooking classic.",
+    "cuisine": "Chinese",
+    "mealType": ["dinner", "lunch", "breakfast"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 8,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍅",
+    "tip": "Cook the eggs until barely set. They finish cooking in the hot sauce.",
+    "tags": ["quick", "budget", "comfort"],
+    "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "tomato", "qty": 3, "unit": "whole" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 2, "unit": "tsp" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" }
+    ],
+    "swaps": { "tomato": ["cherry-tomatoes"] },
+    "steps": [
+      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Beat the eggs with a pinch of salt. Heat 1 tablespoon of oil in a wok over medium-high heat, pour in the eggs and gently scramble for 1 minute until just set. Tip out.",
+      "Add the rest of the oil and the tomato wedges. Cook for 3 minutes until soft and saucy. Add the sugar, tomato sauce, a pinch of salt and 2 tablespoons of water.",
+      "Return the eggs and fold through for 30 seconds. Scatter with spring onion and serve over rice."
     ]
   }
 ]
