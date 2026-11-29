@@ -28,6 +28,9 @@ const state = {
   filtersOpen: false,
   confirmClear: false,
   currentRecipe: null,
+  backTo: '',
+  view: '',
+  scrollFor: {},
   navCount: 0,
 };
 
@@ -109,10 +112,15 @@ function route() {
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
+  const from = state.view;
+  if (from && from !== 'recipe') state.scrollFor[from] = window.scrollY; // remember where you were in the list
+  state.view = view;
+  if (view !== 'recipe') state.backTo = '#' + hash; // where the recipe's Back button returns to
   if (view === 'meals') renderMeals();
   else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
   else renderPantry();
-  window.scrollTo(0, 0);
+  // coming back from a recipe: return to the same spot in the list; otherwise start at the top
+  window.scrollTo(0, from === 'recipe' && state.scrollFor[view] ? state.scrollFor[view] : 0);
 }
 const recipeHref = (id) => '#recipe-' + encodeURIComponent(id);
 
@@ -562,7 +570,9 @@ app.addEventListener('click', (e) => {
       renderRecipe(state.currentRecipe);
       break;
     case 'back':
-      if (state.navCount > 1) history.back(); else location.hash = '#meals';
+      // Go straight to the screen you came from. (history.back() doesn't work inside
+      // every frame — e.g. the try-out link — so we remember the screen ourselves.)
+      location.hash = state.backTo || '#meals';
       break;
   }
 });
