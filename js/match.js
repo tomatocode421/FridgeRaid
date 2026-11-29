@@ -100,6 +100,20 @@ export function matchRecipes(recipes, { pantry, staples, ingById, subs, vocab, s
   return { now, one, few, considered };
 }
 
+/** Does a recipe belong on a themed shelf? (rules live in data/collections.json) */
+export function matchesRule(r, rule) {
+  const any = [];
+  if (rule.mealType) any.push(rule.mealType.some((m) => r.mealType.includes(m)));
+  if (rule.tags) any.push(rule.tags.some((t) => (r.tags || []).includes(t)));
+  if (rule.orMinServings) any.push(r.servings >= rule.orMinServings);
+  if (rule.orMinTime) any.push(totalMins(r) >= rule.orMinTime);
+  if (any.length && !any.some(Boolean)) return false;
+  if (rule.maxTime && totalMins(r) > rule.maxTime) return false;
+  if (rule.minSpice && (r.spice || 0) < rule.minSpice) return false;
+  if (rule.diet && !(r.diet || []).includes(rule.diet)) return false;
+  return true;
+}
+
 /** Picks a random good match: something you can make now, otherwise something missing just 1. */
 export function surprise(groups, rand = Math.random) {
   const pool = groups.now.length ? groups.now : groups.one;

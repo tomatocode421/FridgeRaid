@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Tell it what's in your fridge and get home-cooked meal ideas. Works offline.">
-  <meta name="theme-color" content="#c4472d">
+  <meta name="theme-color" content="#d2533a">
   <title>Fridge Raid</title>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#kitchen"><span class="pot" aria-hidden="true">●</span> Fridge Raid</a>
+      <a class="brand" href="#kitchen"><span class="logo" aria-hidden="true">🍳</span> Fridge Raid</a>
       <span class="kitchen-of" id="kitchen-of"></span>
     </div>
   </header>
@@ -21,8 +21,12 @@
   </main>
 
   <nav class="nav" aria-label="Main">
-    <a href="#kitchen" data-view="kitchen"><span class="nav-icon" aria-hidden="true">🧺</span><span>My kitchen</span></a>
-    <a href="#meals" data-view="meals"><span class="nav-icon" aria-hidden="true">🍲</span><span>What to cook</span></a>
+    <div class="nav-pill">
+      <a href="#kitchen" data-view="kitchen"><span class="nav-icon" aria-hidden="true">🧺</span><span>My kitchen</span></a>
+      <a href="#meals" data-view="meals"><span class="nav-icon" aria-hidden="true">🍲</span><span>Cook now</span></a>
+      <a href="#recipes" data-view="recipes"><span class="nav-icon" aria-hidden="true">📖</span><span>All recipes</span></a>
+    </div>
+    <button class="fab" id="fab" type="button" aria-label="Surprise me with a recipe"><span aria-hidden="true">🎲</span></button>
   </nav>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

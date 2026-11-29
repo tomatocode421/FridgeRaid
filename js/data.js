@@ -7,12 +7,13 @@ async function getJson(url) {
 }
 
 export async function loadData() {
-  const [ingredients, vocab, subsFile, banned, index] = await Promise.all([
+  const [ingredients, vocab, subsFile, banned, index, collectionsFile] = await Promise.all([
     getJson('data/ingredients.json'),
     getJson('data/vocab.json'),
     getJson('data/substitutes.json'),
     getJson('data/banned.json'),
     getJson('data/recipes/index.json'),
+    getJson('data/collections.json'),
   ]);
   const lists = await Promise.all(index.files.map((f) => getJson('data/recipes/' + f)));
   const recipes = lists.flat();
@@ -29,6 +30,7 @@ export async function loadData() {
     bannedRegexes,
     recipes,
     recipeById,
+    collections: collectionsFile.collections || [],
   };
 }
 
