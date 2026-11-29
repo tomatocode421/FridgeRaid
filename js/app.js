@@ -4,6 +4,7 @@ import { load, save } from './store.js';
 import { buildIndex, searchIngredients, normalise } from './search.js';
 import { matchRecipes, surprise, totalMins, buildHave, scoreRecipe, skippedForSpice, matchesRule } from './match.js';
 import { formatQty, formatMins, escapeHtml as h } from './format.js';
+import { markTimers, startTimer, initTimers, anyRunning, formatDuration } from './timers.js';
 
 const DEFAULT_FILTERS = { meal: '', cuisine: '', maxTime: 0, difficulty: '', scale: '', diet: '', maxSpice: -1 };
 const CAT_EMOJI = {
@@ -39,6 +40,11 @@ const state = {
   freshId: null,
   installEvent: null,
   offlineReady: false,
+  servingsFor: {},   // recipe id -> servings you chose
+  ticks: {},         // recipe id -> ticked ingredient positions
+  cookRecipe: null,
+  cookStep: 0,
+  wakeOn: false,
   currentRecipe: null,
   backTo: '',
   hash: '',
@@ -72,6 +78,8 @@ function persist() {
   save('cook', state.cook);
   save('askedName', state.askedName);
   save('recipesView', { rtab: state.rtab, rsort: state.rsort });
+  save('servingsFor', state.servingsFor);
+  save('ticks', state.ticks);
 }
 
 function matchCtx() {
@@ -137,6 +145,7 @@ function toggleStaple(id) {
 // ---------- routing (#kitchen, #meals, #recipes, #collection-<id>, #recipe-<id>) ----------
 function viewOf(hash) {
   if (hash.startsWith('recipe-')) return 'recipe';
+  if (hash.startsWith('cook-')) return 'cook';
   if (hash.startsWith('collection-')) return 'collection';
   if (hash === 'meals' || hash === 'recipes') return hash;
   return 'kitchen';
@@ -146,12 +155,14 @@ function route() {
   const hash = decodeURIComponent(location.hash.slice(1)) || 'kitchen';
   const view = viewOf(hash);
   const fromHash = state.hash;
-  if (fromHash && viewOf(fromHash) !== 'recipe') state.scrollFor[fromHash] = window.scrollY; // remember the spot in the list
+  const isDetail = (v) => v === 'recipe' || v === 'cook';
+  if (fromHash && !isDetail(viewOf(fromHash))) state.scrollFor[fromHash] = window.scrollY; // remember the spot in the list
   state.hash = hash;
-  if (view !== 'recipe') state.backTo = '#' + hash; // where the recipe's Back button returns to
+  if (!isDetail(view)) state.backTo = '#' + hash; // where the recipe's Back button returns to
+  document.body.classList.toggle('cooking', view === 'cook');
 
   const tab = view === 'collection' ? 'recipes'
-    : view === 'recipe' ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : 'meals')
+    : isDetail(view) ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : 'meals')
     : view;
   document.querySelectorAll('.nav-pill a').forEach((a) => {
     const on = a.dataset.view === tab;
@@ -163,9 +174,11 @@ function route() {
   else if (view === 'recipes') renderRecipes();
   else if (view === 'collection') renderCollection(hash.slice('collection-'.length));
   else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
+  else if (view === 'cook') renderCook(hash.slice('cook-'.length));
   else renderPantry();
+  updateWake();
 
-  const cameBack = fromHash && viewOf(fromHash) === 'recipe' && view !== 'recipe';
+  const cameBack = fromHash && isDetail(viewOf(fromHash)) && !isDetail(view);
   window.scrollTo(0, cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0);
 }
 const recipeHref = (id) => '#recipe-' + encodeURIComponent(id);
@@ -683,31 +696,29 @@ function heatFactor(ing) {
   return ing.heat ? lvl[ing.heat] : 1;
 }
 
-function renderRecipe(id) {
-  const r = state.data.recipeById.get(id);
-  state.currentRecipe = id;
-  if (!r) {
-    app.innerHTML = `<section class="card-paper empty-state"><p class="hand">Hmm, I can't find that recipe.</p><a class="btn" href="#recipes">Browse all recipes</a></section>`;
-    return;
-  }
-  document.title = `${r.name} · Fridge Raid`;
+const servingsOf = (r) => state.servingsFor[r.id] || r.servings;
+const ticksOf = (id) => new Set(state.ticks[id] || []);
+
+/** Everything the ingredient list and cook mode need to know about a recipe right now. */
+function recipeInfo(r) {
   const { ingById, subs, vocab } = state.data;
   const have = buildHave(state.pantry, state.staples, ingById);
   const skip = skippedForSpice(state.spiceLevel, ingById, vocab);
   const m = scoreRecipe(r, have, new Set(state.pantry), subs, skip);
+  return { m, have, scale: servingsOf(r) / r.servings };
+}
+
+/** The ingredient rows, scaled for servings and spice, with tick-off and have/missing marks. */
+function ingredientLines(r, info, { compact = false } = {}) {
+  const { ingById } = state.data;
+  const { m, have, scale } = info;
   const swapFor = new Map(m.swaps.map((s) => [s.item, s.use]));
   const missFor = new Map(m.missing.map((x) => [x.item, x.options]));
-  const hasHeat = r.ingredients.some((l) => ingById.get(l.item)?.heat);
-  const spiceLvl = vocab.spiceLevels.find((l) => l.id === state.spiceLevel);
-
-  const status = m.missing.length === 0
-    ? `<div class="banner ok">✅ You've got everything${m.swaps.length ? ` (with ${plural(m.swaps.length, 'swap')})` : ''}. Let's cook!</div>`
-    : `<div class="banner warn">🛒 Still need ${m.missing.length}: ${m.missing.map((x) => h(name(x.item))).join(', ')}</div>`;
-
-  const lines = r.ingredients.map((l) => {
+  const ticks = ticksOf(r.id);
+  return r.ingredients.map((l, i) => {
     const ing = ingById.get(l.item) || {};
     const factor = heatFactor(ing);
-    let amt = formatQty(l.qty != null ? l.qty * factor : l.qty, l.unit);
+    let amt = formatQty(l.qty != null ? l.qty * factor * scale : l.qty, l.unit);
     let leaveOut = false;
     if (ing.heat && factor === 0) { amt = 'leave out'; leaveOut = true; }
     else if (ing.heat && l.qty == null && factor !== 1) amt = factor < 1 ? 'a little less' : 'a bit extra';
@@ -723,13 +734,43 @@ function renderRecipe(id) {
       const opts = missFor.get(l.item);
       extra = `<div class="subline">You don't have this.${opts.length ? ` Could also use: ${opts.map((o) => h(name(o))).join(', ')}.` : ''}</div>`;
     }
-    const dietFlags = l.optional ? (r.diet || []).filter((d) => !dietOk(d, l.item)).map((d) => `<span class="flag">skip for ${h(d)}</span>`).join('') : '';
-    return `<li class="ing ${cls} ${leaveOut ? 'struck' : ''}">
-        <span class="ing-icon" aria-hidden="true">${icon}</span>
-        <span class="ing-amt">${h(amt)}</span>
-        <span class="ing-name">${h(ing.name || l.item)}${l.note ? ` <span class="muted">(${h(l.note)})</span>` : ''}${l.optional ? ' <em class="muted">optional</em>' : ''}${dietFlags}${extra}</span>
+    if (compact) extra = '';
+    const dietFlags = l.optional && !compact ? (r.diet || []).filter((d) => !dietOk(d, l.item)).map((d) => `<span class="flag">skip for ${h(d)}</span>`).join('') : '';
+    const ticked = ticks.has(i);
+    return `<li class="ing ${cls} ${leaveOut ? 'struck' : ''} ${ticked ? 'ticked' : ''}">
+        <button type="button" class="ing-row" data-action="tick" data-i="${i}" aria-pressed="${ticked}">
+          <span class="ing-icon" aria-hidden="true">${icon}</span>
+          <span class="ing-amt">${h(amt)}</span>
+          <span class="ing-name">${h(ing.name || l.item)}${l.note ? ` <span class="muted">(${h(l.note)})</span>` : ''}${l.optional ? ' <em class="muted">optional</em>' : ''}${dietFlags}${extra}</span>
+          <span class="ing-tick" aria-hidden="true">${ticked ? '✔' : ''}</span>
+        </button>
       </li>`;
   }).join('');
+}
+
+function stepHtml(r, s, i) {
+  return markTimers(h(s), `Step ${i + 1} · ${r.name}`);
+}
+
+function renderRecipe(id) {
+  const r = state.data.recipeById.get(id);
+  state.currentRecipe = id;
+  if (!r) {
+    app.innerHTML = `<section class="card-paper empty-state"><p class="hand">Hmm, I can't find that recipe.</p><a class="btn" href="#recipes">Browse all recipes</a></section>`;
+    return;
+  }
+  document.title = `${r.name} · Fridge Raid`;
+  const { ingById, vocab } = state.data;
+  const info = recipeInfo(r);
+  const { m, scale } = info;
+  const hasHeat = r.ingredients.some((l) => ingById.get(l.item)?.heat);
+  const spiceLvl = vocab.spiceLevels.find((l) => l.id === state.spiceLevel);
+  const serves = servingsOf(r);
+  const tickCount = ticksOf(r.id).size;
+
+  const status = m.missing.length === 0
+    ? `<div class="banner ok">✅ You've got everything${m.swaps.length ? ` (with ${plural(m.swaps.length, 'swap')})` : ''}. Let's cook!</div>`
+    : `<div class="banner warn">🛒 Still need ${m.missing.length}: ${m.missing.map((x) => h(name(x.item))).join(', ')}</div>`;
 
   const spiceControl = hasHeat ? `
     <div class="spice-control">
@@ -738,6 +779,17 @@ function renderRecipe(id) {
         ${vocab.spiceLevels.map((l) => `<button data-action="spice" data-level="${l.id}" aria-pressed="${l.id === state.spiceLevel}">${h(l.label)}</button>`).join('')}
       </div>
     </div>` : '';
+
+  const scaler = `
+    <div class="scaler">
+      <span class="scaler-label">🍽 Making for</span>
+      <div class="stepper" role="group" aria-label="Servings">
+        <button type="button" data-action="serves" data-d="-1" aria-label="Fewer servings" ${serves <= 1 ? 'disabled' : ''}>−</button>
+        <output aria-live="polite"><b>${serves}</b> ${serves === 1 ? 'serve' : 'serves'}</output>
+        <button type="button" data-action="serves" data-d="1" aria-label="More servings" ${serves >= 60 ? 'disabled' : ''}>+</button>
+      </div>
+      ${scale !== 1 ? `<button type="button" class="link-btn" data-action="serves-reset">Reset to ${r.servings}</button>` : ''}
+    </div>`;
 
   app.innerHTML = `
     <article class="recipe card-paper">
@@ -748,7 +800,7 @@ function renderRecipe(id) {
         <p class="desc">${h(r.description || '')}</p>
       </header>
       <div class="facts">
-        <div><span class="k">Serves</span><span class="v">${r.servings}</span></div>
+        <div><span class="k">Serves</span><span class="v">${serves}</span></div>
         <div><span class="k">Prep</span><span class="v">${formatMins(r.prepMins)}</span></div>
         <div><span class="k">Cook</span><span class="v">${formatMins(r.cookMins)}</span></div>
         <div><span class="k">Level</span><span class="v">${cap(r.difficulty)}</span></div>
@@ -759,21 +811,115 @@ function renderRecipe(id) {
         ${(r.diet || []).map((d) => `<span class="diet">${h(cap(d))}</span>`).join('')}
       </div>
       ${status}
+      <a class="btn btn-primary btn-block start-cook" href="#cook-${encodeURIComponent(r.id)}">👩‍🍳 Start cooking</a>
       <div class="recipe-layout">
         <div>
           <h2>🧺 You'll need</h2>
+          ${scaler}
           ${spiceControl}
-          <ul class="ing-list">${lines}</ul>
+          <p class="hint" style="margin:4px 0 6px">Tap each ingredient to tick it off as you get it out.
+            ${tickCount ? `<button class="link-btn" data-action="untick" style="min-height:auto">Untick all</button>` : ''}</p>
+          <ul class="ing-list">${ingredientLines(r, info)}</ul>
         </div>
         <div>
           <h2>👩‍🍳 How to make it</h2>
-          <ol class="steps">${r.steps.map((s) => `<li><span>${h(s)}</span></li>`).join('')}</ol>
+          ${scale !== 1 ? `<p class="hint" style="margin-top:0">Amounts written in the steps are for the original ${r.servings} serves. Use the list for your ${serves}.</p>` : ''}
+          <ol class="steps">${r.steps.map((s, i) => `<li><span>${stepHtml(r, s, i)}</span></li>`).join('')}</ol>
           ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
           <p class="sign-off">Enjoy${state.cook ? `, ${h(state.cook)}` : ''}! ♥</p>
         </div>
       </div>
     </article>`;
 }
+
+// =====================================================================
+// COOK MODE (one big step at a time, screen stays on)
+// =====================================================================
+function renderCook(id) {
+  const r = state.data.recipeById.get(id);
+  if (!r) { location.hash = '#recipes'; return; }
+  state.currentRecipe = id;
+  if (state.cookRecipe !== id) { state.cookRecipe = id; state.cookStep = 0; }
+  document.title = `Cooking: ${r.name} · Fridge Raid`;
+  const total = r.steps.length;
+  const i = Math.min(state.cookStep, total);
+  const finished = i >= total;
+  const info = recipeInfo(r);
+  const bars = r.steps.map((_, n) => `<span class="${n < i ? 'done' : n === i ? 'now' : ''}"></span>`).join('');
+
+  const body = finished
+    ? `<div class="cook-step cook-finish">
+         <div class="finish-emoji" aria-hidden="true">🎉</div>
+         <p class="cook-text">All done${state.cook ? `, ${h(state.cook)}` : ''}! Time to eat.</p>
+         ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
+       </div>`
+    : `<div class="cook-step">
+         <div class="cook-num">Step ${i + 1}</div>
+         <p class="cook-text">${stepHtml(r, r.steps[i], i)}</p>
+       </div>`;
+
+  app.innerHTML = `
+    <section class="cook" aria-label="Cook mode">
+      <header class="cook-head">
+        <button class="back-btn" data-action="cook-exit">✕ Exit</button>
+        <span class="cook-title">${h(r.name)}</span>
+        <span class="cook-count">${finished ? 'Finished' : `${i + 1} / ${total}`}</span>
+      </header>
+      <div class="cook-bars" aria-hidden="true">${bars}</div>
+      ${body}
+      <details class="cook-ings">
+        <summary>🧺 Ingredients for ${servingsOf(r)} <span class="muted">(tap to tick off)</span></summary>
+        <ul class="ing-list">${ingredientLines(r, info, { compact: true })}</ul>
+      </details>
+      <p class="wake-note" id="wake-note">${state.wakeOn ? '☀️ Your screen will stay on while you cook.' : ''}</p>
+      <footer class="cook-foot">
+        <button class="btn cook-prev" data-action="cook-prev" ${i === 0 ? 'disabled' : ''}>‹ Back</button>
+        ${finished
+          ? `<button class="btn btn-primary cook-next" data-action="cook-exit">Done ✓</button>`
+          : `<button class="btn btn-primary cook-next" data-action="cook-next">${i === total - 1 ? 'Finish 🎉' : 'Next step ›'}</button>`}
+      </footer>
+    </section>`;
+
+  // swipe left/right to change step
+  const el = app.querySelector('.cook');
+  let x0 = null, y0 = null;
+  el.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  el.addEventListener('touchend', (e) => {
+    if (x0 == null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    x0 = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) cookMove(dx < 0 ? 1 : -1);
+  });
+}
+
+function cookMove(d) {
+  const r = state.data.recipeById.get(state.cookRecipe);
+  if (!r) return;
+  state.cookStep = Math.max(0, Math.min(r.steps.length, state.cookStep + d));
+  renderCook(r.id);
+  window.scrollTo(0, 0);
+}
+
+// ---------- keep the screen awake ----------
+let wakeLock = null;
+async function updateWake() {
+  const want = viewOf(state.hash) === 'cook' || anyRunning();
+  if (!('wakeLock' in navigator)) { state.wakeOn = false; return; }
+  try {
+    if (want && !wakeLock && document.visibilityState === 'visible') {
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock = null; state.wakeOn = false; });
+      state.wakeOn = true;
+    } else if (!want && wakeLock) {
+      await wakeLock.release();
+      wakeLock = null;
+      state.wakeOn = false;
+    }
+  } catch (e) { state.wakeOn = false; }
+  const note = document.getElementById('wake-note');
+  if (note) note.textContent = state.wakeOn ? '☀️ Your screen will stay on while you cook.' : '';
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') updateWake(); });
 
 // =====================================================================
 // SURPRISE (dice button and tile)
@@ -870,6 +1016,56 @@ app.addEventListener('click', (e) => {
       break;
     case 'surprise':
       rollTheDice();
+      break;
+    case 'timer': {
+      const secs = Number(btn.dataset.secs);
+      startTimer(secs, btn.dataset.label || 'Timer');
+      toast(`⏱ ${formatDuration(secs)} timer started`);
+      updateWake();
+      break;
+    }
+    case 'serves': {
+      const r = state.data.recipeById.get(state.currentRecipe);
+      const now = servingsOf(r);
+      const step = now >= 12 ? 2 : 1;
+      const next = Math.max(1, Math.min(60, now + Number(btn.dataset.d) * step));
+      if (next === r.servings) delete state.servingsFor[r.id]; else state.servingsFor[r.id] = next;
+      persist();
+      renderRecipe(r.id);
+      break;
+    }
+    case 'serves-reset':
+      delete state.servingsFor[state.currentRecipe];
+      persist();
+      renderRecipe(state.currentRecipe);
+      break;
+    case 'tick': {
+      const rid = state.currentRecipe;
+      const set = ticksOf(rid);
+      const i = Number(btn.dataset.i);
+      if (set.has(i)) set.delete(i); else set.add(i);
+      if (set.size) state.ticks[rid] = [...set]; else delete state.ticks[rid];
+      persist();
+      // update just this row so the page doesn't jump
+      const li = btn.closest('.ing');
+      li.classList.toggle('ticked', set.has(i));
+      btn.setAttribute('aria-pressed', String(set.has(i)));
+      btn.querySelector('.ing-tick').textContent = set.has(i) ? '✔' : '';
+      break;
+    }
+    case 'untick':
+      delete state.ticks[state.currentRecipe];
+      persist();
+      renderRecipe(state.currentRecipe);
+      break;
+    case 'cook-next':
+      cookMove(1);
+      break;
+    case 'cook-prev':
+      cookMove(-1);
+      break;
+    case 'cook-exit':
+      location.hash = recipeHref(state.cookRecipe || state.currentRecipe);
       break;
     case 'install':
       if (state.installEvent) {
@@ -980,6 +1176,19 @@ async function init() {
     history.replaceState(null, '', v === 'recipe' && p ? recipeHref(decodeURIComponent(p)) : v === 'meals' ? '#meals' : '#kitchen');
   }
   document.getElementById('fab')?.addEventListener('click', rollTheDice);
+  state.servingsFor = load('servingsFor', {}) || {};
+  state.ticks = load('ticks', {}) || {};
+  initTimers(document.getElementById('timers'), {
+    changed: () => updateWake(),
+    done: (t) => toast(`⏰ Time's up: ${t.label}`),
+  });
+  // arrow keys / Escape in cook mode on a PC
+  document.addEventListener('keydown', (e) => {
+    if (viewOf(state.hash) !== 'cook' || e.target.closest?.('input, select, textarea')) return;
+    if (e.key === 'ArrowRight') cookMove(1);
+    else if (e.key === 'ArrowLeft') cookMove(-1);
+    else if (e.key === 'Escape') location.hash = recipeHref(state.cookRecipe);
+  });
   registerOffline();
   renderKitchenOf();
   window.addEventListener('hashchange', route);
