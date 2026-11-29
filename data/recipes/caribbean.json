@@ -1,0 +1,67 @@
+[
+  {
+    "id": "jerk-chicken-drumsticks",
+    "name": "Jerk-Style Chicken Drumsticks",
+    "description": "Hot, sweet and smoky with allspice and thyme. Marinate overnight if you can.",
+    "cuisine": "Caribbean",
+    "mealType": ["dinner"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 45,
+    "difficulty": "medium",
+    "spice": 3,
+    "tags": ["bbq", "marinate", "spicy", "party"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 12, "unit": "whole" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-allspice", "qty": 2, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 2, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cinnamon", "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"], "dried-thyme": ["thyme"], "ground-allspice": ["five-spice"] },
+    "steps": [
+      "Blend the spring onions, chillies, garlic, ginger, allspice, thyme, sugar, soy sauce, juice of 1 lime, oil and cinnamon into a rough paste.",
+      "Slash each drumstick a few times down to the bone and rub the paste in well. Cover and marinate in the fridge for at least 1 hour, or overnight.",
+      "Heat the oven to 200°C fan-forced. Spread the chicken on a lined tray and roast for 40 minutes, turning once.",
+      "For extra char, finish on a hot barbecue for 5 minutes, turning, until blackened in spots.",
+      "Serve with lime wedges, rice and a crunchy salad."
+    ]
+  },
+  {
+    "id": "watermelon-mint-cooler",
+    "name": "Watermelon, Lime & Mint Cooler",
+    "description": "A pink, icy jug drink for a hot day. Add soda water for fizz.",
+    "cuisine": "Caribbean",
+    "mealType": ["drink"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["no-cook", "summer", "party", "kid-friendly"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "watermelon", "qty": 1.5, "unit": "kg", "note": "flesh only" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "mint", "qty": 1, "unit": "handful" },
+      { "item": "ice", "qty": 2, "unit": "cup" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "soda-water", "qty": 500, "unit": "ml", "optional": true }
+    ],
+    "swaps": { "lime": ["lemon"] },
+    "steps": [
+      "Cut the watermelon into chunks, removing as many seeds as you can.",
+      "Blend the watermelon with the lime juice and half the mint until smooth. Strain through a sieve if you want it very smooth.",
+      "Taste and add a little sugar if needed.",
+      "Fill a jug with ice and the rest of the mint, pour in the watermelon juice and top up with soda water if you like."
+    ]
+  }
+]

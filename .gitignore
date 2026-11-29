@@ -1,0 +1,7 @@
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+# Personal Claude settings
+.claude/settings.local.json

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "village-greek-salad",
+    "name": "Village Greek Salad",
+    "description": "Chunky tomato, cucumber and a whole slab of feta. No lettuce needed.",
+    "cuisine": "Greek",
+    "mealType": ["side", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["no-cook", "summer", "salad"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 4, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "feta", "qty": 200, "unit": "g", "note": "one block" },
+      { "item": "kalamata-olives", "qty": 0.5, "unit": "cup" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "red-wine-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "red-wine-vinegar": ["lemon", "white-vinegar"], "tomato": ["cherry-tomatoes"] },
+    "steps": [
+      "Cut the tomatoes into wedges and the cucumber into thick half-moons. Thinly slice the onion and capsicum.",
+      "Put everything in a wide bowl with the olives and a pinch of salt and toss gently.",
+      "Lay the block of feta on top, sprinkle with oregano and drizzle over the oil and vinegar. Let everyone break up the feta at the table."
+    ]
+  },
+  {
+    "id": "lemon-oregano-chicken-souvlaki",
+    "name": "Lemon & Oregano Chicken Souvlaki",
+    "description": "Charred chicken in warm pita with a quick garlic yoghurt sauce.",
+    "cuisine": "Greek",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["bbq", "family", "marinate"],
+    "diet": [],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 700, "unit": "g" },
+      { "item": "lemon", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "cucumber", "qty": 0.5, "unit": "whole" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "lamb-chops", "pork-loin"], "pita-bread": ["tortillas"] },
+    "steps": [
+      "Cut the chicken into 3 cm pieces. Mix with the juice of 1 lemon, 2 crushed garlic cloves, the oregano, 2 tablespoons of oil and a good pinch of salt. Marinate for at least 15 minutes.",
+      "For the sauce, grate the cucumber, squeeze out the water and mix it with the yoghurt, the last garlic clove (crushed), a squeeze of lemon, chopped mint and salt.",
+      "Thread the chicken onto skewers (soak wooden ones in water first) or leave it loose.",
+      "Cook on a hot barbecue or griddle pan for 10 to 12 minutes, turning, until charred and cooked through.",
+      "Warm the pita, spread with the sauce and fill with chicken, sliced tomato and onion. Roll up and serve with lemon wedges."
+    ]
+  }
+]

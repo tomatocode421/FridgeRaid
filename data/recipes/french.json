@@ -1,0 +1,97 @@
+[
+  {
+    "id": "classic-french-omelette",
+    "name": "Classic French Omelette",
+    "description": "Soft, buttery and rolled. A 5-minute skill worth learning.",
+    "cuisine": "French",
+    "mealType": ["breakfast", "lunch"],
+    "servings": 1,
+    "prepMins": 2,
+    "cookMins": 3,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["quick", "technique"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "butter", "qty": 15, "unit": "g" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chives", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "gruyere", "qty": 20, "unit": "g", "optional": true }
+    ],
+    "swaps": { "chives": ["parsley", "spring-onion"] },
+    "steps": [
+      "Beat the eggs with a pinch of salt until completely smooth, with no streaks of white.",
+      "Melt the butter in a 20 cm non-stick pan over medium heat until it foams but doesn't brown.",
+      "Pour in the eggs. Stir quickly with a spatula while shaking the pan for about 1 minute, until the eggs are just set underneath but still a bit wet on top.",
+      "Stop stirring, smooth the top and add cheese and chives if using. Leave for 20 seconds.",
+      "Tilt the pan and roll the omelette over itself onto a warm plate, seam-side down. Season with pepper."
+    ]
+  },
+  {
+    "id": "french-onion-soup",
+    "name": "Slow French Onion Soup",
+    "description": "Deeply caramelised onions under a lid of cheesy toast. Worth every minute.",
+    "cuisine": "French",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 20,
+    "cookMins": 85,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["weekend", "comfort", "soup"],
+    "diet": [],
+    "ingredients": [
+      { "item": "brown-onion", "qty": 1.2, "unit": "kg" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "plain-flour", "qty": 1, "unit": "tbsp" },
+      { "item": "beef-stock", "qty": 1.5, "unit": "l" },
+      { "item": "thyme", "qty": 4, "unit": "sprig" },
+      { "item": "baguette", "qty": 0.5, "unit": "whole" },
+      { "item": "gruyere", "qty": 150, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "white-wine", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "gruyere": ["tasty-cheese", "mozzarella"], "thyme": ["dried-thyme", "bay-leaves"], "baguette": ["sourdough-bread"], "beef-stock": ["chicken-stock", "vegetable-stock"] },
+    "steps": [
+      "Halve and thinly slice the onions. It's a lot, but they shrink right down.",
+      "Melt the butter in a large heavy pot over medium-low heat. Add the onions and a pinch of salt and cook, stirring every 5 minutes, for 50 minutes until they're soft, sticky and deep golden brown. If they catch, add a splash of water and scrape the bottom.",
+      "Stir in the flour and cook for 1 minute. Pour in the wine, if using, and let it bubble for 2 minutes.",
+      "Add the stock and thyme, then simmer for 20 minutes. Season to taste and fish out the thyme stalks.",
+      "Heat the grill. Slice the baguette, toast it, and ladle the soup into ovenproof bowls. Float the toast on top, cover thickly with grated cheese and grill for 3 minutes until bubbling and golden."
+    ]
+  },
+  {
+    "id": "lemon-sugar-crepes",
+    "name": "Lemon & Sugar Crêpes",
+    "description": "Thin, lacy pancakes with a simple, classic topping.",
+    "cuisine": "French",
+    "mealType": ["dessert", "breakfast"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["kid-friendly", "brunch"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 1.25, "unit": "cup" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "melted, plus extra for the pan" },
+      { "item": "white-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "lemon": ["maple-syrup", "honey", "strawberries"] },
+    "steps": [
+      "Whisk the flour, 1 tablespoon of sugar and the salt in a bowl. Whisk in the eggs, then slowly add the milk until smooth. Stir in the melted butter.",
+      "Rest the batter for 10 minutes so the crêpes are tender.",
+      "Heat a non-stick frying pan over medium heat and wipe it with a little butter. Pour in about 3 tablespoons of batter, swirling the pan so it coats the base thinly.",
+      "Cook for 1 minute until the edges lift, flip and cook for 30 seconds more. Stack on a plate and repeat with the rest.",
+      "Sprinkle each crêpe with sugar and a squeeze of lemon, then fold into quarters."
+    ]
+  }
+]

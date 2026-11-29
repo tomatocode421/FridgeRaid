@@ -1,0 +1,66 @@
+[
+  {
+    "id": "chicken-teriyaki-bowl",
+    "name": "Sticky Chicken Teriyaki Bowl",
+    "description": "A sweet-salty glaze made from four pantry sauces, served over rice.",
+    "cuisine": "Japanese",
+    "mealType": ["dinner", "lunch"],
+    "servings": 2,
+    "prepMins": 10,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["quick", "kid-friendly", "rice-bowl"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 400, "unit": "g" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "mirin", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "broccoli", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "salmon", "firm-tofu"], "mirin": ["honey"], "white-sugar": ["brown-sugar", "honey"] },
+    "steps": [
+      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Mix the soy sauce, mirin, sugar and ginger in a cup.",
+      "Heat the oil in a frying pan over medium-high heat. Cook the chicken thighs skin- or smooth-side down for 6 minutes until golden, then flip and cook for 4 minutes more.",
+      "Pour in the sauce and let it bubble for 2 minutes, turning the chicken until it's coated in a thick, sticky glaze.",
+      "Slice the chicken and serve over rice, spooning over the extra glaze. Top with spring onion and sesame seeds, with steamed broccoli on the side if you like."
+    ]
+  },
+  {
+    "id": "simple-miso-soup",
+    "name": "Simple Miso Soup",
+    "description": "A savoury, warming bowl that's ready in 10 minutes.",
+    "cuisine": "Japanese",
+    "mealType": ["side", "breakfast", "lunch"],
+    "servings": 4,
+    "prepMins": 5,
+    "cookMins": 5,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["quick", "soup", "light"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "dashi-powder", "qty": 1.5, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "l" },
+      { "item": "miso-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "firm-tofu", "qty": 150, "unit": "g" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "wakame", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "mushrooms", "qty": 4, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "dashi-powder": ["vegetable-stock", "chicken-stock"] },
+    "steps": [
+      "Bring the water to a simmer in a saucepan and stir in the dashi powder.",
+      "Add the cubed tofu, wakame and sliced mushrooms and simmer gently for 2 minutes.",
+      "Turn the heat right down. Put the miso in a ladle, dip it into the soup and stir with chopsticks until it dissolves into the broth. Don't let the soup boil again after the miso goes in.",
+      "Ladle into bowls and top with sliced spring onion."
+    ]
+  }
+]

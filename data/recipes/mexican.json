@@ -1,0 +1,73 @@
+[
+  {
+    "id": "smoky-chicken-tacos",
+    "name": "Smoky Chicken Tacos",
+    "description": "Spiced chicken, zippy pickled onion and creamy avo in soft tortillas.",
+    "cuisine": "Mexican",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 1,
+    "tags": ["quick", "kid-friendly", "family"],
+    "diet": [],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 600, "unit": "g" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "red-onion", "qty": 1, "unit": "whole" },
+      { "item": "tortillas", "qty": 8, "unit": "whole" },
+      { "item": "avocado", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "lettuce", "qty": 2, "unit": "handful", "optional": true },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "pork-mince", "beef-mince"], "lime": ["lemon"], "smoked-paprika": ["paprika"] },
+    "steps": [
+      "Thinly slice the red onion, put it in a bowl with the juice of 1 lime and a pinch of salt, and set aside to quick-pickle while you cook.",
+      "Toss the chicken with the paprika, cumin, oil and a good pinch of salt.",
+      "Cook the chicken in a hot frying pan for 5 minutes on each side until charred and cooked through. Rest it for 3 minutes, then slice.",
+      "Warm the tortillas in a dry pan for about 20 seconds each side.",
+      "Fill the tortillas with lettuce, chicken, sliced avocado, pickled onion, coriander and a dollop of sour cream. Squeeze over the remaining lime."
+    ]
+  },
+  {
+    "id": "black-bean-huevos-rancheros",
+    "name": "Black Bean Huevos Rancheros",
+    "description": "Eggs cooked in a spicy tomato and bean sauce, scooped up with warm tortillas.",
+    "cuisine": "Mexican",
+    "mealType": ["breakfast", "lunch"],
+    "servings": 2,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 1,
+    "tags": ["brunch", "one-pan"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "canned-black-beans", "qty": 1, "unit": "can", "note": "400 g, drained" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "tortillas", "qty": 4, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "feta", "qty": 50, "unit": "g", "optional": true }
+    ],
+    "swaps": { "canned-black-beans": ["canned-kidney-beans"], "red-chilli": ["chilli-flakes"] },
+    "steps": [
+      "Dice the onion and fry it in the oil in a frying pan over medium heat for 5 minutes until soft. Add the garlic, chilli and cumin and cook for 1 minute.",
+      "Add the tomatoes and beans, season, and simmer for 8 minutes until thickened.",
+      "Make four hollows in the sauce and crack an egg into each. Cover with a lid and cook for 5 minutes, until the whites are set but the yolks are still runny.",
+      "Warm the tortillas. Scatter the eggs with coriander and crumbled feta and serve straight from the pan."
+    ]
+  }
+]

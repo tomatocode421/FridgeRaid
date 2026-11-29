@@ -1,0 +1,64 @@
+[
+  {
+    "id": "prawn-rice-paper-rolls",
+    "name": "Prawn Rice Paper Rolls with Peanut Dipping Sauce",
+    "description": "Fresh, crunchy rolls everyone makes at the table. Makes 12.",
+    "cuisine": "Vietnamese",
+    "mealType": ["lunch", "snack"],
+    "servings": 4,
+    "prepMins": 30,
+    "cookMins": 5,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["party", "fresh", "no-oven"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "rice-paper", "qty": 12, "unit": "sheet" },
+      { "item": "rice-vermicelli", "qty": 100, "unit": "g" },
+      { "item": "prawns", "qty": 300, "unit": "g", "note": "cooked, peeled" },
+      { "item": "lettuce", "qty": 6, "unit": "whole", "note": "leaves" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "mint", "qty": 1, "unit": "bunch" },
+      { "item": "hoisin-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "peanut-butter", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "optional": true }
+    ],
+    "swaps": { "prawns": ["chicken-breast", "firm-tofu"], "mint": ["coriander", "basil"] },
+    "steps": [
+      "Soak the vermicelli in boiling water for 5 minutes, then drain and rinse under cold water.",
+      "Cut the carrot and cucumber into thin matchsticks. Halve the prawns lengthways.",
+      "For the dipping sauce, whisk the hoisin, peanut butter, juice of half the lime and 3 tablespoons of warm water until smooth.",
+      "Dip a rice paper sheet in warm water for about 10 seconds until just soft, then lay it on a damp tea towel.",
+      "Lay three prawn halves in a row a third of the way up. Top with lettuce, a small bundle of noodles, carrot, cucumber and herbs.",
+      "Fold the bottom over the filling, fold in the sides, then roll up tightly. Repeat with the rest and serve with the sauce."
+    ]
+  },
+  {
+    "id": "vietnamese-iced-coffee",
+    "name": "Vietnamese Iced Coffee",
+    "description": "Strong coffee poured over sweet condensed milk and ice.",
+    "cuisine": "Vietnamese",
+    "mealType": ["drink"],
+    "servings": 1,
+    "prepMins": 5,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["quick", "summer", "caffeine"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "instant-coffee", "qty": 2, "unit": "tsp", "note": "or one strong espresso shot" },
+      { "item": "water", "qty": 0.33, "unit": "cup", "note": "just boiled" },
+      { "item": "sweetened-condensed-milk", "qty": 2, "unit": "tbsp" },
+      { "item": "ice", "qty": 1, "unit": "cup" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Make a very strong coffee with the hot water.",
+      "Put the condensed milk in the bottom of a glass and pour the hot coffee over it. Stir until mixed.",
+      "Fill the glass with ice, stir again and drink straight away."
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "why": "No eggplant, ever. Any of these patterns appearing anywhere in the recipe data makes validation fail, and the app refuses them in custom recipes.",
+  "patterns": [
+    "egg ?plant",
+    "aubergine",
+    "brinjal",
+    "baingan",
+    "bhartha?",
+    "melanzan",
+    "berenjena",
+    "moussaka",
+    "baba ?g[h]?an[aoe]?u?sh",
+    "caponata",
+    "imam bayildi",
+    "ratatouille",
+    "\\bnasu\\b",
+    "\\bterong\\b",
+    "\\btalong\\b",
+    "\\bmakhua\\b"
+  ]
+}

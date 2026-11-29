@@ -1,0 +1,69 @@
+{
+  "cuisines": [
+    "Australian", "Italian", "Mexican", "Indian", "Chinese", "Japanese", "Korean",
+    "Thai", "Vietnamese", "Middle Eastern", "Greek", "French", "American", "African",
+    "Caribbean", "South American", "Spanish", "British", "German", "Malaysian",
+    "Indonesian", "Filipino", "Sri Lankan", "Turkish", "Pacific Islander", "Fusion"
+  ],
+  "mealTypes": ["breakfast", "lunch", "dinner", "snack", "side", "dessert", "baking", "drink"],
+  "difficulties": ["easy", "medium", "hard"],
+  "diets": ["vegetarian", "vegan", "gluten-free", "dairy-free"],
+  "units": [
+    "g", "kg", "ml", "l", "tsp", "tbsp", "cup", "whole", "clove", "slice", "bunch",
+    "can", "pinch", "handful", "sprig", "sheet", "pack", "to taste"
+  ],
+  "unitlessOk": ["to taste", "pinch"],
+  "categories": {
+    "produce": "Fruit & veg",
+    "herb": "Fresh herbs",
+    "meat": "Meat",
+    "seafood": "Seafood",
+    "dairy": "Dairy & eggs",
+    "bakery": "Bread & wraps",
+    "grain": "Rice, pasta & grains",
+    "canned": "Tins & jars",
+    "sauce": "Sauces & condiments",
+    "spice": "Herbs & spices (dried)",
+    "baking": "Baking",
+    "pantry": "Pantry",
+    "nuts": "Nuts & seeds",
+    "frozen": "Frozen",
+    "drink": "Drinks"
+  },
+  "dietRules": {
+    "vegetarian": {
+      "categories": ["meat", "seafood"],
+      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder"],
+      "exceptItems": []
+    },
+    "vegan": {
+      "categories": ["meat", "seafood", "dairy"],
+      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder", "honey", "sweetened-condensed-milk", "savoiardi", "egg-noodles", "mayonnaise", "kimchi"],
+      "exceptItems": []
+    },
+    "gluten-free": {
+      "categories": ["bakery"],
+      "items": ["plain-flour", "self-raising-flour", "spaghetti", "short-pasta", "egg-noodles", "udon", "couscous", "breadcrumbs", "panko", "soy-sauce", "oyster-sauce", "hoisin-sauce", "worcestershire-sauce", "rolled-oats", "puff-pastry", "savoiardi", "bbq-sauce", "beef-stock"],
+      "exceptItems": []
+    },
+    "dairy-free": {
+      "categories": ["dairy"],
+      "items": ["sweetened-condensed-milk", "savoiardi"],
+      "exceptItems": ["eggs"]
+    }
+  },
+  "spiceRatings": ["Not spicy", "Mild", "Medium", "Hot"],
+  "spiceLevels": [
+    { "id": "none", "label": "No chilli", "pure": 0, "base": 0.5 },
+    { "id": "mild", "label": "Mild", "pure": 0.4, "base": 0.75 },
+    { "id": "normal", "label": "As written", "pure": 1, "base": 1 },
+    { "id": "hot", "label": "Hot", "pure": 1.75, "base": 1.25 },
+    { "id": "extra", "label": "Extra hot", "pure": 2.5, "base": 1.5 }
+  ],
+  "scales": [
+    { "id": "single", "label": "Just me (1)", "min": 1, "max": 1 },
+    { "id": "couple", "label": "Two (2)", "min": 2, "max": 2 },
+    { "id": "family", "label": "Family (3–6)", "min": 3, "max": 6 },
+    { "id": "crowd", "label": "Crowd / batch (7+)", "min": 7, "max": 9999 }
+  ]
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "party-jollof-rice",
+    "name": "Smoky Party Jollof Rice",
+    "description": "West Africa's beloved one-pot tomato rice, made for sharing.",
+    "cuisine": "African",
+    "mealType": ["dinner", "side"],
+    "servings": 8,
+    "prepMins": 20,
+    "cookMins": 50,
+    "difficulty": "medium",
+    "spice": 2,
+    "tags": ["party", "one-pot", "batch-cook", "spicy"],
+    "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "long grain, rinsed" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "curry-powder", "qty": 2, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "chicken-stock", "qty": 3, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chicken-stock": ["vegetable-stock"], "red-chilli": ["chilli-flakes", "chilli-powder"] },
+    "steps": [
+      "Blend the tinned tomatoes, capsicum, one onion and the chilli until smooth.",
+      "Heat the oil in a large heavy pot over medium heat. Fry the other onion, sliced, for 5 minutes. Add the tomato paste and fry for 3 minutes, stirring, until it darkens.",
+      "Pour in the blended sauce, add the curry powder, thyme and bay leaves, and simmer for 15 minutes until thick and the oil rises to the top.",
+      "Stir in the rinsed rice and the stock and season well. Bring to the boil, then cover tightly (put foil under the lid) and cook on the lowest heat for 25 minutes. Don't stir.",
+      "Check the rice. If it's still firm, sprinkle over a little water, re-cover and give it 5 minutes more. A slightly toasty layer at the bottom is prized, so don't worry about it.",
+      "Fluff with a fork and serve."
+    ]
+  }
+]

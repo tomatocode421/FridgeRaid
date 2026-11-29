@@ -1,0 +1,72 @@
+[
+  {
+    "id": "silky-hummus",
+    "name": "Extra-Silky Hummus",
+    "description": "Smoother than the shop-bought stuff, made from a tin of chickpeas.",
+    "cuisine": "Middle Eastern",
+    "mealType": ["snack", "side"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["no-cook", "party", "dip"],
+    "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 1, "unit": "can", "note": "400 g, drained" },
+      { "item": "tahini", "qty": 0.33, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "ice", "qty": 4, "unit": "whole", "note": "cubes" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "paprika", "unit": "pinch", "optional": true },
+      { "item": "pita-bread", "qty": 4, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "lemon": ["lime"] },
+    "steps": [
+      "Blend the tahini, lemon juice, garlic and a pinch of salt in a food processor for 1 minute until thick and pale.",
+      "Add the chickpeas and cumin and blend for 2 minutes, scraping down the sides.",
+      "With the motor running, drop in the ice cubes one at a time and keep blending for another 2 minutes until very smooth and fluffy.",
+      "Taste for salt and lemon. Spread on a plate, make a swirl with the back of a spoon, drizzle with oil and dust with paprika. Serve with warm pita."
+    ]
+  },
+  {
+    "id": "red-capsicum-shakshuka",
+    "name": "Red Capsicum Shakshuka",
+    "description": "Eggs gently poached in a smoky tomato and capsicum sauce.",
+    "cuisine": "Middle Eastern",
+    "mealType": ["breakfast", "lunch", "dinner"],
+    "servings": 3,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 1,
+    "tags": ["brunch", "one-pan", "budget"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 6, "unit": "whole" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "chilli-flakes", "unit": "pinch", "optional": true },
+      { "item": "feta", "qty": 60, "unit": "g", "optional": true },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "sourdough-bread", "qty": 4, "unit": "slice", "optional": true }
+    ],
+    "swaps": { "red-capsicum": ["green-capsicum"], "smoked-paprika": ["paprika"] },
+    "steps": [
+      "Heat the oil in a large frying pan over medium heat. Cook the sliced onion and capsicum for 10 minutes until soft and sweet.",
+      "Add the garlic, cumin, paprika and chilli flakes and cook for 1 minute.",
+      "Add the tomatoes, season well and simmer for 8 minutes until thick.",
+      "Make six hollows and crack an egg into each. Cover and cook on low for 6 minutes, until the whites are set and the yolks are still soft.",
+      "Top with crumbled feta and parsley and serve from the pan with toasted bread."
+    ]
+  }
+]

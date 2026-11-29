@@ -1,0 +1,65 @@
+[
+  {
+    "id": "steak-chimichurri",
+    "name": "Steak with Chimichurri",
+    "description": "Argentinian-style herby, garlicky green sauce over a perfectly seared steak.",
+    "cuisine": "South American",
+    "mealType": ["dinner"],
+    "servings": 2,
+    "prepMins": 15,
+    "cookMins": 10,
+    "difficulty": "medium",
+    "spice": 1,
+    "tags": ["bbq", "date-night"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "beef-rump", "qty": 500, "unit": "g", "note": "2 steaks, about 2.5 cm thick" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "red-wine-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "beef-rump": ["beef-scotch-fillet", "lamb-chops", "chicken-thigh"], "parsley": ["coriander"], "red-wine-vinegar": ["white-vinegar", "lemon"] },
+    "steps": [
+      "Take the steaks out of the fridge 20 minutes before cooking and season both sides well with salt.",
+      "For the chimichurri, very finely chop the parsley and garlic. Mix with the vinegar, oregano, chilli flakes, a pinch of salt and all but 1 tablespoon of the oil. Leave it to sit while you cook.",
+      "Heat a heavy frying pan or barbecue until very hot. Rub the steaks with the last of the oil.",
+      "Cook for 3 minutes on each side for medium-rare, turning only once.",
+      "Rest the steaks for 5 minutes, then slice and spoon over plenty of chimichurri."
+    ]
+  },
+  {
+    "id": "brazilian-cheese-bread",
+    "name": "Brazilian Cheese Puffs",
+    "description": "Crisp outside, chewy and stretchy inside, and naturally gluten-free. Makes about 24.",
+    "cuisine": "South American",
+    "mealType": ["baking", "snack"],
+    "servings": 24,
+    "prepMins": 15,
+    "cookMins": 25,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["party", "batch-cook"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "tapioca-flour", "qty": 2, "unit": "cup" },
+      { "item": "milk", "qty": 0.75, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "parmesan", "qty": 1, "unit": "cup", "note": "finely grated" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "parmesan": ["tasty-cheese", "gruyere"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced and line a tray with baking paper.",
+      "Bring the milk, oil and salt to a simmer in a saucepan. Pour it straight over the tapioca flour in a bowl and stir hard until it forms a sticky, lumpy dough.",
+      "Let it cool for 10 minutes, then beat in the eggs one at a time. It will look broken at first but comes together. Beat in the cheese.",
+      "Roll tablespoons of dough into balls with oiled hands and space them out on the tray.",
+      "Bake for 25 minutes until puffed and golden. Eat warm."
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "why": "The app loads every file listed here. The validation script fails if a recipe file exists but isn't listed, or is listed but missing.",
+  "files": [
+    "australian.json",
+    "italian.json",
+    "mexican.json",
+    "indian.json",
+    "chinese.json",
+    "japanese.json",
+    "korean.json",
+    "thai.json",
+    "vietnamese.json",
+    "middle-eastern.json",
+    "greek.json",
+    "french.json",
+    "american.json",
+    "african.json",
+    "caribbean.json",
+    "south-american.json"
+  ]
+}

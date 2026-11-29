@@ -1,0 +1,103 @@
+[
+  {
+    "id": "big-batch-bolognese",
+    "name": "Big-Batch Bolognese",
+    "description": "A slow, rich meat sauce. Freeze half for busy nights.",
+    "cuisine": "Italian",
+    "mealType": ["dinner"],
+    "servings": 8,
+    "prepMins": 20,
+    "cookMins": 90,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["batch-cook", "freezer-friendly", "comfort", "kid-friendly"],
+    "diet": [],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 1, "unit": "kg" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "sticks", "optional": true },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can", "note": "400 g tins" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "spaghetti", "qty": 1, "unit": "kg" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "red-wine", "qty": 1, "unit": "cup", "optional": true },
+      { "item": "parmesan", "qty": 80, "unit": "g", "optional": true }
+    ],
+    "swaps": { "beef-mince": ["pork-mince", "lamb-mince"], "spaghetti": ["short-pasta"], "dried-oregano": ["basil", "dried-thyme"] },
+    "steps": [
+      "Finely chop the onions, carrots, celery and garlic. A food processor makes this quick.",
+      "Heat the oil in a large heavy pot over medium heat. Cook the vegetables, stirring now and then, for 10 minutes until soft and sweet.",
+      "Turn the heat up to high, add the mince and break it up with a wooden spoon. Cook for about 8 minutes until browned all over.",
+      "Stir in the tomato paste and oregano and cook for 1 minute. Pour in the wine, if using, and let it bubble for 2 minutes.",
+      "Add the tinned tomatoes plus half a tin of water. Season, bring to a simmer, then turn the heat to low. Partly cover and simmer for 1 hour, stirring every so often. Add a splash of water if it gets too thick.",
+      "About 15 minutes before the sauce is ready, cook the spaghetti in a big pot of salted boiling water for 10 minutes, or as the packet says.",
+      "Serve the sauce over the pasta with grated parmesan. Cool leftovers quickly and freeze in portions."
+    ]
+  },
+  {
+    "id": "aglio-olio-for-one",
+    "name": "Garlic, Chilli & Oil Spaghetti",
+    "description": "A midnight pantry pasta for one, ready in 15 minutes.",
+    "cuisine": "Italian",
+    "mealType": ["dinner", "lunch"],
+    "servings": 1,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 1,
+    "tags": ["quick", "pantry", "budget"],
+    "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 120, "unit": "g" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "parmesan", "qty": 20, "unit": "g", "optional": true }
+    ],
+    "swaps": { "chilli-flakes": ["red-chilli"], "spaghetti": ["short-pasta"] },
+    "steps": [
+      "Bring a pot of well-salted water to the boil and cook the spaghetti for 9 minutes, or until just tender.",
+      "While it cooks, thinly slice the garlic. Put it in a cold frying pan with the oil and chilli flakes and set over low heat. Let it sizzle gently for 3 minutes until the garlic is pale gold. Don't let it go brown or it turns bitter.",
+      "Scoop out half a cup of the pasta water, then drain the pasta.",
+      "Tip the pasta into the garlic oil with a splash of the pasta water and toss hard for 1 minute until glossy. Add chopped parsley, and parmesan if you're not keeping it vegan."
+    ]
+  },
+  {
+    "id": "coffee-mascarpone-cups",
+    "name": "Coffee Mascarpone Cups",
+    "description": "All the flavour of a layered Italian coffee dessert, in no-cook glasses.",
+    "cuisine": "Italian",
+    "mealType": ["dessert"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["no-cook", "make-ahead", "party"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "mascarpone", "qty": 250, "unit": "g" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "icing-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "instant-coffee", "qty": 2, "unit": "tbsp", "note": "dissolved in 1 cup hot water, cooled" },
+      { "item": "savoiardi", "qty": 12, "unit": "whole" },
+      { "item": "cocoa-powder", "qty": 1, "unit": "tbsp" }
+    ],
+    "swaps": { "icing-sugar": ["caster-sugar"], "mascarpone": ["cream-cheese"] },
+    "steps": [
+      "Make the coffee and let it cool.",
+      "Beat the mascarpone, cream, icing sugar and vanilla together until thick and softly whipped, about 2 minutes. Don't overbeat or it can turn grainy.",
+      "Break the biscuits in half. Dip each piece quickly in the coffee (one second each side) and put a layer in the bottom of six glasses.",
+      "Add a layer of cream, then more dipped biscuits, then finish with cream.",
+      "Chill for at least 2 hours. Dust with cocoa just before serving."
+    ]
+  }
+]

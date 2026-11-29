@@ -1,0 +1,71 @@
+[
+  {
+    "id": "smash-cheeseburgers",
+    "name": "Smash Cheeseburgers",
+    "description": "Thin, crispy-edged patties with melted cheese. Diner-style at home.",
+    "cuisine": "American",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["quick", "kid-friendly", "bbq"],
+    "diet": [],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 500, "unit": "g" },
+      { "item": "burger-buns", "qty": 4, "unit": "whole" },
+      { "item": "tasty-cheese", "qty": 4, "unit": "slice" },
+      { "item": "lettuce", "qty": 4, "unit": "whole", "note": "leaves" },
+      { "item": "tomato", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "tomato-sauce", "qty": 4, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "pickles", "qty": 8, "unit": "slice", "optional": true },
+      { "item": "dijon-mustard", "qty": 2, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "tomato-sauce": ["bbq-sauce", "mayonnaise"], "beef-mince": ["lamb-mince", "pork-mince"] },
+    "steps": [
+      "Roll the mince into 8 loose balls. Don't pack them tight.",
+      "Toast the cut sides of the buns in a large dry frying pan or on a barbecue plate, then set them aside.",
+      "Turn the heat up high. Put in 2 to 4 balls, then press each one flat with a spatula (use baking paper so it doesn't stick) to about 1 cm thick. Season with salt and pepper.",
+      "Cook for 2 minutes without moving until a deep brown crust forms. Flip, put cheese on half the patties and cook for 1 minute more.",
+      "Stack a plain patty and a cheesy patty in each bun with sauce, lettuce, tomato, onion and pickles."
+    ]
+  },
+  {
+    "id": "fluffy-buttermilk-pancakes",
+    "name": "Fluffy Buttermilk Pancakes",
+    "description": "Thick, soft weekend pancakes. Regular milk with lemon works too.",
+    "cuisine": "American",
+    "mealType": ["breakfast", "dessert"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["brunch", "kid-friendly", "weekend"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "buttermilk", "qty": 2, "unit": "cup" },
+      { "item": "butter", "qty": 40, "unit": "g", "note": "melted, plus extra for the pan" },
+      { "item": "maple-syrup", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "blueberries", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "buttermilk": ["milk"], "bicarb-soda": ["baking-powder"], "maple-syrup": ["honey", "golden-syrup"] },
+    "steps": [
+      "If using regular milk instead of buttermilk, stir 1 tablespoon of lemon juice or vinegar into the milk and leave it for 5 minutes to thicken.",
+      "Whisk the flour, baking powder, bicarb, sugar and salt in a large bowl.",
+      "In another bowl, whisk the eggs, buttermilk and melted butter. Pour into the dry ingredients and stir until just combined. Lumps are fine, and overmixing makes tough pancakes.",
+      "Heat a frying pan over medium-low heat and grease it lightly with butter. Pour in ⅓ cup of batter per pancake and scatter on a few blueberries if using.",
+      "Cook for 2 minutes until bubbles cover the surface, flip and cook for 1 minute more. Keep warm while you cook the rest. Serve stacked with maple syrup."
+    ]
+  }
+]

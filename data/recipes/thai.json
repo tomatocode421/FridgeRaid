@@ -1,0 +1,75 @@
+[
+  {
+    "id": "green-curry-chicken-zucchini",
+    "name": "Green Curry with Chicken & Zucchini",
+    "description": "Fragrant coconut curry with zucchini and beans. Fast enough for a weeknight.",
+    "cuisine": "Thai",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 2,
+    "tags": ["curry", "family", "one-pan"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "green-curry-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can", "note": "400 ml" },
+      { "item": "chicken-thigh", "qty": 600, "unit": "g" },
+      { "item": "zucchini", "qty": 2, "unit": "whole" },
+      { "item": "green-beans", "qty": 150, "unit": "g" },
+      { "item": "fish-sauce", "qty": 1.5, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "basil", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "prawns", "firm-tofu"], "green-curry-paste": ["red-curry-paste"], "green-beans": ["snow-peas", "broccoli"], "brown-sugar": ["white-sugar"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Heat the oil in a wok or deep pan over medium heat. Fry the curry paste for 1 minute until it smells amazing.",
+      "Add half the coconut milk and simmer for 2 minutes until you see oil shimmering on top.",
+      "Add the chicken, cut into bite-sized pieces, and cook for 5 minutes.",
+      "Add the rest of the coconut milk, the zucchini (cut into half-moons) and the beans. Simmer for 6 minutes until the vegetables are just tender.",
+      "Season with fish sauce, sugar and a squeeze of lime. Taste: it should be salty, slightly sweet and spicy. Tear in the basil and serve with rice."
+    ]
+  },
+  {
+    "id": "basil-pork-stir-fry",
+    "name": "Holy Basil Pork with Fried Egg",
+    "description": "A fiery Thai street-food favourite, ready in 15 minutes.",
+    "cuisine": "Thai",
+    "mealType": ["dinner", "lunch"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 3,
+    "tags": ["quick", "spicy", "street-food"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-mince", "qty": 300, "unit": "g" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole" },
+      { "item": "oyster-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "basil", "qty": 1, "unit": "bunch" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "green-beans", "qty": 100, "unit": "g", "optional": true }
+    ],
+    "swaps": { "pork-mince": ["chicken-thigh", "beef-mince"], "red-chilli": ["chilli-flakes"] },
+    "steps": [
+      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Pound or finely chop the garlic and chillies together. Mix the oyster sauce, soy sauce, fish sauce and sugar in a cup.",
+      "Heat 2 tablespoons of oil in a wok until very hot. Fry the eggs until the edges are crisp and lacy, then lift them out.",
+      "Add the remaining oil, then the garlic and chilli, and stir for 20 seconds. Add the pork and chopped beans and stir-fry for 4 minutes, breaking up the mince.",
+      "Pour in the sauce and toss for 1 minute. Turn off the heat and stir through the basil leaves until they wilt.",
+      "Serve over rice with a fried egg on top."
+    ]
+  }
+]

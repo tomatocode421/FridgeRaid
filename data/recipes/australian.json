@@ -1,0 +1,225 @@
+[
+  {
+    "id": "smashed-avo-toast",
+    "name": "Smashed Avo on Sourdough",
+    "description": "The Brisbane café classic, at home in ten minutes.",
+    "cuisine": "Australian",
+    "mealType": ["breakfast", "lunch"],
+    "servings": 1,
+    "prepMins": 5,
+    "cookMins": 5,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["quick", "brunch"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sourdough-bread", "qty": 2, "unit": "slice" },
+      { "item": "avocado", "qty": 1, "unit": "whole" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole" },
+      { "item": "olive-oil", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "feta", "qty": 30, "unit": "g", "optional": true },
+      { "item": "chilli-flakes", "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "sourdough-bread": ["white-bread"], "lemon": ["lime"] },
+    "steps": [
+      "Toast the sourdough until golden and crisp at the edges.",
+      "Halve the avocado, remove the stone and scoop the flesh into a bowl. Squeeze in the lemon, add a good pinch of salt and roughly mash with a fork, leaving it a bit chunky.",
+      "Drizzle the toast with olive oil, pile the avo on top and finish with cracked pepper, crumbled feta and chilli flakes if you have them."
+    ]
+  },
+  {
+    "id": "anzac-biscuits",
+    "name": "Golden Oat Anzac Biscuits",
+    "description": "Chewy in the middle, crisp at the edges. Makes about 24.",
+    "cuisine": "Australian",
+    "mealType": ["baking", "snack"],
+    "servings": 24,
+    "prepMins": 15,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["batch-cook", "lunchbox", "egg-free"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "rolled-oats", "qty": 1, "unit": "cup" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "desiccated-coconut", "qty": 0.75, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "butter", "qty": 125, "unit": "g" },
+      { "item": "golden-syrup", "qty": 2, "unit": "tbsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "water", "qty": 2, "unit": "tbsp" }
+    ],
+    "swaps": { "brown-sugar": ["white-sugar"], "golden-syrup": ["honey", "maple-syrup"] },
+    "steps": [
+      "Heat the oven to 160°C fan-forced and line two trays with baking paper.",
+      "Mix the oats, flour, coconut and brown sugar in a large bowl.",
+      "Melt the butter and golden syrup together in a small saucepan over low heat. Mix the bicarb soda with the water, then stir it into the butter. It will foam up, which is what you want.",
+      "Pour the foaming butter into the dry ingredients and mix well.",
+      "Roll tablespoons of mixture into balls, place them 5 cm apart on the trays and flatten slightly.",
+      "Bake for 12 minutes for chewy biscuits, or 15 minutes for crunchy ones. Cool on the trays for 5 minutes before moving them; they firm up as they cool."
+    ]
+  },
+  {
+    "id": "backyard-sausage-sizzle",
+    "name": "Backyard Sausage Sizzle",
+    "description": "Snags in bread with sticky fried onions. Feeds a crowd for very little.",
+    "cuisine": "Australian",
+    "mealType": ["lunch", "dinner"],
+    "servings": 12,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["party", "bbq", "kid-friendly"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "sausages", "qty": 12, "unit": "whole" },
+      { "item": "white-bread", "qty": 12, "unit": "slice" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "tomato-sauce", "qty": 0.5, "unit": "cup" },
+      { "item": "bbq-sauce", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "dijon-mustard", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "white-bread": ["burger-buns"], "tomato-sauce": ["bbq-sauce"] },
+    "steps": [
+      "Heat a barbecue hotplate or large frying pan to medium.",
+      "Slice the onions into thin rings. Cook them in the oil on one side of the hotplate, turning often, for about 15 minutes until soft and golden.",
+      "At the same time, cook the sausages on the other side for 12 to 15 minutes, turning every few minutes, until browned all over and cooked through.",
+      "Lay each sausage diagonally on a slice of bread, top with onions and add sauce and mustard to taste."
+    ]
+  },
+  {
+    "id": "roast-pumpkin-honey-feta",
+    "name": "Honey-Roast Pumpkin with Feta",
+    "description": "Sweet, salty, crunchy side that goes with nearly any roast or barbecue.",
+    "cuisine": "Australian",
+    "mealType": ["side", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 35,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["roast", "salad"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "pumpkin", "qty": 1, "unit": "kg" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "feta", "qty": 100, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "rocket", "qty": 2, "unit": "handful", "optional": true },
+      { "item": "pepitas", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "pumpkin": ["sweet-potato"], "honey": ["maple-syrup"], "feta": ["haloumi"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced and line a large tray with baking paper.",
+      "Cut the pumpkin into 3 cm wedges. You can leave the skin on if it's butternut. Toss with the oil, salt and pepper and spread out in one layer.",
+      "Roast for 25 minutes, then drizzle with honey and roast for 10 minutes more until caramelised at the edges.",
+      "Scatter over rocket, crumbled feta and pepitas and serve warm."
+    ]
+  },
+  {
+    "id": "rosemary-garlic-roast-lamb",
+    "name": "Rosemary & Garlic Roast Lamb",
+    "description": "A Sunday roast with crispy potatoes, cooked in the same tray.",
+    "cuisine": "Australian",
+    "mealType": ["dinner"],
+    "servings": 6,
+    "prepMins": 20,
+    "cookMins": 100,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["roast", "weekend", "comfort"],
+    "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "lamb-leg", "qty": 2, "unit": "kg" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "rosemary", "qty": 4, "unit": "sprig" },
+      { "item": "potatoes", "qty": 1.2, "unit": "kg" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "pumpkin", "qty": 500, "unit": "g", "optional": true }
+    ],
+    "swaps": { "rosemary": ["thyme", "dried-oregano"], "potatoes": ["sweet-potato"] },
+    "steps": [
+      "Take the lamb out of the fridge 30 minutes before cooking. Heat the oven to 200°C fan-forced.",
+      "Cut the garlic cloves into slivers. Make about 12 small, deep cuts all over the lamb with a sharp knife and push a sliver of garlic and a few rosemary leaves into each one.",
+      "Cut the potatoes (and pumpkin, if using) into large chunks. Toss them in a roasting tray with 2 tablespoons of oil, salt and pepper.",
+      "Rub the lamb with the rest of the oil, season it well and sit it on top of the potatoes.",
+      "Roast for 1 hour 30 minutes for medium (pink in the middle). Turn the potatoes once halfway through.",
+      "Rest the lamb under loose foil for 15 minutes while the potatoes go back in the oven to crisp up. Carve and serve."
+    ]
+  },
+  {
+    "id": "cheese-spring-onion-scones",
+    "name": "Cheese & Spring Onion Scones",
+    "description": "Fluffy savoury scones, best still warm with butter. Makes 10.",
+    "cuisine": "Australian",
+    "mealType": ["baking", "snack"],
+    "servings": 10,
+    "prepMins": 15,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "tags": ["morning-tea", "lunchbox"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 3, "unit": "cup" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "cup" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "milk", "qty": 1.25, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "swaps": { "spring-onion": ["chives"], "milk": ["buttermilk"] },
+    "steps": [
+      "Heat the oven to 220°C fan-forced and line a tray with baking paper.",
+      "Put the flour and salt in a bowl. Rub in the cold butter with your fingertips until it looks like breadcrumbs.",
+      "Stir in three-quarters of the cheese and the finely sliced spring onion.",
+      "Make a well in the middle, pour in most of the milk and mix with a butter knife until it just comes together. Add the rest of the milk if it's dry. Don't overmix.",
+      "Pat the dough out to 3 cm thick on a floured bench and cut into rounds. Place them close together on the tray and top with the remaining cheese.",
+      "Bake for 15 minutes until risen and golden. They should sound hollow when tapped underneath."
+    ]
+  },
+  {
+    "id": "summer-pavlova",
+    "name": "Summer Pavlova",
+    "description": "Crisp shell, marshmallow centre, piled with cream and fruit. A real weekend project.",
+    "cuisine": "Australian",
+    "mealType": ["dessert"],
+    "servings": 10,
+    "prepMins": 30,
+    "cookMins": 90,
+    "difficulty": "hard",
+    "spice": 0,
+    "tags": ["party", "christmas", "weekend"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "whites only, at room temperature" },
+      { "item": "caster-sugar", "qty": 1, "unit": "cup" },
+      { "item": "cornflour", "qty": 2, "unit": "tsp" },
+      { "item": "white-vinegar", "qty": 1, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "strawberries", "qty": 250, "unit": "g" },
+      { "item": "passionfruit", "qty": 2, "unit": "whole", "optional": true },
+      { "item": "kiwifruit", "qty": 2, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"], "white-vinegar": ["lemon"], "strawberries": ["blueberries", "mango", "frozen-berries"] },
+    "steps": [
+      "Heat the oven to 120°C fan-forced. Draw a 20 cm circle on baking paper, flip it over and put it on a tray.",
+      "Separate the eggs, saving the yolks for something else. Make sure there's no yolk at all in the whites.",
+      "Beat the whites with an electric mixer until soft peaks form. Add the sugar one spoonful at a time, beating for about 8 minutes until the mixture is thick and glossy and the sugar has dissolved. Rub a little between your fingers: it shouldn't feel gritty.",
+      "Beat in the cornflour, vinegar and vanilla.",
+      "Spoon the meringue onto the circle, building up the sides slightly higher than the middle.",
+      "Bake for 1 hour 30 minutes, then turn the oven off and leave the pavlova inside with the door shut until completely cool (a few hours, or overnight).",
+      "Just before serving, whip the cream to soft peaks, spread it over the top and pile on sliced strawberries, kiwifruit and passionfruit pulp."
+    ]
+  }
+]

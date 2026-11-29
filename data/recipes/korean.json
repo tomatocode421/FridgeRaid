@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kimchi-fried-rice",
+    "name": "Kimchi Fried Rice",
+    "description": "Spicy, tangy and topped with a runny fried egg.",
+    "cuisine": "Korean",
+    "mealType": ["lunch", "dinner"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 2,
+    "tags": ["quick", "leftovers", "spicy"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "cooked and cold" },
+      { "item": "kimchi", "qty": 1, "unit": "cup", "note": "chopped, plus 2 tbsp of its juice" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "gochujang", "qty": 1, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "bacon", "qty": 2, "unit": "slice", "optional": true },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "gochujang": ["sriracha", "chilli-flakes"] },
+    "steps": [
+      "If using bacon, chop it and fry it in 1 tablespoon of oil in a large frying pan for 3 minutes until crisp.",
+      "Add the kimchi and cook for 2 minutes. Stir in the gochujang and kimchi juice.",
+      "Add the rice and stir-fry over high heat for 4 minutes until heated through and lightly crisp. Season with soy sauce and sesame oil.",
+      "In another pan, fry the eggs in the remaining oil until the whites are crisp at the edges and the yolks are runny.",
+      "Divide the rice between bowls, top each with an egg, sliced spring onion and sesame seeds."
+    ]
+  },
+  {
+    "id": "beef-bulgogi",
+    "name": "Pear-Marinated Beef Bulgogi",
+    "description": "Thin beef in a sweet soy marinade, seared fast and hot. Great for sharing.",
+    "cuisine": "Korean",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 10,
+    "difficulty": "medium",
+    "spice": 0,
+    "tags": ["marinate", "bbq", "family"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-scotch-fillet", "qty": 600, "unit": "g" },
+      { "item": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "pear", "qty": 0.5, "unit": "whole", "optional": true },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "leaves for wrapping", "optional": true },
+      { "item": "sesame-seeds", "qty": 2, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "beef-scotch-fillet": ["beef-rump", "pork-loin", "chicken-thigh"], "brown-sugar": ["honey", "white-sugar"] },
+    "steps": [
+      "Put the beef in the freezer for 20 minutes to firm up, then slice it as thinly as you can.",
+      "Grate the pear (if using), garlic and ginger into a bowl. Add the soy sauce, sugar, sesame oil and half the sliced spring onion. Add the beef, mix well and leave to marinate for 30 minutes, or overnight in the fridge.",
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Heat a large frying pan or barbecue plate until smoking hot with the oil. Cook the beef in batches for 2 minutes each, spreading it out so it sears rather than stews.",
+      "Serve with rice and lettuce leaves for wrapping, topped with the rest of the spring onion and sesame seeds."
+    ]
+  }
+]
