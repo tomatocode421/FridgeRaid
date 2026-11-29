@@ -180,6 +180,7 @@ function route() {
   else if (view === 'cook') renderCook(hash.slice('cook-'.length));
   else renderPantry();
   updateWake();
+  if (view !== 'kitchen') updateReadyBadge(); // (the kitchen screen updates it itself)
 
   const cameBack = fromHash && isDetail(viewOf(fromHash)) && !isDetail(view);
   window.scrollTo(0, cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0);
@@ -259,8 +260,7 @@ function renderPantry() {
       <section class="card-paper" id="staples"></section>
       <section class="card-paper install-card" id="install"></section>
       <p class="footer"><span class="hand">Cooked up in Brisbane.</span><br>No eggplant was harmed (or used) in this app.</p>
-    </div>
-    <div class="cta-bar" id="cta"></div>`;
+    </div>`;
 
   const q = document.getElementById('q');
   q.addEventListener('input', () => renderSuggest(q.value, 'suggest', 'add'));
@@ -422,15 +422,26 @@ function refreshPantryParts() {
     });
   }
 
-  const cta = document.getElementById('cta');
-  if (cta) {
-    const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
-    const text = g.now.length
-      ? `Let's cook: ${plural(g.now.length, 'idea')} ready`
-      : g.one.length ? `See ideas: ${g.one.length} just 1 item short` : 'See meal ideas';
-    cta.innerHTML = `<a class="btn btn-primary btn-block" href="#meals">${text} →</a>`;
+  // a quiet link under your ingredients (instead of a big floating button)
+  const g = updateReadyBadge();
+  if (mine && state.pantry.length) {
+    const text = g.now.length ? `${plural(g.now.length, 'idea')} ready to cook`
+      : g.one.length ? `${plural(g.one.length, 'idea')} just one item short` : 'See meal ideas';
+    mine.insertAdjacentHTML('beforeend', `<a class="ideas-link" href="#meals">${text} ${icon('next')}</a>`);
   }
   state.freshId = null;
+}
+
+/** The small number on the "Cook now" tab: how many meals you can make right now. */
+function updateReadyBadge() {
+  const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
+  const badge = document.getElementById('ready-badge');
+  if (badge) {
+    badge.textContent = g.now.length > 99 ? '99+' : String(g.now.length);
+    badge.hidden = g.now.length === 0;
+    badge.setAttribute('aria-label', `${plural(g.now.length, 'meal')} ready`);
+  }
+  return g;
 }
 
 // =====================================================================
@@ -961,8 +972,7 @@ app.addEventListener('click', (e) => {
       addToPantry(id);
       const q = document.getElementById('q');
       if (q) { q.value = ''; renderSuggest('', 'suggest', 'add'); q.focus(); }
-      toast(`${name(id)} is on the bench`);
-      refreshPantryParts();
+      refreshPantryParts(); // the new chip pops in, no need for a pop-up message
       break;
     }
     case 'remove':
@@ -979,7 +989,6 @@ app.addEventListener('click', (e) => {
       break;
     case 'add-staple':
       if (!state.staples.includes(id)) toggleStaple(id);
-      toast(`${name(id)} is now a staple`);
       refreshPantryParts();
       document.getElementById('sq')?.focus();
       break;

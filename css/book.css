@@ -96,7 +96,12 @@ h2 .icon { color: var(--tomato); }
 
 /* chips & categories */
 .cat-emoji { color: var(--ink); background: color-mix(in srgb, var(--tile, var(--t2)) var(--wash-alpha), transparent); font-size: 1.15rem; }
-.chip-on { background: var(--cloth); border-color: var(--cloth); color: var(--cloth-ink); }
+.chip-on {
+  background: color-mix(in srgb, var(--tomato) 12%, var(--paper));
+  border-color: color-mix(in srgb, var(--tomato) 45%, transparent);
+  color: var(--ink); font-weight: 600;
+}
+.chip-on .x { color: var(--tomato); }
 .seg button[aria-pressed="true"] { background: var(--cloth); color: var(--gold); }
 
 /* ---------- painted dish illustrations ---------- */
@@ -199,6 +204,25 @@ svg.dish { display: block; width: 100%; height: 100%; }
 
 .tchip { display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; background: color-mix(in srgb, var(--butter) 70%, transparent); }
 .t-btn { display: inline-grid; place-items: center; }
+
+/* ---------- quieter UI ---------- */
+/* no big floating button any more, so less empty space is needed at the bottom */
+body { padding-bottom: calc(var(--nav-h) + var(--nav-gap) + env(safe-area-inset-bottom, 0px) + 28px); }
+/* small count on the Cook now tab */
+.nav-pill a { position: relative; }
+.nav-badge {
+  position: absolute; top: 4px; left: calc(50% + 8px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--tomato); color: var(--cloth-ink); font: 700 .7rem/18px var(--font-body); text-align: center;
+}
+.nav-badge[hidden] { display: none; }
+/* a plain text link under your ingredients */
+.ideas-link {
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; min-height: 40px;
+  color: var(--tomato); font-family: var(--font-book); font-style: italic; font-weight: 600; text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--tomato) 40%, transparent);
+}
+/* nothing keeps moving on its own */
+.shelf span, .coll-hero .big-emoji, .empty-state .big { animation: none; }
 
 /* bits that used to be emoji-sized */
 .timer .t-icon { display: grid; place-items: center; }
