@@ -2,6 +2,12 @@
 
 Tell it what's in your fridge, and it suggests meals you can make. Works offline, with no accounts and no servers. Eggplant is banned for good.
 
+## Use it on your phone
+
+Live at **https://tomatocode421.github.io/FridgeRaid/**. Open it once with internet, add it to your home screen, and it works offline from then on (flight-mode tested).
+
+**Publishing an update:** commit, then `git push`. GitHub Pages republishes within a minute or two. Phones pick up the new version quietly the next time the app is opened with internet, and show it the time after. If you rename or delete files, also bump `VERSION` in `sw.js`, and add any new `js/` file to its offline list (the validator checks this).
+
 ## Start it on your PC
 
 Double-click **`Start Fridge Raid.cmd`** in this folder. A black window opens and your browser shows the app.
