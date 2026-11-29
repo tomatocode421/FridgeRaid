@@ -73,5 +73,58 @@
       "Pour in the stock, soy and oyster sauce. Bring to a simmer, add the noodles and toss for 3 to 4 minutes until they soak up the liquid.",
       "Serve with lemon wedges to squeeze over."
     ]
+  },
+  {
+    "id": "chicken-tinola",
+    "name": "Chicken Tinola",
+    "description": "A gentle, gingery chicken soup with greens. Filipino comfort in a bowl.",
+    "cuisine": "Filipino", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 0,
+    "emoji": "🍲", "tip": "Traditionally made with green papaya or chayote. Zucchini is an easy stand-in.",
+    "tags": ["soup", "comfort", "one-pot"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 1, "unit": "kg" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "cut into matchsticks" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 1.5, "unit": "l" },
+      { "item": "zucchini", "qty": 1, "unit": "whole" },
+      { "item": "spinach", "qty": 2, "unit": "handful" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"], "spinach": ["bok-choy", "kale"] },
+    "steps": [
+      "Heat the oil in a large pot and fry the ginger, sliced onion and garlic for 3 minutes until fragrant.",
+      "Add the chicken and fish sauce and cook for 5 minutes, turning, until lightly coloured.",
+      "Pour in the water, bring to the boil, then simmer for 25 minutes until the chicken is tender. Meanwhile, cook the rice.",
+      "Add the zucchini chunks and simmer for 5 minutes. Stir in the spinach until it wilts, season with pepper and more fish sauce if needed, and serve with rice."
+    ]
+  },
+  {
+    "id": "banana-fritters",
+    "name": "Banana Fritters (Maruya)",
+    "description": "Sliced banana in a light, crisp batter, dusted with cinnamon sugar.",
+    "cuisine": "Filipino", "mealType": ["dessert", "snack"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "emoji": "🍌", "tip": "Slightly under-ripe bananas hold their shape better when fried.",
+    "tags": ["kid-friendly", "street-food"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "banana", "qty": 4, "unit": "whole" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "milk", "qty": 0.66, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "cup", "note": "for frying" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" }
+    ],
+    "swaps": { "milk": ["coconut-milk"] },
+    "steps": [
+      "Whisk the flour, 1 tablespoon of sugar, baking powder, milk and egg into a smooth, thick batter.",
+      "Slice each banana lengthways into three, then dip the slices into the batter.",
+      "Heat the oil in a frying pan over medium heat and fry the slices for 2 minutes on each side until golden.",
+      "Drain on paper towel and dust with the remaining sugar mixed with the cinnamon."
+    ]
   }
 ]

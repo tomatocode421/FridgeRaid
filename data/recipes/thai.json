@@ -183,5 +183,84 @@
       "Stir the hot rice into the sweet coconut milk, cover and leave for 15 minutes to soak it up.",
       "Serve with sliced mango, drizzled with the remaining coconut milk and sprinkled with sesame seeds."
     ]
+  },
+  {
+    "id": "red-curry-pumpkin-tofu",
+    "name": "Red Curry with Pumpkin & Tofu",
+    "description": "A sweet, creamy coconut curry with roasted-tasting pumpkin and golden tofu.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 2,
+    "emoji": "🎃", "tip": "Many curry pastes contain shrimp. If you're cooking vegan, check the label.",
+    "tags": ["curry", "meat-free", "family"], "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "red-curry-paste", "qty": 3, "unit": "tbsp", "note": "check the label if vegan" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "pumpkin", "qty": 600, "unit": "g" },
+      { "item": "firm-tofu", "qty": 300, "unit": "g" },
+      { "item": "green-beans", "qty": 150, "unit": "g" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "basil", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "pumpkin": ["sweet-potato"], "firm-tofu": ["chicken-thigh", "prawns", "canned-chickpeas"], "green-beans": ["snow-peas", "broccoli"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Cube the tofu, pat dry and fry in 1 tablespoon of oil for 6 minutes until golden. Set aside.",
+      "Fry the curry paste in the remaining oil for 1 minute. Add the coconut milk, half a cup of water and the pumpkin chunks. Simmer for 12 minutes until the pumpkin is tender.",
+      "Add the beans and tofu and simmer for 3 minutes. Season with soy, sugar and lime juice, tear in the basil and serve with rice."
+    ]
+  },
+  {
+    "id": "larb-gai",
+    "name": "Larb Gai (Thai Chicken Salad)",
+    "description": "Zingy minced chicken with lime, chilli, fresh herbs and toasted rice, scooped up in lettuce.",
+    "cuisine": "Thai", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 2,
+    "emoji": "🥬", "tip": "Don't skip the toasted rice powder. It adds a lovely nutty crunch.",
+    "tags": ["fresh", "quick", "salad"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 500, "unit": "g", "note": "finely chopped, or chicken mince" },
+      { "item": "white-rice", "qty": 2, "unit": "tbsp", "note": "uncooked, for toasting" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "mint", "qty": 1, "unit": "bunch" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "leaves for scooping" }
+    ],
+    "swaps": { "chicken-thigh": ["pork-mince", "beef-mince"], "red-onion": ["eschalot"] },
+    "steps": [
+      "Toast the uncooked rice in a dry frying pan for 5 minutes until golden, then grind to a coarse powder.",
+      "Put the chicken in the pan with 3 tablespoons of water and cook over medium heat for 5 minutes, breaking it up, until just cooked.",
+      "Take off the heat and stir in the fish sauce, lime juice, sugar and chilli flakes.",
+      "Toss through the thinly sliced onion, herbs, spring onion and most of the rice powder. Serve with lettuce leaves, sprinkled with the rest of the rice powder."
+    ]
+  },
+  {
+    "id": "thai-iced-tea",
+    "name": "Thai Iced Tea",
+    "description": "Strong spiced black tea, sweetened and poured over ice with a creamy swirl.",
+    "cuisine": "Thai", "mealType": ["drink"], "servings": 2, "prepMins": 5, "cookMins": 5, "difficulty": "easy", "spice": 0,
+    "emoji": "🧋", "tip": "Make the tea twice as strong as usual, because the ice dilutes it.",
+    "tags": ["summer", "make-ahead"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "black-tea", "qty": 3, "unit": "tsp", "note": "or 3 tea bags" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "sweetened-condensed-milk", "qty": 3, "unit": "tbsp" },
+      { "item": "milk", "qty": 0.25, "unit": "cup" },
+      { "item": "ice", "qty": 2, "unit": "cup" },
+      { "item": "star-anise", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Bring the water to the boil with the star anise. Add the tea and sugar and brew for 5 minutes, then strain and let it cool.",
+      "Stir the condensed milk into the tea.",
+      "Fill two tall glasses with ice, pour in the tea and top each with a splash of milk so it swirls."
+    ]
   }
 ]

@@ -404,5 +404,85 @@
       "For the sauce, melt the remaining butter and sugar with the cream and simmer for 4 minutes until glossy.",
       "Cut the pudding into squares, pour over the hot sauce and serve with ice cream."
     ]
+  },
+  {
+    "id": "aussie-big-brekkie",
+    "name": "Aussie Big Brekkie",
+    "description": "Eggs, bacon, snags, mushrooms and grilled tomato. The weekend fry-up for two.",
+    "cuisine": "Australian", "mealType": ["breakfast"], "servings": 2, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 0,
+    "emoji": "🍳", "tip": "Start the sausages first. They take the longest, and everything else can cook around them.",
+    "tags": ["brunch", "weekend"], "diet": [],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "bacon", "qty": 4, "unit": "slice" },
+      { "item": "sausages", "qty": 2, "unit": "whole" },
+      { "item": "mushrooms", "qty": 6, "unit": "whole" },
+      { "item": "tomato", "qty": 1, "unit": "whole" },
+      { "item": "sourdough-bread", "qty": 2, "unit": "slice" },
+      { "item": "butter", "qty": 20, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "spinach", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "sourdough-bread": ["white-bread"], "sausages": ["ham"] },
+    "steps": [
+      "Heat the oil in a large frying pan over medium heat. Cook the sausages for 12 minutes, turning often.",
+      "Push them to one side. Add the bacon, the halved tomato (cut side down) and the sliced mushrooms with half the butter. Cook for 5 minutes, turning the bacon once.",
+      "Meanwhile, toast the bread and butter it.",
+      "Make space and fry the eggs for 3 minutes until the whites are set. Wilt the spinach in the pan juices for the last minute.",
+      "Season everything and pile onto two warm plates."
+    ]
+  },
+  {
+    "id": "lamington-traybake",
+    "name": "Lamington Traybake",
+    "description": "Buttery sponge squares dunked in chocolate icing and rolled in coconut. Makes 16.",
+    "cuisine": "Australian", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 40, "cookMins": 30, "difficulty": "hard", "spice": 0,
+    "emoji": "🥥", "tip": "Freeze the cake squares for 30 minutes before dipping. Cold cake doesn't crumble in the icing.",
+    "tags": ["party", "morning-tea", "weekend"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 2, "unit": "cup" },
+      { "item": "caster-sugar", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 150, "unit": "g", "note": "125 g for the cake, 25 g for the icing" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 1.25, "unit": "cup", "note": "¾ cup for the cake, ½ cup for the icing" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "icing-sugar", "qty": 3, "unit": "cup" },
+      { "item": "cocoa-powder", "qty": 0.33, "unit": "cup" },
+      { "item": "desiccated-coconut", "qty": 2, "unit": "cup" }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"] },
+    "steps": [
+      "Heat the oven to 170°C fan-forced and line a 20 x 30 cm tin with baking paper.",
+      "Beat 125 g butter and the sugar until pale. Beat in the eggs and vanilla, then fold in the flour and ¾ cup milk. Spread in the tin.",
+      "Bake for 30 minutes until a skewer comes out clean. Cool completely, then cut into 16 squares and freeze for 30 minutes.",
+      "For the icing, whisk the icing sugar, cocoa, remaining butter (melted) and ½ cup hot milk in a bowl until smooth and runny.",
+      "Using two forks, dip each square in the icing, let the excess drip off, then roll in coconut. Set on a rack for 1 hour."
+    ]
+  },
+  {
+    "id": "prawn-avocado-cocktail",
+    "name": "Prawn & Avocado Cocktail",
+    "description": "A retro Aussie Christmas starter with a tangy pink sauce. Still a crowd-pleaser.",
+    "cuisine": "Australian", "mealType": ["side", "snack"], "servings": 4, "prepMins": 15, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🦐", "tip": "Buy cooked prawns on the day and keep everything really cold.",
+    "tags": ["christmas", "no-cook", "party"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "prawns", "qty": 400, "unit": "g", "note": "cooked, peeled" },
+      { "item": "avocado", "qty": 1, "unit": "whole" },
+      { "item": "lettuce", "qty": 2, "unit": "handful", "note": "shredded" },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "worcestershire-sauce", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "paprika", "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "lemon": ["lime"] },
+    "steps": [
+      "Mix the mayonnaise, tomato sauce, a squeeze of lemon and the Worcestershire to make the pink sauce.",
+      "Divide the lettuce between four glasses. Top with diced avocado and the prawns.",
+      "Spoon over the sauce, dust with paprika and serve with lemon wedges."
+    ]
   }
 ]

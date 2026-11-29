@@ -64,5 +64,58 @@
       "Heat the oil in a frying pan over medium-high heat. Cook the salmon for 2 minutes on each side, then pour in the sauce and let it bubble for 1 minute until sticky.",
       "Warm the tortillas. Fill with slaw, salmon and a drizzle of sriracha mayo. Top with spring onion and sesame seeds."
     ]
+  },
+  {
+    "id": "gochujang-mac-and-cheese",
+    "name": "Gochujang Mac & Cheese",
+    "description": "Creamy cheese sauce with a sweet-spicy Korean chilli kick.",
+    "cuisine": "Fusion", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 2,
+    "emoji": "🧀", "tip": "Stir a spoonful of chopped kimchi through at the end for extra tang.",
+    "tags": ["comfort", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "short-pasta", "qty": 400, "unit": "g" },
+      { "item": "butter", "qty": 40, "unit": "g" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "milk", "qty": 3, "unit": "cup" },
+      { "item": "tasty-cheese", "qty": 2, "unit": "cup", "note": "grated" },
+      { "item": "gochujang", "qty": 2, "unit": "tbsp" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "kimchi", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "gochujang": ["sriracha"], "tasty-cheese": ["mozzarella"] },
+    "steps": [
+      "Cook the pasta in salted boiling water for 2 minutes less than the packet says. Drain.",
+      "Melt the butter in the same pot, stir in the flour for 1 minute, then slowly whisk in the milk. Simmer for 4 minutes, stirring, until thickened.",
+      "Off the heat, stir in the cheese and gochujang until smooth.",
+      "Fold in the pasta and kimchi. Top with spring onion and sesame seeds."
+    ]
+  },
+  {
+    "id": "honey-sriracha-haloumi-wraps",
+    "name": "Honey Sriracha Haloumi Wraps",
+    "description": "Golden haloumi glazed in sweet-hot honey, wrapped with crunchy salad and cool yoghurt.",
+    "cuisine": "Fusion", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 10, "cookMins": 8, "difficulty": "easy", "spice": 1,
+    "emoji": "🌯", "tip": "Haloumi goes rubbery as it cools, so assemble and eat straight away.",
+    "tags": ["quick", "meat-free"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "haloumi", "qty": 250, "unit": "g" },
+      { "item": "tortillas", "qty": 4, "unit": "whole" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "sriracha", "qty": 1, "unit": "tbsp" },
+      { "item": "lettuce", "qty": 2, "unit": "handful" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "tortillas": ["pita-bread"], "honey": ["maple-syrup"] },
+    "steps": [
+      "Mix the honey and sriracha. Mix the yoghurt with a squeeze of lemon and a pinch of salt.",
+      "Slice the haloumi and fry in the oil over medium-high heat for 2 minutes on each side until golden. Pour over the honey mix and toss for 30 seconds until sticky.",
+      "Warm the tortillas. Fill with lettuce, sliced tomato and cucumber, haloumi, yoghurt and mint, and roll up."
+    ]
   }
 ]

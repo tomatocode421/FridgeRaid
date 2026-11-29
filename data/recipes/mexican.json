@@ -178,5 +178,92 @@
       "Brush the hot corn with the lime mayo, then roll in crumbled feta.",
       "Dust with chilli powder, scatter with coriander and serve with lime wedges."
     ]
+  },
+  {
+    "id": "loaded-beef-nachos",
+    "name": "Loaded Beef Nachos",
+    "description": "A big tray of corn chips piled with spiced mince, beans, melted cheese and all the toppings.",
+    "cuisine": "Mexican", "mealType": ["dinner", "snack"], "servings": 6, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 1,
+    "emoji": "🧀", "tip": "Layer the chips and cheese twice, so the ones underneath get some love too.",
+    "tags": ["party", "kid-friendly", "game-day"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "corn-chips", "qty": 1, "unit": "pack", "note": "about 230 g" },
+      { "item": "beef-mince", "qty": 500, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "canned-kidney-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "tasty-cheese", "qty": 2, "unit": "cup", "note": "grated" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "avocado", "qty": 1, "unit": "whole" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "canned-kidney-beans": ["canned-black-beans"], "beef-mince": ["pork-mince", "lamb-mince"] },
+    "steps": [
+      "Brown the mince with the diced onion in the oil for 8 minutes. Add the garlic and spices for 1 minute.",
+      "Add the tomatoes and beans and simmer for 10 minutes until thick. Season.",
+      "Heat the oven to 200°C fan-forced. Spread half the chips on a big tray, top with half the mince and half the cheese, then repeat.",
+      "Bake for 8 minutes until the cheese melts.",
+      "Top with dollops of sour cream, diced avocado mixed with lime juice, sliced chilli and coriander."
+    ]
+  },
+  {
+    "id": "breakfast-burritos",
+    "name": "Potato & Egg Breakfast Burritos",
+    "description": "Crispy spiced potatoes, soft scrambled eggs, beans and cheese rolled up to go.",
+    "cuisine": "Mexican", "mealType": ["breakfast", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0,
+    "emoji": "🌯", "tip": "Wrap leftovers in foil and freeze. Reheat from frozen in a 180°C oven for 25 minutes.",
+    "tags": ["brunch", "freezer-friendly", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "tortillas", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "eggs", "qty": 6, "unit": "whole" },
+      { "item": "potatoes", "qty": 2, "unit": "whole" },
+      { "item": "canned-black-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "cup", "note": "grated" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "butter", "qty": 15, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "sriracha", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "avocado", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "canned-black-beans": ["canned-kidney-beans"] },
+    "steps": [
+      "Dice the potatoes small and fry in the oil for 12 minutes until golden and tender. Season with paprika and salt. Add the beans to warm through.",
+      "Beat the eggs with a pinch of salt. Melt the butter in another pan over low heat and gently scramble the eggs for 3 minutes until just set.",
+      "Warm the tortillas. Fill each with potatoes, eggs, cheese, spring onion, avocado and a little sriracha.",
+      "Fold in the sides and roll up tightly. Toast seam-side down in a dry pan for 1 minute to seal."
+    ]
+  },
+  {
+    "id": "cinnamon-rice-horchata",
+    "name": "Cinnamon Rice Horchata",
+    "description": "A creamy, cinnamon-spiced rice drink served over lots of ice.",
+    "cuisine": "Mexican", "mealType": ["drink"], "servings": 6, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🥛", "tip": "Soak the rice overnight in the fridge for the smoothest, creamiest horchata.",
+    "tags": ["make-ahead", "summer", "no-cook"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 0.75, "unit": "cup", "note": "uncooked" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "ice", "qty": 2, "unit": "cup" }
+    ],
+    "swaps": { "milk": ["coconut-milk"] },
+    "steps": [
+      "Soak the rice and cinnamon in 2 cups of the water for at least 4 hours, or overnight.",
+      "Blend the rice and its soaking water for 2 minutes until as smooth as possible.",
+      "Strain through a fine sieve (or a clean tea towel) into a jug, pressing out all the liquid.",
+      "Stir in the remaining water, the milk, sugar and vanilla. Serve over ice with an extra dusting of cinnamon."
+    ]
   }
 ]

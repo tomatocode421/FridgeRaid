@@ -139,5 +139,55 @@
       "Put a heaped tablespoon of filling on each round, fold in half and press the edges, then crimp or press with a fork.",
       "Brush with beaten egg and bake for 20 to 25 minutes until puffed and golden."
     ]
+  },
+  {
+    "id": "peruvian-roast-chicken",
+    "name": "Peruvian Roast Chicken with Green Sauce",
+    "description": "Garlicky, cumin-spiced roast chicken with a punchy coriander and chilli sauce.",
+    "cuisine": "South American", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 1,
+    "emoji": "🍗", "tip": "Make extra green sauce. It's great on everything from chips to sandwiches.",
+    "tags": ["roast", "family", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 1.2, "unit": "kg", "note": "or marylands" },
+      { "item": "garlic", "qty": 5, "unit": "clove" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 3, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "bunch" },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole" }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"], "lime": ["lemon"] },
+    "steps": [
+      "Mix 4 crushed garlic cloves, the cumin, paprika, oregano, soy sauce, juice of 2 limes, oil and salt. Coat the chicken and marinate for at least 30 minutes.",
+      "Heat the oven to 200°C fan-forced. Roast the chicken on a lined tray for 40 to 45 minutes, turning once, until charred and cooked through.",
+      "For the green sauce, blend the coriander, mayonnaise, chilli, the last garlic clove and the juice of the remaining lime until smooth.",
+      "Serve the chicken with the sauce, chips or rice and a salad."
+    ]
+  },
+  {
+    "id": "brazilian-brigadeiros",
+    "name": "Brazilian Brigadeiros",
+    "description": "Fudgy chocolate truffles rolled in sprinkles. Every Brazilian kid's birthday treat. Makes 24.",
+    "cuisine": "South American", "mealType": ["dessert", "snack"], "servings": 24, "prepMins": 20, "cookMins": 12, "difficulty": "easy", "spice": 0,
+    "emoji": "🍫", "tip": "It's ready when the mixture slides away from the pan as one big blob when you tilt it.",
+    "tags": ["party", "kid-friendly", "birthday"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sweetened-condensed-milk", "qty": 1, "unit": "can", "note": "395 g" },
+      { "item": "cocoa-powder", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 15, "unit": "g", "note": "plus extra for your hands" },
+      { "item": "hundreds-and-thousands", "qty": 0.5, "unit": "cup", "note": "chocolate sprinkles are traditional" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Put the condensed milk, cocoa and butter in a non-stick saucepan over medium-low heat.",
+      "Stir constantly for 10 to 12 minutes until very thick and it pulls away from the base of the pan.",
+      "Tip onto a buttered plate and cool, then chill for 30 minutes.",
+      "With buttered hands, roll into small balls and roll each one in sprinkles. Pop them into paper cases."
+    ]
   }
 ]

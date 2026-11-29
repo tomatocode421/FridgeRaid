@@ -70,5 +70,58 @@
       "Divide into 8 balls. Pat each into a 1 cm thick round on baking paper with wet hands.",
       "Cook in a lightly oiled frying pan over medium heat for 3 minutes on each side until golden spots appear."
     ]
+  },
+  {
+    "id": "sri-lankan-chicken-curry",
+    "name": "Sri Lankan Chicken Curry",
+    "description": "A deep, toasty, warmly spiced curry finished with coconut milk.",
+    "cuisine": "Sri Lankan", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "medium", "spice": 2,
+    "emoji": "🍛", "tip": "Toast the curry powder in a dry pan until a shade darker for a more authentic roasted flavour.",
+    "tags": ["curry", "family"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 800, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "curry-powder", "qty": 2, "unit": "tbsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-drumsticks"], "lime": ["lemon"] },
+    "steps": [
+      "Toss the chicken pieces with the curry powder, chilli powder, turmeric and a pinch of salt.",
+      "Heat the oil in a heavy pot and cook the sliced onion for 8 minutes until golden. Add the garlic, ginger and cinnamon for 1 minute.",
+      "Add the chicken and chopped tomatoes and cook for 5 minutes. Add half a cup of water, cover and simmer for 20 minutes. Meanwhile, cook the rice.",
+      "Stir in the coconut milk and simmer uncovered for 8 minutes until thick. Finish with a squeeze of lime and serve with rice."
+    ]
+  },
+  {
+    "id": "pol-sambol",
+    "name": "Pol Sambol (Coconut Relish)",
+    "description": "A fiery, zingy coconut relish that lifts any curry, rice or flatbread.",
+    "cuisine": "Sri Lankan", "mealType": ["side"], "servings": 6, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 2,
+    "emoji": "🥥", "tip": "Rub everything together with your fingers. It releases the coconut's oils and turns it rosy.",
+    "tags": ["no-cook", "condiment"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "warm" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "chilli-flakes", "qty": 1.5, "unit": "tsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "swaps": { "lime": ["lemon"], "chilli-flakes": ["chilli-powder", "red-chilli"] },
+    "steps": [
+      "Mix the coconut with the warm water and leave for 5 minutes to soften.",
+      "Add the very finely chopped onion, chilli flakes and salt.",
+      "Rub it all together with your fingertips for 1 minute until it turns pinkish and clumps slightly. Squeeze in the lime, taste and adjust."
+    ]
   }
 ]

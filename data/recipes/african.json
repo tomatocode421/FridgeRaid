@@ -156,5 +156,60 @@
       "Heat the oven to 200°C fan-forced. Roast the chicken on a lined tray for 35 to 40 minutes, turning once, until charred and cooked through.",
       "Drizzle with the saved sauce and serve with lemon wedges."
     ]
+  },
+  {
+    "id": "ethiopian-red-lentil-stew",
+    "name": "Ethiopian-Style Red Lentil Stew",
+    "description": "A rich, spiced lentil stew inspired by misir wot. Deeply savoury and warming.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 2,
+    "emoji": "🍲", "tip": "The traditional spice blend is berbere. If you can find it, use 2 tablespoons instead of the paprika and chilli.",
+    "tags": ["budget", "batch-cook", "meat-free", "freezer-friendly"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 1.5, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-cinnamon", "unit": "pinch" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chilli-powder": ["chilli-flakes"] },
+    "steps": [
+      "Very finely chop the onions. Cook them in a dry pot over medium heat for 8 minutes, stirring, until they shrink and start to colour, then add the oil and cook for 5 minutes more.",
+      "Add the garlic, ginger, tomato paste and all the spices and stir for 2 minutes.",
+      "Add the rinsed lentils and water. Simmer for 25 minutes, stirring often, until thick and the lentils have broken down.",
+      "Season well and serve with flatbread or rice."
+    ]
+  },
+  {
+    "id": "sukuma-wiki",
+    "name": "Sukuma Wiki (Kenyan Braised Greens)",
+    "description": "Kale braised with tomato and onion. A simple, everyday East African side.",
+    "cuisine": "African", "mealType": ["side"], "servings": 4, "prepMins": 10, "cookMins": 12, "difficulty": "easy", "spice": 0,
+    "emoji": "🥬", "tip": "The name means 'stretch the week'. It's the dish that makes a little go a long way.",
+    "tags": ["budget", "quick"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "kale", "qty": 1, "unit": "bunch" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "kale": ["spinach", "cabbage"] },
+    "steps": [
+      "Strip the kale leaves from the stems and slice thinly.",
+      "Cook the sliced onion in the oil for 5 minutes. Add the garlic and chilli for 1 minute, then the chopped tomatoes for 3 minutes.",
+      "Add the kale and a splash of water, cover and cook for 4 minutes until tender. Season and finish with lemon."
+    ]
   }
 ]

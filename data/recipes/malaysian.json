@@ -75,5 +75,66 @@
       "Add the noodles, chopped bok choy and the sauce. Toss for 3 minutes until glossy and the greens wilt. Add the bean sprouts for the last 30 seconds.",
       "Serve with lime wedges."
     ]
+  },
+  {
+    "id": "nasi-lemak",
+    "name": "Nasi Lemak with Sambal & Egg",
+    "description": "Fragrant coconut rice with a sweet-hot sambal, crunchy peanuts, cucumber and egg.",
+    "cuisine": "Malaysian", "mealType": ["breakfast", "dinner"], "servings": 4, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 2,
+    "emoji": "🍚", "tip": "Traditional sambal uses dried shrimp paste. This version leaves it out, but add a little if you have some.",
+    "tags": ["street-food", "brunch"], "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "ginger", "qty": 3, "unit": "slice" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "peanuts", "qty": 0.5, "unit": "cup" },
+      { "item": "red-chilli", "qty": 4, "unit": "whole" },
+      { "item": "red-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "red-chilli": ["chilli-flakes", "sriracha"], "red-onion": ["eschalot"] },
+    "steps": [
+      "Rinse the rice. Put it in a saucepan with the coconut milk (keep 3 tablespoons back), water, ginger and salt. Bring to a simmer, cover, and cook on the lowest heat for 15 minutes. Rest for 10 minutes off the heat.",
+      "Meanwhile, boil the eggs for 8 minutes, then cool in cold water and peel.",
+      "For the sambal, blend the chillies, half the onion and the garlic into a paste. Fry in 2 tablespoons of oil for 8 minutes, stirring, until dark and fragrant. Add the sugar, the reserved coconut milk and a pinch of salt.",
+      "Fry the peanuts in the last tablespoon of oil for 3 minutes until golden.",
+      "Serve the rice with sambal, halved eggs, peanuts, sliced cucumber and the remaining onion, thinly sliced."
+    ]
+  },
+  {
+    "id": "shortcut-curry-laksa",
+    "name": "Shortcut Chicken Curry Laksa",
+    "description": "A rich, spicy coconut noodle soup that tastes like it took hours.",
+    "cuisine": "Malaysian", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 2,
+    "emoji": "🍜", "tip": "Fry the curry paste until it really smells. That's where all the depth comes from.",
+    "tags": ["soup", "comfort", "street-food"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "red-curry-paste", "qty": 4, "unit": "tbsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "chicken-stock", "qty": 3, "unit": "cup" },
+      { "item": "chicken-thigh", "qty": 400, "unit": "g" },
+      { "item": "rice-vermicelli", "qty": 200, "unit": "g" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "boiled", "optional": true },
+      { "item": "firm-tofu", "qty": 150, "unit": "g", "optional": true },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["prawns", "chicken-breast", "firm-tofu"] },
+    "steps": [
+      "Heat the oil in a large pot and fry the curry paste for 2 minutes until fragrant.",
+      "Add the stock and coconut milk and bring to a simmer. Add the thinly sliced chicken and cubed tofu and simmer for 10 minutes.",
+      "Meanwhile, soak the noodles in boiling water for 5 minutes, then drain and divide between bowls.",
+      "Season the soup with fish sauce, sugar and lime juice. Ladle over the noodles and top with bean sprouts, halved eggs and mint."
+    ]
   }
 ]

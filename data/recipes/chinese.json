@@ -173,5 +173,85 @@
       "Add the rest of the oil and the tomato wedges. Cook for 3 minutes until soft and saucy. Add the sugar, tomato sauce, a pinch of salt and 2 tablespoons of water.",
       "Return the eggs and fold through for 30 seconds. Scatter with spring onion and serve over rice."
     ]
+  },
+  {
+    "id": "sweet-and-sour-pork",
+    "name": "Crispy Sweet & Sour Pork",
+    "description": "Golden pork with capsicum and pineapple in a glossy tangy sauce. Better than takeaway.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 20, "difficulty": "medium", "spice": 0,
+    "emoji": "🍍", "tip": "Toss the crispy pork in the sauce at the very last second so it stays crunchy.",
+    "tags": ["family", "kid-friendly", "stir-fry"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 500, "unit": "g" },
+      { "item": "cornflour", "qty": 4, "unit": "tbsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 1, "unit": "whole" },
+      { "item": "pineapple", "qty": 1, "unit": "cup", "note": "chunks" },
+      { "item": "tomato-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "white-vinegar", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" }
+    ],
+    "swaps": { "pork-loin": ["chicken-thigh", "chicken-breast"], "white-vinegar": ["rice-vinegar", "apple-cider-vinegar"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Mix the tomato sauce, vinegar, sugar, soy sauce, 1 teaspoon of the cornflour and ½ cup water for the sauce.",
+      "Cut the pork into bite-sized pieces. Toss in the beaten egg, then in the rest of the cornflour.",
+      "Shallow-fry the pork in the oil over medium-high heat for 5 minutes, turning, until crisp and golden. Drain on paper towel and pour off most of the oil.",
+      "Stir-fry the capsicum and onion chunks for 2 minutes. Add the pineapple and sauce and simmer for 1 minute until glossy. Toss the pork through and serve with rice."
+    ]
+  },
+  {
+    "id": "steamed-ginger-fish",
+    "name": "Steamed Fish with Ginger & Spring Onion",
+    "description": "Delicate fish topped with ginger, spring onion and sizzling oil. Light, quick and elegant.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 2, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 0,
+    "emoji": "🐟", "tip": "No steamer? Put the plate on an upturned bowl in a wide pan with a little boiling water, and cover.",
+    "tags": ["quick", "light", "date-night"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 400, "unit": "g", "note": "2 fillets" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "cut into fine matchsticks" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "white-fish": ["salmon"] },
+    "steps": [
+      "Start the rice: rinse it, then simmer with 1½ cups of water, covered, on the lowest heat for 12 minutes.",
+      "Put the fish on a heatproof plate and scatter over half the ginger. Steam over boiling water for 8 minutes, until it flakes easily.",
+      "Mix the soy, sesame oil, sugar and 1 tablespoon of hot water and pour over the fish. Top with the remaining ginger and thinly sliced spring onion.",
+      "Heat the vegetable oil until it's smoking, then carefully pour it over the ginger and spring onion so they sizzle. Scatter with coriander and serve with rice."
+    ]
+  },
+  {
+    "id": "garlic-green-beans",
+    "name": "Garlicky Stir-Fried Green Beans",
+    "description": "Blistered beans tossed with lots of garlic and a splash of soy. A five-minute side.",
+    "cuisine": "Chinese", "mealType": ["side"], "servings": 4, "prepMins": 5, "cookMins": 7, "difficulty": "easy", "spice": 0,
+    "emoji": "🫛", "tip": "Make sure the beans are completely dry so they blister instead of steaming.",
+    "tags": ["quick", "stir-fry"], "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "green-beans", "qty": 400, "unit": "g" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-flakes", "unit": "pinch", "optional": true },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "green-beans": ["snow-peas", "broccoli"] },
+    "steps": [
+      "Heat the oil in a wok over high heat. Add the beans and stir-fry for 5 minutes until blistered in spots.",
+      "Add the sliced garlic and chilli flakes and stir for 1 minute.",
+      "Add the soy sauce and sugar and toss for 30 seconds. Sprinkle with sesame seeds."
+    ]
   }
 ]

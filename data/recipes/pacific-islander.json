@@ -64,5 +64,58 @@
       "Drop in heaped teaspoons of batter, a few at a time. Fry for 4 to 5 minutes, turning, until deep golden and cooked through.",
       "Drain on paper towel and eat warm."
     ]
+  },
+  {
+    "id": "samoan-sapasui",
+    "name": "Samoan Sapasui",
+    "description": "Samoa's much-loved chop suey: glassy noodles in a savoury soy and ginger sauce with chicken.",
+    "cuisine": "Pacific Islander", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0,
+    "emoji": "🍜", "tip": "It's a staple at every Samoan celebration, so make a big pot.",
+    "tags": ["party", "family", "one-pot"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "rice-vermicelli", "qty": 250, "unit": "g" },
+      { "item": "chicken-thigh", "qty": 500, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 0.33, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 2, "unit": "cup" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "swaps": { "chicken-thigh": ["beef-rump", "pork-loin"], "cabbage": ["wombok", "bok-choy"] },
+    "steps": [
+      "Soak the noodles in warm water for 10 minutes, then drain and cut into shorter lengths with scissors.",
+      "Heat the oil in a large pot. Fry the sliced onion, garlic and ginger for 3 minutes, then add the sliced chicken and cook for 5 minutes.",
+      "Add the soy sauce, stock, grated carrot and shredded cabbage. Simmer for 5 minutes.",
+      "Stir in the noodles and cook for 3 minutes until they soak up most of the sauce. Serve hot."
+    ]
+  },
+  {
+    "id": "pani-popo-coconut-buns",
+    "name": "Pani Popo (Coconut Buns)",
+    "description": "Soft, sweet bread rolls baked in a sticky coconut sauce. Makes 12.",
+    "cuisine": "Pacific Islander", "mealType": ["baking", "dessert", "breakfast"], "servings": 12, "prepMins": 30, "cookMins": 25, "difficulty": "medium", "spice": 0,
+    "emoji": "🥥", "tip": "Serve warm with some of the sauce spooned over the top.",
+    "tags": ["weekend", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3.5, "unit": "cup" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "white-sugar", "qty": 0.66, "unit": "cup", "note": "⅓ cup for the dough, ⅓ cup for the sauce" },
+      { "item": "milk", "qty": 1, "unit": "cup", "note": "warm" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "melted" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Stir the yeast and 1 tablespoon of the dough sugar into the warm milk and leave for 5 minutes until foamy.",
+      "Mix the flour, salt and the rest of the dough sugar. Add the milk, butter and egg and knead for 8 minutes into a soft dough. Cover and leave somewhere warm for 1 hour until doubled.",
+      "Shape into 12 balls and arrange snugly in a greased 23 x 33 cm baking dish. Cover and rise for 30 minutes more.",
+      "Heat the oven to 180°C fan-forced. Whisk the coconut milk with the sauce sugar and pour it over the buns.",
+      "Bake for 25 minutes until golden. Rest for 10 minutes so the sauce thickens."
+    ]
   }
 ]

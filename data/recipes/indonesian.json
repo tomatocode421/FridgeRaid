@@ -74,5 +74,66 @@
       "For the dressing, whisk the peanut butter, coconut milk, kecap manis, crushed garlic, chilli flakes and lime juice with a splash of hot water until pourable.",
       "Arrange the shredded cabbage, potatoes, beans, halved eggs, tofu, sliced cucumber and bean sprouts on a platter. Pour over the dressing."
     ]
+  },
+  {
+    "id": "slow-beef-rendang",
+    "name": "Slow-Cooked Beef Rendang",
+    "description": "Beef simmered for hours in coconut and spices until dark, tender and almost dry. Worth the wait.",
+    "cuisine": "Indonesian", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 180, "difficulty": "hard", "spice": 2,
+    "emoji": "🍛", "tip": "It tastes even better the next day, so it's a great one to make ahead.",
+    "tags": ["weekend", "slow", "batch-cook", "freezer-friendly"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "red-onion", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 5, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 4, "unit": "whole" },
+      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "stalks" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "desiccated-coconut", "qty": 0.5, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-rice", "qty": 2, "unit": "cup" },
+      { "item": "makrut-lime-leaves", "qty": 4, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "beef-chuck": ["lamb-leg"], "red-chilli": ["chilli-flakes"] },
+    "steps": [
+      "Blend the onions, garlic, ginger, chillies and the soft inner part of the lemongrass into a paste.",
+      "Toast the coconut in a dry pan for 4 minutes until golden, then set aside.",
+      "Heat the oil in a heavy pot and fry the paste with the ground spices for 5 minutes. Add the beef (in 4 cm chunks) and stir to coat.",
+      "Add the coconut milk, water, toasted coconut, sugar, salt and lime leaves. Simmer gently, uncovered, for 2 hours 30 minutes, stirring more often towards the end as the sauce thickens and darkens.",
+      "About 20 minutes before it's done, rinse the rice and simmer it with 3 cups of water, covered, on the lowest heat for 12 minutes. Serve the rendang with rice."
+    ]
+  },
+  {
+    "id": "corn-fritters-perkedel",
+    "name": "Indonesian Corn Fritters",
+    "description": "Lacy, crunchy sweetcorn fritters with spring onion. Brilliant with sweet chilli sauce.",
+    "cuisine": "Indonesian", "mealType": ["snack", "side", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "emoji": "🌽", "tip": "Tinned or frozen corn works perfectly. Just drain it well.",
+    "tags": ["budget", "party", "kid-friendly"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "corn", "qty": 2, "unit": "cup", "note": "kernels" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "sweet-chilli-sauce", "qty": 0.25, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "spring-onion": ["chives"] },
+    "steps": [
+      "Lightly crush half the corn with a fork. Mix all the corn with the sliced spring onion, crushed garlic, eggs, flour, coriander and salt.",
+      "Heat the oil in a frying pan over medium-high heat.",
+      "Drop in heaped tablespoons of batter and flatten slightly. Fry for 3 minutes on each side until golden and crisp.",
+      "Drain on paper towel and serve hot with sweet chilli sauce."
+    ]
   }
 ]

@@ -253,5 +253,78 @@
       "Save a cup of pasta water, then drain.",
       "Toss the pasta with the pesto and a splash of pasta water until glossy. Add halved cherry tomatoes and serve."
     ]
+  },
+  {
+    "id": "silky-carbonara",
+    "name": "Silky Spaghetti Carbonara",
+    "description": "No cream, just egg, cheese, crispy bacon and plenty of pepper. Dinner for two in 20 minutes.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 2, "prepMins": 5, "cookMins": 15, "difficulty": "medium", "spice": 0,
+    "emoji": "🍝", "tip": "Take the pan off the heat before adding the eggs, or you'll end up with scrambled eggs.",
+    "tags": ["quick", "date-night", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 200, "unit": "g" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "2 whole plus 1 yolk" },
+      { "item": "bacon", "qty": 120, "unit": "g", "note": "pancetta is traditional" },
+      { "item": "parmesan", "qty": 50, "unit": "g", "note": "finely grated" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "freshly cracked" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "swaps": { "spaghetti": ["short-pasta"] },
+    "steps": [
+      "Cook the spaghetti in well-salted boiling water for 9 minutes, or until just tender.",
+      "Meanwhile, fry the chopped bacon in a large dry frying pan for 5 minutes until crisp. Turn off the heat.",
+      "Whisk the eggs and yolk with the parmesan and pepper.",
+      "Scoop out a cup of pasta water, then drain the pasta and tip it into the bacon pan (off the heat).",
+      "Pour in the egg mix with a splash of pasta water and toss quickly for 1 minute until creamy and glossy. Add more water if it's thick. Serve with extra pepper."
+    ]
+  },
+  {
+    "id": "chicken-cacciatore",
+    "name": "Chicken Cacciatore",
+    "description": "'Hunter's style' chicken braised with tomato, capsicum, mushrooms and herbs.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0,
+    "emoji": "🍗", "tip": "Serve with crusty bread, mash or soft polenta to soak up the sauce.",
+    "tags": ["one-pot", "family", "comfort"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "bone-in if you can" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "mushrooms", "qty": 200, "unit": "g" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "rosemary", "qty": 2, "unit": "sprig" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "red-wine", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "kalamata-olives", "qty": 0.33, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "rosemary": ["thyme", "dried-thyme"], "chicken-thigh": ["chicken-drumsticks"] },
+    "steps": [
+      "Season the chicken and brown it in the oil in a large pan for 8 minutes. Lift out.",
+      "Cook the sliced onion, capsicum and mushrooms for 6 minutes. Add the garlic for 1 minute, then the wine (if using) and let it bubble for 2 minutes.",
+      "Add the tomatoes, rosemary and oregano, nestle the chicken back in, cover and simmer for 30 minutes.",
+      "Uncover, add the olives and simmer for 5 minutes more until the sauce thickens. Season and serve."
+    ]
+  },
+  {
+    "id": "affogato",
+    "name": "Affogato",
+    "description": "A scoop of vanilla ice cream 'drowned' in hot coffee. Dessert in one minute.",
+    "cuisine": "Italian", "mealType": ["dessert", "drink"], "servings": 1, "prepMins": 2, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🍨", "tip": "Chill the glass in the freezer for 10 minutes first so the ice cream doesn't melt too fast.",
+    "tags": ["quick", "no-cook", "date-night"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "vanilla-ice-cream", "qty": 0.5, "unit": "cup", "note": "about 2 scoops" },
+      { "item": "instant-coffee", "qty": 2, "unit": "tsp", "note": "or one espresso shot" },
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "just boiled" },
+      { "item": "dark-chocolate", "qty": 10, "unit": "g", "note": "grated", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Scoop the ice cream into a small glass.",
+      "Make a very strong coffee with the hot water.",
+      "Pour the hot coffee over the ice cream at the table, grate over a little chocolate and eat straight away."
+    ]
   }
 ]

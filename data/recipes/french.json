@@ -166,5 +166,54 @@
       "Fold the whites into the chocolate in three lots until no streaks remain.",
       "Spoon into glasses and chill for at least 3 hours. Top with strawberries. (Contains raw egg, so skip it for anyone pregnant or very young.)"
     ]
+  },
+  {
+    "id": "croque-monsieur",
+    "name": "Croque Monsieur",
+    "description": "The ultimate ham and cheese toastie, topped with creamy sauce and grilled until bubbling.",
+    "cuisine": "French", "mealType": ["lunch", "breakfast"], "servings": 2, "prepMins": 10, "cookMins": 12, "difficulty": "medium", "spice": 0,
+    "emoji": "🥪", "tip": "Add a fried egg on top and it becomes a Croque Madame.",
+    "tags": ["comfort", "brunch"], "diet": [],
+    "ingredients": [
+      { "item": "sourdough-bread", "qty": 4, "unit": "slice" },
+      { "item": "ham", "qty": 4, "unit": "slice" },
+      { "item": "gruyere", "qty": 1, "unit": "cup", "note": "grated" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "plain-flour", "qty": 1, "unit": "tbsp" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "dijon-mustard", "qty": 2, "unit": "tsp" },
+      { "item": "ground-nutmeg", "unit": "pinch" }
+    ],
+    "swaps": { "gruyere": ["tasty-cheese"], "sourdough-bread": ["white-bread"] },
+    "steps": [
+      "Melt half the butter in a small saucepan, stir in the flour for 1 minute, then whisk in the milk. Simmer for 2 minutes until thick, then stir in the nutmeg and a third of the cheese.",
+      "Heat the grill. Spread two slices of bread with mustard, top with ham and half the remaining cheese, then the other slices.",
+      "Butter the outsides and cook in a frying pan over medium heat for 2 minutes each side until golden.",
+      "Spread the sauce over the top, scatter with the last of the cheese and grill for 3 minutes until bubbling and browned."
+    ]
+  },
+  {
+    "id": "apple-tarte-tatin",
+    "name": "Apple Tarte Tatin",
+    "description": "Caramelised apples baked under puff pastry, then flipped out glistening. A showstopper.",
+    "cuisine": "French", "mealType": ["dessert"], "servings": 6, "prepMins": 20, "cookMins": 45, "difficulty": "hard", "spice": 0,
+    "emoji": "🍎", "tip": "Wear oven mitts and flip it with confidence onto a plate bigger than the pan. The caramel is very hot.",
+    "tags": ["weekend", "dinner-party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 1, "unit": "sheet" },
+      { "item": "apple", "qty": 5, "unit": "whole" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "caster-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "vanilla-ice-cream", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "apple": ["pear"], "caster-sugar": ["white-sugar", "brown-sugar"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Peel, core and quarter the apples.",
+      "Melt the sugar in a 24 cm ovenproof frying pan over medium heat, without stirring, swirling the pan until it turns a deep amber caramel (about 6 minutes). Stir in the butter and vanilla.",
+      "Pack the apples tightly into the caramel, rounded side down. Cook for 10 minutes until they start to soften.",
+      "Lay the pastry over the top and tuck the edges down inside the pan. Bake for 25 minutes until puffed and golden.",
+      "Rest for 5 minutes, then put a large plate on top and carefully flip it over. Serve warm with ice cream."
+    ]
   }
 ]

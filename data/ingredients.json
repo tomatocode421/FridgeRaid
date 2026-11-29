@@ -232,5 +232,9 @@
   { "id": "kecap-manis", "name": "Kecap manis", "aliases": ["sweet soy sauce", "ketjap manis"], "category": "sauce", "staple": false },
   { "id": "vanilla-ice-cream", "name": "Vanilla ice cream", "aliases": ["ice cream", "gelato"], "category": "dairy", "staple": false },
   { "id": "makrut-lime-leaves", "name": "Makrut lime leaves", "aliases": ["lime leaves", "kaffir lime leaves"], "category": "herb", "staple": false },
+  { "id": "corn-chips", "name": "Corn chips", "aliases": ["tortilla chips", "nachos chips", "corn chips"], "category": "pantry", "staple": false },
+  { "id": "whole-chicken", "name": "Whole chicken", "aliases": ["chook", "roast chicken", "whole chook"], "category": "meat", "staple": false },
+  { "id": "sumac", "name": "Sumac", "aliases": [], "category": "spice", "staple": false },
+  { "id": "radish", "name": "Radishes", "aliases": ["radish", "red radish"], "category": "produce", "staple": false },
   { "id": "soda-water", "name": "Soda water", "aliases": ["sparkling water", "mineral water", "club soda"], "category": "drink", "staple": false }
 ]

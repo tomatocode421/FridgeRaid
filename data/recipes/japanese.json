@@ -143,5 +143,82 @@
       "Cook for 5 minutes until golden underneath, flip, and cook for 5 minutes more. Repeat with the rest.",
       "Mix the BBQ sauce and Worcestershire. Brush over the pancakes, zig-zag with mayonnaise and scatter with the remaining spring onion."
     ]
+  },
+  {
+    "id": "gyudon-beef-bowl",
+    "name": "Gyudon (Beef & Onion Rice Bowl)",
+    "description": "Thin beef and soft onion simmered in a sweet soy broth over rice. Tokyo comfort food.",
+    "cuisine": "Japanese", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "emoji": "🍚", "tip": "Ask your butcher to slice the beef paper thin, or half-freeze it and slice it yourself.",
+    "tags": ["quick", "rice-bowl", "comfort"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-scotch-fillet", "qty": 300, "unit": "g", "note": "very thinly sliced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "dashi-powder", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "mirin", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "beef-scotch-fillet": ["beef-rump", "pork-loin"], "dashi-powder": ["chicken-stock"] },
+    "steps": [
+      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Put the water, dashi, soy, mirin and sugar in a frying pan and bring to a simmer. Add the thinly sliced onion and simmer for 5 minutes until soft.",
+      "Add the beef, spreading it out, and simmer for 2 minutes until just cooked.",
+      "Spoon over bowls of rice with some of the broth. Top with spring onion and an egg yolk or soft-boiled egg."
+    ]
+  },
+  {
+    "id": "tamagoyaki",
+    "name": "Tamagoyaki (Rolled Omelette)",
+    "description": "A slightly sweet, layered Japanese omelette. Lovely for breakfast or in a bento.",
+    "cuisine": "Japanese", "mealType": ["breakfast", "side", "snack"], "servings": 2, "prepMins": 5, "cookMins": 10, "difficulty": "medium", "spice": 0,
+    "emoji": "🥚", "tip": "Don't worry if the first roll is messy. The later layers cover it up.",
+    "tags": ["lunchbox", "technique"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp" },
+      { "item": "mirin", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tsp" },
+      { "item": "dashi-powder", "unit": "pinch", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Beat the eggs with the sugar, soy, mirin and dashi until smooth, without making it too frothy.",
+      "Heat a small non-stick frying pan over medium-low heat and wipe it with oil. Pour in a thin layer of egg and tilt to cover the base.",
+      "When it's almost set, roll it up from one side to the other with chopsticks or a spatula. Push the roll back to the far side.",
+      "Oil the pan again, pour in another thin layer, lift the roll so the egg runs underneath, and roll it back up. Repeat until all the egg is used.",
+      "Tip onto a board, rest for 2 minutes, then slice."
+    ]
+  },
+  {
+    "id": "miso-glazed-salmon",
+    "name": "Miso-Glazed Salmon",
+    "description": "Sweet, savoury, caramelised salmon with greens and rice. Fancy enough for guests, easy enough for Tuesday.",
+    "cuisine": "Japanese", "mealType": ["dinner"], "servings": 2, "prepMins": 5, "cookMins": 12, "difficulty": "easy", "spice": 0,
+    "emoji": "🍣", "tip": "Watch it closely under the grill. The miso glaze goes from golden to burnt quickly.",
+    "tags": ["quick", "date-night"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 300, "unit": "g", "note": "2 fillets" },
+      { "item": "miso-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "mirin", "qty": 1, "unit": "tbsp" },
+      { "item": "honey", "qty": 1, "unit": "tsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "bok-choy", "qty": 2, "unit": "whole" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "swaps": { "salmon": ["white-fish", "chicken-thigh"], "bok-choy": ["broccoli", "spinach"] },
+    "steps": [
+      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes.",
+      "Heat the grill to high. Mix the miso, mirin, honey and soy, and spread it over the top of the salmon.",
+      "Grill the salmon on a lined tray for 8 to 10 minutes until caramelised and just cooked in the middle.",
+      "Meanwhile, steam the halved bok choy for 3 minutes. Serve the salmon on rice with the greens, sliced spring onion and sesame seeds."
+    ]
   }
 ]

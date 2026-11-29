@@ -222,5 +222,94 @@
       "Add the tomatoes and a pinch of salt and simmer for 10 minutes. Stir in the peas and cook for 3 minutes more.",
       "Serve with rice and a spoonful of yoghurt."
     ]
+  },
+  {
+    "id": "spinach-chickpea-curry",
+    "name": "Spinach & Chickpea Curry",
+    "description": "A creamy, gently spiced curry packed with greens. On the table in 30 minutes.",
+    "cuisine": "Indian", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 1,
+    "emoji": "🥬", "tip": "Frozen spinach works brilliantly. Add it straight from frozen and simmer a few minutes longer.",
+    "tags": ["curry", "meat-free", "budget", "quick"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 2, "unit": "can", "note": "drained" },
+      { "item": "spinach", "qty": 200, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "garam-masala", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "spinach": ["kale"], "coconut-milk": ["thickened-cream"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Cook the diced onion in the oil for 6 minutes. Add the garlic, ginger, chilli and spices for 1 minute.",
+      "Add the tomatoes and chickpeas and simmer for 8 minutes.",
+      "Stir in the coconut milk and spinach and cook for 3 minutes until the spinach wilts. Season, add a squeeze of lemon and serve with rice."
+    ]
+  },
+  {
+    "id": "chicken-tikka-skewers",
+    "name": "Chicken Tikka Skewers",
+    "description": "Yoghurt-marinated, smoky charred chicken with a cool cucumber raita.",
+    "cuisine": "Indian", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 20, "cookMins": 15, "difficulty": "easy", "spice": 2,
+    "emoji": "🍢", "tip": "Marinate overnight if you can. The yoghurt makes the chicken incredibly tender.",
+    "tags": ["bbq", "marinate", "party"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 700, "unit": "g" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup", "note": "¾ cup for the marinade, ¼ cup for the raita" },
+      { "item": "garam-masala", "qty": 2, "unit": "tsp" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 1, "unit": "whole" },
+      { "item": "cucumber", "qty": 0.5, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "lamb-leg"] },
+    "steps": [
+      "Mix ¾ cup of the yoghurt with the spices, crushed garlic, grated ginger, half the lemon juice and the salt. Add the chicken pieces and marinate for at least 30 minutes.",
+      "Thread onto skewers, alternating with chunks of onion and capsicum.",
+      "Cook on a hot barbecue or under a hot grill for 12 to 15 minutes, turning, until charred and cooked through.",
+      "For the raita, mix the remaining yoghurt with grated cucumber, chopped mint and a pinch of salt. Serve with lemon wedges."
+    ]
+  },
+  {
+    "id": "masala-omelette",
+    "name": "Masala Omelette",
+    "description": "A fluffy Indian street-style omelette flecked with onion, tomato, chilli and coriander.",
+    "cuisine": "Indian", "mealType": ["breakfast", "lunch"], "servings": 1, "prepMins": 5, "cookMins": 5, "difficulty": "easy", "spice": 1,
+    "emoji": "🍳", "tip": "Roll it up in a buttered roti or slice of toast for the street-food experience.",
+    "tags": ["quick", "street-food"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.25, "unit": "whole" },
+      { "item": "tomato", "qty": 0.5, "unit": "whole" },
+      { "item": "green-chilli", "qty": 0.5, "unit": "whole" },
+      { "item": "ground-turmeric", "unit": "pinch" },
+      { "item": "butter", "qty": 15, "unit": "g" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "green-chilli": ["red-chilli", "chilli-flakes"], "butter": ["vegetable-oil"] },
+    "steps": [
+      "Very finely chop the onion, tomato (seeds out), chilli and coriander.",
+      "Beat the eggs with the turmeric and salt, then stir in the chopped veg.",
+      "Melt the butter in a frying pan over medium heat. Pour in the eggs and cook for 2 minutes until almost set.",
+      "Flip or fold in half and cook for 1 minute more. Serve hot."
+    ]
   }
 ]

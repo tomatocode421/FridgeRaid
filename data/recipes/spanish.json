@@ -134,5 +134,63 @@
       "Drain on paper towel and roll in the remaining sugar mixed with the cinnamon.",
       "Heat the cream until steaming, pour it over the chopped chocolate, wait 2 minutes, then stir until smooth. Dip and enjoy."
     ]
+  },
+  {
+    "id": "gambas-al-ajillo",
+    "name": "Sizzling Garlic Prawns",
+    "description": "Prawns cooked in bubbling garlic and chilli oil. Have bread ready for mopping.",
+    "cuisine": "Spanish", "mealType": ["dinner", "snack"], "servings": 2, "prepMins": 10, "cookMins": 6, "difficulty": "easy", "spice": 1,
+    "emoji": "🦐", "tip": "Take the prawns off the heat the moment they curl and turn pink. They keep cooking in the hot oil.",
+    "tags": ["tapas", "quick", "date-night"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "prawns", "qty": 500, "unit": "g", "note": "raw, peeled" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "baguette", "qty": 0.5, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "chilli-flakes": ["red-chilli"] },
+    "steps": [
+      "Pat the prawns dry and season with salt.",
+      "Warm the oil with the sliced garlic and chilli flakes in a frying pan over medium-low heat for 3 minutes, until the garlic is pale gold.",
+      "Turn the heat up, add the prawns and paprika and cook for 2 to 3 minutes, turning once, until just pink.",
+      "Squeeze over the lemon, scatter with parsley and serve sizzling with bread."
+    ]
+  },
+  {
+    "id": "spanish-chicken-and-rice",
+    "name": "One-Pan Spanish Chicken & Rice",
+    "description": "Smoky, golden paella-style rice with chicken, capsicum and peas, all in one pan.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "medium", "spice": 0,
+    "emoji": "🥘", "tip": "Don't stir once the stock is in. The crispy layer on the bottom is the best bit.",
+    "tags": ["one-pan", "family"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 600, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "chicken-stock", "qty": 3, "unit": "cup" },
+      { "item": "frozen-peas", "qty": 1, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "chorizo", "qty": 100, "unit": "g", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["prawns", "chicken-breast"], "tomato": ["canned-tomatoes"] },
+    "steps": [
+      "Season the chicken pieces and brown them in the oil in a large, wide pan for 6 minutes. Add the sliced chorizo for the last 2 minutes. Lift out.",
+      "Cook the diced onion and capsicum in the pan for 6 minutes. Add the garlic, paprika and turmeric for 1 minute, then the grated tomatoes and cook for 3 minutes.",
+      "Stir in the rice to coat, then pour in the stock and season. Nestle the chicken back in and bring to a simmer.",
+      "Cook on low, without stirring, for 20 minutes. Scatter the peas over for the last 5 minutes.",
+      "Rest for 5 minutes, then serve with lemon wedges."
+    ]
   }
 ]

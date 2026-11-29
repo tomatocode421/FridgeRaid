@@ -130,5 +130,66 @@
       "Blend everything until smooth and frothy, about 1 minute.",
       "Taste and add a little maple syrup if it needs it. Pour and serve."
     ]
+  },
+  {
+    "id": "caribbean-curry-chicken",
+    "name": "Caribbean Curry Chicken",
+    "description": "Tender chicken and potatoes in a golden, thyme-scented curry with a little heat.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 45, "difficulty": "medium", "spice": 2,
+    "emoji": "🍛", "tip": "'Burning' the curry powder in hot oil for a minute before adding the chicken is the Caribbean way.",
+    "tags": ["curry", "family", "marinate"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg" },
+      { "item": "curry-powder", "qty": 3, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "potatoes", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole" }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-drumsticks"], "dried-thyme": ["thyme"] },
+    "steps": [
+      "Mix the chicken with 1 tablespoon of curry powder, the crushed garlic, sliced spring onion, thyme, allspice, salt and a squeeze of lime. Marinate for at least 15 minutes.",
+      "Heat the oil in a heavy pot over medium-high heat. Add the remaining curry powder and stir for 1 minute until it darkens.",
+      "Add the chicken and brown for 6 minutes. Add the sliced onion, chopped chilli and potato chunks.",
+      "Pour in the water, cover and simmer for 30 minutes until the potatoes are soft and the sauce is thick. Meanwhile, cook the rice.",
+      "Serve with rice and lime wedges."
+    ]
+  },
+  {
+    "id": "caribbean-pumpkin-soup",
+    "name": "Caribbean Pumpkin Soup",
+    "description": "Velvety pumpkin and coconut soup with thyme, allspice and a squeeze of lime.",
+    "cuisine": "Caribbean", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0,
+    "emoji": "🎃", "tip": "Drop in a whole chilli while it simmers for gentle warmth, then fish it out before blending.",
+    "tags": ["soup", "batch-cook", "freezer-friendly"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "pumpkin", "qty": 1, "unit": "kg" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "vegetable-stock", "qty": 3, "unit": "cup" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "unit": "pinch" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 0.5, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "pumpkin": ["sweet-potato"] },
+    "steps": [
+      "Cook the diced onion in the oil for 5 minutes. Add the garlic, ginger, thyme and allspice for 1 minute.",
+      "Add the pumpkin chunks, stock and the whole chilli. Simmer for 20 minutes until soft.",
+      "Remove the chilli, add the coconut milk and blend until smooth.",
+      "Season with salt and lime juice, and serve with a swirl of extra coconut milk."
+    ]
   }
 ]

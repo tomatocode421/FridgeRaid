@@ -138,5 +138,55 @@
       "In a roasting tin, toss the potatoes with the lemon juice, crushed garlic, oregano, oil and salt. Pour in the stock.",
       "Roast for 1 hour, turning every 20 minutes, until the liquid is absorbed and the edges are golden and crisp."
     ]
+  },
+  {
+    "id": "greek-yoghurt-honey-bowl",
+    "name": "Greek Yoghurt, Honey & Nut Bowl",
+    "description": "Thick yoghurt with honey, crunchy nuts and fruit. A five-minute breakfast for one.",
+    "cuisine": "Greek", "mealType": ["breakfast", "snack"], "servings": 1, "prepMins": 5, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🍯", "tip": "Toast the nuts in a dry pan for 2 minutes if you have time. It makes a big difference.",
+    "tags": ["no-cook", "quick"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "plain-yoghurt", "qty": 0.75, "unit": "cup", "note": "Greek-style" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "almonds", "qty": 2, "unit": "tbsp" },
+      { "item": "strawberries", "qty": 4, "unit": "whole", "optional": true },
+      { "item": "ground-cinnamon", "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "almonds": ["cashews", "pepitas"], "strawberries": ["blueberries", "banana", "mango"] },
+    "steps": [
+      "Spoon the yoghurt into a bowl.",
+      "Top with sliced fruit and roughly chopped almonds.",
+      "Drizzle with honey and dust with cinnamon."
+    ]
+  },
+  {
+    "id": "lamb-kleftiko",
+    "name": "Slow-Roast Lamb Kleftiko",
+    "description": "Lamb, potatoes, lemon and feta sealed in a parcel and roasted until the meat falls apart.",
+    "cuisine": "Greek", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 240, "difficulty": "hard", "spice": 0,
+    "emoji": "🍖", "tip": "Seal the parcel tightly. All the flavour comes from the lamb steaming in its own juices.",
+    "tags": ["weekend", "slow", "roast", "sunday"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "lamb-leg", "qty": 2, "unit": "kg" },
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "lemon", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "red-onion", "qty": 1, "unit": "whole" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "feta", "qty": 150, "unit": "g" },
+      { "item": "olive-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "rosemary", "qty": 2, "unit": "sprig", "optional": true }
+    ],
+    "swaps": { "dried-oregano": ["dried-thyme"] },
+    "steps": [
+      "Heat the oven to 160°C fan-forced. Make small cuts in the lamb and rub with the oil, crushed garlic, oregano, juice of 1 lemon and plenty of salt.",
+      "Lay two long sheets of baking paper over a large sheet of foil in a roasting tin. Pile the potato chunks, onion wedges, tomato and rosemary in the middle and put the lamb on top.",
+      "Crumble over the feta, add the other lemon (halved), then fold up the paper and foil and seal tightly.",
+      "Roast for 3 hours 30 minutes. Open the parcel, turn the oven up to 200°C and roast for 30 minutes more to brown.",
+      "Pull the lamb apart and serve with the potatoes and all the juices."
+    ]
   }
 ]

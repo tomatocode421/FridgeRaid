@@ -180,5 +180,69 @@
       "Blend everything until completely smooth, about 1 minute.",
       "Pour into glasses and dust with cinnamon."
     ]
+  },
+  {
+    "id": "chicken-shawarma-wraps",
+    "name": "Chicken Shawarma Wraps",
+    "description": "Warmly spiced chicken, crisp salad and a garlicky tahini yoghurt in soft flatbread.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "emoji": "🌯", "tip": "Let the chicken get properly charred at the edges. That's the shawarma flavour.",
+    "tags": ["family", "marinate"], "diet": [],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 700, "unit": "g" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup" },
+      { "item": "tahini", "qty": 2, "unit": "tbsp" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "lettuce", "qty": 2, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast", "lamb-leg"], "pita-bread": ["tortillas"] },
+    "steps": [
+      "Mix the spices, 2 crushed garlic cloves, the juice of half the lemon, the oil and salt. Coat the chicken and marinate for at least 15 minutes.",
+      "Cook in a very hot griddle pan or on the barbecue for 6 minutes on each side until charred and cooked through. Rest for 3 minutes, then slice.",
+      "Mix the yoghurt, tahini, the last garlic clove (crushed) and a squeeze of lemon. Thin with a little water if needed.",
+      "Warm the pita and fill with lettuce, sliced tomato, cucumber and onion, the chicken and plenty of sauce."
+    ]
+  },
+  {
+    "id": "crunchy-fattoush",
+    "name": "Crunchy Fattoush Salad",
+    "description": "A Lebanese bread salad of crisp toasted pita, crunchy veg, herbs and a tangy sumac dressing.",
+    "cuisine": "Middle Eastern", "mealType": ["side", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 0,
+    "emoji": "🥗", "tip": "Toss the pita in at the very last minute so it stays crunchy.",
+    "tags": ["salad", "summer", "fresh"], "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "pita-bread", "qty": 2, "unit": "whole" },
+      { "item": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "cos" },
+      { "item": "tomato", "qty": 3, "unit": "whole" },
+      { "item": "cucumber", "qty": 2, "unit": "whole" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "mint", "qty": 0.5, "unit": "bunch" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "sumac", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "radish", "qty": 4, "unit": "whole", "optional": true }
+    ],
+    "swaps": { "lemon": ["red-wine-vinegar"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Tear the pita into bite-sized pieces, toss with 2 tablespoons of oil and bake for 8 minutes until crisp.",
+      "Whisk the remaining oil with the lemon juice, crushed garlic, sumac and a pinch of salt.",
+      "Chop the lettuce, tomatoes, cucumbers, radishes and spring onions, and roughly chop the herbs.",
+      "Toss everything with the dressing, add the crispy pita and serve straight away with an extra sprinkle of sumac."
+    ]
   }
 ]

@@ -72,5 +72,62 @@
       "Cook the kofta on a hot barbecue or griddle pan for 10 to 12 minutes, turning, until browned and cooked through.",
       "Serve in warm pita with chopped tomato, cucumber and the yoghurt sauce."
     ]
+  },
+  {
+    "id": "turkish-red-lentil-soup",
+    "name": "Turkish Red Lentil Soup",
+    "description": "Silky, lemony lentil soup with a hint of paprika. Cheap, quick and very comforting.",
+    "cuisine": "Turkish", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 0,
+    "emoji": "🥣", "tip": "A drizzle of oil warmed with paprika and dried mint on top is the classic finish.",
+    "tags": ["soup", "budget", "batch-cook", "freezer-friendly"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 1, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "potatoes", "qty": 1, "unit": "whole" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 1.5, "unit": "l" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "chilli-flakes", "unit": "pinch", "optional": true },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "vegetable-stock": ["chicken-stock"] },
+    "steps": [
+      "Heat 2 tablespoons of oil in a pot and cook the diced onion and carrot for 6 minutes.",
+      "Stir in the tomato paste, cumin and half the paprika for 1 minute.",
+      "Add the rinsed lentils, diced potato and stock. Simmer for 20 minutes until everything is very soft.",
+      "Blend until smooth, season and add lemon juice to taste.",
+      "Warm the last tablespoon of oil with the rest of the paprika and the chilli flakes, drizzle over the bowls and scatter with mint."
+    ]
+  },
+  {
+    "id": "shepherds-salad-coban",
+    "name": "Turkish Shepherd's Salad",
+    "description": "Finely chopped tomato, cucumber, capsicum and herbs with a sharp lemony dressing.",
+    "cuisine": "Turkish", "mealType": ["side", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🥗", "tip": "Chop everything small and about the same size. That's what makes this salad.",
+    "tags": ["no-cook", "summer", "salad"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 3, "unit": "whole" },
+      { "item": "cucumber", "qty": 2, "unit": "whole" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "sumac", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "green-capsicum": ["red-capsicum"], "lemon": ["red-wine-vinegar"] },
+    "steps": [
+      "Dice the tomatoes, cucumbers, capsicum and onion into small, even pieces. Finely chop the herbs.",
+      "Toss together with the lemon juice, oil and a good pinch of salt.",
+      "Sprinkle with sumac and serve straight away."
+    ]
   }
 ]

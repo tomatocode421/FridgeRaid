@@ -148,5 +148,58 @@
       "Meanwhile, simmer the gochujang, soy, honey, crushed garlic, ginger and sesame oil in a small pan for 2 minutes until glossy.",
       "Toss the hot wings in the glaze and scatter with sesame seeds and spring onion."
     ]
+  },
+  {
+    "id": "jeyuk-spicy-pork",
+    "name": "Jeyuk Bokkeum (Fiery Pork Stir-Fry)",
+    "description": "Thin pork in a sweet, fiery gochujang sauce, wrapped in lettuce or piled on rice.",
+    "cuisine": "Korean", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 3,
+    "emoji": "🌶️", "tip": "Wrap it in a lettuce leaf with a bit of rice. That's the classic way to eat it.",
+    "tags": ["spicy", "quick", "stir-fry"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-belly", "qty": 500, "unit": "g", "note": "thinly sliced" },
+      { "item": "gochujang", "qty": 3, "unit": "tbsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp", "note": "Korean chilli flakes are best" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "leaves for wrapping", "optional": true }
+    ],
+    "swaps": { "pork-belly": ["pork-shoulder", "pork-loin", "chicken-thigh"] },
+    "steps": [
+      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
+      "Mix the gochujang, chilli powder, soy, sugar, crushed garlic, grated ginger and sesame oil. Toss with the pork and marinate for 10 minutes.",
+      "Heat a large frying pan over high heat. Add the pork and sliced onion and stir-fry for 6 to 8 minutes until cooked and caramelised.",
+      "Add the spring onion for the last minute. Serve with rice and lettuce leaves."
+    ]
+  },
+  {
+    "id": "korean-steamed-egg",
+    "name": "Gyeran-jjim (Fluffy Steamed Egg)",
+    "description": "A puffy, soufflé-like savoury egg custard cooked in its own little pot.",
+    "cuisine": "Korean", "mealType": ["side", "breakfast"], "servings": 2, "prepMins": 5, "cookMins": 10, "difficulty": "easy", "spice": 0,
+    "emoji": "🥚", "tip": "Keep the lid on and the heat low at the end. That's what makes it puff up like a cloud.",
+    "tags": ["quick", "comfort"], "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole" },
+      { "item": "sesame-oil", "qty": 0.5, "unit": "tsp" },
+      { "item": "sesame-seeds", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "fish-sauce", "qty": 0.5, "unit": "tsp", "optional": true }
+    ],
+    "swaps": {},
+    "steps": [
+      "Whisk the eggs with the salt (and fish sauce) until smooth.",
+      "Bring the water to the boil in a small heavy saucepan. Pour in the eggs and stir gently over medium heat for 1 minute until it starts to thicken.",
+      "Add most of the spring onion, turn the heat to the lowest setting, cover with a lid and cook for 6 minutes until puffed and set.",
+      "Drizzle with sesame oil, top with the remaining spring onion and sesame seeds and serve in the pot."
+    ]
   }
 ]

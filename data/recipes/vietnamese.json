@@ -145,5 +145,67 @@
       "Lay the raw beef slices over the noodles. Ladle over the boiling broth. It will cook the beef in seconds.",
       "Serve with a plate of bean sprouts, herbs, lime wedges and sliced chilli, plus hoisin and sriracha for everyone to add their own."
     ]
+  },
+  {
+    "id": "goi-ga-chicken-salad",
+    "name": "Vietnamese Chicken & Cabbage Salad",
+    "description": "Shredded chicken, crunchy cabbage and herbs tossed in a bright lime and fish sauce dressing.",
+    "cuisine": "Vietnamese", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 20, "cookMins": 15, "difficulty": "easy", "spice": 1,
+    "emoji": "🥗", "tip": "Leftover roast chicken works perfectly. Skip the poaching step.",
+    "tags": ["fresh", "salad", "light"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "chicken-breast", "qty": 400, "unit": "g" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "mint", "qty": 1, "unit": "bunch" },
+      { "item": "coriander", "qty": 1, "unit": "bunch" },
+      { "item": "peanuts", "qty": 0.33, "unit": "cup", "note": "roasted, chopped" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" }
+    ],
+    "swaps": { "cabbage": ["wombok"], "chicken-breast": ["chicken-thigh", "prawns"] },
+    "steps": [
+      "Put the chicken in a saucepan, cover with cold water and bring to a simmer. Cook gently for 12 minutes, then cool in the water and shred.",
+      "Whisk the fish sauce, lime juice, sugar, crushed garlic and sliced chilli until the sugar dissolves.",
+      "Toss the finely shredded cabbage, grated carrot, thinly sliced onion and herbs with the chicken and dressing.",
+      "Pile onto a platter and scatter with peanuts."
+    ]
+  },
+  {
+    "id": "lemongrass-pork-noodle-bowl",
+    "name": "Lemongrass Pork Noodle Bowl",
+    "description": "Caramelised lemongrass pork over cold noodles, crisp salad and herbs with a sweet-sour dressing.",
+    "cuisine": "Vietnamese", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 25, "cookMins": 10, "difficulty": "medium", "spice": 1,
+    "emoji": "🍜", "tip": "Make the dressing first so the flavours have time to come together.",
+    "tags": ["fresh", "marinate"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 500, "unit": "g", "note": "thinly sliced" },
+      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "stalks" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "fish-sauce", "qty": 4, "unit": "tbsp", "note": "2 for the pork, 2 for the dressing" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "rice-vermicelli", "qty": 250, "unit": "g" },
+      { "item": "lettuce", "qty": 2, "unit": "handful" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "carrot", "qty": 1, "unit": "whole" },
+      { "item": "mint", "qty": 1, "unit": "bunch" },
+      { "item": "lime", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "peanuts", "qty": 0.25, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "pork-loin": ["chicken-thigh", "pork-shoulder", "firm-tofu"] },
+    "steps": [
+      "Finely chop the soft inner part of the lemongrass with 2 garlic cloves. Mix with 2 tablespoons of fish sauce and the brown sugar, and toss with the pork. Marinate for 15 minutes.",
+      "For the dressing, stir the white sugar into 3 tablespoons of warm water, then add the remaining fish sauce, the lime juice, the last garlic clove (crushed) and sliced chilli.",
+      "Soak the noodles in boiling water for 5 minutes, then drain and rinse under cold water.",
+      "Cook the pork in the oil in a very hot pan for 3 minutes on each side until caramelised.",
+      "Build bowls with lettuce, noodles, cucumber and carrot strips, pork and mint. Pour over the dressing and scatter with peanuts."
+    ]
   }
 ]

@@ -71,5 +71,58 @@
       "Spoon filling onto one half of each square, fold into a triangle and press the edges with a fork. Cut a small slit in the top.",
       "Brush with egg and bake for 20 minutes until puffed and golden. Dust with icing sugar."
     ]
+  },
+  {
+    "id": "overnight-bircher-muesli",
+    "name": "Overnight Bircher Muesli",
+    "description": "Oats soaked overnight with grated apple and yoghurt. Breakfast made while you sleep.",
+    "cuisine": "German", "mealType": ["breakfast"], "servings": 1, "prepMins": 5, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "emoji": "🥣", "tip": "Make three jars on Sunday night for an easy start to the week.",
+    "tags": ["make-ahead", "no-cook", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "rolled-oats", "qty": 0.5, "unit": "cup" },
+      { "item": "apple", "qty": 0.5, "unit": "whole" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "plain-yoghurt", "qty": 0.25, "unit": "cup" },
+      { "item": "honey", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "unit": "pinch", "optional": true },
+      { "item": "blueberries", "qty": 0.25, "unit": "cup", "optional": true },
+      { "item": "almonds", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "honey": ["maple-syrup"], "apple": ["pear", "banana"] },
+    "steps": [
+      "Grate the apple (skin and all) into a jar or bowl.",
+      "Stir in the oats, milk, yoghurt, honey and cinnamon. Cover and refrigerate overnight, or for at least 2 hours.",
+      "In the morning, stir, loosen with a splash of milk if it's thick, and top with berries and chopped almonds."
+    ]
+  },
+  {
+    "id": "potato-pancakes-apple-sauce",
+    "name": "Crispy Potato Pancakes with Apple Sauce",
+    "description": "Golden grated-potato pancakes with quick homemade apple sauce, German market style.",
+    "cuisine": "German", "mealType": ["lunch", "snack", "side"], "servings": 4, "prepMins": 20, "cookMins": 25, "difficulty": "medium", "spice": 0,
+    "emoji": "🥞", "tip": "Squeeze the grated potato really hard in a tea towel. Less water means crunchier pancakes.",
+    "tags": ["street-food", "comfort"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 600, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "apple", "qty": 3, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "water", "qty": 0.25, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "unit": "pinch", "optional": true },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "swaps": { "apple": ["pear"] },
+    "steps": [
+      "For the apple sauce, simmer the peeled, chopped apples with the sugar, water and cinnamon for 10 minutes until soft, then mash. Cool.",
+      "Grate the potatoes and onion, then squeeze out as much liquid as you can in a clean tea towel.",
+      "Mix with the egg, flour and salt.",
+      "Heat the oil in a large frying pan over medium-high heat. Drop in heaped tablespoons, flatten, and fry for 4 minutes on each side until crisp and golden. Drain on paper towel.",
+      "Serve hot with apple sauce and a dollop of sour cream."
+    ]
   }
 ]

@@ -140,5 +140,59 @@
       "Bake for 25 minutes until golden and springy. Cool in the tins for 5 minutes, then on a rack until completely cold.",
       "Whip the cream to soft peaks. Spread one cake with jam, then cream, top with the other cake and dust with icing sugar."
     ]
+  },
+  {
+    "id": "bubble-and-squeak",
+    "name": "Bubble & Squeak Cakes",
+    "description": "Crispy potato and cabbage cakes. The tastiest way to use up leftover veg.",
+    "cuisine": "British", "mealType": ["breakfast", "lunch", "side"], "servings": 2, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 0,
+    "emoji": "🥔", "tip": "Leave them alone in the pan. The crust only forms if you resist poking.",
+    "tags": ["leftovers", "budget"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 500, "unit": "g" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "fried, to serve", "optional": true }
+    ],
+    "swaps": { "cabbage": ["kale", "spinach", "frozen-peas"], "potatoes": ["sweet-potato"] },
+    "steps": [
+      "Boil the potatoes in salted water for 15 minutes until tender (skip if using leftovers). Drain and roughly mash.",
+      "Melt half the butter in a frying pan and cook the sliced onion and shredded cabbage for 5 minutes until soft.",
+      "Mix the cabbage into the potato, season well and shape into four thick cakes.",
+      "Fry in the remaining butter over medium heat for 4 minutes on each side until deep golden. Serve with fried eggs."
+    ]
+  },
+  {
+    "id": "sunday-roast-chicken",
+    "name": "Sunday Roast Chicken & Gravy",
+    "description": "Lemon and thyme roast chook with crispy potatoes, carrots and a proper pan gravy.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 5, "prepMins": 20, "cookMins": 90, "difficulty": "medium", "spice": 0,
+    "emoji": "🍗", "tip": "Pat the skin really dry with paper towel before it goes in. Dry skin means crispy skin.",
+    "tags": ["roast", "sunday", "family", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1.6, "unit": "kg" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "thyme", "qty": 4, "unit": "sprig" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "softened" },
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "carrot", "qty": 3, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 1, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "thyme": ["rosemary", "dried-thyme"], "potatoes": ["sweet-potato", "pumpkin"] },
+    "steps": [
+      "Heat the oven to 200°C fan-forced. Pat the chicken dry, rub with butter, season well, and stuff the halved lemon, half the garlic and the thyme inside.",
+      "Toss the potato chunks and carrots with the oil, salt and the rest of the garlic in a roasting tin. Sit the chicken on top.",
+      "Roast for 1 hour 20 minutes, until the juices run clear when you pierce the thigh.",
+      "Lift the chicken onto a board and rest it under foil for 15 minutes. Put the veg back in the oven to crisp.",
+      "For the gravy, spoon off most of the fat from the tin, stir in the flour over medium heat for 1 minute, then whisk in the stock and simmer for 5 minutes until thick. Season and serve."
+    ]
   }
 ]

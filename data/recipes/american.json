@@ -181,5 +181,82 @@
       "For the slaw, toss the finely shredded cabbage and grated carrot with the mayonnaise and a pinch of salt.",
       "Pile the pork into the split rolls with slaw and pickles."
     ]
+  },
+  {
+    "id": "buffalo-cauliflower-bites",
+    "name": "Buffalo Cauliflower Bites",
+    "description": "Crispy baked cauliflower tossed in a tangy hot sauce. Game-day food, minus the chicken.",
+    "cuisine": "American", "mealType": ["snack", "side"], "servings": 4, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 2,
+    "emoji": "🥦", "tip": "Spread them out with space between each one. Crowded trays steam instead of crisping.",
+    "tags": ["game-day", "meat-free", "party"], "diet": ["vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "cauliflower", "qty": 1, "unit": "whole" },
+      { "item": "plain-flour", "qty": 0.75, "unit": "cup" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "sriracha", "qty": 0.33, "unit": "cup" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "maple-syrup", "qty": 1, "unit": "tbsp" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "sticks", "optional": true },
+      { "item": "mayonnaise", "qty": 0.33, "unit": "cup", "note": "for dipping", "optional": true }
+    ],
+    "swaps": { "maple-syrup": ["honey"] },
+    "steps": [
+      "Heat the oven to 220°C fan-forced and line a tray with baking paper.",
+      "Whisk the flour, water, paprika and salt into a batter. Toss the cauliflower florets in it and spread out on the tray.",
+      "Bake for 20 minutes, turning halfway, until golden.",
+      "Mix the sriracha, oil and maple syrup. Toss the cauliflower in the sauce, return to the tray and bake for 10 minutes more until sticky.",
+      "Serve with celery sticks and a dipping sauce."
+    ]
+  },
+  {
+    "id": "bakery-blueberry-muffins",
+    "name": "Bakery-Style Blueberry Muffins",
+    "description": "Tall, fluffy muffins bursting with blueberries. Makes 12.",
+    "cuisine": "American", "mealType": ["baking", "breakfast", "snack"], "servings": 12, "prepMins": 15, "cookMins": 22, "difficulty": "easy", "spice": 0,
+    "emoji": "🧁", "tip": "Toss frozen berries in a spoonful of flour first so they don't sink or turn the batter purple.",
+    "tags": ["lunchbox", "morning-tea", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 2.5, "unit": "cup" },
+      { "item": "caster-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "blueberries", "qty": 1.5, "unit": "cup", "note": "fresh or frozen" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "zest", "optional": true }
+    ],
+    "swaps": { "blueberries": ["frozen-berries", "strawberries"], "caster-sugar": ["white-sugar"] },
+    "steps": [
+      "Heat the oven to 180°C fan-forced and line a 12-hole muffin tin with paper cases.",
+      "Whisk the flour, sugar and lemon zest in a large bowl.",
+      "In a jug, whisk the milk, oil, eggs and vanilla. Pour into the flour and stir until just combined. A lumpy batter is good.",
+      "Gently fold in the blueberries. Spoon into the cases so they're full to the top.",
+      "Bake for 20 to 22 minutes until golden and a skewer comes out clean. Cool for 5 minutes in the tin."
+    ]
+  },
+  {
+    "id": "old-fashioned-lemonade",
+    "name": "Old-Fashioned Lemonade",
+    "description": "Proper homemade lemonade, sweet and tart. Top with soda water for fizz.",
+    "cuisine": "American", "mealType": ["drink"], "servings": 6, "prepMins": 10, "cookMins": 5, "difficulty": "easy", "spice": 0,
+    "emoji": "🍋", "tip": "Roll the lemons firmly on the bench before juicing. You'll get much more juice out.",
+    "tags": ["summer", "party", "kid-friendly"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "lemon", "qty": 6, "unit": "whole" },
+      { "item": "white-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "ice", "qty": 2, "unit": "cup" },
+      { "item": "mint", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "soda-water", "qty": 500, "unit": "ml", "optional": true }
+    ],
+    "swaps": { "lemon": ["lime"] },
+    "steps": [
+      "Heat the sugar with 1 cup of the water in a small saucepan for 3 minutes, stirring, until dissolved. Let it cool.",
+      "Squeeze the lemons. You want about 1 cup of juice.",
+      "Mix the juice, sugar syrup and the rest of the water in a jug. Taste and adjust.",
+      "Serve over ice with mint, topping each glass with soda water if you like it fizzy."
+    ]
   }
 ]
