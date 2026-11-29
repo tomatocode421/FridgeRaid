@@ -180,7 +180,6 @@ function route() {
   else if (view === 'cook') renderCook(hash.slice('cook-'.length));
   else renderPantry();
   updateWake();
-  if (view !== 'kitchen') updateReadyBadge(); // (the kitchen screen updates it itself)
 
   const cameBack = fromHash && isDetail(viewOf(fromHash)) && !isDetail(view);
   window.scrollTo(0, cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0);
@@ -423,25 +422,13 @@ function refreshPantryParts() {
   }
 
   // a quiet link under your ingredients (instead of a big floating button)
-  const g = updateReadyBadge();
+  const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
   if (mine && state.pantry.length) {
     const text = g.now.length ? `${plural(g.now.length, 'idea')} ready to cook`
       : g.one.length ? `${plural(g.one.length, 'idea')} just one item short` : 'See meal ideas';
     mine.insertAdjacentHTML('beforeend', `<a class="ideas-link" href="#meals">${text} ${icon('next')}</a>`);
   }
   state.freshId = null;
-}
-
-/** The small number on the "Cook now" tab: how many meals you can make right now. */
-function updateReadyBadge() {
-  const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
-  const badge = document.getElementById('ready-badge');
-  if (badge) {
-    badge.textContent = g.now.length > 99 ? '99+' : String(g.now.length);
-    badge.hidden = g.now.length === 0;
-    badge.setAttribute('aria-label', `${plural(g.now.length, 'meal')} ready`);
-  }
-  return g;
 }
 
 // =====================================================================

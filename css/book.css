@@ -208,13 +208,6 @@ svg.dish { display: block; width: 100%; height: 100%; }
 /* ---------- quieter UI ---------- */
 /* no big floating button any more, so less empty space is needed at the bottom */
 body { padding-bottom: calc(var(--nav-h) + var(--nav-gap) + env(safe-area-inset-bottom, 0px) + 28px); }
-/* small count on the Cook now tab */
-.nav-pill a { position: relative; }
-.nav-badge {
-  position: absolute; top: 4px; left: calc(50% + 8px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
-  background: var(--tomato); color: var(--cloth-ink); font: 700 .7rem/18px var(--font-body); text-align: center;
-}
-.nav-badge[hidden] { display: none; }
 /* a plain text link under your ingredients */
 .ideas-link {
   display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; min-height: 40px;
