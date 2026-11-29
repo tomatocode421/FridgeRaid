@@ -1,0 +1,207 @@
+/* =====================================================================
+   RECIPE-BOOK EDITION (loaded after app.css)
+   A cloth-bound family cookbook: linen cover band, cream paper pages, book serif type,
+   painted dish illustrations on soft watercolour washes, ribbon bookmark, page numbers.
+   ===================================================================== */
+:root {
+  --bench: #ece2cf;
+  --paper: #fbf6ea;
+  --paper-2: #f3eadb;
+  --ink: #3a2a1f;
+  --ink-soft: #7a6553;
+  --rule: #e0d1b6;
+  --tomato: #b5442f;
+  --tomato-soft: #f5dfd4;
+  --butter: #ecd08a;
+  --cloth: #7b2d29;
+  --cloth-2: #8d3832;
+  --gold: #e6c77c;
+  --cloth-ink: #fbf1dc;
+  --wash-alpha: 62%;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, "Hoefler Text", Georgia, serif;
+  --font-book: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --r-card: 6px;
+  --shadow: 0 1px 0 rgba(90, 60, 30, .08), 0 10px 24px -16px rgba(70, 45, 20, .45);
+  --shadow-lift: 0 2px 0 rgba(90, 60, 30, .08), 0 18px 34px -16px rgba(70, 45, 20, .5);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bench: #191510; --paper: #28211a; --paper-2: #322920; --ink: #f0e5d3; --ink-soft: #b9a88f; --rule: #45392c;
+    --tomato: #e27d5f; --tomato-soft: #452a20; --butter: #d9b968; --cloth: #4d1d1a; --cloth-2: #5c2420; --gold: #d9b968;
+    --cloth-ink: #f3e4c6; --wash-alpha: 38%;
+  }
+}
+:root[data-theme="dark"] {
+  --bench: #191510; --paper: #28211a; --paper-2: #322920; --ink: #f0e5d3; --ink-soft: #b9a88f; --rule: #45392c;
+  --tomato: #e27d5f; --tomato-soft: #452a20; --butter: #d9b968; --cloth: #4d1d1a; --cloth-2: #5c2420; --gold: #d9b968;
+  --cloth-ink: #f3e4c6; --wash-alpha: 38%;
+}
+
+/* paper grain on the whole page */
+body {
+  background-color: var(--bench);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* icons */
+.icon { vertical-align: -0.14em; flex-shrink: 0; }
+.icon .fill { fill: currentColor; stroke: none; }
+
+/* ---------- cloth-bound cover band ---------- */
+.topbar {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, .05) 0 1px, transparent 1px 3px),
+    linear-gradient(var(--cloth-2), var(--cloth));
+  border-bottom: 0;
+  box-shadow: 0 3px 10px -4px rgba(40, 10, 5, .5);
+}
+body::before { background: var(--cloth-2); }
+.topbar::before { display: none; }
+.topbar-inner { position: relative; padding-block: 12px 14px; }
+.topbar-inner::after { /* gold stitching */
+  content: ""; position: absolute; left: 10px; right: 10px; bottom: 5px; border-bottom: 1.5px dashed rgba(230, 199, 124, .55);
+}
+.brand { color: var(--gold); gap: 10px; }
+.brand .logo { background: transparent; box-shadow: none; width: auto; height: auto; font-size: 1.6rem; color: var(--gold); display: grid; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; font-family: var(--font-display); letter-spacing: .02em; }
+.brand-text small { font-family: var(--font-hand); font-weight: 400; font-size: .72rem; letter-spacing: 0; opacity: .85; }
+.kitchen-of { color: var(--gold); opacity: .9; }
+
+/* ---------- pages ---------- */
+.card-paper { background: var(--paper); border-radius: var(--r-card); border: 1px solid var(--rule); }
+.greeting h1, .page-title { font-family: var(--font-display); font-weight: 700; letter-spacing: -.005em; }
+.greeting p, .sub { font-family: var(--font-book); font-style: italic; }
+h2 { font-family: var(--font-display); }
+.group-title h2 { font-size: 1.3rem; }
+h2 .icon { color: var(--tomato); }
+.count { background: var(--tomato-soft); color: var(--tomato); }
+
+/* pantry shelf: line-drawn jars on a wooden shelf */
+.shelf { font-size: 2rem; color: var(--ink-soft); height: 56px; }
+.shelf span:nth-child(odd) { color: var(--tomato); }
+.shelf::after { background: linear-gradient(#b98756, #946235); }
+
+/* nav + dice */
+.nav-pill { border-radius: 18px; background: var(--paper); }
+.nav-pill a { border-radius: 14px; }
+.nav-icon { font-size: 1.45rem; display: grid; place-items: center; }
+.fab { font-size: 1.7rem; background: var(--cloth); color: var(--gold); border: 2px solid var(--gold); }
+
+/* quick tiles */
+.qtile { border-radius: 12px; }
+.qtile .qi { font-size: 1.35rem; color: var(--ink); background: color-mix(in srgb, var(--tile, var(--t2)) var(--wash-alpha), transparent); }
+.qtile[aria-pressed="true"] { background: var(--cloth); border-color: var(--cloth); color: var(--gold); }
+.qtile[aria-pressed="true"] .qi { color: var(--gold); }
+
+/* chips & categories */
+.cat-emoji { color: var(--ink); background: color-mix(in srgb, var(--tile, var(--t2)) var(--wash-alpha), transparent); font-size: 1.15rem; }
+.chip-on { background: var(--cloth); border-color: var(--cloth); color: var(--cloth-ink); }
+.seg button[aria-pressed="true"] { background: var(--cloth); color: var(--gold); }
+
+/* ---------- painted dish illustrations ---------- */
+svg.dish { display: block; width: 100%; height: 100%; }
+.ptile {
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 58%, color-mix(in srgb, var(--tile, var(--t0)) var(--wash-alpha), transparent) 0 62%, transparent 76%),
+    var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.ptile .dish { padding: 6% 4% 2%; transition: transform .3s; }
+.pcard { border-radius: var(--r-card); background: var(--paper); content-visibility: auto; contain-intrinsic-size: 220px 240px; }
+.pcard:hover .dish { transform: rotate(-2deg) scale(1.03); }
+.ptitle { font-family: var(--font-display); font-size: 1.05rem; }
+.pmeta { font-variant: small-caps; letter-spacing: .03em; font-size: .86rem; gap: 2px 10px; }
+.pmeta .icon { color: var(--tomato); }
+.heat { color: #c8372c; background: var(--paper); letter-spacing: 0; display: inline-flex; padding: 2px 6px; font-size: .78rem; }
+.badge { border-radius: 4px; font-variant: small-caps; letter-spacing: .04em; display: inline-flex; align-items: center; gap: 3px; }
+.badge.ready { background: #46744a; color: #fdf8ec; }
+
+/* featured pick: a ribboned page */
+.pick { border-radius: var(--r-card); }
+.pick .ptile { aspect-ratio: 16 / 9; border-radius: var(--r-card) var(--r-card) 0 0; }
+.pick-label {
+  left: auto; right: 18px; top: -6px; transform: none; border-radius: 0; padding: 10px 10px 18px;
+  background: var(--tomato); color: var(--cloth-ink); font-family: var(--font-hand); font-size: .9rem;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%); box-shadow: none;
+  max-width: 8.5em; white-space: normal; text-align: center; line-height: 1.15;
+}
+.pick-title { font-family: var(--font-display); }
+.pick-desc { font-family: var(--font-book); font-style: italic; }
+
+/* chapters & cuisines */
+.ccard { border-radius: var(--r-card); }
+.mosaic span { border-radius: 4px; background: color-mix(in srgb, var(--tile, var(--t1)) var(--wash-alpha), var(--paper)); overflow: hidden; color: var(--ink); }
+.mosaic span svg.dish { padding: 4%; }
+.mosaic span .icon { width: 50%; height: 50%; }
+.ccard-title { font-family: var(--font-display); display: flex; align-items: center; gap: 6px; }
+.ccard-title .icon { color: var(--tomato); }
+.cuisine-tile { border-radius: var(--r-card); }
+.cuisine-tile .ct-emoji { border-radius: 4px; background: color-mix(in srgb, var(--tile, var(--t3)) var(--wash-alpha), var(--paper)); overflow: hidden; }
+.cuisine-tile .ct-emoji svg.dish { padding: 6%; }
+.ct-name { font-family: var(--font-display); }
+.coll-hero .big-emoji { border-radius: 50%; font-size: 2.6rem; color: var(--tomato); background: color-mix(in srgb, var(--tile, var(--t2)) var(--wash-alpha), var(--paper)); }
+.empty-state .big { color: var(--tomato); font-size: 2.8rem; }
+
+/* ---------- the recipe page: an open cookbook page ---------- */
+.recipe.card-paper {
+  position: relative;
+  padding: 22px 18px 26px 24px;
+  box-shadow: inset 16px 0 18px -16px rgba(60, 35, 15, .35), var(--shadow-lift);
+}
+.recipe.card-paper::before { /* ribbon bookmark */
+  content: ""; position: absolute; top: -6px; right: 22px; width: 22px; height: 64px;
+  background: linear-gradient(90deg, var(--cloth), var(--cloth-2) 50%, var(--cloth));
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+}
+.recipe-hero .ptile {
+  aspect-ratio: 16 / 10; border-radius: 0; border-bottom: 0; margin: 4px -6px 6px;
+  background: radial-gradient(ellipse 55% 52% at 50% 60%, color-mix(in srgb, var(--tile, var(--t0)) var(--wash-alpha), transparent) 0 60%, transparent 75%);
+}
+.recipe-hero .dish { padding: 0 6%; }
+.recipe-hero h1 { font-family: var(--font-display); font-size: 2rem; letter-spacing: -.01em; }
+.recipe-hero .desc { font-family: var(--font-book); font-size: 1.08rem; }
+.facts { gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 6px 0; margin: 4px 0 12px; }
+.facts > div { background: transparent; border-radius: 0; border-left: 1px solid var(--rule); }
+.facts > div:first-child { border-left: 0; }
+.facts .k { font-variant: small-caps; text-transform: none; letter-spacing: .08em; font-size: .82rem; }
+.facts .v { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+.tagline span { font-variant: small-caps; letter-spacing: .04em; border-radius: 4px; }
+.banner { border-radius: 4px; font-family: var(--font-book); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.start-cook { border-radius: 6px; background: var(--cloth); border-color: var(--cloth); color: var(--cloth-ink); font-family: var(--font-display); letter-spacing: .02em; }
+.book-h { display: flex; align-items: center; gap: 12px; font-variant: small-caps; letter-spacing: .12em; font-size: 1.25rem; color: var(--tomato); }
+.book-h::before, .book-h::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+.book-h::before { flex: 0 0 18px; }
+.ing-name, .steps li span { font-family: var(--font-book); font-size: 1.04rem; }
+.ing-amt { font-family: var(--font-display); }
+.steps { gap: 16px; }
+.steps li { grid-template-columns: 34px 1fr; }
+.steps li::before, .steps li:nth-child(2n)::before {
+  background: none; color: var(--tomato); transform: none; width: auto; height: auto; place-items: start; box-shadow: none;
+  font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; line-height: 1; font-style: italic;
+}
+.tip { border-radius: 2px; }
+.page-no { text-align: center; font-family: var(--font-book); font-style: italic; color: var(--ink-soft); margin: 18px 0 0; letter-spacing: .1em; }
+
+/* cook mode keeps its big type but in the book face */
+.cook-text { font-family: var(--font-book); }
+.cook-num { border-radius: 4px; transform: none; background: var(--cloth); color: var(--gold); }
+.cook-step { border-radius: var(--r-card); box-shadow: inset 14px 0 16px -14px rgba(60, 35, 15, .3), var(--shadow); }
+.finish-emoji { width: min(70%, 320px); animation: none; }
+.cook-head .back-btn { gap: 6px; }
+
+/* drawn magnifier in search boxes (was an emoji) */
+.search-wrap::before {
+  content: ""; width: 20px; height: 20px; top: 17px; left: 18px; opacity: .7;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a6553' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M20 20l-4.4-4.4'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.search-wrap.small::before { top: 14px; }
+
+.tchip { display: inline-flex; align-items: center; gap: 4px; border-radius: 4px; background: color-mix(in srgb, var(--butter) 70%, transparent); }
+.t-btn { display: inline-grid; place-items: center; }
+
+/* bits that used to be emoji-sized */
+.timer .t-icon { display: grid; place-items: center; }
+.install-card h2, .name-card h2 { display: flex; align-items: center; gap: 8px; }
+.suggest-banned { display: flex; align-items: center; gap: 6px; }
+.btn .icon { font-size: 1.15em; }

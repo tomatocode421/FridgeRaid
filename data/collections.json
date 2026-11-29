@@ -1,16 +1,16 @@
 {
   "why": "Themed shelves on the Recipes tab. A recipe joins a collection if it matches ANY of the rule's lists (mealType, tags) AND all of its limits (maxTime, minSpice, diet, minServings). Cuisine shelves are made automatically.",
   "collections": [
-    { "id": "speedy", "name": "Speedy weeknights", "emoji": "⚡", "blurb": "On the table in 30 minutes or less.", "rule": { "mealType": ["dinner", "lunch"], "maxTime": 30 } },
-    { "id": "mornings", "name": "Slow mornings", "emoji": "☀️", "blurb": "Brekkie and brunch worth getting up for.", "rule": { "mealType": ["breakfast"] } },
-    { "id": "sweet", "name": "Sweet treats", "emoji": "🍰", "blurb": "Desserts, bakes and things for the biscuit tin.", "rule": { "mealType": ["dessert", "baking"] } },
-    { "id": "crowd", "name": "Feed a crowd", "emoji": "🎉", "blurb": "Party food and big-batch cooking.", "rule": { "tags": ["party"], "orMinServings": 8 } },
-    { "id": "comfort", "name": "Cosy comfort", "emoji": "🛋️", "blurb": "Big-hug food for cold nights and long days.", "rule": { "tags": ["comfort", "soup"] } },
-    { "id": "meat-free", "name": "Meat-free", "emoji": "🥦", "blurb": "Vegetarian and vegan favourites.", "rule": { "diet": "vegetarian" } },
-    { "id": "spicy", "name": "Bring the heat", "emoji": "🌶️", "blurb": "For when you want a bit of a kick.", "rule": { "minSpice": 2 } },
-    { "id": "batch", "name": "Cook once, eat twice", "emoji": "📦", "blurb": "Freezer-friendly and great as leftovers.", "rule": { "tags": ["batch-cook", "freezer-friendly"] } },
-    { "id": "weekend", "name": "Weekend projects", "emoji": "👩‍🍳", "blurb": "Slower recipes for when you've got time to play.", "rule": { "tags": ["weekend", "slow"], "orMinTime": 90 } },
-    { "id": "snacks", "name": "Snacks & sides", "emoji": "🥨", "blurb": "Nibbles, dips and things to go alongside.", "rule": { "mealType": ["snack", "side"] } },
-    { "id": "sips", "name": "Sips & smoothies", "emoji": "🥤", "blurb": "Cool drinks and warm mugs.", "rule": { "mealType": ["drink"] } }
+    { "id": "speedy", "icon": "bolt", "name": "Speedy weeknights", "emoji": "⚡", "blurb": "On the table in 30 minutes or less.", "rule": { "mealType": ["dinner", "lunch"], "maxTime": 30 } },
+    { "id": "mornings", "icon": "sun", "name": "Slow mornings", "emoji": "☀️", "blurb": "Brekkie and brunch worth getting up for.", "rule": { "mealType": ["breakfast"] } },
+    { "id": "sweet", "icon": "cake", "name": "Sweet treats", "emoji": "🍰", "blurb": "Desserts, bakes and things for the biscuit tin.", "rule": { "mealType": ["dessert", "baking"] } },
+    { "id": "crowd", "icon": "party", "name": "Feed a crowd", "emoji": "🎉", "blurb": "Party food and big-batch cooking.", "rule": { "tags": ["party"], "orMinServings": 8 } },
+    { "id": "comfort", "icon": "heart", "name": "Cosy comfort", "emoji": "🛋️", "blurb": "Big-hug food for cold nights and long days.", "rule": { "tags": ["comfort", "soup"] } },
+    { "id": "meat-free", "icon": "leaf", "name": "Meat-free", "emoji": "🥦", "blurb": "Vegetarian and vegan favourites.", "rule": { "diet": "vegetarian" } },
+    { "id": "spicy", "icon": "chilli", "name": "Bring the heat", "emoji": "🌶️", "blurb": "For when you want a bit of a kick.", "rule": { "minSpice": 2 } },
+    { "id": "batch", "icon": "box", "name": "Cook once, eat twice", "emoji": "📦", "blurb": "Freezer-friendly and great as leftovers.", "rule": { "tags": ["batch-cook", "freezer-friendly"] } },
+    { "id": "weekend", "icon": "chef", "name": "Weekend projects", "emoji": "👩‍🍳", "blurb": "Slower recipes for when you've got time to play.", "rule": { "tags": ["weekend", "slow"], "orMinTime": 90 } },
+    { "id": "snacks", "icon": "cheese", "name": "Snacks & sides", "emoji": "🥨", "blurb": "Nibbles, dips and things to go alongside.", "rule": { "mealType": ["snack", "side"] } },
+    { "id": "sips", "icon": "cup", "name": "Sips & smoothies", "emoji": "🥤", "blurb": "Cool drinks and warm mugs.", "rule": { "mealType": ["drink"] } }
   ]
 }

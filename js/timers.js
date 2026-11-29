@@ -2,6 +2,7 @@
 // and rings (sound + vibration) when they're done. Several can run at once.
 import { load, save } from './store.js';
 import { escapeHtml as h } from './format.js';
+import { icon } from './icons.js';
 
 // ---------- finding times in text ----------
 const WORDS = {
@@ -58,7 +59,7 @@ export function markTimers(escapedText, context) {
     if (c) secs += toNum(c) * 60;
     if (secs < MIN_SECS) return m;
     const raw = m.slice(pre.length);
-    return `${pre}<button type="button" class="tchip" data-action="timer" data-secs="${Math.round(secs)}" data-label="${h(context)}" aria-label="Start a ${h(formatDuration(secs))} timer">⏱ ${raw}</button>`;
+    return `${pre}<button type="button" class="tchip" data-action="timer" data-secs="${Math.round(secs)}" data-label="${h(context)}" aria-label="Start a ${h(formatDuration(secs))} timer">${icon('timer')} ${raw}</button>`;
   });
 }
 
@@ -170,18 +171,18 @@ function render() {
     const pct = t.total ? Math.min(100, 100 * (1 - left / t.total)) : 0;
     if (t.done) {
       return `<div class="timer done" role="alert" data-tid="${t.id}">
-          <span class="t-icon" aria-hidden="true">⏰</span>
+          <span class="t-icon" aria-hidden="true">${icon('bell')}</span>
           <span class="t-text"><b>Time's up!</b> <span class="t-label">${h(t.label)}</span></span>
           <button class="t-btn primary" data-t="dismiss" data-id="${t.id}">OK</button>
         </div>`;
     }
     const paused = t.pausedLeft != null;
     return `<div class="timer ${paused ? 'paused' : ''}" style="--pct:${pct.toFixed(1)}%" data-tid="${t.id}">
-        <span class="t-icon" aria-hidden="true">⏱</span>
+        <span class="t-icon" aria-hidden="true">${icon('timer')}</span>
         <span class="t-text"><b class="t-clock">${clock(left)}</b> <span class="t-label">${h(t.label)}</span></span>
         <button class="t-btn" data-t="plus" data-id="${t.id}" aria-label="Add one minute">+1</button>
-        <button class="t-btn" data-t="pause" data-id="${t.id}" aria-label="${paused ? 'Resume' : 'Pause'} timer">${paused ? '▶' : '⏸'}</button>
-        <button class="t-btn" data-t="cancel" data-id="${t.id}" aria-label="Cancel timer">✕</button>
+        <button class="t-btn" data-t="pause" data-id="${t.id}" aria-label="${paused ? 'Resume' : 'Pause'} timer">${icon(paused ? 'play' : 'pause')}</button>
+        <button class="t-btn" data-t="cancel" data-id="${t.id}" aria-label="Cancel timer">${icon('close')}</button>
       </div>`;
   }).join('');
   onChange();

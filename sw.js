@@ -6,7 +6,7 @@
 // (and only if there's internet), it quietly fetches fresh copies in the background, so the
 // next time you open it you get any new recipes. Bump VERSION when files are renamed or removed.
 
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'fridge-raid-' + VERSION;
 
 // BEGIN CORE FILES (tools/validate.ps1 checks every one of these exists)
@@ -15,6 +15,7 @@ const CORE = [
   'index.html',
   'manifest.webmanifest',
   'css/app.css',
+  'css/book.css',
   'js/app.js',
   'js/data.js',
   'js/store.js',
@@ -22,6 +23,8 @@ const CORE = [
   'js/match.js',
   'js/format.js',
   'js/timers.js',
+  'js/icons.js',
+  'js/illustrate.js',
   'data/vocab.json',
   'data/ingredients.json',
   'data/substitutes.json',
