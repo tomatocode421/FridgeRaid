@@ -37,6 +37,8 @@ const state = {
   filtersOpen: false,
   confirmClear: false,
   freshId: null,
+  installEvent: null,
+  offlineReady: false,
   currentRecipe: null,
   backTo: '',
   hash: '',
@@ -239,6 +241,7 @@ function renderPantry() {
       <section class="card-paper" id="mine"></section>
       <section class="card-paper" id="quick"></section>
       <section class="card-paper" id="staples"></section>
+      <section class="card-paper install-card" id="install"></section>
       <p class="footer"><span class="hand">Cooked up in Brisbane.</span><br>No eggplant was harmed (or used) in this app.</p>
     </div>
     <div class="cta-bar" id="cta"></div>`;
@@ -255,6 +258,62 @@ function renderPantry() {
     }
   });
   refreshPantryParts();
+  renderInstallCard();
+}
+
+// ---------- "put it on your home screen" ----------
+const isInstalled = () => window.matchMedia?.('(display-mode: standalone)').matches || window.navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+function renderInstallCard() {
+  const el = document.getElementById('install');
+  if (!el) return;
+  const offline = state.offlineReady
+    ? '<p class="hint">✅ Saved on this device, so it works with no internet.</p>'
+    : '';
+  if (isInstalled()) {
+    el.innerHTML = `<h2>📲 On your home screen</h2>${offline || '<p class="hint">Installed. Open it any time, even in flight mode.</p>'}`;
+    return;
+  }
+  let how;
+  if (state.installEvent) {
+    how = `<button class="btn btn-primary" data-action="install">📲 Add to home screen</button>`;
+  } else if (isIOS()) {
+    how = `<ol class="install-steps">
+        <li>Open this page in <b>Safari</b>.</li>
+        <li>Tap the <b>Share</b> button (the square with an arrow ⬆️).</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+      </ol>`;
+  } else {
+    how = `<ol class="install-steps">
+        <li>In <b>Chrome</b>, tap the <b>⋮</b> menu (top right).</li>
+        <li>Tap <b>Add to home screen</b> or <b>Install app</b>.</li>
+      </ol>`;
+  }
+  el.innerHTML = `<h2>📲 Keep it on your phone</h2>
+    <p class="hint" style="margin-top:0">Add Fridge Raid to your home screen and it opens like a normal app, even in flight mode.</p>
+    ${how}${offline}`;
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault(); // we show our own friendlier button instead
+  state.installEvent = e;
+  renderInstallCard();
+});
+window.addEventListener('appinstalled', () => {
+  state.installEvent = null;
+  toast('Fridge Raid is on your home screen!');
+  renderInstallCard();
+});
+
+function registerOffline() {
+  if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
+  try {
+    navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => {
+      state.offlineReady = true;
+      renderInstallCard();
+    }).catch(() => {}); // e.g. inside the try-out link, where offline saving isn't allowed
+  } catch (e) { /* not supported here */ }
 }
 
 function renderSuggest(query, listId, action) {
@@ -812,6 +871,12 @@ app.addEventListener('click', (e) => {
     case 'surprise':
       rollTheDice();
       break;
+    case 'install':
+      if (state.installEvent) {
+        state.installEvent.prompt();
+        state.installEvent.userChoice?.finally(() => { state.installEvent = null; renderInstallCard(); });
+      }
+      break;
     case 'rtab':
       state.rtab = btn.dataset.tab;
       persist();
@@ -915,6 +980,7 @@ async function init() {
     history.replaceState(null, '', v === 'recipe' && p ? recipeHref(decodeURIComponent(p)) : v === 'meals' ? '#meals' : '#kitchen');
   }
   document.getElementById('fab')?.addEventListener('click', rollTheDice);
+  registerOffline();
   renderKitchenOf();
   window.addEventListener('hashchange', route);
   route();

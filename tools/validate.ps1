@@ -95,6 +95,24 @@ $onDisk = @(Get-ChildItem $recipeDir -Filter *.json | Where-Object { $_.Name -ne
 foreach ($f in $onDisk) { if ($listed -notcontains $f) { Add-Problem ("Recipe file " + $f + " exists but isn't listed in data/recipes/index.json") } }
 foreach ($f in $listed) { if ($onDisk -notcontains $f) { Add-Problem ("data/recipes/index.json lists " + $f + " but that file doesn't exist") } }
 
+# ---------- 5b. Offline file list in sw.js ----------
+$swPath = Join-Path $root 'sw.js'
+if (Test-Path $swPath) {
+  $sw = [IO.File]::ReadAllText($swPath, [Text.Encoding]::UTF8)
+  $m = [regex]::Match($sw, 'BEGIN CORE FILES([\s\S]*?)END CORE FILES')
+  if (-not $m.Success) { Add-Problem "sw.js: can't find the BEGIN/END CORE FILES markers" }
+  else {
+    foreach ($f in [regex]::Matches($m.Groups[1].Value, "'([^']+)'")) {
+      $p = $f.Groups[1].Value
+      if ($p -eq './') { continue }
+      if (-not (Test-Path (Join-Path $root $p))) { Add-Problem ("sw.js lists '" + $p + "' for offline use, but that file doesn't exist") }
+    }
+    foreach ($js in Get-ChildItem (Join-Path $root 'js') -Filter *.js) {
+      if ($m.Groups[1].Value -notmatch [regex]::Escape("'js/" + $js.Name + "'")) { Add-Problem ("js/" + $js.Name + " isn't in sw.js's offline list, so the app would break offline") }
+    }
+  }
+}
+
 # ---------- 6. Recipes ----------
 function Test-DietRule($dietName, $ingId) {
   $rule = $vocab.dietRules.$dietName

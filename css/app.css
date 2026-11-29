@@ -488,6 +488,10 @@ details[open] > summary::after { transform: rotate(180deg); }
 .steps li:nth-child(2n)::before { transform: rotate(3deg); }
 .sign-off { text-align: center; font-family: var(--font-hand); color: var(--ink-soft); margin: 22px 0 4px; font-size: 1.05rem; }
 
+.install-card h2 { margin-bottom: .4rem; }
+.install-steps { margin: .4rem 0 0; padding-left: 1.3rem; display: grid; gap: 4px; }
+.install-card .btn { margin-top: 6px; }
+
 .footer { text-align: center; color: var(--ink-soft); font-size: .85rem; margin: 26px 0 8px; }
 .footer .hand { font-size: 1rem; }
 
