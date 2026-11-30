@@ -36,9 +36,9 @@ const state = {
   cook: '',
   askedName: false,
   editingName: false,
-  openCats: new Set(),
+  openAisle: null,   // which aisle tile is open on My kitchen
+  aisleAnim: false,
   staplesOpen: false,
-  filtersOpen: false,
   confirmClear: false,
   freshId: null,
   installEvent: null,
@@ -176,7 +176,7 @@ function route() {
   const tab = view === 'collection' || view === 'credits' ? 'recipes'
     : isDetail(view) ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : state.backTo === '#saved' ? 'saved' : 'meals')
     : view;
-  document.querySelectorAll('.nav-pill a, .top-links a').forEach((a) => {
+  document.querySelectorAll('.nav-pill a').forEach((a) => {
     const on = a.dataset.view === tab;
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -453,7 +453,9 @@ function renderPantry() {
   const m = mealMoment();
   const who = state.cook ? `, ${h(state.cook)}` : '';
   const ask = m.meal === 'dinner' ? `What's for dinner tonight${who}?` : `${m.hello}${who}! What's in the fridge?`;
-  const bg = featuredList(3);
+  // banner photos: dishes you could cook right now (falls back to today's featured recipes)
+  const ready = matchRecipes(state.data.recipes, matchCtx(), state.filters).now.map((m) => m.recipe).filter(photoOf);
+  const bg = [...ready.slice(0, 3), ...featuredList(3)].filter((r, i, a) => a.indexOf(r) === i).slice(0, 3);
   app.innerHTML = `
     <div class="narrow">
       <section class="kitchen-hero">
@@ -502,13 +504,12 @@ const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.
 function renderInstallCard() {
   const el = document.getElementById('install');
   if (!el) return;
+  // Already on the home screen, or you've said "not now": stay out of the way.
+  if (isInstalled() || load('hideInstall', false)) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
   const offline = state.offlineReady
     ? `<p class="hint">${icon('check')} Saved on this device, so it works with no internet.</p>`
     : '';
-  if (isInstalled()) {
-    el.innerHTML = `<h2>${icon('phone')} On your home screen</h2>${offline || '<p class="hint">Installed. Open it any time, even in flight mode.</p>'}`;
-    return;
-  }
   let how;
   if (state.installEvent) {
     how = `<button class="btn btn-primary" data-action="install">${icon('phone')} Add to home screen</button>`;
@@ -524,7 +525,8 @@ function renderInstallCard() {
         <li>Tap <b>Add to home screen</b> or <b>Install app</b>.</li>
       </ol>`;
   }
-  el.innerHTML = `<h2>${icon('phone')} Keep it on your phone</h2>
+  el.innerHTML = `<div class="section-head"><h2>${icon('phone')} Keep it on your phone</h2>
+      <button type="button" class="link-btn" data-action="hide-install">Not now</button></div>
     <p class="hint" style="margin-top:0">Add Fridge Raid to your home screen and it opens like a normal app, even in flight mode.</p>
     ${how}${offline}`;
 }
@@ -598,21 +600,38 @@ function refreshPantryParts() {
 
   const quick = document.getElementById('quick');
   if (quick) {
-    const parts = Object.entries(vocab.categories).map(([cat, label]) => {
+    // Aisle tiles in a grid; the open aisle's ingredients slide open right under its row.
+    const cols = window.innerWidth >= 700 ? 6 : 3;
+    const aisles = Object.entries(vocab.categories).map(([cat, label]) => {
       const items = ingredients
         .filter((i) => i.category === cat && !i.always && !state.staples.includes(i.id))
         .sort((a, b) => a.name.localeCompare(b.name));
-      if (!items.length) return '';
-      const picked = items.filter((i) => state.pantry.includes(i.id)).length;
-      return `<details class="cat" data-cat="${cat}" ${state.openCats.has(cat) ? 'open' : ''}>
-          <summary><span class="cat-emoji" style="--tile:${tileVar(cat)}" aria-hidden="true">${icon(CAT_EMOJI[cat] || 'jar')}</span><span>${h(label)}</span>${picked ? `<span class="count">${picked}</span>` : ''}</summary>
-          <div class="chips">${items.map((i) => {
-            const on = state.pantry.includes(i.id);
-            return `<button class="chip ${on ? 'chip-on' : ''} ${i.id === state.freshId ? 'fresh' : ''}" data-action="toggle" data-id="${h(i.id)}" aria-pressed="${on}">${h(i.name)}</button>`;
-          }).join('')}</div>
-        </details>`;
-    });
-    quick.innerHTML = `<h2>Raid the shelves</h2>${parts.join('')}`;
+      return { cat, label, items, picked: items.filter((i) => state.pantry.includes(i.id)).length };
+    }).filter((a) => a.items.length);
+    const openIdx = aisles.findIndex((a) => a.cat === state.openAisle);
+    const panelAfter = openIdx < 0 ? -1 : Math.min(aisles.length - 1, Math.ceil((openIdx + 1) / cols) * cols - 1);
+    const tiles = aisles.map((a, i) => {
+      const open = i === openIdx;
+      let html = `<button type="button" class="aisle ${open ? 'open' : ''}" data-action="aisle" data-cat="${a.cat}" aria-expanded="${open}">
+          <span class="aisle-ic" aria-hidden="true">${icon(CAT_EMOJI[a.cat] || 'jar')}</span>
+          <span class="aisle-name">${h(a.label)}</span>
+          ${a.picked ? `<span class="aisle-count">${a.picked}</span>` : ''}
+        </button>`;
+      if (i === panelAfter) {
+        const o = aisles[openIdx];
+        html += `<div class="aisle-panel ${state.aisleAnim ? 'anim' : ''}" role="region" aria-label="${h(o.label)}">
+            <div class="chips">${o.items.map((it) => {
+              const on = state.pantry.includes(it.id);
+              return `<button class="chip ${on ? 'chip-on' : ''} ${it.id === state.freshId ? 'fresh' : ''}" data-action="toggle" data-id="${h(it.id)}" aria-pressed="${on}">${on ? icon('check') + ' ' : ''}${h(it.name)}</button>`;
+            }).join('')}</div>
+          </div>`;
+      }
+      return html;
+    }).join('');
+    state.aisleAnim = false;
+    quick.innerHTML = `<div class="section-head"><h2>Raid the shelves</h2></div>
+      <p class="hint" style="margin-top:0">Tap an aisle, then tap what you've got.</p>
+      <div class="aisles" style="--cols:${cols}">${tiles}</div>`;
   }
 
   const staples = document.getElementById('staples');
@@ -665,29 +684,112 @@ function filterCount() {
   return Object.entries(state.filters).filter(([k, v]) => v !== DEFAULT_FILTERS[k]).length;
 }
 
-function select(id, label, options, value) {
-  return `<label class="field"><span>${label}</span>
-    <select id="f-${id}" data-filter="${id}">
-      ${options.map(([v, t]) => `<option value="${h(v)}" ${String(v) === String(value) ? 'selected' : ''}>${h(t)}</option>`).join('')}
-    </select></label>`;
+// ---------- the filter sheet (slides up from the bottom; lives outside #app so results can refresh behind it) ----------
+function filterGroups() {
+  const { vocab, recipes } = state.data;
+  return [
+    { key: 'meal', label: 'Meal', opts: [['', 'Any'], ...vocab.mealTypes.map((m) => [m, cap(m), MEAL_ICON[m]])] },
+    { key: 'maxTime', label: 'Ready in', opts: [[0, 'Any time'], [15, '15 min'], [30, '30 min'], [45, '45 min'], [60, '1 hour'], [120, '2 hours']] },
+    { key: 'diet', label: 'Diet', opts: [['', 'Any'], ...vocab.diets.map((d) => [d, cap(d)])] },
+    { key: 'difficulty', label: 'Difficulty', opts: [['', 'Any'], ...vocab.difficulties.map((d) => [d, cap(d)])] },
+    { key: 'scale', label: 'Serves', opts: [['', 'Any'], ...vocab.scales.map((s) => [s.id, s.label])] },
+    { key: 'maxSpice', label: 'Heat', opts: [[-1, 'Any'], [0, 'Not spicy'], [1, 'Mild at most'], [2, 'Medium at most']] },
+    { key: 'spiceLevel', label: 'My chilli level', note: 'Adjusts the chilli amounts in every recipe.', opts: vocab.spiceLevels.map((l) => [l.id, l.label]) },
+    { key: 'cuisine', label: 'Cuisine', opts: [['', 'Any'], ...vocab.cuisines.filter((c) => recipes.some((r) => r.cuisine === c)).map((c) => [c, c])] },
+  ];
+}
+const filterValue = (key) => (key === 'spiceLevel' ? state.spiceLevel : state.filters[key]);
+
+function sheetBody() {
+  return filterGroups().map((g) => `<div class="fgroup" role="group" aria-label="${h(g.label)}">
+      <h3 class="flabel">${h(g.label)}</h3>
+      ${g.note ? `<p class="hint">${h(g.note)}</p>` : ''}
+      <div class="fchips">${g.opts.map(([v, t, ic]) => {
+        const on = String(filterValue(g.key)) === String(v);
+        return `<button type="button" class="fchip" data-set="${g.key}" data-value="${h(v)}" aria-pressed="${on}">${ic ? icon(ic) + ' ' : ''}${h(t)}</button>`;
+      }).join('')}</div>
+    </div>`).join('');
 }
 
-function renderFilters() {
-  const { vocab, recipes } = state.data;
-  const f = state.filters;
-  const cuisinesWithRecipes = vocab.cuisines.filter((c) => recipes.some((r) => r.cuisine === c));
-  return `<div id="filters" class="filters" ${state.filtersOpen ? '' : 'hidden'}>
-    ${select('meal', 'Meal', [['', 'Any meal'], ...vocab.mealTypes.map((m) => [m, cap(m)])], f.meal)}
-    ${select('cuisine', 'Cuisine', [['', 'Any cuisine'], ...cuisinesWithRecipes.map((c) => [c, c])], f.cuisine)}
-    ${select('maxTime', 'Total time', [[0, 'Any time'], [15, 'Up to 15 min'], [30, 'Up to 30 min'], [45, 'Up to 45 min'], [60, 'Up to 1 hour'], [120, 'Up to 2 hours']], f.maxTime)}
-    ${select('difficulty', 'Difficulty', [['', 'Any'], ...vocab.difficulties.map((d) => [d, cap(d)])], f.difficulty)}
-    ${select('scale', 'Serves', [['', 'Any number'], ...vocab.scales.map((s) => [s.id, s.label])], f.scale)}
-    ${select('diet', 'Diet', [['', 'No preference'], ...vocab.diets.map((d) => [d, cap(d)])], f.diet)}
-    ${select('maxSpice', 'Spice', [[-1, 'Any heat'], [0, 'Not spicy'], [1, 'Mild at most'], [2, 'Medium at most']], f.maxSpice)}
-    ${select('spiceLevel', 'My chilli level', vocab.spiceLevels.map((l) => [l.id, l.label]), state.spiceLevel)}
-    <button class="btn btn-ghost" data-action="reset-filters">Reset filters</button>
-  </div>`;
+function ideaCount() {
+  const g = matchRecipes(state.data.recipes, matchCtx(), state.filters);
+  return g.now.length + g.one.length + g.few.length;
 }
+
+function openFilterSheet() {
+  if (document.getElementById('filter-sheet')) return;
+  const wrap = document.createElement('div');
+  wrap.id = 'filter-sheet';
+  wrap.className = 'sheet-wrap';
+  wrap.innerHTML = `<div class="sheet-backdrop" data-sheet="close"></div>
+    <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1">
+      <div class="sheet-grip" aria-hidden="true"></div>
+      <header class="sheet-head"><h2 id="sheet-title">Filters</h2><button type="button" class="link-btn" data-sheet="reset">Reset</button></header>
+      <div class="sheet-body">${sheetBody()}</div>
+      <footer class="sheet-foot"><button type="button" class="btn btn-primary" data-sheet="close"></button></footer>
+    </section>`;
+  document.body.appendChild(wrap);
+  document.documentElement.classList.add('sheet-lock');
+  updateSheet();
+  requestAnimationFrame(() => requestAnimationFrame(() => wrap.classList.add('open')));
+  wrap.querySelector('.sheet').focus({ preventScroll: true });
+
+  wrap.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-set], [data-sheet]');
+    if (!t) return;
+    if (t.dataset.sheet === 'close') return closeFilterSheet();
+    if (t.dataset.sheet === 'reset') {
+      state.filters = { ...DEFAULT_FILTERS };
+      state.spiceLevel = 'normal';
+    } else {
+      const key = t.dataset.set;
+      const raw = t.dataset.value;
+      if (key === 'spiceLevel') state.spiceLevel = raw;
+      else state.filters[key] = ['maxTime', 'maxSpice'].includes(key) ? Number(raw) : raw;
+    }
+    persist();
+    updateSheet();
+    if (viewOf(state.hash) === 'meals') renderMeals();
+  });
+
+  // drag the sheet down to close it
+  const sheet = wrap.querySelector('.sheet');
+  let y0 = null, dy = 0;
+  sheet.addEventListener('touchstart', (e) => {
+    const inBody = e.target.closest('.sheet-body');
+    if (inBody && inBody.scrollTop > 0) return; // let the list scroll first
+    y0 = e.touches[0].clientY; dy = 0; sheet.style.transition = 'none';
+  }, { passive: true });
+  sheet.addEventListener('touchmove', (e) => {
+    if (y0 == null) return;
+    dy = Math.max(0, e.touches[0].clientY - y0);
+    sheet.style.transform = `translateY(${dy}px)`;
+  }, { passive: true });
+  sheet.addEventListener('touchend', () => {
+    if (y0 == null) return;
+    y0 = null; sheet.style.transition = ''; sheet.style.transform = '';
+    if (dy > 90) closeFilterSheet();
+  });
+}
+
+function updateSheet() {
+  const wrap = document.getElementById('filter-sheet');
+  if (!wrap) return;
+  wrap.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(String(filterValue(b.dataset.set)) === b.dataset.value)));
+  const n = ideaCount();
+  wrap.querySelector('.sheet-foot .btn').textContent = n ? `Show ${plural(n, 'idea')}` : 'No ideas yet – try fewer filters';
+}
+
+function closeFilterSheet() {
+  const wrap = document.getElementById('filter-sheet');
+  if (!wrap) return;
+  wrap.classList.remove('open');
+  document.documentElement.classList.remove('sheet-lock');
+  setTimeout(() => wrap.remove(), reduceMotion() ? 0 : 320);
+  if (viewOf(state.hash) === 'meals') document.querySelector('[data-action="toggle-filters"]')?.focus({ preventScroll: true });
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.getElementById('filter-sheet')) closeFilterSheet(); });
+window.addEventListener('hashchange', () => closeFilterSheet());
 
 function pickCard(m, label) {
   const r = m.recipe;
@@ -743,9 +845,8 @@ function renderMeals() {
     <div class="quick-row" role="group" aria-label="Quick filters">
       <button class="qtile" data-action="surprise"><span class="qi" style="--tile:var(--t5)" aria-hidden="true">${icon('dice')}</span>Surprise</button>
       ${quick}
-      <button class="qtile" data-action="toggle-filters" aria-expanded="${state.filtersOpen}" aria-controls="filters"><span class="qi" style="--tile:var(--t7)" aria-hidden="true">${icon('sliders')}</span>${fc ? `Filters (${fc})` : 'More filters'}</button>
+      <button class="qtile" data-action="toggle-filters" aria-haspopup="dialog" aria-pressed="${fc > 0}"><span class="qi" style="--tile:var(--t7)" aria-hidden="true">${icon('sliders')}</span>Filters${fc ? ` <span class="qcount">${fc}</span>` : ''}</button>
     </div>
-    ${state.filtersOpen ? `<section class="card-paper">${renderFilters()}</section>` : renderFilters()}
 
     ${nothing ? `<section class="card-paper empty-state">
         <p class="big">${icon('carrot')}</p>
@@ -837,7 +938,11 @@ function renderRecipes() {
     </div>
     <div id="rbody"></div>`;
   const rq = document.getElementById('rq');
-  rq.addEventListener('input', () => { state.rq = rq.value; renderRecipesBody(); });
+  let rqTimer;
+  rq.addEventListener('input', () => {
+    clearTimeout(rqTimer);
+    rqTimer = setTimeout(() => { state.rq = rq.value; renderRecipesBody(); markLoadedPhotos(); }, 140);
+  });
   renderRecipesBody();
 }
 
@@ -968,12 +1073,6 @@ function heatFactor(ing) {
 }
 
 const servingsOf = (r) => state.servingsFor[r.id] || r.servings;
-/** Like a real cookbook: each recipe's page number is its place in the A–Z index (starting after a few front pages). */
-let pageIndex = null;
-function pageNumber(r) {
-  if (!pageIndex) pageIndex = new Map([...state.data.recipes].sort((a, b) => a.name.localeCompare(b.name)).map((x, i) => [x.id, i + 9]));
-  return pageIndex.get(r.id) || '';
-}
 const ticksOf = (id) => new Set(state.ticks[id] || []);
 
 /** Everything the ingredient list and cook mode need to know about a recipe right now. */
@@ -1000,26 +1099,28 @@ function ingredientLines(r, info, { compact = false } = {}) {
     if (ing.heat && factor === 0) { amt = 'leave out'; leaveOut = true; }
     else if (ing.heat && l.qty == null && factor !== 1) amt = factor < 1 ? 'a little less' : 'a bit extra';
 
-    let icon = '✓', cls = 'have', extra = '';
-    if (leaveOut) { icon = '–'; cls = 'opt'; }
-    else if (l.optional && !have.has(l.item)) { icon = '○'; cls = 'opt'; }
+    let cls = 'have', status = 'You have this', extra = '';
+    if (leaveOut) { cls = 'opt'; status = 'Leave out'; }
+    else if (l.optional && !have.has(l.item)) { cls = 'opt'; status = 'Optional'; }
     else if (swapFor.has(l.item)) {
-      icon = '↔'; cls = 'swap';
-      extra = `<div class="subline">Use <b>${h(name(swapFor.get(l.item)))}</b> instead. You have it.</div>`;
+      cls = 'swap'; status = 'Swap';
+      extra = `<span class="subline">${icon('swap')} Use <b>${h(name(swapFor.get(l.item)))}</b> instead. You have it.</span>`;
     } else if (missFor.has(l.item)) {
-      icon = '✗'; cls = 'miss';
+      cls = 'miss'; status = 'Need to buy';
       const opts = missFor.get(l.item);
-      extra = `<div class="subline">You don't have this.${opts.length ? ` Could also use: ${opts.map((o) => h(name(o))).join(', ')}.` : ''}</div>`;
+      extra = `<span class="subline">${icon('cart')} Need to buy${opts.length ? `, or use ${opts.map((o) => `<b>${h(name(o))}</b>`).join(' / ')}` : ''}</span>`;
     }
     if (compact) extra = '';
     const dietFlags = l.optional && !compact ? (r.diet || []).filter((d) => !dietOk(d, l.item)).map((d) => `<span class="flag">skip for ${h(d)}</span>`).join('') : '';
     const ticked = ticks.has(i);
     return `<li class="ing ${cls} ${leaveOut ? 'struck' : ''} ${ticked ? 'ticked' : ''}">
         <button type="button" class="ing-row" data-action="tick" data-i="${i}" aria-pressed="${ticked}">
-          <span class="ing-icon" aria-hidden="true">${icon}</span>
-          <span class="ing-amt">${h(amt)}</span>
-          <span class="ing-name">${h(ing.name || l.item)}${l.note ? ` <span class="muted">(${h(l.note)})</span>` : ''}${l.optional ? ' <em class="muted">optional</em>' : ''}${dietFlags}${extra}</span>
-          <span class="ing-tick" aria-hidden="true">${ticked ? '✔' : ''}</span>
+          <span class="ing-dot" title="${status}"><span class="sr-only">${status}: </span></span>
+          <span class="ing-text">
+            <span class="ing-line"><span class="ing-amt">${h(amt)}</span> <span class="ing-name">${h(ing.name || l.item)}</span>${l.note ? ` <span class="ing-note">${h(l.note)}</span>` : ''}${l.optional ? ' <em class="ing-opt">optional</em>' : ''}${dietFlags}</span>
+            ${extra}
+          </span>
+          <span class="ing-tick" aria-hidden="true">${icon('check')}</span>
         </button>
       </li>`;
   }).join('');
@@ -1140,6 +1241,7 @@ function renderRecipe(id) {
         <a class="btn btn-primary" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Start cooking</a>
       </div>
     </article>`;
+  afterRender();
 }
 
 // ---------- credits (required by the recipe and photo licences) ----------
@@ -1276,20 +1378,17 @@ async function updateWake() {
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') updateWake(); });
 
 // =====================================================================
-// SURPRISE (dice button and tile)
+// SURPRISE (the "Surprise" chip on Cook now)
 // =====================================================================
-function rollTheDice() {
-  const fab = document.getElementById('fab');
-  fab?.classList.remove('rolling');
-  void fab?.offsetWidth; // restart the spin animation
-  fab?.classList.add('rolling');
+function rollTheDice(btn) {
+  btn?.classList.add('rolling'); // the dice icon gives a quick spin
   let pick = surprise(matchRecipes(state.data.recipes, matchCtx(), state.filters))?.recipe;
   if (!pick) {
     const all = state.data.recipes;
     pick = all[Math.floor(Math.random() * all.length)];
     toast("Nothing's ready yet, so here's a random idea!");
   }
-  setTimeout(() => { location.hash = recipeHref(pick.id); }, 350);
+  setTimeout(() => { location.hash = recipeHref(pick.id); }, reduceMotion() ? 0 : 380);
 }
 
 // =====================================================================
@@ -1309,11 +1408,24 @@ app.addEventListener('click', (e) => {
       break;
     }
     case 'remove':
-      removeFromPantry(id);
-      refreshPantryParts();
+      if (btn.classList.contains('leaving')) break;
+      btn.classList.add('leaving'); // shrink away first, then tidy up
+      setTimeout(() => { removeFromPantry(id); refreshPantryParts(); }, reduceMotion() ? 0 : 170);
       break;
     case 'toggle':
       if (state.pantry.includes(id)) removeFromPantry(id); else addToPantry(id);
+      refreshPantryParts();
+      break;
+    case 'hide-install': {
+      save('hideInstall', true);
+      const card = document.getElementById('install');
+      card.classList.add('leaving');
+      setTimeout(() => renderInstallCard(), reduceMotion() ? 0 : 220);
+      break;
+    }
+    case 'aisle':
+      state.openAisle = state.openAisle === btn.dataset.cat ? null : btn.dataset.cat;
+      state.aisleAnim = !!state.openAisle;
       refreshPantryParts();
       break;
     case 'staple-toggle':
@@ -1358,8 +1470,7 @@ app.addEventListener('click', (e) => {
       break;
     }
     case 'toggle-filters':
-      state.filtersOpen = !state.filtersOpen;
-      renderMeals();
+      openFilterSheet();
       break;
     case 'reset-filters':
       state.filters = { ...DEFAULT_FILTERS };
@@ -1367,7 +1478,7 @@ app.addEventListener('click', (e) => {
       renderMeals();
       break;
     case 'surprise':
-      rollTheDice();
+      rollTheDice(btn);
       break;
     case 'timer': {
       const secs = Number(btn.dataset.secs);
@@ -1384,6 +1495,7 @@ app.addEventListener('click', (e) => {
       if (next === r.servings) delete state.servingsFor[r.id]; else state.servingsFor[r.id] = next;
       persist();
       renderRecipe(r.id);
+      app.querySelectorAll('.stepper output, .ing-amt').forEach((el) => el.classList.add(Number(btn.dataset.d) > 0 ? 'bump-up' : 'bump-down'));
       break;
     }
     case 'serves-reset':
@@ -1402,7 +1514,6 @@ app.addEventListener('click', (e) => {
       const li = btn.closest('.ing');
       li.classList.toggle('ticked', set.has(i));
       btn.setAttribute('aria-pressed', String(set.has(i)));
-      btn.querySelector('.ing-tick').textContent = set.has(i) ? '✔' : '';
       break;
     }
     case 'untick':
@@ -1459,7 +1570,11 @@ app.addEventListener('click', (e) => {
         b.setAttribute('aria-label', on ? 'Remove from saved' : 'Save recipe');
         if (on) { b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop'); }
       });
-      if (viewOf(state.hash) === 'saved') renderSaved();
+      if (viewOf(state.hash) === 'saved') {
+        const card = btn.closest('.pcard, .ocard');
+        if (!on && card && !reduceMotion()) { card.classList.add('leaving'); setTimeout(() => { renderSaved(); afterRender(); }, 240); }
+        else { renderSaved(); afterRender(); }
+      }
       break;
     }
     case 'back':
@@ -1507,11 +1622,7 @@ app.addEventListener('change', (e) => {
 // <details> open/closed memory (the toggle event doesn't bubble, so listen in capture phase)
 app.addEventListener('toggle', (e) => {
   const d = e.target;
-  if (d.dataset && d.dataset.cat) {
-    if (d.open) state.openCats.add(d.dataset.cat); else state.openCats.delete(d.dataset.cat);
-  } else if (d.id === 'staples-details') {
-    state.staplesOpen = d.open;
-  }
+  if (d.id === 'staples-details') state.staplesOpen = d.open;
 }, true);
 
 // =====================================================================
@@ -1549,7 +1660,6 @@ async function init() {
     const [, v, p] = location.hash.split('/');
     history.replaceState(null, '', v === 'recipe' && p ? recipeHref(decodeURIComponent(p)) : v === 'meals' ? '#meals' : '#kitchen');
   }
-  document.getElementById('fab')?.addEventListener('click', rollTheDice);
   state.servingsFor = load('servingsFor', {}) || {};
   state.ticks = load('ticks', {}) || {};
   const sv = load('saved', []);

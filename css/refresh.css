@@ -1,0 +1,206 @@
+/* =====================================================================
+   REFRESH (loaded after magazine.css, before motion.css): modern versions of the older
+   pieces: kitchen aisles, the ingredient search dropdown, the filter sheet, ingredient
+   rows, steppers and pickers.
+   ===================================================================== */
+[hidden] { display: none !important; }
+
+/* ---------- section headings inside cards ---------- */
+.card-paper .section-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.card-paper .section-head h2 { margin: 0; font-size: 1.35rem; }
+.card-paper .section-head .link-btn { min-height: 36px; font-weight: 700; }
+
+/* ---------- My kitchen: aisle tiles ---------- */
+.aisles { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.aisle {
+  position: relative; display: grid; justify-items: center; align-content: center; gap: 6px; min-height: 92px; padding: 12px 6px 10px;
+  border-radius: 16px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink); cursor: pointer; font: inherit; text-align: center;
+}
+.aisle-ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; background: var(--paper); color: var(--tomato); transition: background-color .2s ease, color .2s ease, transform .25s var(--ease-spring, ease); }
+.aisle-name { font-size: .8rem; font-weight: 700; line-height: 1.15; }
+.aisle-count {
+  position: absolute; top: 6px; right: 6px; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+  background: var(--tomato); color: var(--tomato-ink); font-size: .7rem; font-weight: 800; display: grid; place-items: center;
+}
+.aisle.open { background: var(--tomato-soft); border-color: transparent; }
+.aisle.open .aisle-ic { background: var(--tomato); color: var(--tomato-ink); transform: scale(1.06); }
+.aisle-panel { grid-column: 1 / -1; padding: 12px 4px 6px; }
+.aisle-panel.anim { animation: panel-open .3s var(--ease-out, ease) both; transform-origin: top; }
+@keyframes panel-open { from { opacity: 0; transform: translateY(-6px) scaleY(.96); } }
+.aisle-panel .chip .icon { font-size: .9em; }
+
+/* staples: a neat collapsible row */
+#staples { padding-top: 6px; padding-bottom: 6px; }
+#staples-details > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; cursor: pointer; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+#staples-details > summary::-webkit-details-marker { display: none; }
+#staples-details > summary > span:first-child { display: inline-flex; align-items: center; gap: 8px; }
+#staples-details > summary::after { content: ""; width: 9px; height: 9px; border-right: 2px solid var(--ink-soft); border-bottom: 2px solid var(--ink-soft); transform: rotate(45deg) translate(-2px, -2px); transition: transform .25s var(--ease-out, ease); margin-left: auto; }
+#staples-details[open] > summary::after { transform: rotate(225deg) translate(-2px, -2px); }
+#staples-details > summary .count { font-family: var(--font-body); }
+
+/* install card leaving */
+.install-card.leaving { animation: card-out .22s ease both; }
+@keyframes card-out { to { opacity: 0; transform: scale(.97); } }
+
+/* ---------- ingredient search: a floating panel under the box ---------- */
+.search-wrap { position: relative; }
+.search-wrap .suggest {
+  position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 25; margin: 0; padding: 6px; gap: 0;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .4);
+  max-height: min(52vh, 380px); overflow: auto; overscroll-behavior: contain;
+}
+.search-wrap .suggest-item {
+  display: flex; align-items: center; gap: 8px; width: 100%; min-height: 48px; padding: 8px 12px; border: 0; border-radius: 10px;
+  background: transparent; color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.search-wrap .suggest-item:hover, .search-wrap .suggest-item:focus-visible { background: var(--paper-2); }
+.search-wrap .suggest li + li .suggest-item { border-top: 1px solid var(--rule); border-radius: 0; }
+.search-wrap .suggest li + li .suggest-item:hover { border-radius: 10px; border-color: transparent; }
+.suggest-tag { font-size: .82rem; }
+.suggest-empty, .suggest-banned { padding: 12px; }
+
+/* ---------- Cook now: the Filters chip shows how many are on ---------- */
+.qcount { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--tomato); color: var(--tomato-ink); font-size: .72rem; font-weight: 800; margin-left: 2px; }
+.qtile[aria-pressed="true"] .qcount { background: var(--paper); color: var(--ink); }
+.qtile.rolling .qi { animation: dice-roll .38s var(--ease-out, ease); }
+@keyframes dice-roll { 50% { transform: rotate(200deg) scale(1.2); } to { transform: rotate(360deg); } }
+
+/* ---------- the filter sheet ---------- */
+html.sheet-lock, html.sheet-lock body { overflow: hidden; }
+.sheet-wrap { position: fixed; inset: 0; z-index: 60; }
+.sheet-backdrop { position: absolute; inset: 0; background: rgba(12, 9, 7, .45); opacity: 0; transition: opacity .3s ease; backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); }
+.sheet {
+  position: absolute; left: 0; right: 0; bottom: 0; max-height: 86vh; display: flex; flex-direction: column;
+  background: var(--paper); border-radius: 24px 24px 0 0; box-shadow: 0 -10px 40px -10px rgba(0, 0, 0, .35);
+  transform: translateY(100%); transition: transform .34s var(--ease-out, ease); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.sheet-wrap.open .sheet-backdrop { opacity: 1; }
+.sheet-wrap.open .sheet { transform: none; }
+.sheet-grip { width: 42px; height: 5px; border-radius: 999px; background: var(--rule); margin: 10px auto 2px; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 20px 8px; }
+.sheet-head h2 { margin: 0; font-size: 1.5rem; }
+.sheet-body { overflow: auto; padding: 4px 20px 12px; overscroll-behavior: contain; }
+.sheet-foot { padding: 12px 20px 16px; border-top: 1px solid var(--rule); }
+.sheet-foot .btn { width: 100%; min-height: 54px; border-radius: 14px; font-size: 1.02rem; }
+.fgroup { border: 0; margin: 0; padding: 12px 0 6px; }
+.fgroup + .fgroup { border-top: 1px solid var(--rule); }
+.flabel { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); padding: 0; margin-bottom: 8px; }
+.fgroup .hint { margin: -2px 0 8px; font-size: .82rem; }
+.fchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.fchip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .15s var(--ease-out, ease);
+}
+.fchip .icon { color: var(--ink-soft); }
+.fchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.fchip[aria-pressed="true"] .icon { color: var(--paper); }
+.fchip:active { transform: scale(.95); }
+@media (min-width: 700px) {
+  .sheet { left: 50%; right: auto; width: min(560px, calc(100% - 32px)); bottom: 24px; border-radius: 24px; transform: translate(-50%, calc(100% + 40px)); max-height: calc(100vh - 80px); }
+  .sheet-wrap.open .sheet { transform: translate(-50%, 0); }
+}
+
+/* ---------- recipe: ingredient rows ---------- */
+.ing { border-bottom: 1px solid var(--rule); }
+.ing:last-child { border-bottom: 0; }
+.ing-row {
+  display: grid !important; grid-template-columns: 12px 1fr 30px; align-items: start; gap: 12px; width: 100%; padding: 12px 2px;
+  background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; min-height: 48px;
+}
+.ing-dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: var(--basil); }
+.ing.swap .ing-dot { background: var(--swap); }
+.ing.miss .ing-dot { background: var(--miss); }
+.ing.opt .ing-dot { background: transparent; box-shadow: inset 0 0 0 2px var(--rule); }
+.ing-text { display: grid; gap: 3px; min-width: 0; }
+.ing-line { line-height: 1.45; }
+.ing-amt { font-weight: 800; font-variant-numeric: tabular-nums; display: inline-block; }
+.ing-name { font-weight: 500; }
+.ing-note { color: var(--ink-soft); font-size: .92em; }
+.ing-note::before { content: "· "; }
+.ing-opt { color: var(--ink-soft); font-size: .85em; }
+.ing .subline { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-size: .84rem; font-weight: 600; margin: 0; }
+.ing .subline .icon { flex-shrink: 0; }
+.ing.miss .subline { color: var(--miss); }
+.ing.swap .subline { color: var(--swap); }
+.ing-tick {
+  width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--rule); display: grid; place-items: center; color: transparent;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .3s var(--ease-spring, ease);
+}
+.ing.ticked .ing-tick { background: var(--basil); border-color: var(--basil); color: #fff; transform: scale(1.08); animation: none; }
+.ing.ticked .ing-tick .icon { animation: tick-draw .3s var(--ease-out, ease); }
+@keyframes tick-draw { from { transform: scale(.3) rotate(-20deg); opacity: 0; } }
+.ing .ing-line, .ing .subline { transition: opacity .25s ease; }
+.ing.ticked .ing-line { opacity: .45; text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.ing.ticked .subline { opacity: .45; }
+.ing.struck .ing-line { text-decoration: line-through; color: var(--ink-soft); }
+.ing-row:hover .ing-tick { border-color: var(--basil); }
+.cook-ings .ing-row { padding: 10px 0; }
+
+/* servings stepper */
+.scaler { gap: 12px; }
+.stepper { padding: 4px; gap: 2px; border-radius: 14px; background: var(--paper-2); border: 0; }
+.stepper button { width: 40px; height: 40px; border-radius: 10px; border: 0; background: var(--paper); color: var(--tomato); font-size: 1.3rem; font-weight: 700; box-shadow: 0 1px 2px rgba(0, 0, 0, .08); cursor: pointer; }
+.stepper button:active:not(:disabled) { transform: scale(.9); }
+.stepper output { min-width: 5.8em; }
+.bump-up { animation: bump-up .3s var(--ease-out, ease); }
+.bump-down { animation: bump-down .3s var(--ease-out, ease); }
+@keyframes bump-up { from { transform: translateY(6px); opacity: .3; } }
+@keyframes bump-down { from { transform: translateY(-6px); opacity: .3; } }
+
+/* spice level: wrapping pills instead of a cramped bar */
+.spice-control .label { display: flex; align-items: center; gap: 6px; font-weight: 700; margin-bottom: 8px; }
+.segmented { display: flex !important; flex-wrap: wrap; gap: 6px; padding: 0; background: none; border-radius: 0; }
+.segmented button {
+  flex: 0 0 auto; min-height: 38px; padding: 0 14px; border-radius: 999px !important; border: 1px solid var(--rule); background: var(--paper);
+  color: var(--ink); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; box-shadow: none;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .15s ease;
+}
+.segmented button[aria-pressed="true"] { background: var(--tomato); border-color: var(--tomato); color: var(--tomato-ink); box-shadow: none; }
+.segmented button:active { transform: scale(.95); }
+
+/* sort picker: a pill with a chevron instead of a plain box */
+.sort-select {
+  appearance: none; -webkit-appearance: none; min-height: 40px; padding: 0 36px 0 14px; border-radius: 999px; border: 1px solid var(--rule);
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f665d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 16px;
+  color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer;
+}
+.toolbar { margin: 16px 0 12px; }
+
+/* ---------- smooth open/close for expanding sections (where the browser supports it) ---------- */
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  details::details-content { height: 0; overflow: clip; transition: height .3s var(--ease-out, ease), content-visibility .3s allow-discrete; }
+  details[open]::details-content { height: auto; }
+}
+
+/* ---------- bench chips leave with a little shrink ---------- */
+.chip.leaving { animation: chip-out .17s ease-in both; pointer-events: none; }
+@keyframes chip-out { to { opacity: 0; transform: scale(.7); } }
+
+/* ---------- kitchen banner sits above the cards below, so its search dropdown isn't covered ---------- */
+.kitchen-hero { z-index: 5; }
+
+/* ---------- kitchen timers: a compact stack just above the tab bar (out of the way of the page) ---------- */
+.timers { top: auto; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 12px); max-width: 480px; }
+body:has(.sticky-cta.show) .timers { bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 84px); }
+.timer {
+  border-radius: 16px; padding: 6px 6px 6px 14px; border: 0; color: var(--ink);
+  background: linear-gradient(90deg, var(--basil-soft) var(--pct, 0%), var(--paper) var(--pct, 0%));
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .45), 0 0 0 1px var(--rule);
+  animation: timer-in .35s var(--ease-spring, ease) both; transition: background .9s linear;
+}
+@keyframes timer-in { from { opacity: 0; transform: translateY(14px) scale(.96); } }
+.timer.done { animation: timer-ring 1.2s ease-in-out infinite; background: var(--saffron); color: #2a1d05; }
+@keyframes timer-ring { 0%, 100% { transform: none; } 10%, 30% { transform: rotate(-1.5deg); } 20%, 40% { transform: rotate(1.5deg); } 50% { transform: none; } }
+.t-btn { border-radius: 12px; border: 0; background: var(--paper-2); color: var(--ink); }
+.t-btn.primary { border-radius: 12px; }
+/* keep the toast clear of timers */
+body:has(.timer) .toast { bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 150px); }
+.sheet:focus { outline: none; }
+.flabel { margin-top: 0; }
+.flabel { font-family: var(--font-body); }
+.pcard.leaving, .ocard.leaving { animation: card-out .24s ease-in both; pointer-events: none; }
+
+/* long grids: the browser skips drawing cards that are far off screen (smoother scrolling on phones) */
+.pgrid > .pcard { content-visibility: auto; contain-intrinsic-size: auto 290px; }
