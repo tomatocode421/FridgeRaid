@@ -1,43 +1,5 @@
 [
   {
-    "id": "green-curry-chicken-zucchini",
-    "name": "Green Curry with Chicken & Zucchini",
-    "description": "Fragrant coconut curry with zucchini and beans. Fast enough for a weeknight.",
-    "cuisine": "Thai",
-    "mealType": ["dinner"],
-    "servings": 4,
-    "prepMins": 10,
-    "cookMins": 20,
-    "difficulty": "easy",
-    "spice": 2,
-    "emoji": "🍲",
-    "tip": "Taste at the end and balance: more fish sauce for salt, sugar for sweet, lime for zing.",
-    "tags": ["curry", "family", "one-pan"],
-    "diet": ["gluten-free", "dairy-free"],
-    "ingredients": [
-      { "item": "green-curry-paste", "qty": 3, "unit": "tbsp" },
-      { "item": "coconut-milk", "qty": 1, "unit": "can", "note": "400 ml" },
-      { "item": "chicken-thigh", "qty": 600, "unit": "g" },
-      { "item": "zucchini", "qty": 2, "unit": "whole" },
-      { "item": "green-beans", "qty": 150, "unit": "g" },
-      { "item": "fish-sauce", "qty": 1.5, "unit": "tbsp" },
-      { "item": "brown-sugar", "qty": 2, "unit": "tsp" },
-      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
-      { "item": "lime", "qty": 1, "unit": "whole" },
-      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
-      { "item": "basil", "qty": 1, "unit": "handful", "optional": true }
-    ],
-    "swaps": { "chicken-thigh": ["chicken-breast", "prawns", "firm-tofu"], "green-curry-paste": ["red-curry-paste"], "green-beans": ["snow-peas", "broccoli"], "brown-sugar": ["white-sugar"] },
-    "steps": [
-      "Rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
-      "Heat the oil in a wok or deep pan over medium heat. Fry the curry paste for 1 minute until it smells amazing.",
-      "Add half the coconut milk and simmer for 2 minutes until you see oil shimmering on top.",
-      "Add the chicken, cut into bite-sized pieces, and cook for 5 minutes.",
-      "Add the rest of the coconut milk, the zucchini (cut into half-moons) and the beans. Simmer for 6 minutes until the vegetables are just tender.",
-      "Season with fish sauce, sugar and a squeeze of lime. Taste: it should be salty, slightly sweet and spicy. Tear in the basil and serve with rice."
-    ]
-  },
-  {
     "id": "basil-pork-stir-fry",
     "name": "Holy Basil Pork with Fried Egg",
     "description": "A fiery Thai street-food favourite, ready in 15 minutes.",
@@ -74,82 +36,6 @@
       "Add the remaining oil, then the garlic and chilli, and stir for 20 seconds. Add the pork and chopped beans and stir-fry for 4 minutes, breaking up the mince.",
       "Pour in the sauce and toss for 1 minute. Turn off the heat and stir through the basil leaves until they wilt.",
       "Serve over rice with a fried egg on top."
-    ]
-  },
-  {
-    "id": "weeknight-pad-thai",
-    "name": "Weeknight Pad Thai",
-    "description": "Sweet, sour and salty noodles with prawns, egg, crunchy sprouts and peanuts.",
-    "cuisine": "Thai",
-    "mealType": ["dinner"],
-    "servings": 2,
-    "prepMins": 15,
-    "cookMins": 10,
-    "difficulty": "medium",
-    "spice": 1,
-    "emoji": "🍜",
-    "tip": "Have every ingredient lined up beside the stove. Once the wok is hot it's all over in 5 minutes.",
-    "tags": ["stir-fry", "street-food"],
-    "diet": ["dairy-free", "gluten-free"],
-    "ingredients": [
-      { "item": "rice-vermicelli", "qty": 200, "unit": "g", "note": "flat rice noodles are best" },
-      { "item": "prawns", "qty": 250, "unit": "g", "note": "raw, peeled" },
-      { "item": "eggs", "qty": 2, "unit": "whole" },
-      { "item": "garlic", "qty": 2, "unit": "clove" },
-      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
-      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
-      { "item": "lime", "qty": 2, "unit": "whole" },
-      { "item": "bean-sprouts", "qty": 1, "unit": "cup" },
-      { "item": "spring-onion", "qty": 3, "unit": "whole" },
-      { "item": "peanuts", "qty": 0.33, "unit": "cup", "note": "chopped" },
-      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
-      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
-      { "item": "firm-tofu", "qty": 100, "unit": "g", "optional": true }
-    ],
-    "swaps": { "prawns": ["chicken-thigh", "firm-tofu"], "peanuts": ["cashews"] },
-    "steps": [
-      "Soak the noodles in hot water for 8 minutes until just soft, then drain. Mix the fish sauce, sugar and juice of 1 lime.",
-      "Heat the oil in a wok over high heat. Stir-fry the garlic and prawns (and cubed tofu) for 2 minutes until the prawns turn pink.",
-      "Push to one side, crack in the eggs and scramble until just set.",
-      "Add the noodles and sauce and toss for 2 minutes. Add the bean sprouts and spring onion for the last 30 seconds.",
-      "Serve topped with peanuts, chilli flakes and lime wedges."
-    ]
-  },
-  {
-    "id": "tom-kha-gai",
-    "name": "Tom Kha Gai (Coconut Chicken Soup)",
-    "description": "A fragrant, creamy coconut soup with lemongrass, lime and tender chicken.",
-    "cuisine": "Thai",
-    "mealType": ["dinner", "lunch"],
-    "servings": 4,
-    "prepMins": 10,
-    "cookMins": 20,
-    "difficulty": "easy",
-    "spice": 1,
-    "emoji": "🥥",
-    "tip": "Bruise the lemongrass with the back of a knife to release its flavour.",
-    "tags": ["soup", "fragrant"],
-    "diet": ["gluten-free", "dairy-free"],
-    "ingredients": [
-      { "item": "coconut-milk", "qty": 2, "unit": "can" },
-      { "item": "chicken-stock", "qty": 2, "unit": "cup" },
-      { "item": "chicken-thigh", "qty": 400, "unit": "g" },
-      { "item": "mushrooms", "qty": 200, "unit": "g" },
-      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "stalks" },
-      { "item": "ginger", "qty": 5, "unit": "slice" },
-      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
-      { "item": "lime", "qty": 2, "unit": "whole" },
-      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
-      { "item": "red-chilli", "qty": 1, "unit": "whole" },
-      { "item": "makrut-lime-leaves", "qty": 4, "unit": "whole", "optional": true },
-      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
-    ],
-    "swaps": { "chicken-thigh": ["prawns", "firm-tofu"], "chicken-stock": ["vegetable-stock"] },
-    "steps": [
-      "Cut the lemongrass into 5 cm lengths and bruise them. Put in a pot with the stock, coconut milk, ginger slices and torn lime leaves. Simmer gently for 5 minutes.",
-      "Add the thinly sliced chicken and sliced mushrooms and simmer for 10 minutes until cooked.",
-      "Stir in the fish sauce, sugar, juice of 1½ limes and sliced chilli. Taste: it should be creamy, sour and salty.",
-      "Ladle into bowls (leave the lemongrass and ginger behind) and top with coriander and lime wedges."
     ]
   },
   {
@@ -262,5 +148,106 @@
       "Stir the condensed milk into the tea.",
       "Fill two tall glasses with ice, pour in the tea and top each with a splash of milk so it swirls."
     ]
+  },
+  {
+    "id": "pad-thai-wb", "name": "Pad Thai",
+    "description": "A family recipe for Thailand's famous stir-fried rice noodles with tamarind, egg, bean sprouts and peanuts.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 3, "prepMins": 25, "cookMins": 15, "difficulty": "medium", "spice": 2,
+    "tags": ["stir-fry", "street-food"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "rice-vermicelli", "qty": 225, "unit": "g", "note": "flat rice noodles" },
+      { "item": "fish-sauce", "qty": 60, "unit": "ml" },
+      { "item": "white-vinegar", "qty": 50, "unit": "ml", "note": "or rice vinegar" },
+      { "item": "tamarind", "qty": 75, "unit": "ml", "note": "tamarind juice" },
+      { "item": "palm-sugar", "qty": 75, "unit": "ml", "note": "or white sugar" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "chilli-flakes", "qty": 2, "unit": "tsp", "note": "the original uses up to 2 tbsp" },
+      { "item": "prawns", "qty": 225, "unit": "g", "note": "or tofu, chicken or beef" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "shredded, or other veg" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 340, "unit": "g" },
+      { "item": "peanuts", "qty": 0.75, "unit": "cup", "note": "chopped" },
+      { "item": "lime", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "prawns": ["firm-tofu", "chicken-thigh"], "tamarind": ["lime"], "palm-sugar": ["brown-sugar", "white-sugar"] },
+    "steps": [
+      "Soak the noodles in warm water for about 20 minutes and drain (or cover with boiling water for 7 minutes).",
+      "Mix the fish sauce, vinegar, sugar and tamarind in a small bowl.",
+      "Heat the oil in a wok on high and brown the garlic and chilli for a minute.",
+      "Cook the prawns (or other protein) until browned, then add the vegetables and cook until tender.",
+      "Add the noodles. Crack the eggs over them, let them set, then mix through.",
+      "Pour in the sauce, mix well and turn the heat down to medium. Add the spring onions and bean sprouts and stir-fry for 2 minutes more.",
+      "Serve topped with chopped peanuts, coriander and a wedge of lime."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pad Thai", "url": "https://en.wikibooks.org/wiki/Cookbook:Pad_Thai", "revision": 4581549, "extra": "Chilli reduced from the original 2 tbsp." }
+  },
+  {
+    "id": "tom-kha-kai-wb", "name": "Tom Kha Kai",
+    "description": "A Thai coconut chicken soup with the distinctive flavour of galangal ('kha'), lemongrass and lime.",
+    "cuisine": "Thai", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 2,
+    "tags": ["soup", "fragrant"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "coconut-milk", "qty": 600, "unit": "ml" },
+      { "item": "chicken-stock", "qty": 775, "unit": "ml" },
+      { "item": "lemongrass", "qty": 4, "unit": "whole", "note": "stalks, in 2.5 cm pieces" },
+      { "item": "galangal", "qty": 10, "unit": "slice", "note": "thin" },
+      { "item": "red-chilli", "qty": 3, "unit": "whole", "note": "Thai bird's eye, finely chopped" },
+      { "item": "chicken-thigh", "qty": 400, "unit": "g", "note": "cubed" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "quartered" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "peeled and quartered" },
+      { "item": "mushrooms", "qty": 150, "unit": "g", "note": "sliced" },
+      { "item": "white-sugar", "qty": 1.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "lime", "qty": 2, "unit": "whole", "note": "3 tbsp juice" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "coriander", "qty": 4, "unit": "tbsp" }
+    ],
+    "swaps": { "galangal": ["ginger"], "chicken-thigh": ["chicken-breast", "prawns"] },
+    "steps": [
+      "Bring the stock and coconut milk to the boil.",
+      "Add the lemongrass, galangal, chillies, sugar and pepper.",
+      "Add the onion, tomato, chicken and mushrooms.",
+      "Keep at a rolling boil for 4 minutes, then take the pot off the heat.",
+      "Stir in the lime juice and soy sauce, and garnish with coriander and extra chilli."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tom Kha Kai", "url": "https://en.wikibooks.org/wiki/Cookbook:Tom_Kha_Kai", "revision": 4610527 }
+  },
+  {
+    "id": "green-chicken-curry-wb", "name": "Green Chicken Curry with Coconut Milk",
+    "description": "A hearty curry with a fresh homemade green paste, leeks, capsicum and chicken in coconut milk. Serve with rice.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 5, "prepMins": 25, "cookMins": 35, "difficulty": "medium", "spice": 2,
+    "tags": ["curry", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "ground-coriander", "qty": 2, "unit": "tbsp", "note": "or whole coriander seeds, for the paste" },
+      { "item": "black-pepper", "qty": 1, "unit": "tbsp", "note": "peppercorns, for the paste" },
+      { "item": "green-chilli", "qty": 3, "unit": "whole", "note": "for the paste" },
+      { "item": "ginger", "qty": 2, "unit": "tsp", "note": "2 cm, for the paste" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "for the paste" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "2 for the paste, 2 for the chicken" },
+      { "item": "brown-onion", "qty": 0.25, "unit": "whole", "note": "3 tbsp chopped, for the paste" },
+      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "stalks, for the paste" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "leek", "qty": 3, "unit": "whole", "note": "big, coarsely chopped" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole" },
+      { "item": "coconut-milk", "qty": 2, "unit": "can" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "chicken-thigh", "qty": 850, "unit": "g", "note": "cubed" },
+      { "item": "basil", "qty": 1, "unit": "handful" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "to serve" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "leek": ["zucchini", "brown-onion"], "chicken-thigh": ["chicken-breast"] },
+    "steps": [
+      "Grind the paste ingredients (coriander seeds, peppercorns, chillies, ginger, fresh coriander, 2 garlic cloves, onion and lemongrass) together with a mortar and pestle or small blender.",
+      "Fry the curry paste in oil for a couple of minutes in a big pot. Add the leeks and capsicum, then shortly after add the coconut milk. Cover and simmer for 20 to 30 minutes.",
+      "Meanwhile, crush the remaining garlic into a bowl with some soy sauce and mix in the chicken. Leave to marinate, and cook the rice.",
+      "Fry the marinated chicken in oil until cooked.",
+      "Add the chicken to the curry and season with basil, salt and fish sauce to taste. Serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Green Chicken Curry with Coconut Milk", "url": "https://en.wikibooks.org/wiki/Cookbook:Green_Chicken_Curry_with_Coconut_Milk", "revision": 4517539, "extra": "Amounts filled in where the original says 'some'." }
   }
 ]

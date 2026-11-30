@@ -8,6 +8,24 @@ Live at **https://tomatocode421.github.io/FridgeRaid/**. Open it once with inter
 
 **Publishing an update:** commit, then `git push`. GitHub Pages republishes within a minute or two. Phones pick up the new version quietly the next time the app is opened with internet, and show it the time after. If you rename or delete files, also bump `VERSION` in `sw.js`, and add any new `js/` file to its offline list (the validator checks this).
 
+## Recipe and photo sources
+
+Recipes are being moved over to open-licence recipes from the **Wikibooks Cookbook** (CC BY-SA 4.0), with photos from
+**Wikimedia Commons**. See [CREDITS.md](CREDITS.md). To add more:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\fetch-wikibooks.ps1 -TitlesFile titles.txt -Out wb-batch
+```
+Convert the fetched text into recipe JSON (with a `source` entry, plus `"replaces"` to retire an older version), then add them:
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\add-recipes.ps1 -From wb-batch-json
+```
+And fetch their photos (a JSON plan of `{ "id", "file" | "query" }`):
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\fetch-photos.ps1 -Plan photos.json
+```
+Both fetch tools go slowly on purpose: Wikimedia limits how fast anyone can download.
+
 ## Start it on your PC
 
 Double-click **`Start Fridge Raid.cmd`** in this folder. A black window opens and your browser shows the app.

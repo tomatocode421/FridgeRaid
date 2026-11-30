@@ -32,41 +32,6 @@
     ]
   },
   {
-    "id": "anzac-biscuits",
-    "name": "Golden Oat Anzac Biscuits",
-    "description": "Chewy in the middle, crisp at the edges. Makes about 24.",
-    "cuisine": "Australian",
-    "mealType": ["baking", "snack"],
-    "servings": 24,
-    "prepMins": 15,
-    "cookMins": 15,
-    "difficulty": "easy",
-    "spice": 0,
-    "emoji": "🍪",
-    "tip": "Take them out when they still look a little soft. They crisp up on the tray.",
-    "tags": ["batch-cook", "lunchbox", "egg-free"],
-    "diet": ["vegetarian"],
-    "ingredients": [
-      { "item": "rolled-oats", "qty": 1, "unit": "cup" },
-      { "item": "plain-flour", "qty": 1, "unit": "cup" },
-      { "item": "desiccated-coconut", "qty": 0.75, "unit": "cup" },
-      { "item": "brown-sugar", "qty": 0.75, "unit": "cup" },
-      { "item": "butter", "qty": 125, "unit": "g" },
-      { "item": "golden-syrup", "qty": 2, "unit": "tbsp" },
-      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
-      { "item": "water", "qty": 2, "unit": "tbsp" }
-    ],
-    "swaps": { "brown-sugar": ["white-sugar"], "golden-syrup": ["honey", "maple-syrup"] },
-    "steps": [
-      "Heat the oven to 160°C fan-forced and line two trays with baking paper.",
-      "Mix the oats, flour, coconut and brown sugar in a large bowl.",
-      "Melt the butter and golden syrup together in a small saucepan over low heat. Mix the bicarb soda with the water, then stir it into the butter. It will foam up, which is what you want.",
-      "Pour the foaming butter into the dry ingredients and mix well.",
-      "Roll tablespoons of mixture into balls, place them 5 cm apart on the trays and flatten slightly.",
-      "Bake for 12 minutes for chewy biscuits, or 15 minutes for crunchy ones. Cool on the trays for 5 minutes before moving them; they firm up as they cool."
-    ]
-  },
-  {
     "id": "backyard-sausage-sizzle",
     "name": "Backyard Sausage Sizzle",
     "description": "Snags in bread with sticky fried onions. Feeds a crowd for very little.",
@@ -197,43 +162,6 @@
       "Make a well in the middle, pour in most of the milk and mix with a butter knife until it just comes together. Add the rest of the milk if it's dry. Don't overmix.",
       "Pat the dough out to 3 cm thick on a floured bench and cut into rounds. Place them close together on the tray and top with the remaining cheese.",
       "Bake for 15 minutes until risen and golden. They should sound hollow when tapped underneath."
-    ]
-  },
-  {
-    "id": "summer-pavlova",
-    "name": "Summer Pavlova",
-    "description": "Crisp shell, marshmallow centre, piled with cream and fruit. A real weekend project.",
-    "cuisine": "Australian",
-    "mealType": ["dessert"],
-    "servings": 10,
-    "prepMins": 30,
-    "cookMins": 90,
-    "difficulty": "hard",
-    "spice": 0,
-    "emoji": "🍓",
-    "tip": "A cracked pav is a homemade pav. The cream hides everything.",
-    "tags": ["party", "christmas", "weekend"],
-    "diet": ["vegetarian", "gluten-free"],
-    "ingredients": [
-      { "item": "eggs", "qty": 4, "unit": "whole", "note": "whites only, at room temperature" },
-      { "item": "caster-sugar", "qty": 1, "unit": "cup" },
-      { "item": "cornflour", "qty": 2, "unit": "tsp" },
-      { "item": "white-vinegar", "qty": 1, "unit": "tsp" },
-      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
-      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
-      { "item": "strawberries", "qty": 250, "unit": "g" },
-      { "item": "passionfruit", "qty": 2, "unit": "whole", "optional": true },
-      { "item": "kiwifruit", "qty": 2, "unit": "whole", "optional": true }
-    ],
-    "swaps": { "caster-sugar": ["white-sugar"], "white-vinegar": ["lemon"], "strawberries": ["blueberries", "mango", "frozen-berries"] },
-    "steps": [
-      "Heat the oven to 120°C fan-forced. Draw a 20 cm circle on baking paper, flip it over and put it on a tray.",
-      "Separate the eggs, saving the yolks for something else. Make sure there's no yolk at all in the whites.",
-      "Beat the whites with an electric mixer until soft peaks form. Add the sugar one spoonful at a time, beating for about 8 minutes until the mixture is thick and glossy and the sugar has dissolved. Rub a little between your fingers: it shouldn't feel gritty.",
-      "Beat in the cornflour, vinegar and vanilla.",
-      "Spoon the meringue onto the circle, building up the sides slightly higher than the middle.",
-      "Bake for 1 hour 30 minutes, then turn the oven off and leave the pavlova inside with the door shut until completely cool (a few hours, or overnight).",
-      "Just before serving, whip the cream to soft peaks, spread it over the top and pile on sliced strawberries, kiwifruit and passionfruit pulp."
     ]
   },
   {
@@ -371,41 +299,6 @@
     ]
   },
   {
-    "id": "sticky-date-pudding",
-    "name": "Sticky Date Pudding",
-    "description": "Soft date sponge drowned in hot butterscotch sauce. Pure winter comfort.",
-    "cuisine": "Australian",
-    "mealType": ["dessert"],
-    "servings": 8,
-    "prepMins": 20,
-    "cookMins": 35,
-    "difficulty": "medium",
-    "spice": 0,
-    "emoji": "🍮",
-    "tip": "Poke holes in the warm pudding and pour over some sauce so it soaks right in.",
-    "tags": ["comfort", "dinner-party", "winter"],
-    "diet": ["vegetarian"],
-    "ingredients": [
-      { "item": "dates", "qty": 200, "unit": "g", "note": "pitted, chopped" },
-      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
-      { "item": "water", "qty": 1, "unit": "cup", "note": "boiling" },
-      { "item": "butter", "qty": 160, "unit": "g", "note": "divided" },
-      { "item": "brown-sugar", "qty": 1.5, "unit": "cup", "note": "divided" },
-      { "item": "eggs", "qty": 2, "unit": "whole" },
-      { "item": "self-raising-flour", "qty": 1, "unit": "cup" },
-      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
-      { "item": "vanilla-ice-cream", "qty": 1, "unit": "cup", "optional": true }
-    ],
-    "swaps": {},
-    "steps": [
-      "Heat the oven to 170°C fan-forced and grease a 20 cm square tin. Pour the boiling water over the dates and bicarb and leave for 10 minutes.",
-      "Beat 60 g butter with ½ cup brown sugar until pale. Beat in the eggs, then fold in the flour and the date mixture.",
-      "Pour into the tin and bake for 35 minutes until a skewer comes out clean.",
-      "For the sauce, melt the remaining butter and sugar with the cream and simmer for 4 minutes until glossy.",
-      "Cut the pudding into squares, pour over the hot sauce and serve with ice cream."
-    ]
-  },
-  {
     "id": "aussie-big-brekkie",
     "name": "Aussie Big Brekkie",
     "description": "Eggs, bacon, snags, mushrooms and grilled tomato. The weekend fry-up for two.",
@@ -484,5 +377,116 @@
       "Divide the lettuce between four glasses. Top with diced avocado and the prawns.",
       "Spoon over the sauce, dust with paprika and serve with lemon wedges."
     ]
+  },
+  {
+    "id": "anzac-biscuits-wb", "name": "Anzac Biscuits",
+    "description": "Chewy, crisp oat biscuits linked with the Anzac troops at Gallipoli, made to keep well on the long journey to loved ones overseas.",
+    "cuisine": "Australian", "mealType": ["baking", "snack"], "servings": 30, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0,
+    "tags": ["batch-cook", "lunchbox", "egg-free"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup", "note": "white or brown" },
+      { "item": "rolled-oats", "qty": 2, "unit": "cup" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup" },
+      { "item": "golden-syrup", "qty": 4, "unit": "tbsp" },
+      { "item": "butter", "qty": 225, "unit": "g" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 2, "unit": "tbsp" }
+    ],
+    "swaps": { "white-sugar": ["brown-sugar"], "golden-syrup": ["honey"] },
+    "steps": [
+      "Mix the flour, sugar, oats and coconut in a bowl.",
+      "Melt the golden syrup and butter in a saucepan. Add the bicarb soda and water to the syrup mixture.",
+      "Mix the wet and dry ingredients together, adding a little more water if needed.",
+      "Roll the mixture into small balls and flatten them on lined oven trays.",
+      "Bake at 150°C for about 20 minutes, or until golden brown."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Anzac Biscuits I", "url": "https://en.wikibooks.org/wiki/Cookbook:Anzac_Biscuits_I", "revision": 4540878 }
+  },
+  {
+    "id": "pavlova-wb", "name": "Pavlova",
+    "description": "A light, fluffy meringue dessert named after the ballerina Anna Pavlova, with a crisp shell and a soft, marshmallowy middle.",
+    "cuisine": "Australian", "mealType": ["dessert"], "servings": 8, "prepMins": 20, "cookMins": 45, "difficulty": "medium", "spice": 0,
+    "tags": ["party", "christmas"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "whites only" },
+      { "item": "water", "qty": 3, "unit": "tbsp" },
+      { "item": "caster-sugar", "qty": 250, "unit": "g" },
+      { "item": "salt", "unit": "pinch" },
+      { "item": "white-vinegar", "qty": 1, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "cornflour", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp", "note": "to taste" },
+      { "item": "strawberries", "qty": 250, "unit": "g", "note": "or any cut fruit and berries" }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"], "strawberries": ["kiwifruit", "passionfruit", "blueberries", "mango"] },
+    "steps": [
+      "Whip the egg whites and salt until very stiff. Add the water and beat again, then fold in the caster sugar, vanilla and vinegar (and cornflour, if using). Whip until the mixture holds its shape in sharp peaks.",
+      "Spread the mixture onto a baking tray lined with baking paper.",
+      "Slow-bake at 150°C for about 45 minutes to dry it out. This gives a crisp, crunchy shell while the inside stays soft and moist. Let it cool.",
+      "Whip the cream with the icing sugar to medium peaks and spread it over the meringue.",
+      "Arrange the fruit on top of the cream and serve straight away."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pavlova", "url": "https://en.wikibooks.org/wiki/Cookbook:Pavlova", "revision": 4587394 }
+  },
+  {
+    "id": "sticky-date-pudding-wb", "name": "Sticky Date Pudding",
+    "description": "A favourite Australian winter pudding: a light date sponge soaked with brown sugar syrup and served with cream.",
+    "cuisine": "Australian", "mealType": ["dessert"], "servings": 12, "prepMins": 30, "cookMins": 85, "difficulty": "medium", "spice": 0,
+    "tags": ["comfort", "winter", "party"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "brown-sugar", "qty": 2, "unit": "cup", "note": "for the syrup" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "for the syrup, plus extra for the dates" },
+      { "item": "dates", "qty": 1, "unit": "cup", "note": "pitted" },
+      { "item": "bicarb-soda", "qty": 2, "unit": "tsp", "note": "1 for the dates, 1 for the flour" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "mixed-spice", "qty": 2, "unit": "tsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "at room temperature" },
+      { "item": "caster-sugar", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "thickened-cream", "qty": 500, "unit": "ml", "note": "to serve", "optional": true }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"], "mixed-spice": ["ground-cinnamon"] },
+    "steps": [
+      "For the syrup, stir the brown sugar and water over gentle heat until the sugar dissolves. Set aside to cool.",
+      "Roughly chop the dates and put them in a saucepan with 1 tsp bicarb soda and just enough water to cover. Bring to the boil and simmer for 1 minute; it will froth up. Take it off the heat once the foam reaches the top of the pan and set aside to cool.",
+      "Heat the oven to 180°C and line and grease a large cake tin.",
+      "Sift the flour, remaining bicarb soda, salt and mixed spice together twice.",
+      "Beat the eggs lightly, then add the caster sugar and whip as for a sponge until really light and fluffy.",
+      "Gently fold in the oil and vanilla, then the sifted flour, then the cooled dates. Don't over-mix or you'll lose the air.",
+      "Pour into the tin and bake for 80 to 90 minutes, not too high in the oven, until a skewer comes out clean. (A fan-forced oven may need a little less time.)",
+      "Poke lots of holes in the hot pudding with a skewer and pour over about 1 cup of the syrup so it soaks in. Slice and serve straight away with cream or ice cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sticky Date Pudding", "url": "https://en.wikibooks.org/wiki/Cookbook:Sticky_Date_Pudding", "revision": 4587311 }
+  },
+  {
+    "id": "aussie-rissoles-wb",
+    "name": "Rissoles",
+    "description": "A hugely popular traditional Australian dish of thick, crunchy-edged beef patties. Great with veg, chips or in a rissole burger.",
+    "cuisine": "Australian", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "tags": ["family", "kid-friendly", "budget"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 1, "unit": "kg" },
+      { "item": "breadcrumbs", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup", "note": "or gravy powder, for rolling" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp", "note": "or your favourite herbs" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "dried-thyme": ["dried-oregano", "parsley"], "beef-mince": ["lamb-mince", "pork-mince"] },
+    "steps": [
+      "Put the mince in a mixing bowl with the eggs, breadcrumbs and your favourite herbs and seasonings.",
+      "Mix thoroughly, then take a handful and shape it into a very thick patty. Repeat with the rest.",
+      "Roll each rissole in flour or gravy powder.",
+      "Cook in a frying pan with the oil over medium heat (or in the oven or on a grill) until cooked through and crunchy outside, about 6 to 7 minutes each side.",
+      "Serve with vegetables, hot chips or salad, or on bread or toast as rissole burgers."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rissoles", "url": "https://en.wikibooks.org/wiki/Cookbook:Rissoles", "revision": 4513546 }
   }
 ]

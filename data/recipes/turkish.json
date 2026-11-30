@@ -129,5 +129,34 @@
       "Toss together with the lemon juice, oil and a good pinch of salt.",
       "Sprinkle with sumac and serve straight away."
     ]
+  },
+  {
+    "id": "menemen-wb",
+    "name": "Menemen",
+    "description": "Turkish eggs scrambled into softened onion, green capsicum and tomato. A breakfast or lunch dish served with bread.",
+    "cuisine": "Turkish", "mealType": ["breakfast", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0,
+    "tags": ["brunch", "one-pan"], "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole" },
+      { "item": "tomato", "qty": 4, "unit": "whole" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "paprika", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "pita-bread", "qty": 2, "unit": "whole", "note": "Turkish bread, to serve", "optional": true }
+    ],
+    "swaps": { "green-capsicum": ["red-capsicum"], "tomato": ["canned-tomatoes"] },
+    "steps": [
+      "Peel, seed and dice the tomatoes (or simply grate them on a box grater).",
+      "Dice the onions and capsicum and cook in the olive oil until tender.",
+      "Add the oregano and paprika, if using.",
+      "Add the tomatoes and cook for 5 minutes. Stir in the parsley and season with salt and pepper.",
+      "Beat the eggs, pour over the mixture and stir until just cooked. Serve with Turkish bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Menemen (Eggs with Onion, Green Pepper, and Tomato)", "url": "https://en.wikibooks.org/wiki/Cookbook:Menemen_(Eggs_with_Onion,_Green_Pepper,_and_Tomato)", "revision": 4524815 }
   }
 ]

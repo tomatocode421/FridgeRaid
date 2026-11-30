@@ -70,37 +70,6 @@
     ]
   },
   {
-    "id": "spanish-potato-tortilla",
-    "name": "Spanish Potato Tortilla",
-    "description": "A thick, golden omelette of slow-cooked potato and onion. Lovely warm or cold.",
-    "cuisine": "Spanish",
-    "mealType": ["lunch", "breakfast", "snack"],
-    "servings": 6,
-    "prepMins": 15,
-    "cookMins": 35,
-    "difficulty": "medium",
-    "spice": 0,
-    "emoji": "🍳",
-    "tip": "Flip it with confidence onto a plate. Hesitating is how tortillas end up on the floor.",
-    "tags": ["picnic", "make-ahead", "budget"],
-    "diet": ["vegetarian", "gluten-free", "dairy-free"],
-    "ingredients": [
-      { "item": "potatoes", "qty": 600, "unit": "g" },
-      { "item": "brown-onion", "qty": 1, "unit": "whole" },
-      { "item": "eggs", "qty": 6, "unit": "whole" },
-      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
-      { "item": "salt", "qty": 1, "unit": "tsp" }
-    ],
-    "swaps": { "brown-onion": ["red-onion"] },
-    "steps": [
-      "Peel and thinly slice the potatoes and onion. Heat the oil in a 24 cm non-stick frying pan over medium-low heat.",
-      "Add the potatoes, onion and salt. Cook gently for 20 minutes, turning now and then, until completely soft but not browned.",
-      "Beat the eggs in a large bowl. Drain the potatoes (keep the oil), then stir them into the eggs and leave for 5 minutes.",
-      "Heat 2 tablespoons of the saved oil in the pan. Pour in the mixture and cook on low for 8 minutes until the edges set.",
-      "Put a large plate over the pan, flip the tortilla onto it, then slide it back in. Cook for 4 minutes more. Rest for 5 minutes before slicing."
-    ]
-  },
-  {
     "id": "cinnamon-churros-chocolate",
     "name": "Cinnamon Churros with Chocolate Sauce",
     "description": "Crisp, sugary piped doughnuts with a thick dipping chocolate. Makes about 20.",
@@ -136,32 +105,6 @@
     ]
   },
   {
-    "id": "gambas-al-ajillo",
-    "name": "Sizzling Garlic Prawns",
-    "description": "Prawns cooked in bubbling garlic and chilli oil. Have bread ready for mopping.",
-    "cuisine": "Spanish", "mealType": ["dinner", "snack"], "servings": 2, "prepMins": 10, "cookMins": 6, "difficulty": "easy", "spice": 1,
-    "emoji": "🦐", "tip": "Take the prawns off the heat the moment they curl and turn pink. They keep cooking in the hot oil.",
-    "tags": ["tapas", "quick", "date-night"], "diet": ["gluten-free", "dairy-free"],
-    "ingredients": [
-      { "item": "prawns", "qty": 500, "unit": "g", "note": "raw, peeled" },
-      { "item": "garlic", "qty": 6, "unit": "clove" },
-      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
-      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
-      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
-      { "item": "lemon", "qty": 0.5, "unit": "whole" },
-      { "item": "salt", "unit": "to taste" },
-      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true },
-      { "item": "baguette", "qty": 0.5, "unit": "whole", "optional": true }
-    ],
-    "swaps": { "chilli-flakes": ["red-chilli"] },
-    "steps": [
-      "Pat the prawns dry and season with salt.",
-      "Warm the oil with the sliced garlic and chilli flakes in a frying pan over medium-low heat for 3 minutes, until the garlic is pale gold.",
-      "Turn the heat up, add the prawns and paprika and cook for 2 to 3 minutes, turning once, until just pink.",
-      "Squeeze over the lemon, scatter with parsley and serve sizzling with bread."
-    ]
-  },
-  {
     "id": "spanish-chicken-and-rice",
     "name": "One-Pan Spanish Chicken & Rice",
     "description": "Smoky, golden paella-style rice with chicken, capsicum and peas, all in one pan.",
@@ -192,5 +135,52 @@
       "Cook on low, without stirring, for 20 minutes. Scatter the peas over for the last 5 minutes.",
       "Rest for 5 minutes, then serve with lemon wedges."
     ]
+  },
+  {
+    "id": "gambas-al-ajillo-wb", "name": "Gambas al Ajillo (Garlic Prawns)",
+    "description": "A popular Spanish tapas dish of prawns cooked in garlic, olive oil, paprika and sherry.",
+    "cuisine": "Spanish", "mealType": ["dinner", "snack"], "servings": 3, "prepMins": 10, "cookMins": 5, "difficulty": "easy", "spice": 0,
+    "tags": ["tapas", "quick"], "diet": ["gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "prawns", "qty": 450, "unit": "g", "note": "raw, peeled" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "large, finely minced" },
+      { "item": "paprika", "qty": 1, "unit": "tsp", "note": "sweet Spanish" },
+      { "item": "dry-sherry", "qty": 75, "unit": "ml", "note": "or brandy" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "parsley", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "about 30 ml juice" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "dry-sherry": ["white-wine"] },
+    "steps": [
+      "Warm the olive oil in a heavy frying pan over medium heat. Add the garlic and cook for about a minute, until it just starts to brown. Don't let it burn.",
+      "Turn the heat to high and add the prawns, lemon juice, sherry and paprika. Stir well, then cook, stirring briskly, until the prawns turn pink and curl (about 3 minutes).",
+      "Take off the heat and tip the prawns with their oil and sauce onto a warm plate, or serve straight from the pan.",
+      "Season with salt and pepper and sprinkle with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gambas al Ajillo (Garlic Shrimp)", "url": "https://en.wikibooks.org/wiki/Cookbook:Gambas_al_Ajillo_(Garlic_Shrimp)", "revision": 4533840 }
+  },
+  {
+    "id": "tortilla-de-patatas-wb", "name": "Tortilla de Patatas",
+    "description": "The Spanish potato omelette: just potatoes, eggs, olive oil and salt. Served hot or cold, often as tapas.",
+    "cuisine": "Spanish", "mealType": ["lunch", "dinner", "snack"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "medium", "spice": 0,
+    "tags": ["tapas", "picnic", "budget"], "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1.2, "unit": "kg" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "olive-oil", "qty": 2, "unit": "cup", "note": "for frying (most is drained off)" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Peel the potatoes and cut into small cubes or thin slices. Sprinkle with salt and let any excess water drain while you heat the oil to about 175°C in a large frying pan.",
+      "Fry the potatoes until very slightly golden. (For a drier, thicker tortilla, turn the heat down and cook them gently until soft.)",
+      "Drain the potatoes. Beat the eggs with salt to taste, mix in the potatoes and leave to soak for 10 minutes.",
+      "Heat 1 tbsp of the oil in a smaller frying pan until smoking hot, then add the potato and egg mixture. Shake the pan so it doesn't stick or burn.",
+      "After a few minutes, turn the omelette over using a flat lid or large plate, and cook until golden on the other side.",
+      "Serve hot or cold with a salad."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tortilla de Patatas", "url": "https://en.wikibooks.org/wiki/Cookbook:Tortilla_de_Patatas", "revision": 4517810 }
   }
 ]

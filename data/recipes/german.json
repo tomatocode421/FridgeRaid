@@ -124,5 +124,38 @@
       "Heat the oil in a large frying pan over medium-high heat. Drop in heaped tablespoons, flatten, and fry for 4 minutes on each side until crisp and golden. Drain on paper towel.",
       "Serve hot with apple sauce and a dollop of sour cream."
     ]
+  },
+  {
+    "id": "german-potato-salad-wb",
+    "name": "German Potato Salad",
+    "description": "A warm, tangy potato salad with crispy bacon and a vinegar dressing. Usually served warm.",
+    "cuisine": "German", "mealType": ["side", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 0,
+    "tags": ["salad", "bbq"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 790, "unit": "g", "note": "red-skinned" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "mayonnaise", "qty": 1, "unit": "tbsp" },
+      { "item": "apple-cider-vinegar", "qty": 5, "unit": "tbsp" },
+      { "item": "white-wine", "qty": 2, "unit": "tbsp", "note": "Riesling" },
+      { "item": "beef-stock", "qty": 4, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 4, "unit": "tbsp" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole", "note": "8 tbsp chopped" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp", "note": "coarse" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole" },
+      { "item": "bacon", "qty": 113, "unit": "g", "note": "chopped" }
+    ],
+    "swaps": { "beef-stock": ["chicken-stock"], "white-wine": ["white-vinegar"] },
+    "steps": [
+      "Peel and thinly slice the potatoes and boil for about 17 minutes, until done but still a little firm. Drain and set aside.",
+      "Cook the bacon until crisp, then crumble or chop it.",
+      "Mix a little of the bacon fat with the flour, breaking up any lumps, and cook briefly without browning.",
+      "Add the bacon and all the remaining ingredients and mix. Cook on low heat for 20 minutes, until smooth.",
+      "Pour the sauce over the potatoes and stir gently. Serve warm, at room temperature or cold."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "German Potato Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:German_Potato_Salad", "revision": 4613709 }
   }
 ]

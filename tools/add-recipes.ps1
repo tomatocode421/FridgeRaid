@@ -11,8 +11,30 @@ $recipeDir = Join-Path $root 'data\recipes'
 $enc = New-Object System.Text.UTF8Encoding($false)
 $added = 0
 
+# A new recipe can say "replaces": ["old-id", ...] to retire older versions of the same dish.
+function Remove-RecipeById([string]$id) {
+  foreach ($file in Get-ChildItem $recipeDir -Filter *.json | Where-Object { $_.Name -ne 'index.json' }) {
+    $text = [IO.File]::ReadAllText($file.FullName, [Text.Encoding]::UTF8).Replace("`r`n", "`n")
+    $rx = New-Object System.Text.RegularExpressions.Regex('(?ms)^  \{\s*\n\s*"id": "' + [regex]::Escape($id) + '",.*?^  \}(,[ \t]*\n)?')
+    if ($rx.IsMatch($text)) {
+      $text = $rx.Replace($text, '', 1)
+      $text = [regex]::Replace($text, ',\s*\n\]', "`n]")
+      if ($text -match '^\s*\[\s*\]\s*$') { Remove-Item $file.FullName; "  - removed $id (and its now-empty $($file.Name))" }
+      else { [IO.File]::WriteAllText($file.FullName, $text, $enc); "  - retired $id from $($file.Name)" }
+      return
+    }
+  }
+  "  ! couldn't find $id to retire"
+}
+
 Get-ChildItem $From -Filter *.json | Sort-Object Name | ForEach-Object {
   $newText = [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8).Trim()
+  foreach ($m in [regex]::Matches($newText, '"replaces":\s*\[([^\]]*)\]')) {
+    foreach ($old in [regex]::Matches($m.Groups[1].Value, '"([^"]+)"')) { Remove-RecipeById $old.Groups[1].Value }
+  }
+  $newText = [regex]::Replace($newText, '"replaces":\s*\[[^\]]*\],\s*', '')
+  # every Wikibooks-based recipe carries its licence and authorship with it
+  $newText = $newText.Replace('"source": { "site": "Wikibooks Cookbook",', '"source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0",')
   ConvertFrom-Json -InputObject $newText | Out-Null   # stop early if the batch file isn't valid JSON
   if (-not $newText.StartsWith('[') -or -not $newText.EndsWith(']')) { throw "$($_.Name) must be a JSON list: [ ... ]" }
   $count = ([regex]::Matches($newText, '"id":')).Count
@@ -34,7 +56,7 @@ Get-ChildItem $From -Filter *.json | Sort-Object Name | ForEach-Object {
 $indexPath = Join-Path $recipeDir 'index.json'
 $index = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($indexPath, [Text.Encoding]::UTF8))
 $files = New-Object System.Collections.Generic.List[string]
-foreach ($f in $index.files) { $files.Add($f) }
+foreach ($f in $index.files) { if (Test-Path (Join-Path $recipeDir $f)) { $files.Add($f) } }
 Get-ChildItem $recipeDir -Filter *.json | Where-Object { $_.Name -ne 'index.json' } | Sort-Object Name | ForEach-Object { if (-not $files.Contains($_.Name)) { $files.Add($_.Name) } }
 $lines = ($files | ForEach-Object { '    "' + $_ + '"' }) -join ",`n"
 $json = "{`n  `"why`": `"$($index.why)`",`n  `"files`": [`n$lines`n  ]`n}`n"

@@ -96,6 +96,16 @@
     "pork-belly": ["pork-shoulder"],
     "makrut-lime-leaves": ["lime"],
     "vanilla-ice-cream": ["thickened-cream"],
-    "strawberry-jam": ["honey"]
+    "strawberry-jam": ["honey"],
+    "palm-sugar": ["brown-sugar"],
+    "galangal": ["ginger"],
+    "tamarind": ["lime"],
+    "dry-sherry": ["white-wine", "mirin"],
+    "sake": ["mirin", "dry-sherry"],
+    "harissa": ["chilli-powder", "sriracha"],
+    "preserved-lemon": ["lemon"],
+    "okonomiyaki-sauce": ["bbq-sauce"],
+    "malt-vinegar": ["white-vinegar"],
+    "mixed-spice": ["ground-cinnamon"]
   }
 }

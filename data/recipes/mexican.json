@@ -38,43 +38,6 @@
     ]
   },
   {
-    "id": "black-bean-huevos-rancheros",
-    "name": "Black Bean Huevos Rancheros",
-    "description": "Eggs cooked in a spicy tomato and bean sauce, scooped up with warm tortillas.",
-    "cuisine": "Mexican",
-    "mealType": ["breakfast", "lunch"],
-    "servings": 2,
-    "prepMins": 10,
-    "cookMins": 20,
-    "difficulty": "easy",
-    "spice": 1,
-    "emoji": "🍳",
-    "tip": "Lid on is the secret to set whites and runny yolks.",
-    "tags": ["brunch", "one-pan"],
-    "diet": ["vegetarian"],
-    "ingredients": [
-      { "item": "eggs", "qty": 4, "unit": "whole" },
-      { "item": "canned-black-beans", "qty": 1, "unit": "can", "note": "400 g, drained" },
-      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
-      { "item": "brown-onion", "qty": 1, "unit": "whole" },
-      { "item": "garlic", "qty": 2, "unit": "clove" },
-      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
-      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
-      { "item": "tortillas", "qty": 4, "unit": "whole" },
-      { "item": "salt", "unit": "to taste" },
-      { "item": "red-chilli", "qty": 1, "unit": "whole", "optional": true },
-      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true },
-      { "item": "feta", "qty": 50, "unit": "g", "optional": true }
-    ],
-    "swaps": { "canned-black-beans": ["canned-kidney-beans"], "red-chilli": ["chilli-flakes"] },
-    "steps": [
-      "Dice the onion and fry it in the oil in a frying pan over medium heat for 5 minutes until soft. Add the garlic, chilli and cumin and cook for 1 minute.",
-      "Add the tomatoes and beans, season, and simmer for 8 minutes until thickened.",
-      "Make four hollows in the sauce and crack an egg into each. Cover with a lid and cook for 5 minutes, until the whites are set but the yolks are still runny.",
-      "Warm the tortillas. Scatter the eggs with coriander and crumbled feta and serve straight from the pan."
-    ]
-  },
-  {
     "id": "big-batch-chilli-con-carne",
     "name": "Big-Batch Chilli Con Carne",
     "description": "A rich, smoky beef and bean chilli. Freeze portions for nights you can't be bothered cooking.",
@@ -115,37 +78,6 @@
       "Stir in the tomato paste, then the tinned tomatoes, beans and stock. Season, bring to a simmer, then cook on low, partly covered, for 1 hour, stirring now and then.",
       "About 20 minutes before it's ready, rinse the rice and simmer it with 3 cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
       "Stir the chocolate into the chilli if using. Serve over rice with sour cream."
-    ]
-  },
-  {
-    "id": "chunky-guacamole",
-    "name": "Chunky Guacamole",
-    "description": "Ripe avo, lime, onion and chilli, mashed just enough. Grab the corn chips.",
-    "cuisine": "Mexican",
-    "mealType": ["snack", "side"],
-    "servings": 4,
-    "prepMins": 10,
-    "cookMins": 0,
-    "difficulty": "easy",
-    "spice": 1,
-    "emoji": "🥑",
-    "tip": "Press plastic wrap right onto the surface to stop it browning if you're making it ahead.",
-    "tags": ["no-cook", "party", "dip"],
-    "diet": ["vegan", "gluten-free", "dairy-free"],
-    "ingredients": [
-      { "item": "avocado", "qty": 3, "unit": "whole" },
-      { "item": "lime", "qty": 1, "unit": "whole" },
-      { "item": "red-onion", "qty": 0.25, "unit": "whole" },
-      { "item": "tomato", "qty": 1, "unit": "whole" },
-      { "item": "green-chilli", "qty": 1, "unit": "whole" },
-      { "item": "salt", "unit": "to taste" },
-      { "item": "coriander", "qty": 1, "unit": "handful", "optional": true }
-    ],
-    "swaps": { "lime": ["lemon"], "green-chilli": ["red-chilli", "chilli-flakes"] },
-    "steps": [
-      "Very finely chop the onion and chilli. Put them in a bowl with the lime juice and a good pinch of salt and leave for 2 minutes.",
-      "Add the avocado flesh and mash roughly with a fork, keeping some chunks.",
-      "Fold in the diced tomato (seeds removed) and chopped coriander. Taste and add more salt or lime."
     ]
   },
   {
@@ -243,27 +175,78 @@
     ]
   },
   {
-    "id": "cinnamon-rice-horchata",
-    "name": "Cinnamon Rice Horchata",
-    "description": "A creamy, cinnamon-spiced rice drink served over lots of ice.",
-    "cuisine": "Mexican", "mealType": ["drink"], "servings": 6, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 0,
-    "emoji": "🥛", "tip": "Soak the rice overnight in the fridge for the smoothest, creamiest horchata.",
-    "tags": ["make-ahead", "summer", "no-cook"], "diet": ["vegetarian", "gluten-free"],
+    "id": "huevos-rancheros-wb", "name": "Huevos Rancheros",
+    "description": "'Ranch-style eggs': a traditional Mexican country breakfast of fried eggs on tortillas under a warm tomato and chilli sauce.",
+    "cuisine": "Mexican", "mealType": ["breakfast", "lunch"], "servings": 2, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 1,
+    "tags": ["brunch"], "diet": ["vegetarian", "dairy-free"],
     "ingredients": [
-      { "item": "white-rice", "qty": 0.75, "unit": "cup", "note": "uncooked" },
-      { "item": "water", "qty": 4, "unit": "cup" },
-      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
-      { "item": "milk", "qty": 1, "unit": "cup" },
-      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
-      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
-      { "item": "ice", "qty": 2, "unit": "cup" }
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "optional": true },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "chopped, to taste" },
+      { "item": "chilli-powder", "unit": "pinch" },
+      { "item": "tomato", "qty": 4, "unit": "whole", "note": "roma, peeled, seeded and chopped" },
+      { "item": "tortillas", "qty": 2, "unit": "whole", "note": "corn" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "optional": true }
     ],
-    "swaps": { "milk": ["coconut-milk"] },
+    "swaps": { "tomato": ["canned-tomatoes"], "coriander": ["parsley"] },
     "steps": [
-      "Soak the rice and cinnamon in 2 cups of the water for at least 4 hours, or overnight.",
-      "Blend the rice and its soaking water for 2 minutes until as smooth as possible.",
-      "Strain through a fine sieve (or a clean tea towel) into a jug, pressing out all the liquid.",
-      "Stir in the remaining water, the milk, sugar and vanilla. Serve over ice with an extra dusting of cinnamon."
-    ]
+      "For the ranchero sauce, heat 1 tbsp oil in a frying pan over medium-high heat. Add the onion (and garlic) and cook until soft but not brown, 4 to 5 minutes.",
+      "Add the tomatoes, chilli, chilli powder, salt and pepper and reduce to a simmer. Simmer for about 10 minutes, until the sauce starts to thicken.",
+      "Stir in the coriander, turn off the heat and cover to keep warm.",
+      "In another pan, lightly fry the tortillas in 1 tbsp oil. Remove and drain.",
+      "Add more oil if needed and fry the eggs sunny-side up. Put the eggs on the tortillas and cover with the ranchero sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Huevos Rancheros", "url": "https://en.wikibooks.org/wiki/Cookbook:Huevos_Rancheros", "revision": 4511733 }
+  },
+  {
+    "id": "chunky-guacamole-wb", "name": "Chunky Guacamole",
+    "description": "Diced avocado tossed with lime juice and fresh salsa. Chunky rather than smooth.",
+    "cuisine": "Mexican", "mealType": ["snack", "side"], "servings": 4, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 1,
+    "tags": ["no-cook", "party", "dip"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "avocado", "qty": 3, "unit": "whole", "note": "ripe" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "about 2 tbsp juice" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "for the salsa fresca" },
+      { "item": "red-onion", "qty": 0.25, "unit": "whole", "note": "for the salsa fresca" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "for the salsa fresca" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "for the salsa fresca" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "swaps": { "lime": ["lemon"] },
+    "steps": [
+      "Make about 1 cup of salsa fresca: finely dice the tomatoes, onion and chilli, chop the coriander and mix with a pinch of salt.",
+      "Peel and dice the avocados.",
+      "Sprinkle the avocado with the lime juice.",
+      "Add the salsa fresca and toss to mix."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chunky Guacamole", "url": "https://en.wikibooks.org/wiki/Cookbook:Chunky_Guacamole", "revision": 4523970, "extra": "Salsa fresca ingredients added from the linked Wikibooks salsa fresca recipe." }
+  },
+  {
+    "id": "horchata-wb", "name": "Horchata",
+    "description": "A Mexican almond and rice drink, soaked overnight with cinnamon and lime peel and served cold.",
+    "cuisine": "Mexican", "mealType": ["drink"], "servings": 8, "prepMins": 20, "cookMins": 0, "difficulty": "easy", "spice": 0,
+    "tags": ["make-ahead", "summer", "no-cook"], "diet": ["vegan", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 90, "unit": "g", "note": "uncooked" },
+      { "item": "almonds", "qty": 90, "unit": "g", "note": "blanched and peeled" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp", "note": "or 1 cinnamon stick" },
+      { "item": "water", "qty": 3.25, "unit": "l", "note": "about 2¾ cups hot, the rest cold" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "3 strips of peel" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup", "note": "or to taste" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Blitz the rice in a blender until finely ground.",
+      "Tip into a bowl with the almonds, cinnamon and lime peel, and stir in 2¾ cups of hot water. Cover and leave for at least 6 hours, or overnight.",
+      "Blend the mixture for 3 to 4 minutes until it no longer feels gritty. Add 2¼ cups of cold water and blend to combine.",
+      "Strain a little at a time through a fine sieve lined with muslin or a clean cloth.",
+      "Stir in another 2¼ cups of cold water and enough sugar to sweeten to taste. Add more water if it's too thick. Cover and chill, and stir before pouring."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Horchata", "url": "https://en.wikibooks.org/wiki/Cookbook:Horchata", "revision": 4513023, "extra": "Scaled down to about a fifth of the original batch." }
   }
 ]

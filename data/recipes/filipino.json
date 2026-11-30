@@ -1,42 +1,5 @@
 [
   {
-    "id": "chicken-adobo",
-    "name": "Chicken Adobo",
-    "description": "Tender chicken braised in soy, vinegar, garlic and bay. Tangy, savoury and deeply comforting.",
-    "cuisine": "Filipino",
-    "mealType": ["dinner"],
-    "servings": 4,
-    "prepMins": 10,
-    "cookMins": 45,
-    "difficulty": "easy",
-    "spice": 0,
-    "emoji": "🍗",
-    "tip": "Don't stir for the first few minutes after adding the vinegar. It lets the sharpness cook off.",
-    "tags": ["comfort", "one-pot", "budget"],
-    "diet": ["dairy-free"],
-    "ingredients": [
-      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "bone-in if you can" },
-      { "item": "soy-sauce", "qty": 0.33, "unit": "cup" },
-      { "item": "white-vinegar", "qty": 0.33, "unit": "cup" },
-      { "item": "garlic", "qty": 8, "unit": "clove" },
-      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
-      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "cracked" },
-      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
-      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
-      { "item": "water", "qty": 0.5, "unit": "cup" },
-      { "item": "white-rice", "qty": 1.5, "unit": "cup" },
-      { "item": "spring-onion", "qty": 2, "unit": "whole", "optional": true }
-    ],
-    "swaps": { "chicken-thigh": ["chicken-drumsticks", "pork-belly"], "white-vinegar": ["apple-cider-vinegar", "rice-vinegar"] },
-    "steps": [
-      "Heat the oil in a heavy pot over medium-high heat. Brown the chicken skin-side down for 5 minutes, then turn. Add the smashed garlic and cook for 1 minute.",
-      "Pour in the vinegar and let it bubble for 3 minutes without stirring.",
-      "Add the soy sauce, water, bay leaves, pepper and sugar. Cover and simmer on low for 30 minutes.",
-      "Meanwhile, rinse the rice and simmer it with 2¼ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
-      "Uncover the chicken and simmer for 8 minutes more until the sauce is glossy and reduced. Serve over rice with sliced spring onion."
-    ]
-  },
-  {
     "id": "pancit-bihon",
     "name": "Pancit Bihon",
     "description": "Thin rice noodles stir-fried with chicken and crunchy veg. A birthday and party staple.",
@@ -126,5 +89,30 @@
       "Heat the oil in a frying pan over medium heat and fry the slices for 2 minutes on each side until golden.",
       "Drain on paper towel and dust with the remaining sugar mixed with the cinnamon."
     ]
+  },
+  {
+    "id": "chicken-adobo-wb", "name": "Chicken Adobo",
+    "description": "The Philippines' traditional adobo: chicken simmered in vinegar, soy, garlic and bay, then seared and glazed in the reduced sauce.",
+    "cuisine": "Filipino", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 45, "difficulty": "easy", "spice": 0,
+    "tags": ["comfort", "one-pot", "budget"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 8, "unit": "whole", "note": "legs and wings are best" },
+      { "item": "white-vinegar", "qty": 80, "unit": "ml", "note": "coconut vinegar is traditional" },
+      { "item": "soy-sauce", "qty": 60, "unit": "ml" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp", "note": "freshly cracked" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup", "note": "steamed, to serve" }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"], "white-vinegar": ["apple-cider-vinegar", "balsamic-vinegar"] },
+    "steps": [
+      "Put the chicken, garlic, pepper, soy sauce and vinegar in a pan and bring to the boil, then simmer until the chicken is cooked, about 25 minutes.",
+      "Lift the chicken into a colander to drain, keeping the pot of sauce aside.",
+      "When the chicken has drained, fry it in hot oil over medium heat until browned on all sides. Keep a lid handy for splatters.",
+      "Return the chicken to the pot of sauce and bring to a simmer. Add the bay leaves.",
+      "Cook until the sauce has mostly evaporated and glazes the chicken. Serve over hot steamed rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Adobo Chicken (Philippine)", "url": "https://en.wikibooks.org/wiki/Cookbook:Adobo_Chicken_(Philippine)", "revision": 4630209 }
   }
 ]

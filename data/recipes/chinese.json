@@ -253,5 +253,85 @@
       "Add the sliced garlic and chilli flakes and stir for 1 minute.",
       "Add the soy sauce and sugar and toss for 30 seconds. Sprinkle with sesame seeds."
     ]
+  },
+  {
+    "id": "kung-pao-chicken-wb",
+    "name": "Kung Pao Chicken",
+    "description": "A spicy Sichuan stir-fry of diced chicken, dried chillies and peanuts, named after a Qing dynasty court official.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 4, "prepMins": 40, "cookMins": 10, "difficulty": "medium", "spice": 2,
+    "tags": ["stir-fry", "spicy", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 450, "unit": "g", "note": "boneless, skinless, in 2.5 cm cubes" },
+      { "item": "oyster-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "dry-sherry", "qty": 2, "unit": "tbsp", "note": "or rice wine" },
+      { "item": "cornflour", "qty": 2, "unit": "tsp", "note": "1 for the marinade, 1 for the sauce" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "peanuts", "qty": 0.5, "unit": "cup", "note": "shelled" },
+      { "item": "chilli-flakes", "qty": 0.25, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 6, "unit": "whole", "note": "small dried chillies are traditional" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "sticks" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "rice-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 4, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "hoisin-sauce", "qty": 2, "unit": "tsp" },
+      { "item": "bamboo-shoots", "qty": 140, "unit": "g", "optional": true }
+    ],
+    "swaps": { "chicken-thigh": ["chicken-breast"], "dry-sherry": ["white-wine", "mirin"] },
+    "steps": [
+      "Measure and prepare all the ingredients before you start cooking.",
+      "Mix the chicken with the oyster sauce, sherry and 1 tsp cornflour, and marinate for 30 minutes.",
+      "In another bowl, mix the sauce: soy sauce, rice vinegar, stock, sugar, the remaining cornflour, sesame oil and hoisin. Stir out any lumps.",
+      "Heat a wok until a drop of water dances on the surface, then add the oil and wait a few seconds for it to heat.",
+      "Add the peanuts, chillies, chilli flakes and crushed garlic and stir-fry for 30 seconds.",
+      "Add the chicken and stir-fry for about 4 minutes, until cooked through.",
+      "Add the diced capsicums, celery, spring onions and bamboo shoots and stir-fry for 2 to 3 minutes.",
+      "Stir the sauce and pour it in. Once it boils, cook for about 1 minute until thickened, stirring to coat everything. Serve straight away."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kung Pao Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Kung_Pao_Chicken", "revision": 4518961 }
+  },
+  {
+    "id": "vegan-chow-mein-wb",
+    "name": "Vegetable Chow Mein",
+    "description": "Golden fried noodles topped with stir-fried vegetables in a light soy sauce. A meat-free take on the classic.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 4, "prepMins": 40, "cookMins": 25, "difficulty": "medium", "spice": 0,
+    "tags": ["stir-fry", "meat-free"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "bean-sprouts", "qty": 450, "unit": "g" },
+      { "item": "firm-tofu", "qty": 425, "unit": "g", "note": "the original uses seitan" },
+      { "item": "egg-noodles", "qty": 225, "unit": "g", "note": "dry thin noodles; use rice noodles for vegan" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "sticks" },
+      { "item": "bok-choy", "qty": 450, "unit": "g" },
+      { "item": "mushrooms", "qty": 225, "unit": "g", "note": "plus ¼ cup chopped shiitake for the marinade" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup", "note": "for frying" },
+      { "item": "sesame-seeds", "qty": 0.25, "unit": "cup", "note": "toasted" },
+      { "item": "sesame-oil", "qty": 2, "unit": "tsp" },
+      { "item": "soy-sauce", "qty": 4, "unit": "tsp" },
+      { "item": "cornflour", "qty": 3.5, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 0.25, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "bok-choy": ["broccoli"], "firm-tofu": ["chicken-breast", "prawns"], "egg-noodles": ["rice-vermicelli"] },
+    "steps": [
+      "An hour or two before cooking, rinse the bean sprouts so they can drain thoroughly.",
+      "Cut the tofu into thin strips. Marinate it with the chopped shiitake, sesame oil, 1 tsp soy sauce, salt, pepper and ½ tsp cornflour for 20 to 25 minutes.",
+      "Meanwhile, make the sauce: dissolve 1 tbsp cornflour in 4 tbsp water, then whisk with the stock, 1 tbsp soy sauce, salt and pepper.",
+      "Soften the noodles in boiling salted water, plunge into cold water and drain well.",
+      "Cut the celery and bok choy into 1 cm pieces on the diagonal. Slice the mushrooms, cut the capsicum into chunks, chop the onion and slice the spring onion.",
+      "Heat 2 tbsp oil in a wok over high heat and fry the noodles in batches until golden. Remove.",
+      "Heat 2 tbsp more oil and stir-fry the onion and tofu until browned. Remove, keeping any leftover marinade.",
+      "Stir-fry each of the other vegetables separately (except the spring onion), seasoning lightly. Add ¼ cup water and cover when cooking the bok choy.",
+      "Return everything to the wok, make a well in the middle and add the sauce and leftover marinade, stirring quickly until it thickens. Stir in the spring onion, pile on top of the noodles and scatter with sesame seeds."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chow Mein", "url": "https://en.wikibooks.org/wiki/Cookbook:Chow_Mein", "revision": 4513940, "extra": "Seitan replaced with firm tofu." }
   }
 ]

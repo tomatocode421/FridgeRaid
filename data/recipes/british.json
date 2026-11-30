@@ -41,43 +41,6 @@
     ]
   },
   {
-    "id": "oven-fish-and-chips",
-    "name": "Oven Fish & Chips with Quick Tartare",
-    "description": "Crunchy panko fish and proper chips, all from the oven. No deep-fryer needed.",
-    "cuisine": "British",
-    "mealType": ["dinner"],
-    "servings": 4,
-    "prepMins": 20,
-    "cookMins": 35,
-    "difficulty": "easy",
-    "spice": 0,
-    "emoji": "🐟",
-    "tip": "Dry the fish really well with paper towel so the crumb sticks.",
-    "tags": ["family", "kid-friendly", "friday-night"],
-    "diet": ["dairy-free"],
-    "ingredients": [
-      { "item": "white-fish", "qty": 600, "unit": "g" },
-      { "item": "potatoes", "qty": 1, "unit": "kg" },
-      { "item": "panko", "qty": 1.5, "unit": "cup" },
-      { "item": "plain-flour", "qty": 0.33, "unit": "cup" },
-      { "item": "eggs", "qty": 2, "unit": "whole" },
-      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
-      { "item": "lemon", "qty": 1, "unit": "whole" },
-      { "item": "mayonnaise", "qty": 0.5, "unit": "cup" },
-      { "item": "pickles", "qty": 2, "unit": "tbsp", "note": "finely chopped" },
-      { "item": "salt", "unit": "to taste" },
-      { "item": "frozen-peas", "qty": 2, "unit": "cup", "optional": true }
-    ],
-    "swaps": { "panko": ["breadcrumbs"], "white-fish": ["salmon"] },
-    "steps": [
-      "Heat the oven to 220°C fan-forced. Cut the potatoes into thick chips, toss with 2 tablespoons of oil and salt, and roast on a lined tray for 35 minutes, turning once.",
-      "Set up three bowls: flour, beaten eggs, and panko mixed with the remaining oil.",
-      "Cut the fish into pieces, pat dry, and season. Dip each in flour, then egg, then press into the panko.",
-      "Lay the fish on a second lined tray and bake for the last 15 minutes of the chips' cooking time until golden.",
-      "Mix the mayonnaise, pickles and a squeeze of lemon for the tartare. Serve with lemon wedges and peas."
-    ]
-  },
-  {
     "id": "cheese-onion-toastie",
     "name": "Ultimate Cheese & Onion Toastie",
     "description": "Golden, buttery and oozing, with a splash of Worcestershire for a bit of tang.",
@@ -104,41 +67,6 @@
       "Mix the cheese, thinly sliced spring onion and Worcestershire in a bowl.",
       "Butter one side of each slice of bread. Pile the cheese onto the unbuttered side of one slice and top with the other, butter side out.",
       "Cook in a frying pan over medium-low heat for 3 to 4 minutes on each side, pressing down with a spatula, until deep golden and melted. Cut in half and eat straight away."
-    ]
-  },
-  {
-    "id": "victoria-sponge",
-    "name": "Jam & Cream Victoria Sponge",
-    "description": "A light, buttery two-layer cake for birthdays and Sunday afternoons.",
-    "cuisine": "British",
-    "mealType": ["baking", "dessert"],
-    "servings": 10,
-    "prepMins": 20,
-    "cookMins": 25,
-    "difficulty": "medium",
-    "spice": 0,
-    "emoji": "🍰",
-    "tip": "Everything at room temperature means a lighter sponge. Take the butter and eggs out an hour ahead.",
-    "tags": ["party", "birthday", "morning-tea"],
-    "diet": ["vegetarian"],
-    "ingredients": [
-      { "item": "self-raising-flour", "qty": 1.5, "unit": "cup" },
-      { "item": "caster-sugar", "qty": 0.75, "unit": "cup" },
-      { "item": "butter", "qty": 185, "unit": "g", "note": "softened" },
-      { "item": "eggs", "qty": 3, "unit": "whole" },
-      { "item": "milk", "qty": 2, "unit": "tbsp" },
-      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
-      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup" },
-      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
-      { "item": "icing-sugar", "qty": 1, "unit": "tbsp" }
-    ],
-    "swaps": { "caster-sugar": ["white-sugar"] },
-    "steps": [
-      "Heat the oven to 170°C fan-forced. Grease and line two 20 cm round cake tins.",
-      "Beat the butter and sugar with an electric mixer for 4 minutes until pale and fluffy. Beat in the eggs one at a time, then the vanilla.",
-      "Fold in the flour, then the milk, until just combined. Divide between the tins and smooth the tops.",
-      "Bake for 25 minutes until golden and springy. Cool in the tins for 5 minutes, then on a rack until completely cold.",
-      "Whip the cream to soft peaks. Spread one cake with jam, then cream, top with the other cake and dust with icing sugar."
     ]
   },
   {
@@ -194,5 +122,82 @@
       "Lift the chicken onto a board and rest it under foil for 15 minutes. Put the veg back in the oven to crisp.",
       "For the gravy, spoon off most of the fat from the tin, stir in the flour over medium heat for 1 minute, then whisk in the stock and simmer for 5 minutes until thick. Season and serve."
     ]
+  },
+  {
+    "id": "fish-and-chips-wb", "name": "Fish and Chips",
+    "description": "Battered fish and thick-cut chips, deep-fried. Popular in England, New Zealand and Australia.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0,
+    "tags": ["friday-night", "family", "deep-fried"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 125, "unit": "g" },
+      { "item": "cornflour", "qty": 125, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "cold, enough to make a batter" },
+      { "item": "white-fish", "qty": 4, "unit": "whole", "note": "fillets of flaky fish" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "white, floury" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for deep-frying" },
+      { "item": "lemon", "qty": 1, "unit": "whole" },
+      { "item": "parsley", "qty": 1, "unit": "sprig", "optional": true },
+      { "item": "malt-vinegar", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "white-fish": ["salmon"] },
+    "steps": [
+      "Heat the oil in a deep fryer or deep saucepan to 180°C, or until a cube of bread browns in 15 seconds.",
+      "Peel the potatoes and cut into thick wedges. Deep-fry in batches for 6 to 8 minutes, until crisp and golden. Drain on paper towel, sprinkle with salt and keep warm.",
+      "Whisk the plain flour, cornflour, salt and enough cold water to make a batter.",
+      "Cut the fish into thick pieces and coat in the batter.",
+      "Deep-fry the fish in batches for 5 to 6 minutes, depending on size. Drain on paper towel.",
+      "Serve with lemon wedges and parsley, with salt and vinegar for the chips."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fish and Chips", "url": "https://en.wikibooks.org/wiki/Cookbook:Fish_and_Chips", "revision": 4524751 }
+  },
+  {
+    "id": "toad-in-the-hole-wb",
+    "name": "Toad in the Hole",
+    "description": "Sausages baked in a crisp, puffy Yorkshire pudding batter. A classic English family dinner.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 55, "difficulty": "easy", "spice": 0,
+    "tags": ["comfort", "family"], "diet": [],
+    "ingredients": [
+      { "item": "sausages", "qty": 250, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup", "note": "for the Yorkshire pudding batter" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "for the batter" },
+      { "item": "milk", "qty": 1, "unit": "cup", "note": "for the batter" },
+      { "item": "salt", "unit": "pinch" }
+    ],
+    "swaps": {},
+    "steps": [
+      "Heat the oven to 200°C. Whisk the flour, eggs, milk and salt into a smooth Yorkshire pudding batter.",
+      "Bake the sausages with the oil in a roasting pan for 10 minutes. This cooks the sausages and heats the pan.",
+      "Pour the batter into the hot pan. The oil should sizzle as the cold batter goes in.",
+      "Bake for 40 to 45 minutes without opening the oven door. Once it has risen and browned you can open the oven. It should be crisp outside and firm inside.",
+      "Serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Toad in the Hole", "url": "https://en.wikibooks.org/wiki/Cookbook:Toad_in_the_Hole", "revision": 4496898, "extra": "Batter amounts taken from a standard Yorkshire pudding recipe." }
+  },
+  {
+    "id": "victoria-sandwich-wb", "name": "Victoria Sandwich",
+    "description": "The classic Victorian sponge cake, sandwiched with jam and cream. Still a British teatime favourite.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 8, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 0,
+    "tags": ["morning-tea", "birthday"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 170, "unit": "g" },
+      { "item": "butter", "qty": 170, "unit": "g", "note": "unsalted, softened" },
+      { "item": "caster-sugar", "qty": 170, "unit": "g" },
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "strawberry-jam", "qty": 0.33, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 200, "unit": "ml", "note": "whipped" }
+    ],
+    "swaps": { "caster-sugar": ["white-sugar"] },
+    "steps": [
+      "Heat the oven to 200°C (180°C fan-forced) and grease two 18 cm round cake tins.",
+      "Cream the butter and sugar in a bowl with a wooden spoon until soft.",
+      "Add the eggs, vanilla and flour and mix until smooth.",
+      "Divide the mixture between the tins.",
+      "Bake for 20 to 30 minutes (10 to 15 in a fan oven) until firm to the touch. Cool completely on a rack.",
+      "Turn one cake upside down and spread with jam and whipped cream, then put the second cake on top. Cut into wedges to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Victoria Sandwich", "url": "https://en.wikibooks.org/wiki/Cookbook:Victoria_Sandwich", "revision": 4516968 }
   }
 ]

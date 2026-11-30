@@ -109,69 +109,6 @@
     ]
   },
   {
-    "id": "cabbage-okonomiyaki",
-    "name": "Cabbage Okonomiyaki",
-    "description": "A savoury Japanese pancake packed with cabbage, topped with sauce and mayo.",
-    "cuisine": "Japanese",
-    "mealType": ["dinner", "lunch"],
-    "servings": 2,
-    "prepMins": 15,
-    "cookMins": 15,
-    "difficulty": "easy",
-    "spice": 0,
-    "emoji": "🥞",
-    "tip": "No okonomi sauce? Mix BBQ sauce with a splash of Worcestershire. It's very close.",
-    "tags": ["budget", "street-food"],
-    "diet": ["dairy-free"],
-    "ingredients": [
-      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
-      { "item": "plain-flour", "qty": 0.75, "unit": "cup" },
-      { "item": "eggs", "qty": 3, "unit": "whole" },
-      { "item": "water", "qty": 0.5, "unit": "cup" },
-      { "item": "spring-onion", "qty": 3, "unit": "whole" },
-      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
-      { "item": "bbq-sauce", "qty": 3, "unit": "tbsp" },
-      { "item": "worcestershire-sauce", "qty": 1, "unit": "tsp" },
-      { "item": "mayonnaise", "qty": 2, "unit": "tbsp" },
-      { "item": "dashi-powder", "qty": 1, "unit": "tsp", "optional": true },
-      { "item": "bacon", "qty": 4, "unit": "slice", "optional": true }
-    ],
-    "swaps": { "cabbage": ["wombok"] },
-    "steps": [
-      "Finely shred the cabbage. Whisk the flour, eggs, water and dashi powder into a batter, then fold in the cabbage and most of the spring onion.",
-      "Heat the oil in a frying pan over medium heat. Pour in half the mixture and shape into a thick round. Lay bacon strips on top if using.",
-      "Cook for 5 minutes until golden underneath, flip, and cook for 5 minutes more. Repeat with the rest.",
-      "Mix the BBQ sauce and Worcestershire. Brush over the pancakes, zig-zag with mayonnaise and scatter with the remaining spring onion."
-    ]
-  },
-  {
-    "id": "gyudon-beef-bowl",
-    "name": "Gyudon (Beef & Onion Rice Bowl)",
-    "description": "Thin beef and soft onion simmered in a sweet soy broth over rice. Tokyo comfort food.",
-    "cuisine": "Japanese", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0,
-    "emoji": "🍚", "tip": "Ask your butcher to slice the beef paper thin, or half-freeze it and slice it yourself.",
-    "tags": ["quick", "rice-bowl", "comfort"], "diet": ["dairy-free"],
-    "ingredients": [
-      { "item": "beef-scotch-fillet", "qty": 300, "unit": "g", "note": "very thinly sliced" },
-      { "item": "brown-onion", "qty": 1, "unit": "whole" },
-      { "item": "dashi-powder", "qty": 1, "unit": "tsp" },
-      { "item": "water", "qty": 0.75, "unit": "cup" },
-      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
-      { "item": "mirin", "qty": 3, "unit": "tbsp" },
-      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
-      { "item": "white-rice", "qty": 1, "unit": "cup" },
-      { "item": "spring-onion", "qty": 2, "unit": "whole" },
-      { "item": "eggs", "qty": 2, "unit": "whole", "optional": true }
-    ],
-    "swaps": { "beef-scotch-fillet": ["beef-rump", "pork-loin"], "dashi-powder": ["chicken-stock"] },
-    "steps": [
-      "Rinse the rice and simmer it with 1½ cups of water, covered, on the lowest heat for 12 minutes. Leave it covered off the heat.",
-      "Put the water, dashi, soy, mirin and sugar in a frying pan and bring to a simmer. Add the thinly sliced onion and simmer for 5 minutes until soft.",
-      "Add the beef, spreading it out, and simmer for 2 minutes until just cooked.",
-      "Spoon over bowls of rice with some of the broth. Top with spring onion and an egg yolk or soft-boiled egg."
-    ]
-  },
-  {
     "id": "tamagoyaki",
     "name": "Tamagoyaki (Rolled Omelette)",
     "description": "A slightly sweet, layered Japanese omelette. Lovely for breakfast or in a bento.",
@@ -220,5 +157,92 @@
       "Grill the salmon on a lined tray for 8 to 10 minutes until caramelised and just cooked in the middle.",
       "Meanwhile, steam the halved bok choy for 3 minutes. Serve the salmon on rice with the greens, sliced spring onion and sesame seeds."
     ]
+  },
+  {
+    "id": "gyudon-wb", "name": "Gyudon (Beef and Rice Bowl)",
+    "description": "'Beef bowl': rice topped with thin beef and onion simmered in a mildly sweet dashi, soy and mirin sauce, with a soft egg.",
+    "cuisine": "Japanese", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 0,
+    "tags": ["rice-bowl", "comfort"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "beef-scotch-fillet", "qty": 200, "unit": "g", "note": "thinly sliced" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "cut into wedges" },
+      { "item": "sake", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "mirin", "qty": 1, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 100, "unit": "ml" },
+      { "item": "dashi-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ginger", "qty": 5, "unit": "g", "note": "grated" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "steamed" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole" },
+      { "item": "pickled-ginger", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "chilli-powder", "unit": "pinch", "note": "shichimi is traditional", "optional": true }
+    ],
+    "swaps": { "beef-scotch-fillet": ["beef-rump"], "sake": ["mirin", "dry-sherry"] },
+    "steps": [
+      "Put the eggs in boiling water, turn off the heat and leave for 20 minutes so they're soft inside. Carefully peel.",
+      "Blanch the beef in boiling water and drain.",
+      "Combine the sake, mirin, soy sauce and sugar in a frying pan over medium heat.",
+      "Add the beef and cook, taking it out before the sauce evaporates.",
+      "Add the water, dashi, grated ginger and onion to the sauce. Cover and boil until the onion is soft, about 5 minutes. Mix the beef back in.",
+      "Put the rice in bowls and top with the beef and sauce. Add the soft egg and pickled ginger, then scatter with spring onion and shichimi."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gyudon (Japanese Beef and Rice Bowl)", "url": "https://en.wikibooks.org/wiki/Cookbook:Gyudon_(Japanese_Beef_and_Rice_Bowl)", "revision": 4536308 }
+  },
+  {
+    "id": "okonomiyaki-wb", "name": "Okonomiyaki (Savoury Pancake)",
+    "description": "A popular Japanese savoury pancake of cabbage and spring onion. The name means 'as you like it'.",
+    "cuisine": "Japanese", "mealType": ["dinner", "lunch"], "servings": 3, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 0,
+    "tags": ["street-food", "budget"], "diet": [],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "or stock" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "cabbage", "qty": 0.75, "unit": "cup", "note": "finely sliced" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "bacon", "qty": 10, "unit": "slice", "note": "small slices; or chicken or beef" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "okonomiyaki-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "mozzarella", "qty": 0.25, "unit": "cup", "optional": true },
+      { "item": "nori", "qty": 1, "unit": "tsp", "note": "powdered", "optional": true }
+    ],
+    "swaps": { "okonomiyaki-sauce": ["bbq-sauce"], "bacon": ["chicken-thigh", "prawns"] },
+    "steps": [
+      "Mix the flour, water and eggs until smooth, about 25 to 30 strokes. Don't overmix.",
+      "Gently fold in the cabbage, spring onion and cheese.",
+      "Heat a non-stick frying pan over medium heat and add 1 tbsp oil.",
+      "Add ⅓ cup of batter and flatten slightly. Fry for 2 to 3 minutes.",
+      "When golden underneath, press the bacon into the top. Turn and fry for 5 minutes until golden, then turn once more and fry topping-side up for 1 minute.",
+      "Serve topped with okonomiyaki sauce and powdered nori. Repeat with the rest of the batter."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Okonomiyaki (Japanese Savory Pancake)", "url": "https://en.wikibooks.org/wiki/Cookbook:Okonomiyaki_(Japanese_Savory_Pancake)", "revision": 4605252 }
+  },
+  {
+    "id": "teriyaki-salmon-wb",
+    "name": "Teriyaki Salmon",
+    "description": "Salmon fillets marinated in soy, ginger, garlic and lemon, then seared hot so the outside chars.",
+    "cuisine": "Japanese", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 1,
+    "tags": ["bbq", "marinate", "date-night"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 680, "unit": "g", "note": "4 fillets, skin on, bones removed" },
+      { "item": "soy-sauce", "qty": 0.5, "unit": "cup" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "rice-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "1½ tsp grated zest" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "Thai bird's eye" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "swaps": { "salmon": ["white-fish"] },
+    "steps": [
+      "Blend everything except the salmon and sesame oil until smooth. Pour into a zip-lock bag, add the salmon, seal (pressing out the air) and refrigerate for up to 4 hours.",
+      "Take the salmon out of the marinade, pat dry with paper towel and brush all over with sesame oil.",
+      "Heat a barbecue or chargrill pan until very hot.",
+      "Cook the salmon skin-side up for 3 to 5 minutes, then turn and cook 3 to 5 minutes more for medium.",
+      "Cover loosely with foil and rest for 5 minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Teriyaki Salmon", "url": "https://en.wikibooks.org/wiki/Cookbook:Teriyaki_Salmon", "revision": 4509987, "extra": "Charcoal-grill steps simplified for a barbecue or chargrill pan." }
   }
 ]

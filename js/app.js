@@ -65,6 +65,13 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const plural = (n, word, many = word + 's') => `${n} ${n === 1 ? word : many}`;
 const chillies = (n) => (n > 0 ? `<span class="chilli" aria-label="${h(state.data.vocab.spiceRatings[n])}">${icon('chilli').repeat(n)}</span>` : '');
 const dishEmoji = (r) => r.emoji || MEAL_EMOJI[r.mealType[0]] || '🍽️';
+const photoOf = (r) => (r && state.data.photos[r.id]) || null;
+/** A recipe's real photo if it has one, otherwise its drawn illustration. */
+function picture(r, { hero = false } = {}) {
+  const p = photoOf(r);
+  if (p) return `<img class="photo" src="${h(p.file)}" alt="${h(r.name)}" loading="${hero ? 'eager' : 'lazy'}" decoding="async">`;
+  return dishSvg(r, hero ? { cls: 'dish dish-hero' } : undefined);
+}
 const possessive = (n) => (/s$/i.test(n) ? `${n}'` : `${n}'s`);
 const slug = (s) => normalise(s).replace(/ /g, '-');
 function tileVar(key) {
@@ -150,7 +157,7 @@ function viewOf(hash) {
   if (hash.startsWith('recipe-')) return 'recipe';
   if (hash.startsWith('cook-')) return 'cook';
   if (hash.startsWith('collection-')) return 'collection';
-  if (hash === 'meals' || hash === 'recipes') return hash;
+  if (hash === 'meals' || hash === 'recipes' || hash === 'credits') return hash;
   return 'kitchen';
 }
 
@@ -164,7 +171,7 @@ function route() {
   if (!isDetail(view)) state.backTo = '#' + hash; // where the recipe's Back button returns to
   document.body.classList.toggle('cooking', view === 'cook');
 
-  const tab = view === 'collection' ? 'recipes'
+  const tab = view === 'collection' || view === 'credits' ? 'recipes'
     : isDetail(view) ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : 'meals')
     : view;
   document.querySelectorAll('.nav-pill a').forEach((a) => {
@@ -175,6 +182,7 @@ function route() {
 
   if (view === 'meals') renderMeals();
   else if (view === 'recipes') renderRecipes();
+  else if (view === 'credits') renderCredits();
   else if (view === 'collection') renderCollection(hash.slice('collection-'.length));
   else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
   else if (view === 'cook') renderCook(hash.slice('cook-'.length));
@@ -203,7 +211,7 @@ function pcard(r, m, { notes = false } = {}) {
   else if (m && m.missing.length === 1) badge = '<span class="badge short">1 short</span>';
   return `<a class="pcard" href="${recipeHref(r.id)}">
       <span class="ptile" style="--tile:${tileVar(r.cuisine)}">
-        ${dishSvg(r)}${badge}
+        ${picture(r)}${badge}
         ${r.spice ? `<span class="heat" aria-label="${h(state.data.vocab.spiceRatings[r.spice])}">${icon('chilli').repeat(r.spice)}</span>` : ''}
       </span>
       <span class="pbody">
@@ -258,7 +266,7 @@ function renderPantry() {
       <section class="card-paper" id="quick"></section>
       <section class="card-paper" id="staples"></section>
       <section class="card-paper install-card" id="install"></section>
-      <p class="footer"><span class="hand">Cooked up in Brisbane.</span><br>No eggplant was harmed (or used) in this app.</p>
+      <p class="footer"><a href="#credits">Recipe and photo credits</a></p>
     </div>`;
 
   const q = document.getElementById('q');
@@ -466,7 +474,7 @@ function pickCard(m, label) {
   const r = m.recipe;
   return `<a class="pick" href="${recipeHref(r.id)}">
       <span class="pick-label">${h(label)}</span>
-      <span class="ptile" style="--tile:${tileVar(r.cuisine)}">${dishSvg(r)}
+      <span class="ptile" style="--tile:${tileVar(r.cuisine)}">${picture(r)}
         ${r.spice ? `<span class="heat">${icon('chilli').repeat(r.spice)}</span>` : ''}</span>
       <span class="pbody">
         <span class="pick-title">${h(r.name)}</span>
@@ -488,7 +496,9 @@ function renderMeals() {
   let pick = null;
   let rest = g.now;
   if (g.now.length > 1) {
-    pick = (!state.filters.meal && g.now.find((m) => m.recipe.mealType.includes(moment.meal))) || g.now[0];
+    // prefer a dish that suits the time of day and has a real photo
+    const fits = (m) => !state.filters.meal && m.recipe.mealType.includes(moment.meal);
+    pick = g.now.find((m) => fits(m) && photoOf(m.recipe)) || g.now.find((m) => photoOf(m.recipe)) || g.now.find(fits) || g.now[0];
     rest = g.now.filter((m) => m !== pick);
   }
 
@@ -540,7 +550,9 @@ function collectionRecipes(id) {
 }
 
 /** Three different-looking dishes for a collection's cover, spread through the list. */
-function coverTiles(list, seed, used) {
+function coverTiles(all, seed, used) {
+  const withPhotos = all.filter(photoOf);
+  const list = withPhotos.length >= 3 ? withPhotos : all;
   let start = 0;
   for (const ch of seed) start = (start * 7 + ch.charCodeAt(0)) % list.length;
   const out = [];
@@ -586,7 +598,7 @@ function renderRecipes() {
   app.innerHTML = `
     <div class="greeting">
       <h1>The recipe book</h1>
-      <p>${recipes.length} recipes from ${cuisineCount} cuisines, every one written for this app.</p>
+      <p>${recipes.length} recipes from ${cuisineCount} cuisines. ${recipes.filter((r) => r.source).length} come from the Wikibooks Cookbook · <a href="#credits">Credits</a></p>
     </div>
     <div class="search-wrap" style="margin-top:12px">
       <label class="sr-only" for="rq">Search recipes</label>
@@ -636,7 +648,7 @@ function renderRecipesBody() {
       if (!list.length) return '';
       const tiles = coverTiles(list, c.id, used);
       return `<a class="ccard" href="#collection-${c.id}">
-          <span class="mosaic" aria-hidden="true">${tiles.map((r, i) => `<span style="--tile:${tileVar(c.id + i)}">${r ? dishSvg(r) : icon(c.icon || 'bowl')}</span>`).join('')}</span>
+          <span class="mosaic" aria-hidden="true">${tiles.map((r, i) => `<span style="--tile:${tileVar(c.id + i)}">${r ? picture(r) : icon(c.icon || 'bowl')}</span>`).join('')}</span>
           <div class="ccard-title">${icon(c.icon || 'bowl')} ${h(c.name)}</div>
           <div class="ccard-meta">${plural(list.length, 'recipe')}</div>
         </a>`;
@@ -645,7 +657,7 @@ function renderRecipesBody() {
       const list = recipes.filter((r) => r.cuisine === c);
       if (!list.length) return '';
       return `<a class="cuisine-tile" href="#collection-cuisine-${slug(c)}">
-          <span class="ct-emoji" style="--tile:${tileVar(c)}" aria-hidden="true">${dishSvg(list[0])}</span>
+          <span class="ct-emoji" style="--tile:${tileVar(c)}" aria-hidden="true">${picture(list.find(photoOf) || list[0])}</span>
           <div class="ct-name">${h(c)}</div><div class="ct-count">${plural(list.length, 'recipe')}</div>
         </a>`;
     }).join('');
@@ -802,7 +814,8 @@ function renderRecipe(id) {
     <article class="recipe card-paper">
       <button class="back-btn" data-action="back">‹ Back</button>
       <header class="recipe-hero">
-        <span class="ptile" style="--tile:${tileVar(r.cuisine)}">${dishSvg(r, { cls: 'dish dish-hero' })}</span>
+        <span class="ptile" style="--tile:${tileVar(r.cuisine)}">${picture(r, { hero: true })}</span>
+        ${photoCredit(r)}
         <h1>${h(r.name)}</h1>
         <p class="desc">${h(r.description || '')}</p>
       </header>
@@ -836,8 +849,47 @@ function renderRecipe(id) {
           <p class="sign-off">Enjoy${state.cook ? `, ${h(state.cook)}` : ''}! ♥</p>
         </div>
       </div>
-      <p class="page-no">— ${pageNumber(r)} —</p>
+      ${sourceCredit(r)}
     </article>`;
+}
+
+// ---------- credits (required by the recipe and photo licences) ----------
+const link = (url, text) => `<a href="${h(url)}" target="_blank" rel="noopener">${h(text)}</a>`;
+
+function photoCredit(r) {
+  const p = photoOf(r);
+  if (!p) return '';
+  const who = p.author ? p.author.slice(0, 80) : 'Unknown photographer';
+  return `<p class="photo-credit">Photo: ${h(who)}, ${p.licenceUrl ? link(p.licenceUrl, p.licence) : h(p.licence)}, via ${link(p.source, 'Wikimedia Commons')}</p>`;
+}
+
+function sourceCredit(r) {
+  const s = r.source;
+  if (!s) return '';
+  return `<footer class="source-credit">
+      <p>Recipe adapted from “${link(s.url, s.title)}”, ${h(s.site)}, by ${h(s.authors || 'its contributors')}, licensed ${h(s.licence || '')}.</p>
+      <p>Changes: converted to metric and Australian ingredient names, with amounts scaled or filled in where needed${s.extra ? `. ${h(s.extra)}` : '.'}</p>
+    </footer>`;
+}
+
+function renderCredits() {
+  document.title = 'Credits · Fridge Raid';
+  const { recipes, photos } = state.data;
+  const sourced = recipes.filter((r) => r.source).sort((a, b) => a.name.localeCompare(b.name));
+  const photoList = recipes.filter((r) => photos[r.id]).sort((a, b) => a.name.localeCompare(b.name));
+  app.innerHTML = `
+    <a class="back-btn" href="#recipes">‹ Recipe book</a>
+    <section class="card-paper" style="margin-top:12px">
+      <h1 class="page-title">Credits</h1>
+      <p class="sub">Recipes marked below are adapted from the
+        ${link('https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents', 'Wikibooks Cookbook')}, written by its volunteer contributors and shared under
+        ${link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')}. The adapted recipe text in this app is shared under the same licence.
+        Photos come from ${link('https://commons.wikimedia.org/', 'Wikimedia Commons')}, each under the licence shown.</p>
+      <h2>Recipes (${sourced.length})</h2>
+      <ul class="credits-list">${sourced.map((r) => `<li><b>${h(r.name)}</b>: adapted from ${link(r.source.url, r.source.title)} (${h(r.source.licence || '')})</li>`).join('')}</ul>
+      <h2 style="margin-top:20px">Photos (${photoList.length})</h2>
+      <ul class="credits-list">${photoList.map((r) => { const p = photos[r.id]; return `<li><b>${h(r.name)}</b>: ${h((p.author || 'Unknown').slice(0, 80))}, ${p.licenceUrl ? link(p.licenceUrl, p.licence) : h(p.licence)}, ${link(p.source, p.title)}</li>`; }).join('')}</ul>
+    </section>`;
 }
 
 // =====================================================================
@@ -857,7 +909,7 @@ function renderCook(id) {
 
   const body = finished
     ? `<div class="cook-step cook-finish">
-         <div class="finish-emoji" aria-hidden="true">${dishSvg(r)}</div>
+         <div class="finish-emoji" aria-hidden="true">${picture(r)}</div>
          <p class="cook-text">All done${state.cook ? `, ${h(state.cook)}` : ''}! Time to eat.</p>
          ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
        </div>`

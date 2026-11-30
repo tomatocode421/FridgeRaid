@@ -1,0 +1,69 @@
+{
+    "why":  "Recipe photos from Wikimedia Commons. Each entry records the photographer and licence so the app can credit them.",
+    "photos":  {
+                   "anzac-biscuits-wb":  {
+                                             "file":  "images/recipes/anzac-biscuits-wb.jpg",
+                                             "title":  "Single_ANZAC_biscuit.jpg",
+                                             "author":  "me (w:User:pfctdayelise)",
+                                             "licence":  "CC BY-SA 2.5",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.5",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Single_ANZAC_biscuit.jpg"
+                                         },
+                   "pavlova-wb":  {
+                                      "file":  "images/recipes/pavlova-wb.jpg",
+                                      "title":  "Pavlova_cake_-_Down_under_dessert.jpg",
+                                      "author":  "William Brawley",
+                                      "licence":  "CC BY 2.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:Pavlova_cake_-_Down_under_dessert.jpg"
+                                  },
+                   "sticky-date-pudding-wb":  {
+                                                  "file":  "images/recipes/sticky-date-pudding-wb.jpg",
+                                                  "title":  "Sticky Toffee Pudding - The Roundhill Pub 2023-09-24.jpg",
+                                                  "author":  "Andy Li",
+                                                  "licence":  "CC0",
+                                                  "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Sticky_Toffee_Pudding_-_The_Roundhill_Pub_2023-09-24.jpg"
+                                              },
+                   "aussie-rissoles-wb":  {
+                                              "file":  "images/recipes/aussie-rissoles-wb.jpg",
+                                              "title":  "02024 0414 Rissole (rissol).jpg",
+                                              "author":  "Silar",
+                                              "licence":  "CC BY-SA 4.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:02024_0414_Rissole_(rissol).jpg"
+                                          },
+                   "huevos-rancheros-wb":  {
+                                               "file":  "images/recipes/huevos-rancheros-wb.jpg",
+                                               "title":  "Ela_huevos_rancheros.jpg",
+                                               "author":  "Elchavobeer",
+                                               "licence":  "CC BY-SA 3.0",
+                                               "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Ela_huevos_rancheros.jpg"
+                                           },
+                   "chunky-guacamole-wb":  {
+                                               "file":  "images/recipes/chunky-guacamole-wb.jpg",
+                                               "title":  "Guacamole bowl.jpg",
+                                               "author":  "Craig Dugas",
+                                               "licence":  "CC BY-SA 2.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Guacamole_bowl.jpg"
+                                           },
+                   "horchata-wb":  {
+                                       "file":  "images/recipes/horchata-wb.jpg",
+                                       "title":  "Horchata, my drink of choice in Mexico - Merida Yucatan 21 March 2021.jpg",
+                                       "author":  "Sharon Hahn Darlin",
+                                       "licence":  "CC BY 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Horchata,_my_drink_of_choice_in_Mexico_-_Merida_Yucatan_21_March_2021.jpg"
+                                   },
+                   "kung-pao-chicken-wb":  {
+                                               "file":  "images/recipes/kung-pao-chicken-wb.jpg",
+                                               "title":  "Kung Pao Chicken at Yujiayan Restaurant (20230510123120).jpg",
+                                               "author":  "N509FZ",
+                                               "licence":  "CC BY-SA 4.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg"
+                                           }
+               }
+}

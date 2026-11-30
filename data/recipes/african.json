@@ -211,5 +211,32 @@
       "Cook the sliced onion in the oil for 5 minutes. Add the garlic and chilli for 1 minute, then the chopped tomatoes for 3 minutes.",
       "Add the kale and a splash of water, cover and cook for 4 minutes until tender. Season and finish with lemon."
     ]
+  },
+  {
+    "id": "moroccan-couscous-wb",
+    "name": "Moroccan Couscous",
+    "description": "Toasted couscous cooked in a lemony, spiced stock with harissa and preserved lemon. Lovely with lamb.",
+    "cuisine": "African", "mealType": ["side", "dinner"], "servings": 4, "prepMins": 5, "cookMins": 10, "difficulty": "easy", "spice": 1,
+    "tags": ["quick"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "couscous", "qty": 280, "unit": "g", "note": "quick-cooking" },
+      { "item": "chicken-stock", "qty": 2.75, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "¼ cup juice" },
+      { "item": "harissa", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.25, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "preserved-lemon", "qty": 4, "unit": "whole", "note": "wedges" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" }
+    ],
+    "swaps": { "chicken-stock": ["vegetable-stock"], "preserved-lemon": ["lemon"] },
+    "steps": [
+      "Combine the stock, lemon juice and harissa in a bowl. Set aside.",
+      "Heat a large pot over medium-high heat. Add a little oil and the couscous and stir until the couscous is lightly browned.",
+      "Add the liquid and the remaining ingredients. Bring to the boil, cover, take off the heat and leave for 5 minutes, until the couscous is tender and the liquid absorbed.",
+      "Fluff thoroughly with a fork and serve straight away, with lamb."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Moroccan Couscous", "url": "https://en.wikibooks.org/wiki/Cookbook:Moroccan_Couscous", "revision": 4511985 }
   }
 ]

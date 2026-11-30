@@ -16,6 +16,8 @@ export async function loadData() {
     getJson('data/collections.json'),
   ]);
   const lists = await Promise.all(index.files.map((f) => getJson('data/recipes/' + f)));
+  let photos = {};
+  try { photos = (await getJson('data/photos.json')).photos || {}; } catch (e) { /* no photos yet */ }
   const recipes = lists.flat();
 
   const ingById = new Map(ingredients.map((i) => [i.id, i]));
@@ -31,6 +33,7 @@ export async function loadData() {
     recipes,
     recipeById,
     collections: collectionsFile.collections || [],
+    photos,
   };
 }
 

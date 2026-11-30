@@ -33,12 +33,12 @@
   "dietRules": {
     "vegetarian": {
       "categories": ["meat", "seafood"],
-      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder"],
+      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder", "shrimp-paste"],
       "exceptItems": []
     },
     "vegan": {
       "categories": ["meat", "seafood", "dairy"],
-      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder", "honey", "sweetened-condensed-milk", "savoiardi", "egg-noodles", "mayonnaise", "kimchi"],
+      "items": ["fish-sauce", "oyster-sauce", "canned-tuna", "dashi-powder", "shrimp-paste", "honey", "sweetened-condensed-milk", "savoiardi", "egg-noodles", "mayonnaise", "kimchi"],
       "exceptItems": []
     },
     "gluten-free": {

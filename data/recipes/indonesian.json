@@ -1,81 +1,5 @@
 [
   {
-    "id": "nasi-goreng",
-    "name": "Nasi Goreng with Fried Egg",
-    "description": "Indonesia's sweet-savoury fried rice, crowned with a crispy egg.",
-    "cuisine": "Indonesian",
-    "mealType": ["dinner", "lunch", "breakfast"],
-    "servings": 2,
-    "prepMins": 10,
-    "cookMins": 10,
-    "difficulty": "easy",
-    "spice": 2,
-    "emoji": "🍛",
-    "tip": "Like all fried rice, it's best with cold leftover rice.",
-    "tags": ["quick", "leftovers", "street-food"],
-    "diet": ["dairy-free"],
-    "ingredients": [
-      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "cooked and cold" },
-      { "item": "kecap-manis", "qty": 2, "unit": "tbsp" },
-      { "item": "eggs", "qty": 2, "unit": "whole" },
-      { "item": "garlic", "qty": 2, "unit": "clove" },
-      { "item": "red-onion", "qty": 0.5, "unit": "whole" },
-      { "item": "red-chilli", "qty": 1, "unit": "whole" },
-      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
-      { "item": "cucumber", "qty": 0.5, "unit": "whole" },
-      { "item": "tomato", "qty": 1, "unit": "whole" },
-      { "item": "chicken-thigh", "qty": 200, "unit": "g", "optional": true },
-      { "item": "spring-onion", "qty": 1, "unit": "whole", "optional": true }
-    ],
-    "swaps": { "red-onion": ["eschalot", "brown-onion"] },
-    "steps": [
-      "Blitz or very finely chop the garlic, onion and chilli into a paste.",
-      "Heat 1 tablespoon of oil in a wok over high heat. Fry the paste for 1 minute, then add the diced chicken (if using) and cook for 4 minutes.",
-      "Add the rice and stir-fry for 3 minutes. Add the kecap manis and toss until every grain is coated and toasty.",
-      "In another pan, fry the eggs in the rest of the oil until crispy at the edges.",
-      "Serve the rice topped with an egg, with sliced cucumber and tomato on the side and spring onion over the top."
-    ]
-  },
-  {
-    "id": "gado-gado",
-    "name": "Gado-Gado with Peanut Dressing",
-    "description": "A colourful salad of veg, egg and tofu under a punchy peanut sauce.",
-    "cuisine": "Indonesian",
-    "mealType": ["lunch", "dinner"],
-    "servings": 4,
-    "prepMins": 20,
-    "cookMins": 15,
-    "difficulty": "easy",
-    "spice": 1,
-    "emoji": "🥗",
-    "tip": "Make a double batch of the peanut sauce. It's great on noodles and grilled chicken all week.",
-    "tags": ["salad", "fresh", "family"],
-    "diet": ["vegetarian", "dairy-free"],
-    "ingredients": [
-      { "item": "potatoes", "qty": 400, "unit": "g" },
-      { "item": "eggs", "qty": 4, "unit": "whole" },
-      { "item": "green-beans", "qty": 200, "unit": "g" },
-      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
-      { "item": "firm-tofu", "qty": 200, "unit": "g" },
-      { "item": "cucumber", "qty": 1, "unit": "whole" },
-      { "item": "peanut-butter", "qty": 0.5, "unit": "cup" },
-      { "item": "kecap-manis", "qty": 2, "unit": "tbsp" },
-      { "item": "lime", "qty": 1, "unit": "whole" },
-      { "item": "garlic", "qty": 1, "unit": "clove" },
-      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
-      { "item": "coconut-milk", "qty": 0.5, "unit": "cup" },
-      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
-      { "item": "bean-sprouts", "qty": 1, "unit": "cup", "optional": true }
-    ],
-    "swaps": { "cabbage": ["wombok", "lettuce"], "green-beans": ["snow-peas", "broccoli"] },
-    "steps": [
-      "Boil the potatoes, cut into chunks, for 12 minutes. Add the eggs for the last 8 minutes and the beans for the last 3. Drain, cool the eggs in cold water and peel.",
-      "Cube the tofu, pat dry and fry in the oil for 6 minutes until golden on all sides.",
-      "For the dressing, whisk the peanut butter, coconut milk, kecap manis, crushed garlic, chilli flakes and lime juice with a splash of hot water until pourable.",
-      "Arrange the shredded cabbage, potatoes, beans, halved eggs, tofu, sliced cucumber and bean sprouts on a platter. Pour over the dressing."
-    ]
-  },
-  {
     "id": "slow-beef-rendang",
     "name": "Slow-Cooked Beef Rendang",
     "description": "Beef simmered for hours in coconut and spices until dark, tender and almost dry. Worth the wait.",
@@ -135,5 +59,72 @@
       "Drop in heaped tablespoons of batter and flatten slightly. Fry for 3 minutes on each side until golden and crisp.",
       "Drain on paper towel and serve hot with sweet chilli sauce."
     ]
+  },
+  {
+    "id": "nasi-goreng-wb", "name": "Nasi Goreng (Indonesian Fried Rice)",
+    "description": "Indonesia's much-loved fried rice with egg, chilli, shallot and sweet soy sauce.",
+    "cuisine": "Indonesian", "mealType": ["dinner", "lunch", "breakfast"], "servings": 2, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 2,
+    "tags": ["quick", "leftovers", "street-food"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "steamed, 2 servings" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "eschalot", "qty": 2, "unit": "whole" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 10, "unit": "ml", "note": "coconut oil is traditional" },
+      { "item": "kecap-manis", "qty": 2, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp", "note": "or salt" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chicken-breast", "qty": 100, "unit": "g", "note": "in small pieces", "optional": true },
+      { "item": "prawns", "qty": 100, "unit": "g", "optional": true },
+      { "item": "green-beans", "qty": 20, "unit": "whole", "optional": true },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "to garnish", "optional": true }
+    ],
+    "swaps": { "eschalot": ["red-onion", "spring-onion"] },
+    "steps": [
+      "Thinly slice the shallots and chilli. Crush, peel and finely mince the garlic. Halve the beans if using.",
+      "Heat the oil in a wok, add the chicken or prawns (if using) and stir-fry until done.",
+      "Add the shallot, chilli, garlic and beans and stir until the garlic turns golden.",
+      "Crack in the eggs and stir-fry until half set.",
+      "Add the rice and stir until it's all mixed. Season with sweet soy sauce, soy sauce (or salt) and pepper.",
+      "Serve on plates with sliced cucumber or tomato."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nasi Goreng (Indonesian Fried Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Nasi_Goreng_(Indonesian_Fried_Rice)", "revision": 4675785 }
+  },
+  {
+    "id": "gado-gado-wb", "name": "Gado-gado",
+    "description": "An Indonesian vegetable salad with egg, potato, tofu and tempeh under a rich homemade peanut sauce.",
+    "cuisine": "Indonesian", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 40, "cookMins": 30, "difficulty": "medium", "spice": 1,
+    "tags": ["salad", "fresh"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "peanuts", "qty": 300, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup", "note": "for frying" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "palm-sugar", "qty": 125, "unit": "g" },
+      { "item": "eschalot", "qty": 4, "unit": "whole" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "hard-boiled" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "boiled" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole" },
+      { "item": "bean-sprouts", "qty": 2, "unit": "cup" },
+      { "item": "cucumber", "qty": 1, "unit": "whole" },
+      { "item": "spinach", "qty": 2, "unit": "handful" },
+      { "item": "firm-tofu", "qty": 200, "unit": "g", "note": "deep-fried" },
+      { "item": "tempeh", "qty": 200, "unit": "g", "note": "deep-fried", "optional": true },
+      { "item": "shrimp-paste", "qty": 1, "unit": "g", "optional": true }
+    ],
+    "swaps": { "palm-sugar": ["brown-sugar"], "eschalot": ["red-onion"] },
+    "steps": [
+      "Peanut sauce: fry the shrimp paste (if using) in a little oil until fragrant.",
+      "Fry the peanuts until golden brown, then cool and drain off most of the oil. Grind to a paste.",
+      "Grind in the chilli, garlic, shallots, salt, sugar and shrimp paste.",
+      "Put the peanut paste in a pan and add water to loosen it (coconut milk makes it richer). Add more sugar to taste and bring to the boil, then simmer until thick and season with lime juice.",
+      "Salad: peel the boiled potatoes, deep-fry until golden and slice. Shred the cabbage and spinach and cook each briefly in boiling water until tender, then drain. Blanch the bean sprouts for 30 seconds. Slice the cucumber.",
+      "Arrange the vegetables, potatoes, fried tofu, tempeh and sliced eggs on a large plate, pour over the peanut sauce and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gado-gado (Indonesian Salad with Peanut Sauce)", "url": "https://en.wikibooks.org/wiki/Cookbook:Gado-gado_(Indonesian_Salad_with_Peanut_Sauce)", "revision": 4582316, "extra": "Amounts filled in for the salad; prawn crackers and fried shallots left out." }
   }
 ]

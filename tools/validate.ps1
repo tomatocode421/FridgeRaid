@@ -113,6 +113,20 @@ if (Test-Path $swPath) {
   }
 }
 
+# ---------- 5c. Photos: every one needs its file and a credit ----------
+$photosPath = Join-Path $dataDir 'photos.json'
+$photoIds = @()
+if (Test-Path $photosPath) {
+  $photosFile = Read-JsonFile $photosPath
+  foreach ($p in $photosFile.photos.PSObject.Properties) {
+    $photoIds += $p.Name
+    $v = $p.Value
+    if (-not $v.file -or -not (Test-Path (Join-Path $root $v.file))) { Add-Problem ("photos.json: photo for '" + $p.Name + "' is missing its image file") }
+    if (-not $v.licence) { Add-Problem ("photos.json: photo for '" + $p.Name + "' has no licence") }
+    if (-not $v.source) { Add-Problem ("photos.json: photo for '" + $p.Name + "' has no source link") }
+  }
+}
+
 # ---------- 6. Recipes ----------
 function Test-DietRule($dietName, $ingId) {
   $rule = $vocab.dietRules.$dietName
@@ -192,11 +206,16 @@ foreach ($file in $listed) {
         }
       }
     }
+    if (Test-Has $r 'source') {
+      foreach ($k in @('site', 'title', 'url', 'licence')) { if (-not $r.source.$k) { Add-Problem ($where + ": source is missing '" + $k + "'") } }
+    }
     $steps = @($r.steps)
     if ($steps.Count -lt 1) { Add-Problem ($where + ": needs at least one step") }
     foreach ($s in $steps) { if (-not ($s -is [string]) -or $s.Trim().Length -lt 5) { Add-Problem ($where + ": has an empty or very short step") } }
   }
 }
+
+foreach ($photoId in $photoIds) { if (-not $recipeIds.ContainsKey($photoId)) { Add-Problem ("photos.json has a photo for '" + $photoId + "' but there's no recipe with that id") } }
 
 # ---------- Report ----------
 Write-Host ""

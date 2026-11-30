@@ -6,7 +6,7 @@
 // (and only if there's internet), it quietly fetches fresh copies in the background, so the
 // next time you open it you get any new recipes. Bump VERSION when files are renamed or removed.
 
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = 'fridge-raid-' + VERSION;
 
 // BEGIN CORE FILES (tools/validate.ps1 checks every one of these exists)
@@ -15,7 +15,7 @@ const CORE = [
   'index.html',
   'manifest.webmanifest',
   'css/app.css',
-  'css/book.css',
+  'css/clean.css',
   'js/app.js',
   'js/data.js',
   'js/store.js',
@@ -30,6 +30,7 @@ const CORE = [
   'data/substitutes.json',
   'data/banned.json',
   'data/collections.json',
+  'data/photos.json',
   'data/recipes/index.json',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -48,6 +49,11 @@ self.addEventListener('install', (event) => {
     // every recipe file listed in the index, so the whole library is available offline
     const index = await (await fetch(fresh('data/recipes/index.json'))).json();
     await cache.addAll(index.files.map((f) => fresh('data/recipes/' + f)));
+    // every recipe photo, so pictures show in flight mode too
+    try {
+      const photos = (await (await fetch(fresh('data/photos.json'))).json()).photos || {};
+      await cache.addAll(Object.values(photos).map((p) => fresh(p.file)));
+    } catch (e) { /* photos are a nice-to-have; the app still works without them */ }
     await self.skipWaiting();
   })());
 });
