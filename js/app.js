@@ -174,7 +174,7 @@ function route() {
   const tab = view === 'collection' || view === 'credits' ? 'recipes'
     : isDetail(view) ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : 'meals')
     : view;
-  document.querySelectorAll('.nav-pill a').forEach((a) => {
+  document.querySelectorAll('.nav-pill a, .top-links a').forEach((a) => {
     const on = a.dataset.view === tab;
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -215,11 +215,30 @@ function pcard(r, m, { notes = false } = {}) {
         ${r.spice ? `<span class="heat" aria-label="${h(state.data.vocab.spiceRatings[r.spice])}">${icon('chilli').repeat(r.spice)}</span>` : ''}
       </span>
       <span class="pbody">
+        <span class="pkicker">${h(r.cuisine)}</span>
         <span class="ptitle">${h(r.name)}</span>
-        <span class="pmeta"><span>${icon('clock')} ${formatMins(totalMins(r))}</span><span>${icon('serves')} ${r.servings}</span><span>${h(r.cuisine)}</span></span>
+        <span class="pmeta"><span>${icon('clock')} ${formatMins(totalMins(r))}</span><span>${icon('serves')} Serves ${r.servings}</span></span>
         ${notes ? noteLines(m) : ''}
       </span>
     </a>`;
+}
+
+/** A sideways-scrolling row of recipe cards with a heading and "See all", like the big recipe sites. */
+function cardRow(title, href, list, statuses, n = 10) {
+  if (!list.length) return '';
+  const ordered = [...list].sort((a, b) => (photoOf(b) ? 1 : 0) - (photoOf(a) ? 1 : 0));
+  return `<section class="row-sec">
+      <div class="row-head"><h2>${h(title)}</h2>${href ? `<a href="${href}">See all ${list.length}</a>` : ''}</div>
+      <div class="hscroll">${ordered.slice(0, n).map((r) => pcard(r, statuses.get(r.id))).join('')}</div>
+    </section>`;
+}
+
+/** Today's featured recipe: changes daily, always one with a real photo. */
+function featuredRecipe() {
+  const withPhotos = state.data.recipes.filter(photoOf);
+  if (!withPhotos.length) return null;
+  const day = Math.floor(Date.now() / 86400000);
+  return withPhotos[day % withPhotos.length];
 }
 
 // =====================================================================
@@ -597,8 +616,8 @@ function renderRecipes() {
   const cuisineCount = new Set(recipes.map((r) => r.cuisine)).size;
   app.innerHTML = `
     <div class="greeting">
-      <h1>The recipe book</h1>
-      <p>${recipes.length} recipes from ${cuisineCount} cuisines. ${recipes.filter((r) => r.source).length} come from the Wikibooks Cookbook · <a href="#credits">Credits</a></p>
+      <h1>Recipes</h1>
+      <p>${recipes.length} recipes from ${cuisineCount} cuisines · <a href="#credits">Credits</a></p>
     </div>
     <div class="search-wrap" style="margin-top:12px">
       <label class="sr-only" for="rq">Search recipes</label>
@@ -606,8 +625,8 @@ function renderRecipes() {
         placeholder="Search recipes, cuisines or ingredients" value="${h(state.rq)}">
     </div>
     <div class="seg" role="group" aria-label="Show">
-      <button data-action="rtab" data-tab="collections" aria-pressed="${state.rtab === 'collections'}">${icon('book')} Chapters</button>
-      <button data-action="rtab" data-tab="all" aria-pressed="${state.rtab === 'all'}">${icon('list')} Index A–Z</button>
+      <button data-action="rtab" data-tab="collections" aria-pressed="${state.rtab === 'collections'}">Explore</button>
+      <button data-action="rtab" data-tab="all" aria-pressed="${state.rtab === 'all'}">All recipes A–Z</button>
     </div>
     <div id="rbody"></div>`;
   const rq = document.getElementById('rq');
@@ -642,30 +661,32 @@ function renderRecipesBody() {
   }
 
   if (state.rtab === 'collections') {
-    const used = new Set(); // so neighbouring covers don't all show the same dish
-    const cards = collections.map((c) => {
-      const list = recipes.filter((r) => matchesRule(r, c.rule));
-      if (!list.length) return '';
-      const tiles = coverTiles(list, c.id, used);
-      return `<a class="ccard" href="#collection-${c.id}">
-          <span class="mosaic" aria-hidden="true">${tiles.map((r, i) => `<span style="--tile:${tileVar(c.id + i)}">${r ? picture(r) : icon(c.icon || 'bowl')}</span>`).join('')}</span>
-          <div class="ccard-title">${icon(c.icon || 'bowl')} ${h(c.name)}</div>
-          <div class="ccard-meta">${plural(list.length, 'recipe')}</div>
-        </a>`;
-    }).join('');
+    // Explore: featured recipe, category pills, then rows of cards per chapter (like the big recipe sites)
+    const feat = featuredRecipe();
+    const hero = feat ? `<a class="hero-card" href="${recipeHref(feat.id)}">
+        ${picture(feat, { hero: true })}
+        <span class="hero-text">
+          <span class="hero-kicker">Recipe of the day</span>
+          <span class="hero-title">${h(feat.name)}</span>
+          <span class="hero-meta">${h(feat.cuisine)} · ${formatMins(totalMins(feat))} · Serves ${feat.servings}</span>
+        </span>
+      </a>` : '';
+    const pills = collections.map((c) => `<a class="pill" href="#collection-${c.id}">${icon(c.icon || 'bowl')} ${h(c.name)}</a>`).join('');
+    const rows = collections.map((c) => cardRow(c.name, `#collection-${c.id}`, recipes.filter((r) => matchesRule(r, c.rule)), statuses)).filter(Boolean);
     const cuisines = vocab.cuisines.map((c) => {
       const list = recipes.filter((r) => r.cuisine === c);
       if (!list.length) return '';
       return `<a class="cuisine-tile" href="#collection-cuisine-${slug(c)}">
-          <span class="ct-emoji" style="--tile:${tileVar(c)}" aria-hidden="true">${picture(list.find(photoOf) || list[0])}</span>
+          <span class="ct-emoji" aria-hidden="true">${picture(list.find(photoOf) || list[0])}</span>
           <div class="ct-name">${h(c)}</div><div class="ct-count">${plural(list.length, 'recipe')}</div>
         </a>`;
     }).join('');
     body.innerHTML = `
-      <section class="group"><div class="group-title"><h2>${icon('globe')} Around the world</h2><span class="hand">swipe for more</span></div>
-        <div class="carousel">${cuisines}</div></section>
-      <section class="group"><div class="group-title"><h2>${icon('book')} Chapters</h2></div>
-        <div class="cgrid">${cards}</div></section>`;
+      ${hero}
+      <div class="pill-row" role="list">${pills}</div>
+      ${rows.slice(0, 3).join('')}
+      <section class="row-sec"><div class="row-head"><h2>Cuisines of the world</h2></div><div class="hscroll">${cuisines}</div></section>
+      ${rows.slice(3).join('')}`;
     return;
   }
 
@@ -810,46 +831,62 @@ function renderRecipe(id) {
       ${scale !== 1 ? `<button type="button" class="link-btn" data-action="serves-reset">Reset to ${r.servings}</button>` : ''}
     </div>`;
 
+  // "You might also like": the same kind of dish first (desserts with desserts), then same cuisine; prefer photos
+  const statuses = allStatuses();
+  const sameKind = (x) => x.mealType.filter((t) => r.mealType.includes(t)).length / Math.max(x.mealType.length, r.mealType.length);
+  const related = state.data.recipes
+    .filter((x) => x.id !== r.id && sameKind(x) > 0)
+    .map((x) => ({ x, score: sameKind(x) * 2 + (x.cuisine === r.cuisine ? 1 : 0) + (photoOf(x) ? 0.3 : 0) }))
+    .sort((a, b) => b.score - a.score || a.x.name.localeCompare(b.x.name))
+    .slice(0, 8)
+    .map((o) => o.x);
+
   app.innerHTML = `
-    <article class="recipe card-paper">
-      <button class="back-btn" data-action="back">‹ Back</button>
-      <header class="recipe-hero">
-        <span class="ptile" style="--tile:${tileVar(r.cuisine)}">${picture(r, { hero: true })}</span>
-        ${photoCredit(r)}
+    <article class="recipe site-recipe">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <button class="crumb-back" data-action="back" aria-label="Back">${icon('back')}</button>
+        <a href="#recipes">Recipes</a><span aria-hidden="true">/</span>
+        <a href="#collection-cuisine-${slug(r.cuisine)}">${h(r.cuisine)}</a>
+      </nav>
+      <header class="r-head">
         <h1>${h(r.name)}</h1>
         <p class="desc">${h(r.description || '')}</p>
+        <div class="r-facts">
+          <span>${icon('clock')}<b>Prep</b> ${formatMins(r.prepMins)}</span>
+          <span>${icon('pot')}<b>Cook</b> ${formatMins(r.cookMins)}</span>
+          <span>${icon('serves')}<b>Serves</b> ${serves}</span>
+          <span>${icon('chef')}<b>Level</b> ${cap(r.difficulty)}</span>
+          ${r.spice ? `<span>${icon('chilli')}<b>Heat</b> ${h(vocab.spiceRatings[r.spice])}</span>` : ''}
+        </div>
+        ${(r.diet || []).length ? `<div class="tagline">${(r.diet || []).map((d) => `<span class="diet">${h(cap(d))}</span>`).join('')}</div>` : ''}
       </header>
-      <div class="facts">
-        <div><span class="k">Serves</span><span class="v">${serves}</span></div>
-        <div><span class="k">Prep</span><span class="v">${formatMins(r.prepMins)}</span></div>
-        <div><span class="k">Cook</span><span class="v">${formatMins(r.cookMins)}</span></div>
-        <div><span class="k">Level</span><span class="v">${cap(r.difficulty)}</span></div>
-      </div>
-      <div class="tagline">
-        <span>${h(r.cuisine)}</span>
-        <span>${r.spice ? chillies(r.spice) + ' ' + h(vocab.spiceRatings[r.spice]) : 'Not spicy'}</span>
-        ${(r.diet || []).map((d) => `<span class="diet">${h(cap(d))}</span>`).join('')}
+      <figure class="r-photo">
+        ${picture(r, { hero: true })}
+        <figcaption>${photoCredit(r)}</figcaption>
+      </figure>
+      <div class="r-actions">
+        <a class="btn btn-primary start-cook" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Start cooking</a>
+        <a class="btn btn-ghost" href="#method-${encodeURIComponent(r.id)}" data-action="jump-method">Jump to method</a>
       </div>
       ${status}
-      <a class="btn btn-primary btn-block start-cook" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Start cooking</a>
       <div class="recipe-layout">
-        <div>
-          <h2 class="book-h">Ingredients</h2>
+        <aside class="r-ingredients">
+          <h2>Ingredients</h2>
           ${scaler}
           ${spiceControl}
-          <p class="hint" style="margin:4px 0 6px">Tap each ingredient to tick it off as you get it out.
+          <p class="hint" style="margin:4px 0 6px">Tick ingredients off as you get them out.
             ${tickCount ? `<button class="link-btn" data-action="untick" style="min-height:auto">Untick all</button>` : ''}</p>
           <ul class="ing-list">${ingredientLines(r, info)}</ul>
-        </div>
-        <div>
-          <h2 class="book-h">Method</h2>
-          ${scale !== 1 ? `<p class="hint" style="margin-top:0">Amounts written in the steps are for the original ${r.servings} serves. Use the list for your ${serves}.</p>` : ''}
-          <ol class="steps">${r.steps.map((s, i) => `<li><span>${stepHtml(r, s, i)}</span></li>`).join('')}</ol>
-          ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
-          <p class="sign-off">Enjoy${state.cook ? `, ${h(state.cook)}` : ''}! ♥</p>
-        </div>
+        </aside>
+        <section class="r-method" id="method">
+          <h2>Method</h2>
+          ${scale !== 1 ? `<p class="hint" style="margin-top:0">Amounts written in the steps are for the original ${r.servings} serves. Use the ingredient list for your ${serves}.</p>` : ''}
+          <ol class="steps">${r.steps.map((s, i) => `<li><h3>Step ${i + 1}</h3><span>${stepHtml(r, s, i)}</span></li>`).join('')}</ol>
+          ${r.tip ? `<aside class="tip"><b>Recipe tip</b>${h(r.tip)}</aside>` : ''}
+        </section>
       </div>
       ${sourceCredit(r)}
+      ${related.length ? `<section class="row-sec related"><div class="row-head"><h2>You might also like</h2></div><div class="hscroll">${related.map((x) => pcard(x, statuses.get(x.id))).join('')}</div></section>` : ''}
     </article>`;
 }
 
@@ -1116,6 +1153,10 @@ app.addEventListener('click', (e) => {
       persist();
       renderRecipe(state.currentRecipe);
       break;
+    case 'jump-method':
+      e.preventDefault();
+      document.getElementById('method')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      break;
     case 'cook-next':
       cookMove(1);
       break;
@@ -1246,6 +1287,12 @@ async function init() {
     if (e.key === 'ArrowRight') cookMove(1);
     else if (e.key === 'ArrowLeft') cookMove(-1);
     else if (e.key === 'Escape') location.hash = recipeHref(state.cookRecipe);
+  });
+  // header search (shown on wider screens): jump to the recipes page with the search filled in
+  document.getElementById('top-search')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    state.rq = document.getElementById('top-q').value;
+    if (location.hash === '#recipes') renderRecipes(); else location.hash = '#recipes';
   });
   registerOffline();
   renderKitchenOf();

@@ -2,7 +2,7 @@
 # Plan file: JSON list of { "id": "<recipe id>", "file": "Exact_Commons_File.jpg" } or { "id": ..., "query": "search words" }
 # Run:  powershell -ExecutionPolicy Bypass -File tools\fetch-photos.ps1 -Plan plan.json
 # Output: images/recipes/<id>.jpg (max 800 px wide) and an entry in data/photos.json with author + licence.
-param([Parameter(Mandatory = $true)][string]$Plan, [int]$DelaySeconds = 8, [int]$MaxWidth = 800, [switch]$Replace)
+param([Parameter(Mandatory = $true)][string]$Plan, [int]$DelaySeconds = 15, [int]$MaxWidth = 800, [switch]$Replace)
 # Wikimedia only serves certain thumbnail widths cheaply; ask for one of those and shrink locally.
 $ThumbWidth = 960
 
@@ -40,7 +40,7 @@ function Save-Resized([string]$url, [string]$dest) {
   $ok = $false
   for ($try = 1; $try -le 5 -and -not $ok; $try++) {
     try { Invoke-WebRequest -Uri $url -UserAgent $ua -UseBasicParsing -OutFile $tmp -TimeoutSec 60; $ok = $true }
-    catch { Write-Host "    (busy, waiting $(30 * $try)s)"; Start-Sleep -Seconds (30 * $try) }
+    catch { Write-Host "    (busy, waiting $(60 * $try)s)"; Start-Sleep -Seconds (60 * $try) }
   }
   if (-not $ok) { throw "download failed: $url" }
   $img = [System.Drawing.Image]::FromFile($tmp)
@@ -66,17 +66,43 @@ foreach ($it in $items) {
   $title = $null
   if ($it.file) { $title = 'File:' + $it.file }
   else {
-    $q = [uri]::EscapeDataString($it.query + ' filetype:bitmap')
-    $s = Get-Api "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=8&format=json&srsearch=$q"
-    $hit = $s.query.search | Where-Object { $_.title -match '\.(jpe?g|png)$' } | Select-Object -First 1
-    if ($hit) { $title = $hit.title }
-    Start-Sleep -Seconds $DelaySeconds
+    # Try the main search, then any backups. Score each result by how many of the dish's key words
+    # its title contains, skip things that obviously aren't food, and avoid reusing another recipe's photo.
+    $used = @($photos.Values | ForEach-Object { $_.title })
+    $queries = @($it.query) + @($it.fallback | Where-Object { $_ })
+    foreach ($query in $queries) {
+      $q = [uri]::EscapeDataString($query + ' filetype:bitmap')
+      $s = Get-Api "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=25&format=json&srsearch=$q"
+      $words = @(($query.ToLower() -split '[^a-z0-9]+') | Where-Object { $_.Length -ge 3 })
+      $avoid = if ($it.avoid) { $it.avoid } else { '' }
+      $best = $null; $bestScore = 0
+      foreach ($r in $s.query.search) {
+        $t = $r.title.ToLower() -replace '[_\-,()]', ' '
+        if ($t -notmatch '\.(jpe?g|png)$') { continue }
+        if ($t -match '\b(logo|map|diagram|icon|label|packag|poster|stamp|coin|cover|screenshot|seeds?|plantation|flower|field|farm|menu|sign|advert|box|bottle|can|tin|jar|recipe card)\b') { continue }
+        if ($avoid -and $t -match $avoid) { continue }
+        if ($used -contains ($r.title -replace '^File:', '')) { continue }
+        $score = @($words | Where-Object { $t.Contains($_) }).Count
+        if ($score -gt $bestScore) { $best = $r; $bestScore = $score }
+      }
+      Start-Sleep -Seconds $DelaySeconds
+      $need = [Math]::Min(2, $words.Count)
+      if ($best -and $bestScore -ge $need) { $title = $best.title; break }
+      if ($best -and $bestScore -ge 1 -and -not $title) { $title = $best.title; Write-Host "    (weak match for '$query': $($best.title))" }
+    }
   }
   if (-not $title) { Write-Host "  [$n] $($it.id): no photo found"; continue }
   $info = Get-Api ("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=$ThumbWidth&format=json&titles=" + [uri]::EscapeDataString($title))
   $page = $info.query.pages.PSObject.Properties | Select-Object -First 1 -ExpandProperty Value
   $ii = $page.imageinfo | Select-Object -First 1
   if (-not $ii) { Write-Host "  [$n] $($it.id): couldn't read $title"; Start-Sleep -Seconds $DelaySeconds; continue }
+  if ($ii.thumburl -notmatch '/thumb/' -and $ii.width -gt 500) {
+    # smaller originals come back unscaled, and full originals are rate-limited hard; ask for a standard 500px copy
+    Start-Sleep -Seconds 3
+    $info = Get-Api ("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=500&format=json&titles=" + [uri]::EscapeDataString($title))
+    $page = $info.query.pages.PSObject.Properties | Select-Object -First 1 -ExpandProperty Value
+    $ii = $page.imageinfo | Select-Object -First 1
+  }
   $meta = $ii.extmetadata
   $licence = $meta.LicenseShortName.value
   if (-not $licence -or $licence -match 'fair use|non-free') { Write-Host "  [$n] $($it.id): skipped $title (licence: $licence)"; continue }
