@@ -21,7 +21,7 @@
 :root[data-theme="dark"] { --saffron: #f5c35c; --saffron-soft: #3a2f17; --shadow-card: 0 8px 24px -12px rgba(0, 0, 0, .8); }
 
 /* ---------- type: magazine headlines ---------- */
-h1, h2, .ptitle, .pick-title, .ct-name, .brand-text, .greeting h1, .page-title, .hero-title, .ocard-title, .cbanner-title, .circle-name { font-family: var(--font-display); }
+h1, h2, .ptitle, .brand-text, .greeting h1, .page-title, .hero-title, .ocard-title, .cbanner-title, .circle-name { font-family: var(--font-display); }
 .greeting h1, .page-title, h1 { font-weight: 700; letter-spacing: -.02em; }
 h2 { font-weight: 700; letter-spacing: -.01em; }
 .brand-text { font-weight: 700; font-size: 1.4rem; letter-spacing: -.02em; }
@@ -216,7 +216,6 @@ h2 { font-weight: 700; letter-spacing: -.01em; }
 
 /* shelves */
 .cat summary { min-height: 56px; }
-.cat-emoji { width: 38px; height: 38px; border-radius: 12px; background: var(--tomato-soft); color: var(--tomato); display: grid; place-items: center; font-size: 1.15rem; }
 
 /* ---------- Cook now ---------- */
 .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 2px 0 14px; }

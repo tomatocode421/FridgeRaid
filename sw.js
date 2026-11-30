@@ -6,7 +6,7 @@
 // (and only if there's internet), it quietly fetches fresh copies in the background, so the
 // next time you open it you get any new recipes. Bump VERSION when files are renamed or removed.
 
-const VERSION = 'v13';
+const VERSION = 'v14';
 const CACHE = 'fridge-raid-' + VERSION;
 
 // BEGIN CORE FILES (tools/validate.ps1 checks every one of these exists)

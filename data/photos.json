@@ -115,11 +115,12 @@
                                               },
                    "fish-and-chips-wb":  {
                                              "file":  "images/recipes/fish-and-chips-wb.jpg",
-                                             "title":  "Beer_Battered_Fish_and_Chips.jpg",
-                                             "author":  "Gordon Joly",
-                                             "licence":  "CC BY-SA 3.0",
-                                             "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
-                                             "source":  "https://commons.wikimedia.org/wiki/File:Beer_Battered_Fish_and_Chips.jpg"
+                                             "title":  "fresh fish n chips",
+                                             "author":  "f10n4",
+                                             "licence":  "CC BY 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                             "source":  "https://www.flickr.com/photos/52127651@N00/186861991",
+                                             "site":  "Flickr"
                                          },
                    "toad-in-the-hole-wb":  {
                                                "file":  "images/recipes/toad-in-the-hole-wb.jpg",
