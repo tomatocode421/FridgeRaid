@@ -1240,6 +1240,1054 @@
                                                     "licence":  "CC BY-SA 2.5",
                                                     "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.5",
                                                     "source":  "https://commons.wikimedia.org/wiki/File:Arroz-con-Pollo.jpg"
-                                                }
+                                                },
+                   "peri-peri-chicken":  {
+                                             "file":  "images/recipes/peri-peri-chicken.jpg",
+                                             "title":  "2018-02-03 Chicken Piri-Piri, Albufeira (1).JPG",
+                                             "author":  "Kolforn (Kolforn) I\u0027d appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+                                             "licence":  "CC BY-SA 4.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:2018-02-03_Chicken_Piri-Piri,_Albufeira_(1).JPG"
+                                         },
+                   "old-fashioned-lemonade":  {
+                                                  "file":  "images/recipes/old-fashioned-lemonade.jpg",
+                                                  "title":  "Homemade lemonade at restaurant Visums, Riga.jpg",
+                                                  "author":  "JIP",
+                                                  "licence":  "CC BY-SA 4.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Homemade_lemonade_at_restaurant_Visums,_Riga.jpg"
+                                              },
+                   "roast-pumpkin-honey-feta":  {
+                                                    "file":  "images/recipes/roast-pumpkin-honey-feta.jpg",
+                                                    "title":  "Roasted butternut squash (5015012682).jpg",
+                                                    "author":  "Karen and Brad Emerson",
+                                                    "licence":  "CC BY 2.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:Roasted_butternut_squash_(5015012682).jpg"
+                                                },
+                   "aussie-party-pies":  {
+                                             "file":  "images/recipes/aussie-party-pies.jpg",
+                                             "title":  "Meat pie.jpg",
+                                             "author":  "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L",
+                                             "licence":  "GFDL 1.2",
+                                             "licenceUrl":  "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Meat_pie.jpg"
+                                         },
+                   "bubble-and-squeak":  {
+                                             "file":  "images/recipes/bubble-and-squeak.jpg",
+                                             "title":  "Bubble \u0026 Squeak Special and hot chocolate - Monty\u0027s 2025-12-05.jpg",
+                                             "author":  "Andy Li",
+                                             "licence":  "CC0",
+                                             "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Bubble_%26_Squeak_Special_and_hot_chocolate_-_Monty%27s_2025-12-05.jpg"
+                                         },
+                   "classic-french-omelette":  {
+                                                   "file":  "images/recipes/classic-french-omelette.jpg",
+                                                   "title":  "Omelette on a plate.jpg",
+                                                   "author":  "Infrogmation of New Orleans",
+                                                   "licence":  "CC BY 2.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                   "source":  "https://commons.wikimedia.org/wiki/File:Omelette_on_a_plate.jpg"
+                                               },
+                   "apple-cinnamon-turnovers":  {
+                                                    "file":  "images/recipes/apple-cinnamon-turnovers.jpg",
+                                                    "title":  "Pastry-Turnover-Apple.jpg",
+                                                    "author":  "Evan-Amos",
+                                                    "licence":  "Public domain",
+                                                    "licenceUrl":  null,
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:Pastry-Turnover-Apple.jpg"
+                                                },
+                   "greek-lemon-potatoes":  {
+                                                "file":  "images/recipes/greek-lemon-potatoes.jpg",
+                                                "title":  "Roasted Greek potatoes (5177695285).jpg",
+                                                "author":  "Geoff Peters from Vancouver, BC, Canada",
+                                                "licence":  "CC BY 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Roasted_Greek_potatoes_(5177695285).jpg"
+                                            },
+                   "greek-yoghurt-honey-bowl":  {
+                                                    "file":  "images/recipes/greek-yoghurt-honey-bowl.jpg",
+                                                    "title":  "Greek yoghurt with honey.jpg",
+                                                    "author":  "ProjectManhattan",
+                                                    "licence":  "CC BY-SA 3.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:Greek_yoghurt_with_honey.jpg"
+                                                },
+                   "mexican-street-corn":  {
+                                               "file":  "images/recipes/mexican-street-corn.jpg",
+                                               "title":  "Elote asado preparado.jpg",
+                                               "author":  "Pequeño mar",
+                                               "licence":  "CC BY-SA 4.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Elote_asado_preparado.jpg"
+                                           },
+                   "fijian-kokoda":  {
+                                         "file":  "images/recipes/fijian-kokoda.jpg",
+                                         "title":  "Kokodafood.jpg",
+                                         "author":  "yuko_ppp2501",
+                                         "licence":  "CC BY 2.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Kokodafood.jpg"
+                                     },
+                   "coconut-pol-roti":  {
+                                            "file":  "images/recipes/coconut-pol-roti.jpg",
+                                            "title":  "Sri Lankan cuisine - Pani roti.jpg",
+                                            "author":  "Rangani Kaushalya",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Sri_Lankan_cuisine_-_Pani_roti.jpg"
+                                        },
+                   "sri-lankan-chicken-curry":  {
+                                                    "file":  "images/recipes/sri-lankan-chicken-curry.jpg",
+                                                    "title":  "Sri Lankan chicken curry, Brisbane, 2021.jpg",
+                                                    "author":  "Kgbo",
+                                                    "licence":  "CC BY-SA 4.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:Sri_Lankan_chicken_curry,_Brisbane,_2021.jpg"
+                                                },
+                   "pol-sambol":  {
+                                      "file":  "images/recipes/pol-sambol.jpg",
+                                      "title":  "Pol Sambol.jpg",
+                                      "author":  "Dan arndt",
+                                      "licence":  "CC BY-SA 4.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:Pol_Sambol.jpg"
+                                  },
+                   "turkish-eggs-cilbir":  {
+                                               "file":  "images/recipes/turkish-eggs-cilbir.jpg",
+                                               "title":  "Çılbır - Cafe Rust 2025-03-31.jpg",
+                                               "author":  "Andy Li",
+                                               "licence":  "CC0",
+                                               "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:%C3%87%C4%B1lb%C4%B1r_-_Cafe_Rust_2025-03-31.jpg"
+                                           },
+                   "lamb-kofta-yoghurt":  {
+                                              "file":  "images/recipes/lamb-kofta-yoghurt.jpg",
+                                              "title":  "Vegan lamb kofta at Barcha.jpg",
+                                              "author":  "Mx. Granger",
+                                              "licence":  "CC0",
+                                              "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Vegan_lamb_kofta_at_Barcha.jpg"
+                                          },
+                   "turkish-red-lentil-soup":  {
+                                                   "file":  "images/recipes/turkish-red-lentil-soup.jpg",
+                                                   "title":  "Bowl of lentil soup with green and red lentils.jpg",
+                                                   "author":  "Whoisjohngalt",
+                                                   "licence":  "CC BY-SA 4.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                   "source":  "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg"
+                                               },
+                   "shepherds-salad-coban":  {
+                                                 "file":  "images/recipes/shepherds-salad-coban.jpg",
+                                                 "title":  "Shepherd\u0027s salad, Beyoglu (2275153309).jpg",
+                                                 "author":  "angela n. from Washington, DC",
+                                                 "licence":  "CC BY 2.0",
+                                                 "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                 "source":  "https://commons.wikimedia.org/wiki/File:Shepherd%27s_salad,_Beyoglu_(2275153309).jpg"
+                                             },
+                   "roti-jala-wb":  {
+                                        "file":  "images/recipes/roti-jala-wb.jpg",
+                                        "title":  "Rotijala.jpg",
+                                        "author":  "Streuselbrötchen",
+                                        "licence":  "CC BY-SA 3.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Rotijala.jpg"
+                                    },
+                   "kek-batik-wb":  {
+                                        "file":  "images/recipes/kek-batik-wb.jpg",
+                                        "title":  "Kek batik 20230521 173914.jpg",
+                                        "author":  "Wiki Farazi",
+                                        "licence":  "CC0",
+                                        "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Kek_batik_20230521_173914.jpg"
+                                    },
+                   "bak-kut-teh-wb":  {
+                                          "file":  "images/recipes/bak-kut-teh-wb.jpg",
+                                          "title":  "Bah_Kut_Teh.jpg",
+                                          "author":  "Fuyong127",
+                                          "licence":  "CC BY-SA 4.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Bah_Kut_Teh.jpg"
+                                      },
+                   "eurasian-smore-wb":  {
+                                             "file":  "images/recipes/eurasian-smore-wb.jpg",
+                                             "title":  "Semur Daging Kentang.JPG",
+                                             "author":  "Gunawan Kartapranata",
+                                             "licence":  "CC BY-SA 3.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Semur_Daging_Kentang.JPG"
+                                         },
+                   "ayam-goreng-mentega-wb":  {
+                                                  "file":  "images/recipes/ayam-goreng-mentega-wb.jpg",
+                                                  "title":  "Chicken Qaurma.jpg",
+                                                  "author":  "Vilalali",
+                                                  "licence":  "CC BY-SA 4.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Chicken_Qaurma.jpg"
+                                              },
+                   "kari-ayam-wb":  {
+                                        "file":  "images/recipes/kari-ayam-wb.jpg",
+                                        "title":  "Kari_ayam_di_Makassar.JPG",
+                                        "author":  "Midori",
+                                        "licence":  "CC BY 3.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by/3.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Kari_ayam_di_Makassar.JPG"
+                                    },
+                   "soto-ayam-wb":  {
+                                        "file":  "images/recipes/soto-ayam-wb.jpg",
+                                        "title":  "Soto ayam.JPG",
+                                        "author":  "Sakurai Midori",
+                                        "licence":  "CC BY-SA 3.0",
+                                        "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG"
+                                    },
+                   "telur-dadar-wb":  {
+                                          "file":  "images/recipes/telur-dadar-wb.jpg",
+                                          "title":  "Nasi Padang Rendang Telur.jpg",
+                                          "author":  "Irfanpule",
+                                          "licence":  "CC BY-SA 4.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Nasi_Padang_Rendang_Telur.jpg"
+                                      },
+                   "tempe-mendoan-wb":  {
+                                            "file":  "images/recipes/tempe-mendoan-wb.jpg",
+                                            "title":  "Tempe_mendoan_fried_tempeh.jpg",
+                                            "author":  "Sakurai Midori",
+                                            "licence":  "CC BY-SA 3.0",
+                                            "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Tempe_mendoan_fried_tempeh.jpg"
+                                        },
+                   "chicken-sopas-wb":  {
+                                            "file":  "images/recipes/chicken-sopas-wb.jpg",
+                                            "title":  "Sopas, Filipino noodle soup dish.jpg",
+                                            "author":  "Darwgon0801",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Sopas,_Filipino_noodle_soup_dish.jpg"
+                                        },
+                   "champorado-wb":  {
+                                         "file":  "images/recipes/champorado-wb.jpg",
+                                         "title":  "Champorado.jpg",
+                                         "author":  "Josh James from Imus, Philippines",
+                                         "licence":  "CC BY 2.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Champorado.jpg"
+                                     },
+                   "lumpiang-shanghai-wb":  {
+                                                "file":  "images/recipes/lumpiang-shanghai-wb.jpg",
+                                                "title":  "Lumpiang Shanghai (Philippines).jpg",
+                                                "author":  "Arnold Gatilao",
+                                                "licence":  "CC BY 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Lumpiang_Shanghai_(Philippines).jpg"
+                                            },
+                   "turon-wb":  {
+                                    "file":  "images/recipes/turon-wb.jpg",
+                                    "title":  "Turon_na_Saging.jpg",
+                                    "author":  "Herbertkikoy",
+                                    "licence":  "CC BY-SA 4.0",
+                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                    "source":  "https://commons.wikimedia.org/wiki/File:Turon_na_Saging.jpg"
+                                },
+                   "bicol-express-wb":  {
+                                            "file":  "images/recipes/bicol-express-wb.jpg",
+                                            "title":  "Bicol_Express.jpg",
+                                            "author":  "Raymund Macaalay",
+                                            "licence":  "CC BY-SA 3.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Bicol_Express.jpg"
+                                        },
+                   "nilagang-baka-wb":  {
+                                            "file":  "images/recipes/nilagang-baka-wb.jpg",
+                                            "title":  "NilagangBaka.jpg",
+                                            "author":  "Televido",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:NilagangBaka.jpg"
+                                        },
+                   "ayran-wb":  {
+                                    "file":  "images/recipes/ayran-wb.jpg",
+                                    "title":  "Ayran (large glass).jpg",
+                                    "author":  "E4024",
+                                    "licence":  "CC BY-SA 4.0",
+                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                    "source":  "https://commons.wikimedia.org/wiki/File:Ayran_(large_glass).jpg"
+                                },
+                   "gozleme-wb":  {
+                                      "file":  "images/recipes/gozleme-wb.jpg",
+                                      "title":  "Gözleme.JPG",
+                                      "author":  "Maderibeyza",
+                                      "licence":  "CC BY-SA 3.0",
+                                      "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme.JPG"
+                                  },
+                   "muhallebi-wb":  {
+                                        "file":  "images/recipes/muhallebi-wb.jpg",
+                                        "title":  "Turkish muhallebi.jpg",
+                                        "author":  "E4024",
+                                        "licence":  "CC BY-SA 4.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Turkish_muhallebi.jpg"
+                                    },
+                   "peynirli-borek-wb":  {
+                                             "file":  "images/recipes/peynirli-borek-wb.jpg",
+                                             "title":  "Sigara boregi.jpg",
+                                             "author":  "Christian Kadluba from Vienna, Austria",
+                                             "licence":  "CC BY-SA 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Sigara_boregi.jpg"
+                                         },
+                   "spaetzle-wb":  {
+                                       "file":  "images/recipes/spaetzle-wb.jpg",
+                                       "title":  "Spätzle mit etwas Butter.jpg",
+                                       "author":  "No machine-readable author provided. BetacommandBot assumed (based on copyright claims).",
+                                       "licence":  "CC BY-SA 3.0",
+                                       "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Sp%C3%A4tzle_mit_etwas_Butter.jpg"
+                                   },
+                   "konigsberger-klopse-wb":  {
+                                                  "file":  "images/recipes/konigsberger-klopse-wb.jpg",
+                                                  "title":  "2022-11-13 Königsberger Klopse Restaurant Dicke Paula Berlin anagoria.jpg",
+                                                  "author":  "Anagoria",
+                                                  "licence":  "CC BY 3.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by/3.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:2022-11-13_K%C3%B6nigsberger_Klopse_Restaurant_Dicke_Paula_Berlin_anagoria.jpg"
+                                              },
+                   "linsen-mit-wurst-wb":  {
+                                               "file":  "images/recipes/linsen-mit-wurst-wb.jpg",
+                                               "title":  "Linsen Spaetzle 2.jpg",
+                                               "author":  "K. Jähne, cooking by B. Gross, Merops image editing",
+                                               "licence":  "CC BY-SA 3.0",
+                                               "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Linsen_Spaetzle_2.jpg"
+                                           },
+                   "spritzgebaeck-wb":  {
+                                            "file":  "images/recipes/spritzgebaeck-wb.jpg",
+                                            "title":  "Spritz_with_no_coloring.JPG",
+                                            "author":  "MarkTraceur",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Spritz_with_no_coloring.JPG"
+                                        },
+                   "black-forest-cake-wb":  {
+                                                "file":  "images/recipes/black-forest-cake-wb.jpg",
+                                                "title":  "Black_Forest_gateau.jpg",
+                                                "author":  "Mikelo",
+                                                "licence":  "CC BY-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg"
+                                            },
+                   "gimbap-wb":  {
+                                     "file":  "images/recipes/gimbap-wb.jpg",
+                                     "title":  "Gimbap (pixabay).jpg",
+                                     "author":  "changupn",
+                                     "licence":  "CC0",
+                                     "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                     "source":  "https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg"
+                                 },
+                   "dalgona-coffee-wb":  {
+                                             "file":  "images/recipes/dalgona-coffee-wb.jpg",
+                                             "title":  "Dalgona_Coffee.jpg",
+                                             "author":  "SvnnyBvnny",
+                                             "licence":  "CC BY-SA 4.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Dalgona_Coffee.jpg"
+                                         },
+                   "korean-short-ribs-wb":  {
+                                                "file":  "images/recipes/korean-short-ribs-wb.jpg",
+                                                "title":  "Korean beef short ribs.jpg",
+                                                "author":  "Tim Evanson",
+                                                "licence":  "CC BY-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Korean_beef_short_ribs.jpg"
+                                            },
+                   "pho-ga-wb":  {
+                                     "file":  "images/recipes/pho-ga-wb.jpg",
+                                     "title":  "Pho ga (noodle soup with chicken), Hanoi (6945821707).jpg",
+                                     "author":  "David McKelvey from Brisbane, Australia",
+                                     "licence":  "CC BY 2.0",
+                                     "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                     "source":  "https://commons.wikimedia.org/wiki/File:Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg"
+                                 },
+                   "canh-chua-wb":  {
+                                        "file":  "images/recipes/canh-chua-wb.jpg",
+                                        "title":  "Canh chua Đông Hà.jpg",
+                                        "author":  "Phương Huy (thảo luận)",
+                                        "licence":  "Public domain",
+                                        "licenceUrl":  null,
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Canh_chua_%C4%90%C3%B4ng_H%C3%A0.jpg"
+                                    },
+                   "frappe-coffee-wb":  {
+                                            "file":  "images/recipes/frappe-coffee-wb.jpg",
+                                            "title":  "Greek Frappe.jpg",
+                                            "author":  "Elwiki74",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Greek_Frappe.jpg"
+                                        },
+                   "loukoumades-wb":  {
+                                          "file":  "images/recipes/loukoumades-wb.jpg",
+                                          "title":  "Loukoumades Greek Doughnuts with Walnuts and Honey.jpg",
+                                          "author":  "Alpha from Melbourne, Australia",
+                                          "licence":  "CC BY-SA 2.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Loukoumades_Greek_Doughnuts_with_Walnuts_and_Honey.jpg"
+                                      },
+                   "saganaki-wb":  {
+                                       "file":  "images/recipes/saganaki-wb.jpg",
+                                       "title":  "Saganaki.jpg",
+                                       "author":  "Tammy Green from Chicago, USA",
+                                       "licence":  "CC BY-SA 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Saganaki.jpg"
+                                   },
+                   "tzatziki-wb":  {
+                                       "file":  "images/recipes/tzatziki-wb.jpg",
+                                       "title":  "Tzatziki01.jpg",
+                                       "author":  "Robert Kindermann",
+                                       "licence":  "CC BY-SA 2.5",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.5",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Tzatziki01.jpg"
+                                   },
+                   "pastitsio-wb":  {
+                                        "file":  "images/recipes/pastitsio-wb.jpg",
+                                        "title":  "Pastitsio.jpg",
+                                        "author":  "Robert Kindermann",
+                                        "licence":  "CC BY-SA 2.5",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.5",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Pastitsio.jpg"
+                                    },
+                   "tyropita-wb":  {
+                                       "file":  "images/recipes/tyropita-wb.jpg",
+                                       "title":  "Feta cheese pie - The Coffee Corner 2024-12-29.jpg",
+                                       "author":  "Andy Li",
+                                       "licence":  "CC0",
+                                       "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Feta_cheese_pie_-_The_Coffee_Corner_2024-12-29.jpg"
+                                   },
+                   "jamaican-beef-patties-wb":  {
+                                                    "file":  "images/recipes/jamaican-beef-patties-wb.jpg",
+                                                    "title":  "05 Jamaican Beef Patty - Sybil\u0027s Bakery (4349822967).jpg",
+                                                    "author":  "Jason Lam",
+                                                    "licence":  "CC BY-SA 2.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:05_Jamaican_Beef_Patty_-_Sybil%27s_Bakery_(4349822967).jpg"
+                                                },
+                   "jerk-grilled-salmon-wb":  {
+                                                  "file":  "images/recipes/jerk-grilled-salmon-wb.jpg",
+                                                  "title":  "Jerk salmon (3370128066).jpg",
+                                                  "author":  "Geoff Peters from Vancouver, BC, Canada",
+                                                  "licence":  "CC BY 2.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Jerk_salmon_(3370128066).jpg"
+                                              },
+                   "lomo-saltado-wb":  {
+                                           "file":  "images/recipes/lomo-saltado-wb.jpg",
+                                           "title":  "Lomo_saltado.JPG",
+                                           "author":  "No machine-readable author provided. Manuel González Olaechea assumed (based on copyright claims).",
+                                           "licence":  "CC BY-SA 3.0",
+                                           "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                           "source":  "https://commons.wikimedia.org/wiki/File:Lomo_saltado.JPG"
+                                       },
+                   "aji-de-gallina-wb":  {
+                                             "file":  "images/recipes/aji-de-gallina-wb.jpg",
+                                             "title":  "Ají_de_gallina_(gourmet)-b.jpg",
+                                             "author":  "Dtarazona",
+                                             "licence":  "Public domain",
+                                             "licenceUrl":  null,
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina_(gourmet)-b.jpg"
+                                         },
+                   "papas-huancaina-wb":  {
+                                              "file":  "images/recipes/papas-huancaina-wb.jpg",
+                                              "title":  "Papa huancaina.jpg",
+                                              "author":  "The original uploader was Letincelle at English Wikipedia.",
+                                              "licence":  "CC BY-SA 2.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Papa_huancaina.jpg"
+                                          },
+                   "choripan-wb":  {
+                                       "file":  "images/recipes/choripan-wb.jpg",
+                                       "title":  "Choripan.jpg",
+                                       "author":  "SimpleFoodie",
+                                       "licence":  "Public domain",
+                                       "licenceUrl":  null,
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Choripan.jpg"
+                                   },
+                   "feijao-tropeiro-wb":  {
+                                              "file":  "images/recipes/feijao-tropeiro-wb.jpg",
+                                              "title":  "Feijao Tropeiro and side dishes.jpg",
+                                              "author":  "Jdorbrazil",
+                                              "licence":  "CC BY-SA 4.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Feijao_Tropeiro_and_side_dishes.jpg"
+                                          },
+                   "farofa-wb":  {
+                                     "file":  "images/recipes/farofa-wb.jpg",
+                                     "title":  "Farofa_de_cebola.jpg",
+                                     "author":  "Melsj",
+                                     "licence":  "CC BY-SA 4.0",
+                                     "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                     "source":  "https://commons.wikimedia.org/wiki/File:Farofa_de_cebola.jpg"
+                                 },
+                   "haupia-wb":  {
+                                     "file":  "images/recipes/haupia-wb.jpg",
+                                     "title":  "Haupia.jpg",
+                                     "author":  "Arnold Gatilao from Fremont, CA, USA",
+                                     "licence":  "CC BY 2.0",
+                                     "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                     "source":  "https://commons.wikimedia.org/wiki/File:Haupia.jpg"
+                                 },
+                   "loco-moco-wb":  {
+                                        "file":  "images/recipes/loco-moco-wb.jpg",
+                                        "title":  "Loco moco (32605169782).jpg",
+                                        "author":  "California Cow from Seattle, USA",
+                                        "licence":  "CC BY 2.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Loco_moco_(32605169782).jpg"
+                                    },
+                   "gazpacho-wb":  {
+                                       "file":  "images/recipes/gazpacho-wb.jpg",
+                                       "title":  "Gazpacho in a white bowl.jpg",
+                                       "author":  "E4024",
+                                       "licence":  "CC BY-SA 3.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Gazpacho_in_a_white_bowl.jpg"
+                                   },
+                   "spanish-flan-wb":  {
+                                           "file":  "images/recipes/spanish-flan-wb.jpg",
+                                           "title":  "Japanese Caramel Custard Pudding, Purin, Flan.jpg",
+                                           "author":  "Clairenguyen23",
+                                           "licence":  "CC BY-SA 4.0",
+                                           "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                           "source":  "https://commons.wikimedia.org/wiki/File:Japanese_Caramel_Custard_Pudding,_Purin,_Flan.jpg"
+                                       },
+                   "pan-con-tomate-wb":  {
+                                             "file":  "images/recipes/pan-con-tomate-wb.jpg",
+                                             "title":  "Pan tostado con tomate de colgar, aceite de oliva y sal.jpg",
+                                             "author":  "Juan Emilio Prades Bel",
+                                             "licence":  "CC BY 4.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/4.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Pan_tostado_con_tomate_de_colgar,_aceite_de_oliva_y_sal.jpg"
+                                         },
+                   "tarta-de-santiago-wb":  {
+                                                "file":  "images/recipes/tarta-de-santiago-wb.jpg",
+                                                "title":  "Santiago.IMG_9780.JPG",
+                                                "author":  "Ave Maria Mõistlik",
+                                                "licence":  "CC BY 3.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by/3.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Santiago.IMG_9780.JPG"
+                                            },
+                   "tod-mun-pla-wb":  {
+                                          "file":  "images/recipes/tod-mun-pla-wb.jpg",
+                                          "title":  "Thai Fish Cakes - Poppy Thai.jpg",
+                                          "author":  "avlxyz",
+                                          "licence":  "CC BY-SA 2.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Thai_Fish_Cakes_-_Poppy_Thai.jpg"
+                                      },
+                   "nikujaga-wb":  {
+                                       "file":  "images/recipes/nikujaga-wb.jpg",
+                                       "title":  "Nikujaga by donaldglen.jpg",
+                                       "author":  "donaldglen",
+                                       "licence":  "CC BY 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Nikujaga_by_donaldglen.jpg"
+                                   },
+                   "onigiri-wb":  {
+                                      "file":  "images/recipes/onigiri-wb.jpg",
+                                      "title":  "Onigiri_by_yomi955.jpg",
+                                      "author":  "yomi955",
+                                      "licence":  "CC BY 2.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:Onigiri_by_yomi955.jpg"
+                                  },
+                   "tonkatsu-wb":  {
+                                       "file":  "images/recipes/tonkatsu-wb.jpg",
+                                       "title":  "Tonkatsu_by_yoppy_in_Shibuya,_Tokyo.jpg",
+                                       "author":  "yoppy from Tonkatsu Restaurant Houraitei in Shibuya, Tokyo",
+                                       "licence":  "CC BY 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_yoppy_in_Shibuya,_Tokyo.jpg"
+                                   },
+                   "bangers-and-mash-wb":  {
+                                               "file":  "images/recipes/bangers-and-mash-wb.jpg",
+                                               "title":  "Bangers_and_mash_1.jpg",
+                                               "author":  "avlxyz",
+                                               "licence":  "CC BY-SA 2.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Bangers_and_mash_1.jpg"
+                                           },
+                   "eton-mess-wb":  {
+                                        "file":  "images/recipes/eton-mess-wb.jpg",
+                                        "title":  "Etonmess.jpg",
+                                        "author":  "Gaetan Lee from London, UK.",
+                                        "licence":  "CC BY 2.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Etonmess.jpg"
+                                    },
+                   "kedgeree-wb":  {
+                                       "file":  "images/recipes/kedgeree-wb.jpg",
+                                       "title":  "Kedgeree.jpg",
+                                       "author":  "User:Justinc",
+                                       "licence":  "CC BY-SA 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Kedgeree.jpg"
+                                   },
+                   "lancashire-hotpot-wb":  {
+                                                "file":  "images/recipes/lancashire-hotpot-wb.jpg",
+                                                "title":  "Lancashire_Hotpot_square.jpg",
+                                                "author":  "Mike Fleming",
+                                                "licence":  "CC BY-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Lancashire_Hotpot_square.jpg"
+                                            },
+                   "coronation-chicken-wb":  {
+                                                 "file":  "images/recipes/coronation-chicken-wb.jpg",
+                                                 "title":  "Coronation_Chicken.jpg",
+                                                 "author":  "James F. Carter",
+                                                 "licence":  "CC BY-SA 2.5",
+                                                 "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.5",
+                                                 "source":  "https://commons.wikimedia.org/wiki/File:Coronation_Chicken.jpg"
+                                             },
+                   "mapo-tofu-wb":  {
+                                        "file":  "images/recipes/mapo-tofu-wb.jpg",
+                                        "title":  "Mapo_tofu.JPG",
+                                        "author":  "",
+                                        "licence":  "CC BY-SA 2.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Mapo_tofu.JPG"
+                                    },
+                   "congee-wb":  {
+                                     "file":  "images/recipes/congee-wb.jpg",
+                                     "title":  "A Bowl of Congee in Tuen Mun.jpg",
+                                     "author":  "Peachyeung316",
+                                     "licence":  "CC BY-SA 4.0",
+                                     "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                     "source":  "https://commons.wikimedia.org/wiki/File:A_Bowl_of_Congee_in_Tuen_Mun.jpg"
+                                 },
+                   "soy-sauce-chicken-wb":  {
+                                                "file":  "images/recipes/soy-sauce-chicken-wb.jpg",
+                                                "title":  "Soy Sauce Chicken.jpg",
+                                                "author":  "Dennis Wong from Hong Kong, Hong Kong",
+                                                "licence":  "CC BY 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Soy_Sauce_Chicken.jpg"
+                                            },
+                   "bruschetta-wb":  {
+                                         "file":  "images/recipes/bruschetta-wb.jpg",
+                                         "title":  "Bruschetta with tomato and basil dishes.jpg",
+                                         "author":  "CNEcija12345",
+                                         "licence":  "CC BY-SA 4.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Bruschetta_with_tomato_and_basil_dishes.jpg"
+                                     },
+                   "italian-meatballs-wb":  {
+                                                "file":  "images/recipes/italian-meatballs-wb.jpg",
+                                                "title":  "Polpette in umido con piselli.JPG",
+                                                "author":  "Myself",
+                                                "licence":  "CC BY-SA 3.0",
+                                                "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG"
+                                            },
+                   "focaccia-wb":  {
+                                       "file":  "images/recipes/focaccia-wb.jpg",
+                                       "title":  "Focaccia.jpg",
+                                       "author":  "Jeremy Keith",
+                                       "licence":  "CC BY 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Focaccia.jpg"
+                                   },
+                   "chicken-madras-wb":  {
+                                             "file":  "images/recipes/chicken-madras-wb.jpg",
+                                             "title":  "Madras chicken curry @ New Delhi @ Annecy (31691503017).jpg",
+                                             "author":  "Guilhem Vellut from Annecy, France",
+                                             "licence":  "CC BY 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Madras_chicken_curry_@_New_Delhi_@_Annecy_(31691503017).jpg"
+                                         },
+                   "gajar-halwa-wb":  {
+                                          "file":  "images/recipes/gajar-halwa-wb.jpg",
+                                          "title":  "Gajjar_ka_halwa_(carrot_halwa).JPG",
+                                          "author":  "Prerna Jaddwani",
+                                          "licence":  "CC BY-SA 4.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Gajjar_ka_halwa_(carrot_halwa).JPG"
+                                      },
+                   "atkilt-wat-wb":  {
+                                         "file":  "images/recipes/atkilt-wat-wb.jpg",
+                                         "title":  "KIK ALICHA, MISIR, GOMEN and TIKIL GOMEN.jpg",
+                                         "author":  "stu_spivack",
+                                         "licence":  "CC BY-SA 2.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:KIK_ALICHA,_MISIR,_GOMEN_and_TIKIL_GOMEN.jpg"
+                                     },
+                   "doro-tibs-wb":  {
+                                        "file":  "images/recipes/doro-tibs-wb.jpg",
+                                        "title":  "Ye Bere Tibs - tenderized, lean, cubed beef, cooked in berbere sauce. -Ethiopian -Oakland (14987170060).jpg",
+                                        "author":  "Arnold Gatilao from Oakland, CA, USA",
+                                        "licence":  "CC BY 2.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Ye_Bere_Tibs_-_tenderized,_lean,_cubed_beef,_cooked_in_berbere_sauce._-Ethiopian_-Oakland_(14987170060).jpg"
+                                    },
+                   "pico-de-gallo-wb":  {
+                                            "file":  "images/recipes/pico-de-gallo-wb.jpg",
+                                            "title":  "Pico de Gallo Homemade 2014.JPG",
+                                            "author":  "Lord Laitinen",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Pico_de_Gallo_Homemade_2014.JPG"
+                                        },
+                   "coconut-dhal":  {
+                                        "file":  "images/recipes/coconut-dhal.jpg",
+                                        "title":  "Dal tadka and naan.jpg",
+                                        "author":  "Wind Hashira",
+                                        "licence":  "CC BY-SA 4.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Dal_tadka_and_naan.jpg"
+                                    },
+                   "salmorejo-wb":  {
+                                        "file":  "images/recipes/salmorejo-wb.jpg",
+                                        "title":  "Salmorejo_cordouan.JPG",
+                                        "author":  "P.Lechien",
+                                        "licence":  "CC0",
+                                        "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Salmorejo_cordouan.JPG"
+                                    },
+                   "cheese-quesadillas-wb":  {
+                                                 "file":  "images/recipes/cheese-quesadillas-wb.jpg",
+                                                 "title":  "Quesadilla.jpg",
+                                                 "author":  "",
+                                                 "licence":  "Public domain",
+                                                 "licenceUrl":  null,
+                                                 "source":  "https://commons.wikimedia.org/wiki/File:Quesadilla.jpg"
+                                             },
+                   "refried-beans-wb":  {
+                                            "file":  "images/recipes/refried-beans-wb.jpg",
+                                            "title":  "CookbookRefriedBeans.jpg",
+                                            "author":  "No machine-readable author provided. AlbertCahalan~commonswiki assumed (based on copyright claims).",
+                                            "licence":  "Public domain",
+                                            "licenceUrl":  null,
+                                            "source":  "https://commons.wikimedia.org/wiki/File:CookbookRefriedBeans.jpg"
+                                        },
+                   "tacos-de-bistec-wb":  {
+                                              "file":  "images/recipes/tacos-de-bistec-wb.jpg",
+                                              "title":  "Tacos de bistec de Tacos Franc - 1.jpg",
+                                              "author":  "ProtoplasmaKid",
+                                              "licence":  "CC BY 4.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by/4.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Tacos_de_bistec_de_Tacos_Franc_-_1.jpg"
+                                          },
+                   "pork-gyoza-wb":  {
+                                         "file":  "images/recipes/pork-gyoza-wb.jpg",
+                                         "title":  "Japanese_pan_fried_gyoza.jpg",
+                                         "author":  "Adryan R. Villanueva",
+                                         "licence":  "CC BY-SA 4.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Japanese_pan_fried_gyoza.jpg"
+                                     },
+                   "daigakuimo-wb":  {
+                                         "file":  "images/recipes/daigakuimo-wb.jpg",
+                                         "title":  "Daigaku-imo 001.jpg",
+                                         "author":  "Ocdp",
+                                         "licence":  "CC0",
+                                         "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Daigaku-imo_001.jpg"
+                                     },
+                   "carrot-kinpira-wb":  {
+                                             "file":  "images/recipes/carrot-kinpira-wb.jpg",
+                                             "title":  "Kinpira 002.jpg",
+                                             "author":  "yoppy",
+                                             "licence":  "CC BY 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Kinpira_002.jpg"
+                                         },
+                   "napolitan-spaghetti-wb":  {
+                                                  "file":  "images/recipes/napolitan-spaghetti-wb.jpg",
+                                                  "title":  "Saizeriya Spaghetti \"Napolitan\" with Sausage \u0026 Mushroom.jpg",
+                                                  "author":  "Tokumeigakarinoaoshima",
+                                                  "licence":  "CC BY-SA 4.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Saizeriya_Spaghetti_%22Napolitan%22_with_Sausage_%26_Mushroom.jpg"
+                                              },
+                   "queen-of-puddings-wb":  {
+                                                "file":  "images/recipes/queen-of-puddings-wb.jpg",
+                                                "title":  "Queen_of_Puddings.jpg",
+                                                "author":  "Hilary Perkins",
+                                                "licence":  "CC BY-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Queen_of_Puddings.jpg"
+                                            },
+                   "yorkshire-puddings-wb":  {
+                                                 "file":  "images/recipes/yorkshire-puddings-wb.jpg",
+                                                 "title":  "Yorkshire_Pudding.jpg",
+                                                 "author":  "stef yau from Seattle, USA",
+                                                 "licence":  "CC BY 2.0",
+                                                 "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                 "source":  "https://commons.wikimedia.org/wiki/File:Yorkshire_Pudding.jpg"
+                                             },
+                   "christmas-trifle-wb":  {
+                                               "file":  "images/recipes/christmas-trifle-wb.jpg",
+                                               "title":  "Trifle.jpg",
+                                               "author":  "--Ben 18:33, 25 March 2006 (UTC)",
+                                               "licence":  "Public domain",
+                                               "licenceUrl":  null,
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Trifle.jpg"
+                                           },
+                   "corned-beef-hash-wb":  {
+                                               "file":  "images/recipes/corned-beef-hash-wb.jpg",
+                                               "title":  "Corned_beef_hash_at_the_Creamery_(Nina\u0027s_breakfast).jpg",
+                                               "author":  "Ginny and John Woods",
+                                               "licence":  "CC BY-SA 2.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Corned_beef_hash_at_the_Creamery_(Nina%27s_breakfast).jpg"
+                                           },
+                   "arancini-wb":  {
+                                       "file":  "images/recipes/arancini-wb.jpg",
+                                       "title":  "Arancini_002.jpg",
+                                       "author":  "No machine-readable author provided. Gmelfi assumed (based on copyright claims).",
+                                       "licence":  "Public domain",
+                                       "licenceUrl":  null,
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Arancini_002.jpg"
+                                   },
+                   "italian-rice-pudding-wb":  {
+                                                   "file":  "images/recipes/italian-rice-pudding-wb.jpg",
+                                                   "title":  "Rice pudding cinnamon.jpg",
+                                                   "author":  "Ross Berteig from Monrovia, California, USA",
+                                                   "licence":  "CC BY 2.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                                   "source":  "https://commons.wikimedia.org/wiki/File:Rice_pudding_cinnamon.jpg"
+                                               },
+                   "pappa-al-pomodoro-wb":  {
+                                                "file":  "images/recipes/pappa-al-pomodoro-wb.jpg",
+                                                "title":  "Pappa al pomodoro-piatto.jpg",
+                                                "author":  "it:User:LupoCapra",
+                                                "licence":  "CC BY-SA 4.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Pappa_al_pomodoro-piatto.jpg"
+                                            },
+                   "hot-and-sour-soup-wb":  {
+                                                "file":  "images/recipes/hot-and-sour-soup-wb.jpg",
+                                                "title":  "Hot-and-Sour-Soup-Bowl.jpg",
+                                                "author":  "Evan-Amos",
+                                                "licence":  "Public domain",
+                                                "licenceUrl":  null,
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Hot-and-Sour-Soup-Bowl.jpg"
+                                            },
+                   "kerala-egg-roast-wb":  {
+                                               "file":  "images/recipes/kerala-egg-roast-wb.jpg",
+                                               "title":  "Egg roast Kerala.jpg",
+                                               "author":  "Dr. Chinchu C.",
+                                               "licence":  "CC BY-SA 4.0",
+                                               "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                               "source":  "https://commons.wikimedia.org/wiki/File:Egg_roast_Kerala.jpg"
+                                           },
+                   "coconut-barfi-wb":  {
+                                            "file":  "images/recipes/coconut-barfi-wb.jpg",
+                                            "title":  "Wiki-cinema indiano a Pisa, coconut barfi – 2025-11-18.jpg",
+                                            "author":  "Dream Indigo",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Wiki-cinema_indiano_a_Pisa,_coconut_barfi_%E2%80%93_2025-11-18.jpg"
+                                        },
+                   "kik-alicha-wb":  {
+                                         "file":  "images/recipes/kik-alicha-wb.jpg",
+                                         "title":  "Gheymeh Stew.jpg",
+                                         "author":  "Sina Salimi",
+                                         "licence":  "CC BY-SA 4.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                         "source":  "https://commons.wikimedia.org/wiki/File:Gheymeh_Stew.jpg"
+                                     },
+                   "sukiyaki-wb":  {
+                                       "file":  "images/recipes/sukiyaki-wb.jpg",
+                                       "title":  "Sukiyaki_01.jpg",
+                                       "author":  "ajari",
+                                       "licence":  "CC BY 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                       "source":  "https://commons.wikimedia.org/wiki/File:Sukiyaki_01.jpg"
+                                   },
+                   "soy-mustard-lamb-chops-wb":  {
+                                                     "file":  "images/recipes/soy-mustard-lamb-chops-wb.jpg",
+                                                     "title":  "Liat Portal for Foodie Disorder - Homemade Lamb Chops with Rice and Grilled Vegetables.jpg",
+                                                     "author":  "HaJunkiyada",
+                                                     "licence":  "CC BY-SA 4.0",
+                                                     "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                     "source":  "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_Lamb_Chops_with_Rice_and_Grilled_Vegetables.jpg"
+                                                 },
+                   "thai-pineapple-curry-wb":  {
+                                                   "file":  "images/recipes/thai-pineapple-curry-wb.jpg",
+                                                   "title":  "Kaeng som pla sapparot.jpg",
+                                                   "author":  "Takeaway",
+                                                   "licence":  "CC BY-SA 3.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                                   "source":  "https://commons.wikimedia.org/wiki/File:Kaeng_som_pla_sapparot.jpg"
+                                               },
+                   "baechu-kimchi-wb":  {
+                                            "file":  "images/recipes/baechu-kimchi-wb.jpg",
+                                            "title":  "Gimchi.jpg",
+                                            "author":  "Nagyman, a flickr user",
+                                            "licence":  "CC BY-SA 2.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Gimchi.jpg"
+                                        },
+                   "chicken-biryani-wb":  {
+                                              "file":  "images/recipes/chicken-biryani-wb.jpg",
+                                              "title":  "Chicken_Dum_Biriyani.JPG",
+                                              "author":  "Ranjith Kumar",
+                                              "licence":  "CC BY-SA 4.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Chicken_Dum_Biriyani.JPG"
+                                          },
+                   "bonda-wb":  {
+                                    "file":  "images/recipes/bonda-wb.jpg",
+                                    "title":  "Bonda2.jpg",
+                                    "author":  "No machine-readable author provided. Pamri assumed (based on copyright claims).",
+                                    "licence":  "Public domain",
+                                    "licenceUrl":  null,
+                                    "source":  "https://commons.wikimedia.org/wiki/File:Bonda2.jpg"
+                                },
+                   "borhani-wb":  {
+                                      "file":  "images/recipes/borhani-wb.jpg",
+                                      "title":  "A Glass of Borhani.jpg",
+                                      "author":  "DarkSpartan",
+                                      "licence":  "CC BY-SA 4.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:A_Glass_of_Borhani.jpg"
+                                  },
+                   "italian-chicken-rolls-wb":  {
+                                                    "file":  "images/recipes/italian-chicken-rolls-wb.jpg",
+                                                    "title":  "Very sad chicken roulades (3240853633).jpg",
+                                                    "author":  "Ann Larie Valentine from San Francisco, CA, USA",
+                                                    "licence":  "CC BY-SA 2.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                    "source":  "https://commons.wikimedia.org/wiki/File:Very_sad_chicken_roulades_(3240853633).jpg"
+                                                },
+                   "souffle-baked-penne-wb":  {
+                                                  "file":  "images/recipes/souffle-baked-penne-wb.jpg",
+                                                  "title":  "Mini Penne con Pomodoro e Prosciutto al forno. (431416436).jpg",
+                                                  "author":  "Sebastian Mary from Singapore (:",
+                                                  "licence":  "CC BY-SA 2.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                  "source":  "https://commons.wikimedia.org/wiki/File:Mini_Penne_con_Pomodoro_e_Prosciutto_al_forno._(431416436).jpg"
+                                              },
+                   "spicy-mexican-omelette-wb":  {
+                                                     "file":  "images/recipes/spicy-mexican-omelette-wb.jpg",
+                                                     "title":  "Omelette Mexicano.jpg",
+                                                     "author":  "Armando Olivo Martín del Campo",
+                                                     "licence":  "CC BY-SA 4.0",
+                                                     "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                     "source":  "https://commons.wikimedia.org/wiki/File:Omelette_Mexicano.jpg"
+                                                 },
+                   "bacon-and-egg-pie-wb":  {
+                                                "file":  "images/recipes/bacon-and-egg-pie-wb.jpg",
+                                                "title":  "Egg and bacon pie with chips.jpg",
+                                                "author":  "Alpha",
+                                                "licence":  "CC BY-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Egg_and_bacon_pie_with_chips.jpg"
+                                            },
+                   "steak-and-ale-pie-wb":  {
+                                                "file":  "images/recipes/steak-and-ale-pie-wb.jpg",
+                                                "title":  "Goddards steak and ale pie.jpg",
+                                                "author":  "Goddards Pies Limited",
+                                                "licence":  "CC BY-SA 4.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                                "source":  "https://commons.wikimedia.org/wiki/File:Goddards_steak_and_ale_pie.jpg"
+                                            },
+                   "jam-roly-poly-wb":  {
+                                            "file":  "images/recipes/jam-roly-poly-wb.jpg",
+                                            "title":  "Jam roly-poly02.jpg",
+                                            "author":  "EAT\u0026amp;ART TARO",
+                                            "licence":  "CC BY-SA 4.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Jam_roly-poly02.jpg"
+                                        },
+                   "summer-pudding-wb":  {
+                                             "file":  "images/recipes/summer-pudding-wb.jpg",
+                                             "title":  "Summer_pudding.jpg",
+                                             "author":  "Sarah",
+                                             "licence":  "CC BY 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Summer_pudding.jpg"
+                                         },
+                   "vegemite-toast-wb":  {
+                                             "file":  "images/recipes/vegemite-toast-wb.jpg",
+                                             "title":  "Vegemiteontoast_large.jpg",
+                                             "author":  "Tristanb",
+                                             "licence":  "CC BY-SA 3.0",
+                                             "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Vegemiteontoast_large.jpg"
+                                         },
+                   "pie-floater-wb":  {
+                                          "file":  "images/recipes/pie-floater-wb.jpg",
+                                          "title":  "Pie_floater.jpg",
+                                          "author":  "Sj",
+                                          "licence":  "Copyrighted free use",
+                                          "licenceUrl":  null,
+                                          "source":  "https://commons.wikimedia.org/wiki/File:Pie_floater.jpg"
+                                      },
+                   "causa-rellena-wb":  {
+                                            "file":  "images/recipes/causa-rellena-wb.jpg",
+                                            "title":  "Causa limeña.JPG",
+                                            "author":  "No machine-readable author provided. Manuel González Olaechea assumed (based on copyright claims).",
+                                            "licence":  "CC BY-SA 3.0",
+                                            "licenceUrl":  "http://creativecommons.org/licenses/by-sa/3.0/",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Causa_lime%C3%B1a.JPG"
+                                        },
+                   "ceviche-pescado-wb":  {
+                                              "file":  "images/recipes/ceviche-pescado-wb.jpg",
+                                              "title":  "Ceviche.png",
+                                              "author":  "David and Katarina from Peru/Slovakia",
+                                              "licence":  "CC BY 2.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                              "source":  "https://commons.wikimedia.org/wiki/File:Ceviche.png"
+                                          },
+                   "moqueca-wb":  {
+                                      "file":  "images/recipes/moqueca-wb.jpg",
+                                      "title":  "Moqueca de peixe e camarao (7519822014).jpg",
+                                      "author":  "Luca Nebuloni from Milan, Italy",
+                                      "licence":  "CC BY 2.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                      "source":  "https://commons.wikimedia.org/wiki/File:Moqueca_de_peixe_e_camarao_(7519822014).jpg"
+                                  },
+                   "galaktoboureko-wb":  {
+                                             "file":  "images/recipes/galaktoboureko-wb.jpg",
+                                             "title":  "Galaktoboureko.jpg",
+                                             "author":  "Badseed",
+                                             "licence":  "CC BY 3.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/3.0",
+                                             "source":  "https://commons.wikimedia.org/wiki/File:Galaktoboureko.jpg"
+                                         },
+                   "com-chien-wb":  {
+                                        "file":  "images/recipes/com-chien-wb.jpg",
+                                        "title":  "Wok fried rice - Pho, Brighton 2026-08-14.jpg",
+                                        "author":  "Andy Li",
+                                        "licence":  "CC0",
+                                        "licenceUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Wok_fried_rice_-_Pho,_Brighton_2026-08-14.jpg"
+                                    },
+                   "agedashi-tofu-wb":  {
+                                            "file":  "images/recipes/agedashi-tofu-wb.jpg",
+                                            "title":  "Agedashi tofu, fried tofu with broth.jpg",
+                                            "author":  "HungryHuy",
+                                            "licence":  "CC BY 2.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by/2.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Agedashi_tofu,_fried_tofu_with_broth.jpg"
+                                        },
+                   "alfajores-wb":  {
+                                        "file":  "images/recipes/alfajores-wb.jpg",
+                                        "title":  "Alfajores-de-maicena-biscuits-recipe.jpg",
+                                        "author":  "Sara McCleary",
+                                        "licence":  "CC BY-SA 4.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+                                        "source":  "https://commons.wikimedia.org/wiki/File:Alfajores-de-maicena-biscuits-recipe.jpg"
+                                    },
+                   "caprese-salad-wb":  {
+                                            "file":  "images/recipes/caprese-salad-wb.jpg",
+                                            "title":  "Insalata Caprese The Larder.jpg",
+                                            "author":  "Takeaway",
+                                            "licence":  "CC BY-SA 3.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+                                            "source":  "https://commons.wikimedia.org/wiki/File:Insalata_Caprese_The_Larder.jpg"
+                                        }
                }
 }

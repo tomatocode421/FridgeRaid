@@ -488,5 +488,163 @@
       "Serve with vegetables, hot chips or salad, or on bread or toast as rissole burgers."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rissoles", "url": "https://en.wikibooks.org/wiki/Cookbook:Rissoles", "revision": 4513546 }
+  },
+  {
+    "id": "campfire-damper-wb",
+    "name": "Campfire Damper",
+    "description": "The bush classic: a simple self-raising loaf baked in a camp oven or a home oven.",
+    "cuisine": "Australian",
+    "mealType": ["baking", "side", "snack"],
+    "servings": 6,
+    "prepMins": 10,
+    "cookMins": 35,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍞",
+    "tip": "Go easy on the water or it'll be 'as tough as an old boot'. Eat warm with butter and golden syrup.",
+    "tags": ["camping", "bush-tucker", "kids"],
+    "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 3, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "about; add a little at a time" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tsp", "note": "for greasing" },
+      { "item": "golden-syrup", "qty": 2, "unit": "tbsp", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Mix the salt into the flour.",
+      "Add water a little at a time, mixing with a knife, until it just comes together. Shape into a round loaf.",
+      "At home: put it on a greased tray and bake at 180°C for 30 to 40 minutes until it sounds hollow when tapped.",
+      "Camping: put it in a greased camp oven, nestle it in a hole of hot coals and ash, and cook for up to 40 minutes.",
+      "Break it open warm and serve with butter and golden syrup."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Damper (Australian Campfire Bread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Damper_(Australian_Campfire_Bread)", "revision": 4601827, "extra": "Scaled up from 1 cup of flour; the original's 'scant ¼ cup' of water per cup of flour adjusted to a workable dough" }
+  },
+  {
+    "id": "pufftaloons-wb",
+    "name": "Pufftaloons",
+    "description": "Old-fashioned Aussie fried scone puffs, served hot with jam or golden syrup.",
+    "cuisine": "Australian",
+    "mealType": ["snack", "dessert", "breakfast"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 15,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥯",
+    "tip": "Cut the dough into small squares or rounds about 2 cm thick so they cook through before browning too much.",
+    "tags": ["retro", "kids"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "cup", "note": "for frying" },
+      { "item": "strawberry-jam", "qty": 0.25, "unit": "cup", "note": "or golden syrup, to serve" }
+    ],
+    "swaps": { "strawberry-jam": ["golden-syrup"] },
+    "steps": [
+      "Mix the flour and baking powder, then rub in the butter.",
+      "Add enough milk to make a soft dough.",
+      "Pat out on a floured bench about 2 cm thick and cut into small squares.",
+      "Fry in hot oil until puffed and golden on both sides.",
+      "Serve hot with jam or golden syrup."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pufftaloons", "url": "https://en.wikibooks.org/wiki/Cookbook:Pufftaloons", "revision": 4522788 }
+  },
+  {
+    "id": "rocky-road-wb",
+    "name": "Rocky Road",
+    "description": "Chocolate, marshmallows and nuts set in a slab and cut into chunky squares.",
+    "cuisine": "Australian",
+    "mealType": ["dessert", "snack"],
+    "servings": 16,
+    "prepMins": 10,
+    "cookMins": 5,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍫",
+    "tip": "Throw in some chopped red jubes or snakes for the true Aussie version.",
+    "tags": ["no-bake", "kids", "christmas"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "milk-chocolate", "qty": 340, "unit": "g", "note": "chocolate chips or melts" },
+      { "item": "milk", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "marshmallows", "qty": 3, "unit": "cup", "note": "mini, or larger ones snipped" },
+      { "item": "peanuts", "qty": 0.75, "unit": "cup", "note": "or chopped walnuts" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "milk-chocolate": ["dark-chocolate"], "peanuts": ["pecans", "almonds"] },
+    "steps": [
+      "Butter and line a 20 cm square tin.",
+      "Melt the chocolate, milk and butter together in a heavy pan over low heat, stirring constantly.",
+      "Take off the heat and stir in the marshmallows, nuts and vanilla.",
+      "Spread into the tin and refrigerate for about 2 hours until firm.",
+      "Cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rocky Road Confectionery I", "url": "https://en.wikibooks.org/wiki/Cookbook:Rocky_Road_Confectionery_I", "revision": 4523409, "extra": "Peanuts offered alongside walnuts" }
+  },
+  {
+    "id": "vegemite-toast-wb",
+    "name": "Vegemite and Cheese Toast",
+    "description": "The Aussie breakfast and lunchbox classic: thickly buttered toast with a thin spread of Vegemite.",
+    "cuisine": "Australian",
+    "mealType": ["breakfast", "snack", "lunch"],
+    "servings": 1,
+    "prepMins": 2,
+    "cookMins": 3,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍞",
+    "tip": "Butter generously, Vegemite sparingly. Pop the cheese version under the grill to melt it.",
+    "tags": ["quick", "kids", "lunchbox", "iconic"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-bread", "qty": 2, "unit": "slice" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "vegemite", "qty": 1, "unit": "tsp" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "slice", "optional": true },
+      { "item": "avocado", "qty": 0.5, "unit": "whole", "note": "sliced", "optional": true }
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Spread the butter thickly and evenly while it's hot.",
+      "Spread the Vegemite a little more thinly over the top.",
+      "Add cheese or avocado if you like, and grill to melt the cheese."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Vegemite Sandwich", "url": "https://en.wikibooks.org/wiki/Cookbook:Vegemite_Sandwich", "revision": 4518298 }
+  },
+  {
+    "id": "pie-floater-wb",
+    "name": "Pie Floater",
+    "description": "South Australia's late-night legend: a meat pie upside down in a bowl of thick pea soup.",
+    "cuisine": "Australian",
+    "mealType": ["dinner", "lunch"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥧",
+    "tip": "Heat the pies in the oven, not the microwave, so the pastry stays crisp. Top with tomato sauce, of course.",
+    "tags": ["iconic", "comfort", "quick"],
+    "diet": [],
+    "ingredients": [
+      { "item": "meat-pies", "qty": 2, "unit": "whole" },
+      { "item": "frozen-peas", "qty": 500, "unit": "g", "note": "or a tin of pea soup" },
+      { "item": "chicken-stock", "qty": 2, "unit": "cup" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "tomato-sauce", "qty": 2, "unit": "tbsp", "note": "to serve" }
+    ],
+    "steps": [
+      "Heat the pies in the oven according to the packet.",
+      "Meanwhile simmer the peas in the stock for 10 minutes, then blend or mash with the butter into a thick soup. Season.",
+      "Ladle the soup into wide bowls and sit a pie upside down in each.",
+      "Finish with a squirt of tomato sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pie Floater", "url": "https://en.wikibooks.org/wiki/Cookbook:Pie_Floater", "revision": 4518485, "extra": "Quick homemade pea soup offered in place of tinned" }
   }
 ]

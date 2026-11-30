@@ -191,5 +191,83 @@
       "Remove the chilli, add the coconut milk and blend until smooth.",
       "Season with salt and lime juice, and serve with a swirl of extra coconut milk."
     ]
+  },
+  {
+    "id": "jamaican-beef-patties-wb",
+    "name": "Jamaican Beef Patties",
+    "description": "Golden turmeric pastry wrapped around a thyme-scented, peppery beef filling.",
+    "cuisine": "Caribbean",
+    "mealType": ["lunch", "snack"],
+    "servings": 8,
+    "prepMins": 45,
+    "cookMins": 50,
+    "difficulty": "medium",
+    "spice": 2,
+    "emoji": "🥟",
+    "tip": "For flakier pastry, roll it out, brush with butter, fold and roll again, three times.",
+    "tags": ["street-food", "freezer-friendly", "lunchbox"],
+    "diet": [],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 900, "unit": "g" },
+      { "item": "thyme", "qty": 2, "unit": "bunch" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "baguette", "qty": 0.5, "unit": "whole" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "Scotch bonnet or habanero, minced" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "butter", "qty": 225, "unit": "g", "note": "cold, stands in for lard" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "cold" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp", "note": "or ½ tsp curry powder for colour" },
+      { "item": "milk", "qty": 0.5, "unit": "cup", "note": "for brushing" }
+    ],
+    "steps": [
+      "Blitz the spring onion with the chilli and soy sauce. Mix into the beef with 1 teaspoon salt and the thyme leaves, then brown the beef in a large pan.",
+      "Meanwhile, cover the bread with cold water for a few minutes, squeeze it dry and crumble finely, keeping the water.",
+      "Cook the bread in a little of its water until dry, then stir it into the beef with the paprika. Cook gently for 20 minutes, then cool.",
+      "For the pastry, sift the flour, turmeric and ½ teaspoon salt and rub in the butter. Mix in enough cold water to make a firm dough and knead for 2 minutes.",
+      "Heat the oven to 230°C. Roll the pastry 3 mm thick and cut 15 cm circles.",
+      "Spoon filling onto one half of each circle, wet the edges, fold over and seal with a fork. Brush with milk.",
+      "Bake on the top shelf for about 25 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Jamaican Patty", "url": "https://en.wikibooks.org/wiki/Cookbook:Jamaican_Patty", "revision": 4522768, "extra": "Butter used in place of lard and soy sauce with fresh chilli in place of Scotch bonnet soy sauce" }
+  },
+  {
+    "id": "jerk-grilled-salmon-wb",
+    "name": "Jerk Grilled Salmon",
+    "description": "Salmon fillets in a fiery jerk paste of chilli, ginger, allspice, cinnamon and thyme.",
+    "cuisine": "Caribbean",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 12,
+    "difficulty": "easy",
+    "spice": 3,
+    "emoji": "🐟",
+    "tip": "Seed the chillies if you want the flavour without as much fire.",
+    "tags": ["bbq", "quick", "spicy"],
+    "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 680, "unit": "g", "note": "4 skin-on fillets" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "minced" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "Scotch bonnet or habanero" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 2, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp" },
+      { "item": "thyme", "qty": 8, "unit": "sprig" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "wedges, to serve", "optional": true }
+    ],
+    "steps": [
+      "Blend the ginger, chillies, salt, pepper, allspice, cinnamon, nutmeg and thyme leaves until smooth, then drizzle in the oil with the motor running.",
+      "Coat the salmon in the paste and refrigerate for at least 10 minutes.",
+      "Heat a covered barbecue to medium-high and oil the grill well.",
+      "Cook the salmon skin side down, lid closed, turning carefully, until it just flakes.",
+      "Rest under foil for 5 minutes and serve with lime."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Jerk Grilled Salmon", "url": "https://en.wikibooks.org/wiki/Cookbook:Jerk_Grilled_Salmon", "revision": 4508849, "extra": "Grains of paradise replaced with extra pepper" }
   }
 ]

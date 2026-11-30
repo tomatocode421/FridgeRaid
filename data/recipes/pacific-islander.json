@@ -117,5 +117,70 @@
       "Heat the oven to 180°C fan-forced. Whisk the coconut milk with the sauce sugar and pour it over the buns.",
       "Bake for 25 minutes until golden. Rest for 10 minutes so the sauce thickens."
     ]
+  },
+  {
+    "id": "haupia-wb",
+    "name": "Haupia (Hawaiian Coconut Pudding)",
+    "description": "A four-ingredient coconut pudding, set firm and cut into cool, wobbly squares.",
+    "cuisine": "Pacific Islander",
+    "mealType": ["dessert"],
+    "servings": 9,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥥",
+    "tip": "Great with fresh mango or pineapple on a hot day.",
+    "tags": ["make-ahead", "summer", "party"],
+    "diet": ["vegan", "vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "coconut-milk", "qty": 3, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "cornflour", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Warm the coconut milk with the sugar and salt over medium heat.",
+      "Mix the cornflour with a splash of the coconut milk until smooth, then slowly stir it into the pan.",
+      "Keep stirring until very thick.",
+      "Pour into a square dish and chill for at least 1 hour until set.",
+      "Turn out and cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Haupia (Hawaiian Coconut Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Haupia_(Hawaiian_Coconut_Pudding)", "revision": 4517922 }
+  },
+  {
+    "id": "loco-moco-wb",
+    "name": "Loco Moco",
+    "description": "Hawaii's diner classic: rice topped with a beef patty, fried eggs and rich brown gravy.",
+    "cuisine": "Pacific Islander",
+    "mealType": ["breakfast", "lunch", "dinner"],
+    "servings": 1,
+    "prepMins": 10,
+    "cookMins": 20,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍳",
+    "tip": "Leftover rice is perfect here; just reheat it.",
+    "tags": ["comfort", "diner"],
+    "diet": [],
+    "ingredients": [
+      { "item": "white-rice", "qty": 0.75, "unit": "cup" },
+      { "item": "beef-mince", "qty": 150, "unit": "g", "note": "shaped into a patty" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "beef-stock", "qty": 1, "unit": "cup", "note": "for the gravy" },
+      { "item": "cornflour", "qty": 2, "unit": "tsp", "note": "for the gravy" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp", "note": "for the gravy" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cook the rice.",
+      "Season the patty and fry it in the oil to your liking. Lift it out.",
+      "For the gravy, pour the stock and soy sauce into the same pan, then stir in the cornflour mixed with a little water and simmer until thick.",
+      "Fry the eggs sunny side up.",
+      "Build it in order: rice, burger patty, eggs, then gravy over the top."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Loco Moco (Rice with Egg and Hamburger)", "url": "https://en.wikibooks.org/wiki/Cookbook:Loco_Moco_(Rice_with_Egg_and_Hamburger)", "revision": 4512955, "extra": "A simple pan gravy written in" }
   }
 ]

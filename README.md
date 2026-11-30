@@ -10,8 +10,8 @@ Live at **https://tomatocode421.github.io/FridgeRaid/**. Open it once with inter
 
 ## Recipe and photo sources
 
-Recipes are being moved over to open-licence recipes from the **Wikibooks Cookbook** (CC BY-SA 4.0), with photos from
-**Wikimedia Commons**. See [CREDITS.md](CREDITS.md). To add more:
+The library has 307 recipes across 26 cuisines. 161 are adapted from the **Wikibooks Cookbook** (CC BY-SA 4.0), and the
+rest are being moved over to open-licence versions bit by bit. Photos come from **Wikimedia Commons**. See [CREDITS.md](CREDITS.md). To add more:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools\fetch-wikibooks.ps1 -TitlesFile titles.txt -Out wb-batch

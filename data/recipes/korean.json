@@ -183,5 +183,147 @@
       "Serve with rice."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bulgogi", "url": "https://en.wikibooks.org/wiki/Cookbook:Bulgogi", "revision": 4610539 }
+  },
+  {
+    "id": "gimbap-wb",
+    "name": "Gimbap (Korean Seaweed Rice Rolls)",
+    "description": "Rice and colourful fillings rolled in seaweed: perfect for lunchboxes and picnics.",
+    "cuisine": "Korean",
+    "mealType": ["lunch", "snack"],
+    "servings": 4,
+    "prepMins": 45,
+    "cookMins": 15,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🍙",
+    "tip": "Spread the rice thinly, or the roll won't close.",
+    "tags": ["lunchbox", "picnic"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "short-grain or sushi rice, cooked" },
+      { "item": "nori", "qty": 5, "unit": "sheet" },
+      { "item": "spinach", "qty": 1, "unit": "bunch" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "cut into thin 5 cm matchsticks" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "ham", "qty": 150, "unit": "g", "note": "or tuna, sausage or any cooked meat, in strips" },
+      { "item": "sesame-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "pickles", "qty": 1, "unit": "handful", "note": "yellow pickled radish (danmuji), in strips", "optional": true }
+    ],
+    "swaps": { "ham": ["canned-tuna", "sausages"] },
+    "steps": [
+      "Blanch the spinach for 10 seconds, rinse in cold water and squeeze dry. Season with salt, a little sesame oil and sesame seeds.",
+      "Stir-fry the carrot briefly in the vegetable oil with salt and pepper.",
+      "Beat the eggs with salt and pepper, cook as a flat omelette, then cut into 1 cm strips.",
+      "Mix the warm rice with 2 tablespoons sesame oil and the rest of the sesame seeds.",
+      "Lay a nori sheet on a bamboo mat and spread a thin layer of rice over it. Arrange the egg, carrot, spinach, pickle and ham in lines across.",
+      "Roll up tightly with the mat, brush with a little sesame oil and slice into rounds."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gimbap", "url": "https://en.wikibooks.org/wiki/Cookbook:Gimbap", "revision": 4524745, "extra": "Quantities added" }
+  },
+  {
+    "id": "dalgona-coffee-wb",
+    "name": "Dalgona Coffee",
+    "description": "Instant coffee, sugar and water whipped into a fluffy cloud and spooned over cold milk.",
+    "cuisine": "Korean",
+    "mealType": ["drink"],
+    "servings": 1,
+    "prepMins": 5,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "☕",
+    "tip": "No electric beaters? It takes about 400 strokes with a whisk, which is a good arm workout.",
+    "tags": ["quick", "cafe"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "instant-coffee", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 2, "unit": "tbsp", "note": "warm" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "ice", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "steps": [
+      "Put the coffee and sugar in a bowl.",
+      "Add the warm water gradually while whipping with electric beaters until thick, pale and fluffy.",
+      "Fill a glass with milk and ice (or use hot milk for a warm one) and spoon the whipped coffee on top."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Dalgona Coffee", "url": "https://en.wikibooks.org/wiki/Cookbook:Dalgona_Coffee", "revision": 4595360 }
+  },
+  {
+    "id": "korean-short-ribs-wb",
+    "name": "Slow-Grilled Korean Short Ribs",
+    "description": "Beef short ribs marinated overnight in soy, ginger, garlic and chilli, then cooked low and slow.",
+    "cuisine": "Korean",
+    "mealType": ["dinner"],
+    "servings": 4,
+    "prepMins": 15,
+    "cookMins": 300,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍖",
+    "tip": "No covered barbecue? Bake them, covered, at 140°C for the same time.",
+    "tags": ["bbq", "slow", "weekend", "marinate"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "soy-sauce", "qty": 0.33, "unit": "cup" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "sesame-oil", "qty": 1.5, "unit": "tbsp" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "minced" },
+      { "item": "vegetable-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "red-chilli", "qty": 4, "unit": "whole", "note": "bird's eye, stems removed" },
+      { "item": "beef-short-ribs", "qty": 1.5, "unit": "kg", "note": "about 12 pieces" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Blend everything except the beef until smooth.",
+      "Put the ribs in a large zip-lock bag with the marinade, toss to coat, and refrigerate overnight.",
+      "Heat a covered barbecue to low (110 to 150°C). Add the ribs and close the lid.",
+      "Cook for about 5 hours until the meat falls off the bone. Serve straight away with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Korean Shortribs", "url": "https://en.wikibooks.org/wiki/Cookbook:Korean_Shortribs", "revision": 4507073, "extra": "Grill temperatures converted to Celsius; oven method added" }
+  },
+  {
+    "id": "baechu-kimchi-wb",
+    "name": "Baechu Kimchi (Wombok Kimchi)",
+    "description": "Classic homemade Korean kimchi: salted wombok stuffed with a fiery garlic, ginger and chilli paste.",
+    "cuisine": "Korean",
+    "mealType": ["side"],
+    "servings": 12,
+    "prepMins": 60,
+    "cookMins": 0,
+    "difficulty": "medium",
+    "spice": 3,
+    "emoji": "🥬",
+    "tip": "Wear gloves when rubbing in the chilli paste. It's ready to eat after 2 to 3 days in the fridge and keeps getting tangier.",
+    "tags": ["fermented", "make-ahead", "condiment"],
+    "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "wombok", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 0.5, "unit": "cup", "note": "coarse sea salt, plus 2 tsp" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 2, "unit": "tbsp", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "minced" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "cup", "note": "Korean gochugaru if you can" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "fish-sauce", "qty": 0.25, "unit": "cup" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "thinly sliced" },
+      { "item": "carrot", "qty": 0.25, "unit": "whole", "note": "in thin matchsticks" },
+      { "item": "radish", "qty": 4, "unit": "whole", "note": "in matchsticks (or a chunk of daikon)" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "in 3 cm pieces" }
+    ],
+    "steps": [
+      "Quarter the wombok lengthwise, wash and drain.",
+      "Dissolve ½ cup salt in the water. Dip each quarter in, then put them in a container and pour over the salty water. Leave 6 to 8 hours or overnight, until the leaves bend easily.",
+      "Rinse the wombok well and drain thoroughly.",
+      "Mix the chilli flakes, 2 tsp salt, sugar, fish sauce, garlic and ginger into a paste, then stir in the onion, carrot, radish and spring onion.",
+      "Spread the paste between every leaf of each quarter, fold it in half and wrap with an outer leaf.",
+      "Pack into an airtight container, leave at room temperature overnight, then refrigerate for at least 2 to 3 days."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cabbage Kimchi", "url": "https://en.wikibooks.org/wiki/Cookbook:Cabbage_Kimchi", "revision": 4681441, "extra": "Fish sauce used for Korean aekjeot and small radishes for Korean radish" }
   }
 ]

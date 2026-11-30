@@ -248,5 +248,203 @@
       "Stir in another 2¼ cups of cold water and enough sugar to sweeten to taste. Add more water if it's too thick. Cover and chill, and stir before pouring."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Horchata", "url": "https://en.wikibooks.org/wiki/Cookbook:Horchata", "revision": 4513023, "extra": "Scaled down to about a fifth of the original batch." }
+  },
+  {
+    "id": "pico-de-gallo-wb",
+    "name": "Pico de Gallo",
+    "description": "Fresh, chunky Mexican salsa of tomato, onion, coriander, chilli and lime.",
+    "cuisine": "Mexican",
+    "mealType": ["snack", "side"],
+    "servings": 6,
+    "prepMins": 15,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🍅",
+    "tip": "Rest it for 30 minutes so the flavours come together, but eat it the same day.",
+    "tags": ["no-cook", "dip", "taco-night"],
+    "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 4, "unit": "whole", "note": "seeded and chopped (2 cups)" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "chopped (½ cup)" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "lime", "qty": 0.5, "unit": "whole", "note": "2 tsp juice" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "jalapeño, seeded and minced" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "small, minced" },
+      { "item": "sriracha", "qty": 1, "unit": "tsp", "note": "or any hot sauce", "optional": true }
+    ],
+    "steps": [
+      "Mix the tomato, onion and coriander.",
+      "Add the salt, pepper, chilli, lime juice and garlic and stir well.",
+      "Add hot sauce to taste.",
+      "Leave for 30 minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pico de Gallo", "url": "https://en.wikibooks.org/wiki/Cookbook:Pico_de_Gallo", "revision": 4518154 }
+  },
+  {
+    "id": "cheese-quesadillas-wb",
+    "name": "Cheese and Bean Quesadillas",
+    "description": "Crisp flour tortillas sandwiched with melted cheese, black beans, spinach and salsa.",
+    "cuisine": "Mexican",
+    "mealType": ["lunch", "snack", "dinner"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🧀",
+    "tip": "Leftover chicken, mince or prawns all work as fillings. Just keep them well drained.",
+    "tags": ["quick", "kids", "leftovers"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "tortillas", "qty": 4, "unit": "whole", "note": "flour, about 15 cm" },
+      { "item": "tasty-cheese", "qty": 0.66, "unit": "cup", "note": "grated" },
+      { "item": "canned-black-beans", "qty": 0.5, "unit": "can", "note": "rinsed and well drained" },
+      { "item": "spinach", "qty": 1, "unit": "handful", "note": "torn" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped", "optional": true },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Warm the tortillas briefly so they're flexible.",
+      "Heat a frying pan over medium-low heat, brush with oil and lay in a tortilla.",
+      "Sprinkle with cheese and scatter the beans, spinach, tomato and coriander evenly on top.",
+      "When the cheese starts to melt, press a second tortilla on top.",
+      "Flip and cook until it holds together and the cheese is melted. Cut into wedges and eat straight away. Repeat."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Quesadilla", "url": "https://en.wikibooks.org/wiki/Cookbook:Quesadilla", "revision": 4600876, "extra": "Bean, spinach and tomato filling chosen from the options listed" }
+  },
+  {
+    "id": "refried-beans-wb",
+    "name": "Refried Beans",
+    "description": "Smashed beans fried in a little butter until thick and creamy. Great with tacos, burritos and nachos.",
+    "cuisine": "Mexican",
+    "mealType": ["side"],
+    "servings": 4,
+    "prepMins": 5,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🫘",
+    "tip": "They're only fried once. The 're' in 'refried' means 'well'.",
+    "tags": ["quick", "taco-night", "budget"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-black-beans", "qty": 2, "unit": "can", "note": "or pinto beans, rinsed" },
+      { "item": "butter", "qty": 40, "unit": "g", "note": "or a little oil" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "swaps": { "canned-black-beans": ["canned-kidney-beans"] },
+    "steps": [
+      "Rinse the beans briefly.",
+      "Smash them with a potato masher.",
+      "Melt the butter in a frying pan, add the beans and fry, stirring and turning, until they're as thick as you like, from soupy to stiff.",
+      "Season with salt."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Refried Beans", "url": "https://en.wikibooks.org/wiki/Cookbook:Refried_Beans", "revision": 4534235 }
+  },
+  {
+    "id": "tacos-de-bistec-wb",
+    "name": "Tacos de Bistec (Steak Tacos)",
+    "description": "Street-style tacos of seared steak on doubled-up tortillas with onion, coriander, lime and salsa verde.",
+    "cuisine": "Mexican",
+    "mealType": ["dinner", "lunch"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 10,
+    "difficulty": "easy",
+    "spice": 1,
+    "emoji": "🌮",
+    "tip": "Slice the steak thinly across the grain after cooking so it's tender.",
+    "tags": ["taco-night", "quick", "street-food"],
+    "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-rump", "qty": 500, "unit": "g", "note": "thin steaks" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "tortillas", "qty": 12, "unit": "whole", "note": "small corn, or 6 flour" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "finely chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "lime", "qty": 2, "unit": "whole", "note": "quartered" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "or ½ cup salsa verde" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "swaps": { "beef-rump": ["beef-scotch-fillet"] },
+    "steps": [
+      "Season the steak and sear it in the oil in a very hot pan or griddle to your liking. Rest, then slice thinly.",
+      "Warm the tortillas in the same pan.",
+      "Layer two corn tortillas together (one if flour) and pile the steak down the middle.",
+      "Squeeze over lime and top with onion, coriander and chilli or salsa verde."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Steak Tacos", "url": "https://en.wikibooks.org/wiki/Cookbook:Steak_Tacos", "revision": 4518776, "extra": "Quantities added" }
+  },
+  {
+    "id": "mexican-tomato-soup-wb",
+    "name": "Mexican Tomato and Corn Soup",
+    "description": "A quick, chunky tomato soup with capsicum, corn and onion, served with corn chips.",
+    "cuisine": "Mexican",
+    "mealType": ["lunch", "dinner"],
+    "servings": 4,
+    "prepMins": 10,
+    "cookMins": 25,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍅",
+    "tip": "Be bold with the seasoning: tomato needs a good pinch of salt and a heaped teaspoon of sugar. Add chilli to make it hot.",
+    "tags": ["soup", "pantry", "budget"],
+    "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-tomatoes", "qty": 500, "unit": "ml", "note": "passata or tomato purée" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "greens, sliced" },
+      { "item": "corn", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "olive-oil", "qty": 60, "unit": "ml" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "corn-chips", "qty": 1, "unit": "handful", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Gently fry the onion in a little oil in a large saucepan.",
+      "Add the capsicum, then the tomatoes and spring onion greens, with about ½ teaspoon salt. Cover if needed so they stew in their own juices.",
+      "Add the passata and corn and simmer until everything is tender.",
+      "Season boldly with salt and sugar and serve with corn chips or toast."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mexican Tomato Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Mexican_Tomato_Soup", "revision": 4524818 }
+  },
+  {
+    "id": "spicy-mexican-omelette-wb",
+    "name": "Spicy Mexican Omelette",
+    "description": "A browned omelette folded over salsa, melting cheese, chilli and coriander.",
+    "cuisine": "Mexican",
+    "mealType": ["breakfast", "lunch"],
+    "servings": 1,
+    "prepMins": 10,
+    "cookMins": 5,
+    "difficulty": "easy",
+    "spice": 2,
+    "emoji": "🍳",
+    "tip": "Room-temperature eggs and filling cook more evenly. Sit the eggs in warm water for 5 minutes.",
+    "tags": ["quick", "brunch"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "salt", "qty": 2, "unit": "pinch" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "finely minced, seeded if you like" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "diced, or ½ cup salsa" },
+      { "item": "tasty-cheese", "qty": 0.5, "unit": "cup", "note": "grated" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "butter", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Beat the eggs with the salt.",
+      "Mix the chilli, tomato or salsa, cheese and half the coriander.",
+      "Heat a non-stick pan over medium-high heat, swirl in the butter and pour in the eggs. Cook until set and browned underneath.",
+      "Scatter the filling over the top, fold in half, and cook until set through.",
+      "Sprinkle with the rest of the coriander and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spicy Mexican Omelet", "url": "https://en.wikibooks.org/wiki/Cookbook:Spicy_Mexican_Omelet", "revision": 4517809, "extra": "Cheese reduced from 1 cup; fresh tomato offered in place of salsa" }
   }
 ]

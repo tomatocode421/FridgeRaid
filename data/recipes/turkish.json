@@ -158,5 +158,139 @@
       "Beat the eggs, pour over the mixture and stir until just cooked. Serve with Turkish bread."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Menemen (Eggs with Onion, Green Pepper, and Tomato)", "url": "https://en.wikibooks.org/wiki/Cookbook:Menemen_(Eggs_with_Onion,_Green_Pepper,_and_Tomato)", "revision": 4524815 }
+  },
+  {
+    "id": "ayran-wb",
+    "name": "Ayran (Salty Yoghurt Drink)",
+    "description": "Turkey's favourite cold drink: yoghurt whisked with water and a pinch of salt.",
+    "cuisine": "Turkish",
+    "mealType": ["drink"],
+    "servings": 2,
+    "prepMins": 5,
+    "cookMins": 0,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🥛",
+    "tip": "A little crushed dried mint makes it extra refreshing on a hot day.",
+    "tags": ["quick", "summer"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "plain-yoghurt", "qty": 1.33, "unit": "cup" },
+      { "item": "water", "qty": 1.67, "unit": "cup", "note": "cold" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "ice", "qty": 1, "unit": "handful" },
+      { "item": "mint", "qty": 1, "unit": "pinch", "note": "dried and crushed", "optional": true }
+    ],
+    "steps": [
+      "Beat the yoghurt in a bowl until smooth.",
+      "Add the water and keep beating until fully blended and a little frothy (or whizz it in a blender).",
+      "Season with salt and mint, chill well, and serve in tall glasses over ice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ayran (Turkish Yogurt Drink)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ayran_(Turkish_Yogurt_Drink)", "revision": 4506084 }
+  },
+  {
+    "id": "gozleme-wb",
+    "name": "Gözleme (Spinach and Feta Flatbread)",
+    "description": "Hand-rolled Turkish flatbreads stuffed with spinach and feta and browned on a hot griddle.",
+    "cuisine": "Turkish",
+    "mealType": ["lunch", "snack"],
+    "servings": 5,
+    "prepMins": 90,
+    "cookMins": 30,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🫓",
+    "tip": "Any filling works: try mince and onion, potato and cheese, or banana and honey with lemon.",
+    "tags": ["market-food", "weekend"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 600, "unit": "g" },
+      { "item": "salt", "qty": 2.5, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 300, "unit": "ml", "note": "warm" },
+      { "item": "vegetable-oil", "qty": 100, "unit": "ml" },
+      { "item": "butter", "qty": 65, "unit": "g", "note": "for the griddle" },
+      { "item": "spinach", "qty": 250, "unit": "g", "note": "chopped" },
+      { "item": "feta", "qty": 200, "unit": "g", "note": "crumbled" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "wedges, to serve", "optional": true }
+    ],
+    "steps": [
+      "Sift the flour into a large bowl, keeping 1 cup aside. Mix in the salt and make a well in the middle.",
+      "Stir the yeast and sugar into ¼ cup of the warm water, pour into the well and cover with a little flour. Leave for 10 minutes.",
+      "Add the rest of the water and knead for 5 minutes into a medium-soft dough. Cover and leave somewhere warm for 1 hour until doubled.",
+      "Mix the spinach and feta for the filling.",
+      "Divide the dough into 10 balls and roll each into a thin rectangle about 5 mm thick. Brush with oil.",
+      "Spread filling over one half, fold the other half over and press the edges to seal.",
+      "Heat a griddle or heavy frying pan, grease it with butter, and brown the gözleme on both sides. Serve hot with lemon and a glass of ayran."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gözleme (Turkish Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:G%C3%B6zleme_(Turkish_Flatbread)", "revision": 4503985, "extra": "Spinach and feta filling chosen from the fillings the original lists" }
+  },
+  {
+    "id": "muhallebi-wb",
+    "name": "Muhallebi (Rose Water Milk Pudding)",
+    "description": "A silky, set milk pudding scented with rose water and scattered with pistachios.",
+    "cuisine": "Turkish",
+    "mealType": ["dessert"],
+    "servings": 12,
+    "prepMins": 10,
+    "cookMins": 40,
+    "difficulty": "easy",
+    "spice": 0,
+    "emoji": "🍮",
+    "tip": "No rice flour? Use all cornflour instead.",
+    "tags": ["make-ahead", "party"],
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "rice-flour", "qty": 0.75, "unit": "cup" },
+      { "item": "cornflour", "qty": 0.25, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "milk", "qty": 7, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.75, "unit": "cup", "note": "½ to 1 cup, to taste" },
+      { "item": "rose-water", "qty": 0.5, "unit": "cup", "note": "or orange blossom water", "optional": true },
+      { "item": "pistachios", "qty": 0.5, "unit": "cup", "note": "chopped" }
+    ],
+    "swaps": { "rice-flour": ["cornflour"] },
+    "steps": [
+      "Heat the milk and sugar slowly in a large saucepan until simmering, taking care not to scorch it.",
+      "Stir the rice flour and cornflour into the water until smooth.",
+      "Stirring constantly, slowly pour the slurry into the simmering milk.",
+      "Simmer gently for 30 to 40 minutes, stirring often, until thick enough to coat a spoon. Take off the heat and stir in the rose water.",
+      "Pour into a 23 × 33 cm dish and chill until set.",
+      "Cut into squares and top with chopped pistachios."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pudding with Pistachios and Rose Water (Muhallebi)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pudding_with_Pistachios_and_Rose_Water_(Muhallebi)", "revision": 4525021 }
+  },
+  {
+    "id": "peynirli-borek-wb",
+    "name": "Börek (Cheese Filo Triangles)",
+    "description": "Crisp filo triangles filled with feta and parsley, baked until golden.",
+    "cuisine": "Turkish",
+    "mealType": ["snack", "lunch"],
+    "servings": 6,
+    "prepMins": 35,
+    "cookMins": 15,
+    "difficulty": "medium",
+    "spice": 0,
+    "emoji": "🥐",
+    "tip": "Keep the filo you're not using under a damp tea towel so it doesn't dry out and crack.",
+    "tags": ["party", "freezer-friendly"],
+    "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "feta", "qty": 300, "unit": "g", "note": "crumbled" },
+      { "item": "parsley", "qty": 1, "unit": "bunch", "note": "finely chopped" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "filo-pastry", "qty": 1, "unit": "pack" },
+      { "item": "butter", "qty": 100, "unit": "g", "note": "melted" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Mix the feta, parsley and egg for the filling (you need about 2 cups).",
+      "Unfold the filo and keep it covered with a damp tea towel.",
+      "Cut the sheets lengthwise into thirds. Working with one strip at a time, brush it with melted butter.",
+      "Put a heaped teaspoon of filling at one end. Fold the corner over to make a triangle, then keep folding over and across like a flag to the end of the strip.",
+      "Trim any extra pastry and seal the end with a wet finger. Repeat with the rest.",
+      "Brush the tops with butter and bake for about 15 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Börek (Turkish Filled Pastries)", "url": "https://en.wikibooks.org/wiki/Cookbook:B%C3%B6rek_(Turkish_Filled_Pastries)", "revision": 4620487, "extra": "Simple white cheese filling written in, and baking chosen over frying" }
   }
 ]
