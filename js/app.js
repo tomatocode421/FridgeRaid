@@ -70,7 +70,7 @@ const photoOf = (r) => (r && state.data.photos[r.id]) || null;
 /** A recipe's real photo if it has one, otherwise its drawn illustration. */
 function picture(r, { hero = false } = {}) {
   const p = photoOf(r);
-  if (p) return `<img class="photo" src="${h(p.file)}" alt="${h(r.name)}" loading="${hero ? 'eager' : 'lazy'}" decoding="async">`;
+  if (p) return `<img class="photo" src="${h(p.file)}" alt="${h(r.name)}" data-rid="${h(r.id)}" ${hero ? 'data-hero="1" fetchpriority="high"' : ''} loading="${hero ? 'eager' : 'lazy'}" decoding="async">`;
   return dishSvg(r, hero ? { cls: 'dish dish-hero' } : undefined);
 }
 const possessive = (n) => (/s$/i.test(n) ? `${n}'` : `${n}'s`);
@@ -182,19 +182,76 @@ function route() {
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
 
-  if (view === 'meals') renderMeals();
-  else if (view === 'recipes') renderRecipes();
-  else if (view === 'credits') renderCredits();
-  else if (view === 'saved') renderSaved();
-  else if (view === 'collection') renderCollection(hash.slice('collection-'.length));
-  else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
-  else if (view === 'cook') renderCook(hash.slice('cook-'.length));
-  else renderPantry();
-  updateWake();
-
   const cameBack = fromHash && isDetail(viewOf(fromHash)) && !isDetail(view);
-  window.scrollTo(0, cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0);
+  const draw = () => {
+    if (view === 'meals') renderMeals();
+    else if (view === 'recipes') renderRecipes();
+    else if (view === 'credits') renderCredits();
+    else if (view === 'saved') renderSaved();
+    else if (view === 'collection') renderCollection(hash.slice('collection-'.length));
+    else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
+    else if (view === 'cook') renderCook(hash.slice('cook-'.length));
+    else renderPantry();
+    window.scrollTo({ top: cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0, behavior: 'instant' });
+    document.body.classList.remove('hide-top');
+    afterRender();
+  };
+  // A smooth cross-fade between screens (skipped on the very first screen and for reduced motion)
+  if (fromHash && fromHash !== hash && !reduceMotion()) {
+    if (document.startViewTransition) document.startViewTransition(draw);
+    else { draw(); app.classList.remove('enter'); void app.offsetWidth; app.classList.add('enter'); }
+  } else draw();
+  updateWake();
 }
+
+const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+/** Little touches after any screen is drawn: fade in cached photos, show the Start cooking bar only when needed. */
+function afterRender() {
+  markLoadedPhotos();
+  wireCarousels();
+  const cta = app.querySelector('.sticky-cta');
+  const anchor = app.querySelector('.r-actions');
+  if (stickyObserver) { stickyObserver.disconnect(); stickyObserver = null; }
+  if (cta && anchor && 'IntersectionObserver' in window) {
+    stickyObserver = new IntersectionObserver(([e]) => {
+      // show once the main Start cooking button has scrolled up out of view
+      cta.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0);
+    });
+    stickyObserver.observe(anchor);
+  } else if (cta) cta.classList.add('show');
+}
+let stickyObserver = null;
+function markLoadedPhotos(root = app) {
+  root.querySelectorAll('img.photo:not(.loaded)').forEach((img) => { if (img.complete && img.naturalWidth) img.classList.add('loaded'); });
+}
+// Photos already in the browser's memory show straight away (no flash when a screen redraws in place)
+new MutationObserver(() => markLoadedPhotos()).observe(app, { childList: true, subtree: true });
+// photos fade in as they arrive (load events don't bubble, so listen in the capture phase)
+document.addEventListener('load', (e) => { if (e.target.matches?.('img.photo')) e.target.classList.add('loaded'); }, true);
+// If a photo can't load (e.g. offline before it was saved), show the dish's drawing instead of a broken image
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (!img.matches?.('img.photo')) return;
+  const r = state.data?.recipeById.get(img.dataset.rid);
+  if (r) img.outerHTML = dishSvg(r, img.dataset.hero ? { cls: 'dish dish-hero' } : undefined);
+  else img.classList.add('loaded');
+}, true);
+
+// The header tucks away while you scroll down a long page, and comes back as soon as you scroll up.
+let lastY = 0, scrollTick = false;
+window.addEventListener('scroll', () => {
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => {
+    const y = window.scrollY;
+    document.body.classList.toggle('scrolled', y > 8);
+    if (y > 140 && y > lastY + 6) document.body.classList.add('hide-top');
+    else if (y < lastY - 6 || y < 140) document.body.classList.remove('hide-top');
+    lastY = y;
+    scrollTick = false;
+  });
+}, { passive: true });
 const recipeHref = (id) => '#recipe-' + encodeURIComponent(id);
 
 // ---------- shared recipe card ----------
@@ -312,15 +369,39 @@ function heroCarousel(list, kickers) {
       ${list.length > 1 ? `<div class="dots" aria-hidden="true">${list.map((_, i) => `<span class="${i === 0 ? 'on' : ''}"></span>`).join('')}</div>` : ''}
     </section>`;
 }
-/** Keep a carousel's dots in step with swiping. */
+/** Keep a carousel's dots in step with swiping, and give mouse users arrow buttons for every sideways row. */
 function wireCarousels() {
+  const arrows = (scroller, host) => {
+    const wrap = document.createElement('span');
+    wrap.className = 'scroll-arrows';
+    wrap.innerHTML = `<button type="button" class="arrow" data-dir="-1" aria-label="Scroll left">${icon('back')}</button><button type="button" class="arrow" data-dir="1" aria-label="Scroll right">${icon('next')}</button>`;
+    wrap.addEventListener('click', (e) => {
+      const b = e.target.closest('.arrow');
+      if (b) scroller.scrollBy({ left: Number(b.dataset.dir) * scroller.clientWidth * 0.85, behavior: reduceMotion() ? 'auto' : 'smooth' });
+    });
+    const sync = () => {
+      const [l, r] = wrap.querySelectorAll('.arrow');
+      l.disabled = scroller.scrollLeft < 4;
+      r.disabled = scroller.scrollLeft + scroller.clientWidth > scroller.scrollWidth - 4;
+    };
+    scroller.addEventListener('scroll', sync, { passive: true });
+    host.appendChild(wrap);
+    requestAnimationFrame(sync);
+  };
   app.querySelectorAll('[data-carousel]').forEach((el) => {
     const dots = el.parentElement.querySelectorAll('.dots span');
-    if (!dots.length) return;
-    el.addEventListener('scroll', () => {
-      const i = Math.round(el.scrollLeft / el.clientWidth);
-      dots.forEach((d, n) => d.classList.toggle('on', n === i));
-    }, { passive: true });
+    if (dots.length) {
+      el.addEventListener('scroll', () => {
+        const i = Math.round(el.scrollLeft / el.clientWidth);
+        dots.forEach((d, n) => d.classList.toggle('on', n === i));
+      }, { passive: true });
+      if (!el.parentElement.querySelector('.scroll-arrows')) arrows(el, el.parentElement);
+    }
+  });
+  app.querySelectorAll('.row-sec').forEach((sec) => {
+    const sc = sec.querySelector('.hscroll, .circles');
+    const head = sec.querySelector('.row-head');
+    if (sc && head && !head.querySelector('.scroll-arrows')) arrows(sc, head);
   });
 }
 
@@ -572,6 +653,7 @@ function refreshPantryParts() {
     readyRow.innerHTML = g.now.length
       ? cardRow('You could make these now', '#meals', g.now.map((x) => x.recipe), st, 8, { style: 'tall', kicker: 'Ready to cook' })
       : g.one.length ? cardRow('Just one thing short', '#meals', g.one.map((x) => x.recipe), st, 8, { kicker: 'So close' }) : '';
+    wireCarousels();
   }
   state.freshId = null;
 }
@@ -1075,7 +1157,7 @@ function sourceCredit(r) {
   if (!s) return '';
   return `<footer class="source-credit">
       <p>Recipe adapted from “${link(s.url, s.title)}”, ${h(s.site)}, by ${h(s.authors || 'its contributors')}, licensed ${h(s.licence || '')}.</p>
-      <p>Changes: converted to metric and Australian ingredient names, with amounts scaled or filled in where needed${s.extra ? `. ${h(s.extra)}` : '.'}</p>
+      <p>Changes: converted to metric and Australian ingredient names, with amounts scaled or filled in where needed${s.extra ? `. ${h(s.extra)}.` : '.'}</p>
     </footer>`;
 }
 
@@ -1120,7 +1202,7 @@ function renderCook(id) {
          <p class="cook-text">All done${state.cook ? `, ${h(state.cook)}` : ''}! Time to eat.</p>
          ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
        </div>`
-    : `<div class="cook-step">
+    : `<div class="cook-step ${state.cookDir > 0 ? 'from-right' : state.cookDir < 0 ? 'from-left' : ''}">
          <div class="cook-num">Step ${i + 1}</div>
          <p class="cook-text">${stepHtml(r, r.steps[i], i)}</p>
        </div>`;
@@ -1163,9 +1245,13 @@ function renderCook(id) {
 function cookMove(d) {
   const r = state.data.recipeById.get(state.cookRecipe);
   if (!r) return;
-  state.cookStep = Math.max(0, Math.min(r.steps.length, state.cookStep + d));
+  const next = Math.max(0, Math.min(r.steps.length, state.cookStep + d));
+  if (next === state.cookStep) return;
+  state.cookStep = next;
+  state.cookDir = d;
   renderCook(r.id);
-  window.scrollTo(0, 0);
+  state.cookDir = 0;
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 // ---------- keep the screen awake ----------
@@ -1350,11 +1436,11 @@ app.addEventListener('click', (e) => {
       state.rtab = btn.dataset.tab;
       persist();
       document.querySelectorAll('[data-action="rtab"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === state.rtab)));
-      renderRecipesBody();
+      renderRecipesBody(); fadeIn("rbody");
       break;
     case 'rmeal':
       state.rmeal = btn.dataset.meal;
-      renderRecipesBody();
+      renderRecipesBody(); fadeIn("rbody");
       break;
     case 'spice':
       state.spiceLevel = btn.dataset.level;
@@ -1486,3 +1572,10 @@ async function init() {
 }
 
 init();
+
+/** A quick fade for part of a screen that has just been swapped (tabs, filters). */
+function fadeIn(id) {
+  const el = document.getElementById(id);
+  if (!el || reduceMotion()) return;
+  el.classList.remove('fade-in'); void el.offsetWidth; el.classList.add('fade-in');
+}
