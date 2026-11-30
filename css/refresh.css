@@ -204,3 +204,40 @@ body:has(.timer) .toast { bottom: calc(var(--nav-h) + env(safe-area-inset-bottom
 
 /* long grids: the browser skips drawing cards that are far off screen (smoother scrolling on phones) */
 .pgrid > .pcard { content-visibility: auto; contain-intrinsic-size: auto 290px; }
+
+/* ---------- tab bar: one highlight that glides between tabs ---------- */
+.nav-pill { position: relative; }
+.nav-ink { position: absolute; left: 0; top: 0; width: 56px; height: 30px; border-radius: 999px; background: var(--tomato-soft); pointer-events: none; opacity: 0; z-index: 0; }
+.nav-ink.ready { transition: transform .42s var(--ease-spring, ease), width .3s ease, opacity .2s ease; }
+.nav-pill a { position: relative; z-index: 1; }
+.nav-pill a.active .nav-icon { background: transparent !important; }
+
+/* ---------- cooking mode: the "All done" moment ---------- */
+.cook-finish { display: grid; justify-items: center; gap: 14px; text-align: center; padding-top: 20px; }
+.finish-photo { position: relative; width: min(72%, 300px); aspect-ratio: 1; border-radius: 50%; overflow: visible; animation: finish-in .5s var(--ease-spring, ease) both; }
+.finish-photo img.photo, .finish-photo svg.dish { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; box-shadow: 0 0 0 6px rgba(255, 255, 255, .06), 0 20px 50px -20px rgba(0, 0, 0, .8); }
+.finish-badge {
+  position: absolute; right: 4%; bottom: 4%; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--basil); color: #fff; font-size: 2rem; box-shadow: 0 0 0 5px #110e0c; animation: badge-pop .5s .35s var(--ease-spring, ease) both;
+}
+.finish-badge::after { content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 3px solid var(--basil); animation: badge-ring .9s .6s ease-out both; }
+@keyframes finish-in { from { opacity: 0; transform: scale(.85); } }
+@keyframes badge-pop { from { opacity: 0; transform: scale(0) rotate(-30deg); } }
+@keyframes badge-ring { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(1.8); } }
+.cook-finish .cook-text { animation: page-in .4s .45s var(--ease-out, ease) both; }
+.finish-save { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 999px; background: var(--paper-2); color: var(--ink); border: 0; animation: page-in .4s .6s var(--ease-out, ease) both; }
+.finish-save .icon { color: #e0574d; transition: transform .25s var(--ease-spring, ease); }
+.finish-save.on .icon path { fill: currentColor; }
+.finish-save.on .icon { transform: scale(1.15); }
+body.cooking .cook-bars span.done { background: var(--basil); }
+
+/* gentle prompt when the bench is empty */
+.nudge {
+  display: flex; align-items: center; gap: 12px; margin: 4px 0 18px; padding: 14px 16px; border-radius: 16px; text-decoration: none; color: var(--ink);
+  background: var(--saffron-soft); animation: page-in .35s var(--ease-out, ease) both;
+}
+.nudge > span:nth-child(2) { flex: 1; display: grid; gap: 2px; }
+.nudge b { font-weight: 800; }
+.nudge > span:nth-child(2) > span { font-size: .88rem; color: var(--ink-soft); }
+.nudge-ic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--paper); color: var(--tomato); font-size: 1.3rem; flex-shrink: 0; }
+.nudge > .icon:last-child { color: var(--ink-soft); }

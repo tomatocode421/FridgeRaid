@@ -181,6 +181,7 @@ function route() {
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
+  moveNavInk();
 
   const cameBack = fromHash && isDetail(viewOf(fromHash)) && !isDetail(view);
   const draw = () => {
@@ -595,7 +596,7 @@ function refreshPantryParts() {
       ${sorted.length
         ? `<div class="chips">${sorted.map((id) => `<button class="chip chip-on ${id === state.freshId ? 'fresh' : ''}" data-action="remove" data-id="${h(id)}" aria-label="Remove ${h(name(id))}">${h(name(id))}<span class="x" aria-hidden="true">×</span></button>`).join('')}</div>
            <p class="hint">Tap something to put it away.</p>`
-        : `<p class="empty">The bench is empty. Search above, or open a shelf below and tap what you've got.</p>`}`;
+        : `<p class="empty">The bench is empty. Search above, or tap an aisle below and pick what you've got.</p>`}`;
   }
 
   const quick = document.getElementById('quick');
@@ -749,6 +750,7 @@ function openFilterSheet() {
     }
     persist();
     updateSheet();
+    buzz(6);
     if (viewOf(state.hash) === 'meals') renderMeals();
   });
 
@@ -847,6 +849,11 @@ function renderMeals() {
       ${quick}
       <button class="qtile" data-action="toggle-filters" aria-haspopup="dialog" aria-pressed="${fc > 0}"><span class="qi" style="--tile:var(--t7)" aria-hidden="true">${icon('sliders')}</span>Filters${fc ? ` <span class="qcount">${fc}</span>` : ''}</button>
     </div>
+    ${!state.pantry.length && !nothing ? `<a class="nudge" href="#kitchen">
+        <span class="nudge-ic" aria-hidden="true">${icon('basket')}</span>
+        <span><b>Your bench is empty</b><span>Add what's in your fridge and these ideas get much better.</span></span>
+        ${icon('next')}
+      </a>` : ''}
 
     ${nothing ? `<section class="card-paper empty-state">
         <p class="big">${icon('carrot')}</p>
@@ -1300,8 +1307,9 @@ function renderCook(id) {
 
   const body = finished
     ? `<div class="cook-step cook-finish">
-         <div class="finish-emoji" aria-hidden="true">${picture(r)}</div>
+         <div class="finish-photo" aria-hidden="true">${picture(r)}<span class="finish-badge">${icon('check')}</span></div>
          <p class="cook-text">All done${state.cook ? `, ${h(state.cook)}` : ''}! Time to eat.</p>
+         <button type="button" class="btn finish-save ${isSaved(r.id) ? 'on' : ''}" data-action="save" data-id="${h(r.id)}" aria-pressed="${isSaved(r.id)}">${icon('heart')}<span>${isSaved(r.id) ? 'Saved to your recipes' : 'Loved it? Save it'}</span></button>
          ${r.tip ? `<aside class="tip"><b>Cook's tip</b>${h(r.tip)}</aside>` : ''}
        </div>`
     : `<div class="cook-step ${state.cookDir > 0 ? 'from-right' : state.cookDir < 0 ? 'from-left' : ''}">
@@ -1414,6 +1422,7 @@ app.addEventListener('click', (e) => {
       break;
     case 'toggle':
       if (state.pantry.includes(id)) removeFromPantry(id); else addToPantry(id);
+      buzz(8);
       refreshPantryParts();
       break;
     case 'hide-install': {
@@ -1513,6 +1522,7 @@ app.addEventListener('click', (e) => {
       // update just this row so the page doesn't jump
       const li = btn.closest('.ing');
       li.classList.toggle('ticked', set.has(i));
+      buzz(set.has(i) ? 10 : 5);
       btn.setAttribute('aria-pressed', String(set.has(i)));
       break;
     }
@@ -1563,6 +1573,12 @@ app.addEventListener('click', (e) => {
       e.stopPropagation();
       const on = !isSaved(id);
       state.saved = on ? [id, ...state.saved] : state.saved.filter((x) => x !== id);
+      buzz(on ? 12 : 6);
+      if (btn.classList.contains('finish-save')) {
+        btn.classList.toggle('on', on);
+        btn.setAttribute('aria-pressed', String(on));
+        btn.querySelector('span').textContent = on ? 'Saved to your recipes' : 'Loved it? Save it';
+      }
       persist();
       document.querySelectorAll(`.heart[data-id="${CSS.escape(id)}"]`).forEach((b) => {
         b.classList.toggle('on', on);
@@ -1666,7 +1682,7 @@ async function init() {
   state.saved = Array.isArray(sv) ? sv.filter((id) => state.data.recipeById.has(id)) : [];
   initTimers(document.getElementById('timers'), {
     changed: () => updateWake(),
-    done: (t) => toast(`⏰ Time's up: ${t.label}`),
+    done: (t) => { toast(`⏰ Time's up: ${t.label}`); buzz([200, 100, 200, 100, 300]); },
   });
   // arrow keys / Escape in cook mode on a PC
   document.addEventListener('keydown', (e) => {
@@ -1676,6 +1692,7 @@ async function init() {
     else if (e.key === 'Escape') location.hash = recipeHref(state.cookRecipe);
   });
   registerOffline();
+  document.fonts?.ready.then(() => moveNavInk()); // fonts can shift the tab widths slightly
   renderKitchenOf();
   window.addEventListener('hashchange', route);
   route();
@@ -1688,4 +1705,25 @@ function fadeIn(id) {
   const el = document.getElementById(id);
   if (!el || reduceMotion()) return;
   el.classList.remove('fade-in'); void el.offsetWidth; el.classList.add('fade-in');
+}
+
+/** The tab bar's highlight glides to the active tab instead of jumping. */
+function moveNavInk() {
+  const ink = document.querySelector('.nav-ink');
+  const icon = document.querySelector('.nav-pill a.active .nav-icon');
+  if (!ink) return;
+  if (!icon) { ink.style.opacity = '0'; return; }
+  const pill = ink.parentElement.getBoundingClientRect();
+  const r = icon.getBoundingClientRect();
+  ink.style.width = r.width + 'px';
+  ink.style.height = r.height + 'px';
+  ink.style.transform = `translate(${r.left - pill.left}px, ${r.top - pill.top}px)`;
+  ink.style.opacity = '1';
+  if (!ink.classList.contains('ready')) requestAnimationFrame(() => ink.classList.add('ready')); // no slide on first paint
+}
+window.addEventListener('resize', () => { requestAnimationFrame(moveNavInk); });
+
+/** A tiny buzz on phones that support it (Android), for taps that change something. */
+function buzz(pattern = 8) {
+  try { navigator.vibrate?.(pattern); } catch (e) { /* not supported */ }
 }
