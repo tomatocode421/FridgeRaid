@@ -12,9 +12,9 @@ original was vague, and steps lightly edited. Any per-recipe changes are noted i
 The adapted recipe text is shared under the same licence, **CC BY-SA 4.0**. Each recipe page in the app links back
 to its original Wikibooks page, and the in-app **Credits** page lists them all.
 
-## Photos from Wikimedia Commons
+## Photos
 
-Photos in `images/recipes/` come from [Wikimedia Commons](https://commons.wikimedia.org/). Each photo's
+Photos in `images/recipes/` come from [Wikimedia Commons](https://commons.wikimedia.org/), plus 21 Creative Commons photos from Flickr found through [Openverse](https://openverse.org/) (some are non-commercial or no-derivatives licences, which suit this free personal app). Each photo's
 photographer, licence and original page are recorded in `data/photos.json` and shown under the photo in the app.
 The photos were resized for phones; otherwise they are unchanged.
 

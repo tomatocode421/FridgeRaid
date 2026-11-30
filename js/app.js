@@ -1149,7 +1149,7 @@ function photoCredit(r) {
   const p = photoOf(r);
   if (!p) return '';
   const who = p.author ? p.author.slice(0, 80) : 'Unknown photographer';
-  return `<p class="photo-credit">Photo: ${h(who)}, ${p.licenceUrl ? link(p.licenceUrl, p.licence) : h(p.licence)}, via ${link(p.source, 'Wikimedia Commons')}</p>`;
+  return `<p class="photo-credit">Photo: ${h(who)}, ${p.licenceUrl ? link(p.licenceUrl, p.licence) : h(p.licence)}, via ${link(p.source, p.site || 'Wikimedia Commons')}</p>`;
 }
 
 function sourceCredit(r) {
@@ -1173,7 +1173,7 @@ function renderCredits() {
       <p class="sub">Recipes marked below are adapted from the
         ${link('https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents', 'Wikibooks Cookbook')}, written by its volunteer contributors and shared under
         ${link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')}. The adapted recipe text in this app is shared under the same licence.
-        Photos come from ${link('https://commons.wikimedia.org/', 'Wikimedia Commons')}, each under the licence shown.</p>
+        Photos come from ${link('https://commons.wikimedia.org/', 'Wikimedia Commons')} and, for a few dishes, Creative Commons photos on ${link('https://www.flickr.com/creativecommons/', 'Flickr')} (found through Openverse), each under the licence shown.</p>
       <h2>Recipes (${sourced.length})</h2>
       <ul class="credits-list">${sourced.map((r) => `<li><b>${h(r.name)}</b>: adapted from ${link(r.source.url, r.source.title)} (${h(r.source.licence || '')})</li>`).join('')}</ul>
       <h2 style="margin-top:20px">Photos (${photoList.length})</h2>

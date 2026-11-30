@@ -2288,6 +2288,195 @@
                                             "licence":  "CC BY-SA 3.0",
                                             "licenceUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
                                             "source":  "https://commons.wikimedia.org/wiki/File:Insalata_Caprese_The_Larder.jpg"
-                                        }
+                                        },
+                   "campfire-damper-wb":  {
+                                              "file":  "images/recipes/campfire-damper-wb.jpg",
+                                              "title":  "wattleseed damper",
+                                              "author":  "penguincakes",
+                                              "licence":  "CC BY-NC-SA 2.0",
+                                              "licenceUrl":  "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+                                              "source":  "https://www.flickr.com/photos/25161653@N02/3162682314",
+                                              "site":  "Flickr"
+                                          },
+                   "pufftaloons-wb":  {
+                                          "file":  "images/recipes/pufftaloons-wb.jpg",
+                                          "title":  "Daughter cooking me some fried scone.",
+                                          "author":  "Teddy Makwa",
+                                          "licence":  "CC BY-NC-SA 2.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+                                          "source":  "https://www.flickr.com/photos/46889177@N00/8557086549",
+                                          "site":  "Flickr"
+                                      },
+                   "rocky-road-wb":  {
+                                         "file":  "images/recipes/rocky-road-wb.jpg",
+                                         "title":  "Rocky Road Chocolate",
+                                         "author":  "internetbasedmom",
+                                         "licence":  "CC BY 2.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                         "source":  "https://www.flickr.com/photos/28941520@N04/8255762850",
+                                         "site":  "Flickr"
+                                     },
+                   "tom-yum-gai-wb":  {
+                                          "file":  "images/recipes/tom-yum-gai-wb.jpg",
+                                          "title":  "Vegetable Tom Yum Soup - i Spicy AUD6",
+                                          "author":  "avlxyz",
+                                          "licence":  "CC BY-SA 2.0",
+                                          "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                          "source":  "https://www.flickr.com/photos/10559879@N00/4389731194",
+                                          "site":  "Flickr"
+                                      },
+                   "thai-grilled-chicken-wb":  {
+                                                   "file":  "images/recipes/thai-grilled-chicken-wb.jpg",
+                                                   "title":  "hua hin street gai yang \u0026 som tam",
+                                                   "author":  "goodiesfirst",
+                                                   "licence":  "CC BY 2.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                                   "source":  "https://www.flickr.com/photos/49215102@N00/4431302716",
+                                                   "site":  "Flickr"
+                                               },
+                   "thai-lemongrass-lemonade-wb":  {
+                                                       "file":  "images/recipes/thai-lemongrass-lemonade-wb.jpg",
+                                                       "title":  "Elderflower and lemongrass presse",
+                                                       "author":  "DesheBoard",
+                                                       "licence":  "CC BY 2.0",
+                                                       "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                                       "source":  "https://www.flickr.com/photos/30458313@N03/3187561985",
+                                                       "site":  "Flickr"
+                                                   },
+                   "char-siu-wb":  {
+                                       "file":  "images/recipes/char-siu-wb.jpg",
+                                       "title":  "Char Siu and Wonton Tossed Noodles - Oriental, Palms Food Court AUD7.50",
+                                       "author":  "avlxyz",
+                                       "licence":  "CC BY-SA 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                       "source":  "https://www.flickr.com/photos/10559879@N00/3087383373",
+                                       "site":  "Flickr"
+                                   },
+                   "hong-shao-rou-wb":  {
+                                            "file":  "images/recipes/hong-shao-rou-wb.jpg",
+                                            "title":  "Braised Pork Belly with Asian Pears",
+                                            "author":  "Kyle Strickland",
+                                            "licence":  "CC BY-NC 2.0",
+                                            "licenceUrl":  "https://creativecommons.org/licenses/by-nc/2.0/",
+                                            "source":  "https://www.flickr.com/photos/85882671@N00/4489490339",
+                                            "site":  "Flickr"
+                                        },
+                   "gomen-wb":  {
+                                    "file":  "images/recipes/gomen-wb.jpg",
+                                    "title":  "Ethiopian lunchy goodness",
+                                    "author":  "Crystl",
+                                    "licence":  "CC BY 2.0",
+                                    "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                    "source":  "https://www.flickr.com/photos/10953991@N00/273325219",
+                                    "site":  "Flickr"
+                                },
+                   "shiro-wat-wb":  {
+                                        "file":  "images/recipes/shiro-wat-wb.jpg",
+                                        "title":  "Shiro - the spicy Eritrean chickpea dish",
+                                        "author":  "10b travelling / Carsten ten Brink",
+                                        "licence":  "CC BY-NC-ND 2.0",
+                                        "licenceUrl":  "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+                                        "source":  "https://www.flickr.com/photos/77334245@N00/2283009321",
+                                        "site":  "Flickr"
+                                    },
+                   "timatim-fitfit-wb":  {
+                                             "file":  "images/recipes/timatim-fitfit-wb.jpg",
+                                             "title":  "Timatim Salata",
+                                             "author":  "Lalibela Ethiopian Restaurant",
+                                             "licence":  "CC BY-ND 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by-nd/2.0/",
+                                             "source":  "https://www.flickr.com/photos/54195374@N02/6941172199",
+                                             "site":  "Flickr"
+                                         },
+                   "chapati-wb":  {
+                                      "file":  "images/recipes/chapati-wb.jpg",
+                                      "title":  "Hot Chapati",
+                                      "author":  "AdamCohn",
+                                      "licence":  "CC BY-NC-ND 2.0",
+                                      "licenceUrl":  "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+                                      "source":  "https://www.flickr.com/photos/96142515@N00/6320475645",
+                                      "site":  "Flickr"
+                                  },
+                   "coriander-chutney-wb":  {
+                                                "file":  "images/recipes/coriander-chutney-wb.jpg",
+                                                "title":  "Kale Pakora and Coriander Chutney",
+                                                "author":  "gtrwndr87",
+                                                "licence":  "CC BY-NC-SA 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+                                                "source":  "https://www.flickr.com/photos/11440689@N03/6884889037",
+                                                "site":  "Flickr"
+                                            },
+                   "creamy-polenta-wb":  {
+                                             "file":  "images/recipes/creamy-polenta-wb.jpg",
+                                             "title":  "Pineapple Polenta with Chili Lime Sauce",
+                                             "author":  "Vegan Feast Catering",
+                                             "licence":  "CC BY 2.0",
+                                             "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                             "source":  "https://www.flickr.com/photos/25128194@N02/4282812888",
+                                             "site":  "Flickr"
+                                         },
+                   "mexican-tomato-soup-wb":  {
+                                                  "file":  "images/recipes/mexican-tomato-soup-wb.jpg",
+                                                  "title":  "Pantry Raid \u0026 Produce Run Soup",
+                                                  "author":  "smittenkittenorig",
+                                                  "licence":  "CC BY 2.0",
+                                                  "licenceUrl":  "https://creativecommons.org/licenses/by/2.0/",
+                                                  "source":  "https://www.flickr.com/photos/83202873@N00/3742419151",
+                                                  "site":  "Flickr"
+                                              },
+                   "polvorones-wb":  {
+                                         "file":  "images/recipes/polvorones-wb.jpg",
+                                         "title":  "mazapán, polvorones y bombones de chocolate y almendra molida",
+                                         "author":  "xurde",
+                                         "licence":  "CC BY-SA 2.0",
+                                         "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                         "source":  "https://www.flickr.com/photos/41894197861@N01/338962189",
+                                         "site":  "Flickr"
+                                     },
+                   "greek-grilled-chicken-wb":  {
+                                                    "file":  "images/recipes/greek-grilled-chicken-wb.jpg",
+                                                    "title":  "Piatela Kreatika - Mixed Grill - Tsindos AUD27 for 1",
+                                                    "author":  "avlxyz",
+                                                    "licence":  "CC BY-SA 2.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                                    "source":  "https://www.flickr.com/photos/10559879@N00/4068185888",
+                                                    "site":  "Flickr"
+                                                },
+                   "grune-sosse-potatoes-wb":  {
+                                                   "file":  "images/recipes/grune-sosse-potatoes-wb.jpg",
+                                                   "title":  "Frankfurter Grüne Soße mit Salzkartoffeln und Ei (im Restaurant Gartenlaube in Marburg)",
+                                                   "author":  "multipel_bleiben",
+                                                   "licence":  "CC BY-NC-ND 2.0",
+                                                   "licenceUrl":  "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+                                                   "source":  "https://www.flickr.com/photos/19027848@N00/35269050550",
+                                                   "site":  "Flickr"
+                                               },
+                   "moroccan-tomato-salad-wb":  {
+                                                    "file":  "images/recipes/moroccan-tomato-salad-wb.jpg",
+                                                    "title":  "Moroccan salad",
+                                                    "author":  "stu_spivack",
+                                                    "licence":  "CC BY-SA 2.0",
+                                                    "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                                    "source":  "https://www.flickr.com/photos/35034346243@N01/3871987685",
+                                                    "site":  "Flickr"
+                                                },
+                   "goi-ga-chicken-salad":  {
+                                                "file":  "images/recipes/goi-ga-chicken-salad.jpg",
+                                                "title":  "Vietnamese Chicken Salad",
+                                                "author":  "yugggles",
+                                                "licence":  "CC BY-NC-ND 2.0",
+                                                "licenceUrl":  "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+                                                "source":  "https://www.flickr.com/photos/42009303@N03/4143781424",
+                                                "site":  "Flickr"
+                                            },
+                   "egg-soda-wb":  {
+                                       "file":  "images/recipes/egg-soda-wb.jpg",
+                                       "title":  "Egyptian Egg Soda",
+                                       "author":  "woodenmask",
+                                       "licence":  "CC BY-SA 2.0",
+                                       "licenceUrl":  "https://creativecommons.org/licenses/by-sa/2.0/",
+                                       "source":  "https://www.flickr.com/photos/16533831@N03/5401168066",
+                                       "site":  "Flickr"
+                                   }
                }
 }
