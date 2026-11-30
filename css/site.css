@@ -9,25 +9,11 @@ h1, h2, h3, .ptitle, .pick-title, .ccard-title, .ct-name, .brand-text, .greeting
 h2 { font-weight: 800; }
 .brand-text { font-weight: 800; font-size: 1.3rem; }
 
-/* header: links + search appear on wider screens */
-.top-links, .top-search { display: none; }
+/* app layout on every screen size: simple header, bottom tabs (no website-style links) */
 .topbar-inner, .container { max-width: var(--max); }
 @media (min-width: 900px) {
-  .top-links { display: flex; gap: 4px; margin-left: 24px; }
-  .top-links a { padding: 8px 14px; border-radius: 8px; color: var(--ink); text-decoration: none; font-weight: 600; }
-  .top-links a:hover { background: var(--paper-2); }
-  .top-links a.active { color: var(--tomato); }
-  .top-search { display: block; margin-left: auto; width: min(320px, 30vw); }
-  .top-search input {
-    width: 100%; min-height: 40px; border-radius: 999px; border: 1px solid var(--rule); background-color: var(--paper-2);
-    padding: 0 16px 0 40px; font-size: .95rem;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f665d' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M20 20l-4.4-4.4'/%3E%3C/svg%3E");
-    background-repeat: no-repeat; background-position: 14px center; background-size: 16px;
-  }
-  .top-search input:focus { outline: none; border-color: var(--tomato); background-color: var(--paper); }
-  .kitchen-of { margin-left: 16px; }
-  .nav { display: none; }
-  body { padding-bottom: 40px; }
+  .nav-pill { justify-content: center; }
+  .nav-pill a { flex: 0 1 180px; }
 }
 
 /* recipe cards: kicker label + bold title */
