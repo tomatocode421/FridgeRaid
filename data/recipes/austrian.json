@@ -1,0 +1,274 @@
+[
+  {
+    "id": "kaiserschmarrn-wb", "name": "Kaiserschmarrn (Shredded Pancake)",
+    "description": "A thick, fluffy pancake torn into pieces in the pan, studded with sultanas and dusted with icing sugar.",
+    "cuisine": "Austrian", "mealType": ["dessert", "breakfast"], "servings": 3, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🥞",
+    "tip": "Serve with stewed plums or apple sauce, Austrian-style.",
+    "tags": ["quick", "brunch", "kids"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "separated" },
+      { "item": "milk", "qty": 500, "unit": "ml" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "plain-flour", "qty": 350, "unit": "g" },
+      { "item": "sultanas", "qty": 1, "unit": "tbsp" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp", "note": "for dusting" }
+    ],
+    "steps": [
+      "Whisk the egg yolks with the milk, sugar and salt.",
+      "Stir in the flour until smooth and thick, then add the sultanas.",
+      "Whisk the egg whites to stiff peaks and fold them in.",
+      "Melt the butter in a large frying pan and pour in the batter. Cook until set underneath.",
+      "Cut into quarters, flip, then start tearing it into bite-sized pieces with two spatulas, turning until golden all over.",
+      "Dust with icing sugar and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kaiserschmarrn (Austrian Shredded Pancake)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kaiserschmarrn_(Austrian_Shredded_Pancake)", "revision": 4540907 }
+  },
+  {
+    "id": "marillenknodel-wb", "name": "Marillenknödel (Apricot Dumplings)",
+    "description": "Whole apricots wrapped in soft quark dough, poached and rolled in buttery cinnamon crumbs.",
+    "cuisine": "Austrian", "mealType": ["dessert"], "servings": 5, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍑",
+    "tip": "Make these in summer when apricots are in season. A sugar cube replaces each stone.",
+    "tags": ["summer", "weekend"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "cottage-cheese", "qty": 1, "unit": "cup", "note": "quark or farmer's cheese" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "semolina", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "plain-flour", "qty": 5, "unit": "tbsp", "note": "or more, until not sticky" },
+      { "item": "apricots", "qty": 10, "unit": "whole", "note": "small, fresh" },
+      { "item": "white-sugar", "qty": 10, "unit": "whole", "note": "sugar cubes, plus 5 tbsp for the crumbs" },
+      { "item": "butter", "qty": 75, "unit": "g" },
+      { "item": "breadcrumbs", "qty": 2, "unit": "cup" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "pinch" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Mix the cheese with the egg, semolina and salt. Leave 20 minutes, then mix in enough flour to make a smooth, non-sticky dough. Rest 10 minutes.",
+      "Halve the apricots, remove the stones, put a sugar cube in each and press the halves back together.",
+      "Bring a big pot of salted water to the boil.",
+      "Divide the dough into 10, flatten each into a disc and wrap around an apricot, sealing well.",
+      "Lower into the water, then simmer gently until they float, about 10 to 12 minutes.",
+      "Meanwhile fry the breadcrumbs in butter with 5 tbsp sugar and cinnamon until golden. Roll the drained dumplings in the crumbs and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Austrian Apricot Dumplings (Marillenknödel)", "url": "https://en.wikibooks.org/wiki/Cookbook:Austrian_Apricot_Dumplings_(Marillenkn%C3%B6del)", "revision": 4540875 }
+  },
+  {
+    "id": "palatschinken-wb", "name": "Palatschinken (Austrian Crêpes)",
+    "description": "Thin, tender pancakes to roll up with apricot jam, chocolate or sweetened cheese.",
+    "cuisine": "Austrian", "mealType": ["dessert", "breakfast"], "servings": 4, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥞",
+    "tip": "A splash of soda water in the batter makes them extra light.",
+    "tags": ["quick", "kids"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 250, "unit": "ml" },
+      { "item": "plain-flour", "qty": 150, "unit": "g" },
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "soda-water", "qty": 3, "unit": "tbsp", "optional": true },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp", "note": "for the pan" },
+      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup", "note": "apricot is classic, to fill" }
+    ],
+    "steps": [
+      "Whisk the flour into the milk until smooth, then beat in the eggs one at a time and the salt. Thin with soda water if you like.",
+      "Heat a flat non-stick pan and wipe it with a little oil.",
+      "Ladle in some batter and tilt the pan so it spreads thinly.",
+      "Cook about 1 minute until the top is dry, flip and cook 30 seconds more.",
+      "Repeat with the rest, then spread with jam and roll up."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Palatschinken (Czech/Austrian Crepes)", "url": "https://en.wikibooks.org/wiki/Cookbook:Palatschinken_(Czech/Austrian_Crepes)", "revision": 4535125, "extra": "Rum left out; jam filling suggested" }
+  },
+  {
+    "id": "sachertorte-wb", "name": "Sachertorte (Viennese Chocolate Cake)",
+    "description": "A dense, fine-crumbed chocolate cake with apricot jam and a glossy chocolate glaze.",
+    "cuisine": "Austrian", "mealType": ["dessert", "baking"], "servings": 12, "prepMins": 40, "cookMins": 45, "difficulty": "hard", "spice": 0, "emoji": "🍫",
+    "tip": "Serve with unsweetened whipped cream, as they do in Vienna.",
+    "tags": ["celebration", "weekend"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "separated" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "icing-sugar", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 135, "unit": "g", "note": "softened" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "dark-chocolate", "qty": 230, "unit": "g", "note": "130 g for the cake, 100 g for the glaze" },
+      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup", "note": "apricot is traditional, warmed" },
+      { "item": "thickened-cream", "qty": 0.33, "unit": "cup", "note": "for the glaze" }
+    ],
+    "steps": [
+      "Heat the oven to 160°C. Butter a 22 cm tin and line the base.",
+      "Melt 130 g chocolate and let it cool, stirring often.",
+      "Beat the butter, then beat in the icing sugar until fluffy. Beat in the yolks one at a time, then the chocolate and vanilla.",
+      "Whisk the egg whites with the white sugar to soft peaks. Stir a quarter into the chocolate mix, then fold in the rest. Sift in the flour in two lots and fold through.",
+      "Spread in the tin and bake for about 45 minutes. Cool 10 minutes, then turn out.",
+      "Spread the cold cake with warm jam. Melt 100 g chocolate with the cream, pour over and smooth. Leave to set."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sachertorte", "url": "https://en.wikibooks.org/wiki/Cookbook:Sachertorte", "revision": 4515970, "extra": "A simple jam layer and chocolate glaze written in, as the original says to glaze to your liking" }
+  },
+  {
+    "id": "schweinsbraten-wb", "name": "Schweinsbraten (Roast Pork with Beer)",
+    "description": "Crackling-topped roast pork with caraway, garlic and onions, basted with beer and roasted with potatoes.",
+    "cuisine": "Austrian", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 105, "difficulty": "medium", "spice": 0, "emoji": "🍖",
+    "tip": "Brush the rind with cold beer near the end for extra crunch.",
+    "tags": ["sunday-roast", "weekend"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-belly", "qty": 1.5, "unit": "kg", "note": "or shoulder with the rind on" },
+      { "item": "beer", "qty": 375, "unit": "ml", "note": "lager" },
+      { "item": "potatoes", "qty": 8, "unit": "whole", "note": "medium, peeled" },
+      { "item": "caraway-seeds", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "crushed" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "sliced into rings" }
+    ],
+    "swaps": { "pork-belly": ["pork-shoulder"] },
+    "steps": [
+      "Heat the oven to 220°C. Pat the pork dry and score the rind in a diamond pattern.",
+      "Rub well with salt, pepper and garlic.",
+      "Pour 2 cm water into a roasting tin and sit the pork in it rind-side down. Sprinkle with caraway and onion rings and arrange the potatoes around it.",
+      "Roast for about 1 hour. Lift out the potatoes when soft and keep them warm under foil.",
+      "Turn the pork rind-side up, sprinkle with more caraway and onion, and roast 30 to 45 minutes more, basting often with the juices and beer, until the crackling is crisp.",
+      "Deglaze the tin with beer and hot water, scraping up the brown bits, season, and serve the sliced pork with the gravy and potatoes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roasted Pork with Potatoes and Onions (Schweinsbraten)", "url": "https://en.wikibooks.org/wiki/Cookbook:Roasted_Pork_with_Potatoes_and_Onions_(Schweinsbraten)", "revision": 4508129 }
+  },
+  {
+    "id": "vanillekipferl-wb", "name": "Vanillekipferl (Vanilla Almond Crescents)",
+    "description": "Melt-in-the-mouth almond shortbread crescents rolled in vanilla sugar while warm.",
+    "cuisine": "Austrian", "mealType": ["baking", "snack"], "servings": 50, "prepMins": 50, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🌙",
+    "tip": "They're fragile when hot. Dip them gently, then leave overnight before storing.",
+    "tags": ["christmas", "biscuit-tin"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 350, "unit": "g" },
+      { "item": "butter", "qty": 200, "unit": "g", "note": "cold, unsalted" },
+      { "item": "icing-sugar", "qty": 160, "unit": "g", "note": "100 g for the dough, 60 g for coating" },
+      { "item": "almonds", "qty": 100, "unit": "g", "note": "finely ground" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp", "note": "stands in for vanilla sugar" },
+      { "item": "salt", "qty": 1, "unit": "pinch" }
+    ],
+    "steps": [
+      "Sift the flour into a bowl and rub in the cold butter.",
+      "Add 100 g icing sugar, salt, 1 tsp vanilla, the ground almonds and the egg, and knead into a dough with cold hands. Rest 30 minutes.",
+      "Heat the oven to 180°C and line a tray.",
+      "Roll the dough into a 5 cm log, cut 5 mm slices, and roll each into a little tapered sausage. Bend into crescents on the tray.",
+      "Bake 8 to 10 minutes until pale golden.",
+      "While still warm, dip into the remaining icing sugar mixed with the rest of the vanilla. Leave overnight, then store in a tin."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Vanillekipferl (Almond Crescent Cookies)", "url": "https://en.wikibooks.org/wiki/Cookbook:Vanillekipferl_(Almond_Crescent_Cookies)", "revision": 4515347, "extra": "Vanilla extract used in place of vanilla sugar" }
+  },
+  {
+    "id": "zwiebelrostbraten-wb", "name": "Zwiebelrostbraten (Steak with Onion Gravy)",
+    "description": "Pan-seared steak with mustard, crispy onion rings and a rich red wine and paprika gravy.",
+    "cuisine": "Austrian", "mealType": ["dinner"], "servings": 2, "prepMins": 10, "cookMins": 35, "difficulty": "medium", "spice": 0, "emoji": "🥩",
+    "tip": "Classic with fried potatoes or roast potatoes and a crisp salad.",
+    "tags": ["date-night", "pub-classic"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "brown-onion", "qty": 1.5, "unit": "whole", "note": "1 finely chopped, ½ in thin rings" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp", "note": "Hungarian" },
+      { "item": "red-wine", "qty": 125, "unit": "ml" },
+      { "item": "beef-stock", "qty": 500, "unit": "ml" },
+      { "item": "beef-scotch-fillet", "qty": 400, "unit": "g", "note": "2 steaks" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "beef-scotch-fillet": ["beef-rump"] },
+    "steps": [
+      "For the gravy, sauté the chopped onion and garlic in a little oil. Stir in the tomato paste, sugar and paprika briefly, then deglaze with the wine.",
+      "Add the stock and simmer, stirring now and then, for about 25 minutes until reduced to a gravy.",
+      "Meanwhile pound the steaks lightly, rub with mustard and season.",
+      "Sear the steaks on both sides, then cook 4 to 5 minutes more on medium heat. Rest.",
+      "Fry the onion rings in the steak juices (with a splash of oil or water) until soft and golden.",
+      "Top the steaks with the onions and pour over the gravy."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zwiebelrostbraten with Red Wine Onion Gravy", "url": "https://en.wikibooks.org/wiki/Cookbook:Zwiebelrostbraten_with_Red_Wine_Onion_Gravy", "revision": 4613397 }
+  },
+  {
+    "id": "germknodel-wb", "name": "Germknödel (Jam-Filled Yeast Dumplings)",
+    "description": "Big, fluffy steamed yeast dumplings filled with plum jam and topped with poppy seeds, sugar and melted butter.",
+    "cuisine": "Austrian", "mealType": ["dessert"], "servings": 8, "prepMins": 90, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Keep the lid on while they cook, or they won't rise properly.",
+    "tags": ["winter", "weekend", "comfort"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 2, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "butter", "qty": 200, "unit": "g", "note": "⅓ cup softened for the dough, ½ cup melted to serve" },
+      { "item": "milk", "qty": 1, "unit": "cup", "note": "lukewarm" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "1 whole and 1 yolk" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tbsp" },
+      { "item": "strawberry-jam", "qty": 1.25, "unit": "cup", "note": "plum jam is traditional" },
+      { "item": "poppy-seeds", "qty": 0.75, "unit": "cup", "note": "ground" },
+      { "item": "icing-sugar", "qty": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the flour, salt, vanilla, eggs and sugar in a bowl. Dissolve the yeast in the warm milk.",
+      "Pour the milk into the flour and knead together with the softened butter, adding flour if sticky. Cover and leave to rise for 1 hour until doubled.",
+      "Divide into 8 and pat each into a 10 cm round. Put a tablespoon of jam in the middle and pinch closed into a ball, sealing the seam well. Rest 10 minutes under a tea towel.",
+      "Bring a big pot of salted water to the boil and add about 4 dumplings at a time.",
+      "Cover and simmer for 20 minutes without lifting the lid.",
+      "Serve straight away with ground poppy seeds, icing sugar and melted butter (or vanilla custard)."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Germknödel (Plum and Poppy Seed Dumpling)", "url": "https://en.wikibooks.org/wiki/Cookbook:Germkn%C3%B6del_(Plum_and_Poppy_Seed_Dumpling)", "revision": 4522773, "extra": "Rum left out" }
+  },
+  {
+    "id": "szegedin-goulash-wb", "name": "Szegediner Gulasch (Pork and Sauerkraut Goulash)",
+    "description": "Tender pork simmered with paprika and sauerkraut, finished with sour cream.",
+    "cuisine": "Austrian", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 75, "difficulty": "easy", "spice": 0, "emoji": "🥘",
+    "tip": "Lovely with boiled potatoes or bread dumplings.",
+    "tags": ["comfort", "one-pot", "winter"], "diet": [],
+    "ingredients": [
+      { "item": "butter", "qty": 50, "unit": "g", "note": "or lard" },
+      { "item": "pork-shoulder", "qty": 600, "unit": "g", "note": "in bite-sized cubes" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "tomato-paste", "qty": 1.5, "unit": "tbsp" },
+      { "item": "paprika", "qty": 1.5, "unit": "tsp" },
+      { "item": "beef-stock", "qty": 2, "unit": "cup", "note": "or water" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "sauerkraut", "qty": 700, "unit": "g" },
+      { "item": "sour-cream", "qty": 125, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the butter in a pot and sauté the pork for 3 minutes. Set aside.",
+      "Fry the onion in the same pot until golden brown.",
+      "Stir in the tomato paste and paprika with a splash of stock, then add the pork, bay leaves, garlic and more stock. Season and simmer gently for 30 minutes.",
+      "Add the sauerkraut and cook 40 minutes more.",
+      "Stir through the sour cream and serve on warm plates."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Szegedin Goulash", "url": "https://en.wikibooks.org/wiki/Cookbook:Szegedin_Goulash", "revision": 4512108, "extra": "Butter offered in place of lard" }
+  },
+  {
+    "id": "salzburger-nockerl-wb", "name": "Salzburger Nockerl (Sweet Soufflé Peaks)",
+    "description": "Three golden, cloud-like soufflé mountains on a bed of jam, inspired by the hills around Salzburg.",
+    "cuisine": "Austrian", "mealType": ["dessert"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "medium", "spice": 0, "emoji": "⛰️",
+    "tip": "Serve the moment it comes out of the oven. It sinks quickly.",
+    "tags": ["date-night", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 7, "unit": "whole", "note": "7 whites and 2 yolks" },
+      { "item": "caster-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 1.5, "unit": "tbsp" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "zested" },
+      { "item": "butter", "qty": 1, "unit": "tbsp", "note": "for the dishes" },
+      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup", "note": "or custard, as a base" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Butter two ovenproof dishes and spread jam over the bases if you like.",
+      "Whisk the 7 egg whites, adding the sugar gradually, until very stiff.",
+      "Quickly but gently beat in the 2 yolks, the lemon zest and vanilla.",
+      "Carefully fold in the flour.",
+      "Heap three big dollops into each dish, side by side like little mountains.",
+      "Bake for 10 minutes until lightly browned on top. Serve straight away."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salzburger Nockerl (Sweet Austrian Soufflé)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salzburger_Nockerl_(Sweet_Austrian_Souffl%C3%A9)", "revision": 4587380, "extra": "Vanilla extract used in place of vanilla sugar" }
+  }
+]

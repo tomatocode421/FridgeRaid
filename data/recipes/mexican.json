@@ -446,5 +446,201 @@
       "Sprinkle with the rest of the coriander and serve warm."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spicy Mexican Omelet", "url": "https://en.wikibooks.org/wiki/Cookbook:Spicy_Mexican_Omelet", "revision": 4517809, "extra": "Cheese reduced from 1 cup; fresh tomato offered in place of salsa" }
+  },
+  {
+    "id": "bunuelos-wb", "name": "Buñuelos (Cinnamon Sugar Fritters)",
+    "description": "Thin rounds of dough fried until crisp and golden, then showered with cinnamon sugar.",
+    "cuisine": "Mexican", "mealType": ["dessert", "snack"], "servings": 8, "prepMins": 30, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍩",
+    "tip": "They keep for days in an airtight tin, if they last that long.",
+    "tags": ["fried", "christmas", "party"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 5, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1.25, "unit": "cup", "note": "¼ cup for the dough, 1 cup for coating" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "cup", "note": "plus 1 tsp for the dough" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Beat the eggs with ¼ cup sugar until thick and pale, then add 1 tsp oil.",
+      "Mix 1½ cups flour with the baking powder and salt and gradually beat into the eggs.",
+      "Knead on a board dusted with the remaining flour until smooth.",
+      "Shape into 16 balls, roll each into a 13 cm circle and leave uncovered for 10 minutes.",
+      "Fry in oil at 175°C until golden, turning once. Drain.",
+      "Sprinkle with the cinnamon and remaining sugar mixed together."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Buñuelos (Sweet Fried Pastry)", "url": "https://en.wikibooks.org/wiki/Cookbook:Bu%C3%B1uelos_(Sweet_Fried_Pastry)", "revision": 4587389 }
+  },
+  {
+    "id": "cochinita-pibil-wb", "name": "Cochinita Pibil (Yucatán Slow-Roast Pork)",
+    "description": "Pork marinated in citrus, garlic and warm spices, then slow-roasted wrapped tight until it falls apart.",
+    "cuisine": "Mexican", "mealType": ["dinner"], "servings": 10, "prepMins": 30, "cookMins": 240, "difficulty": "medium", "spice": 2, "emoji": "🐖",
+    "tip": "Achiote (annatto) paste from Latin grocers gives the true red colour; paprika gets you close.",
+    "tags": ["slow", "taco-night", "party", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "paprika", "qty": 3, "unit": "tbsp", "note": "or 5 tbsp ground annatto seeds" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tbsp", "note": "ground" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "habanero or milder, seeded" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "juiced (½ cup)" },
+      { "item": "white-vinegar", "qty": 0.5, "unit": "cup" },
+      { "item": "salt", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 8, "unit": "clove" },
+      { "item": "lemon", "qty": 5, "unit": "whole", "note": "juiced" },
+      { "item": "pork-shoulder", "qty": 2.3, "unit": "kg", "note": "in 5 cm chunks" },
+      { "item": "tortillas", "qty": 20, "unit": "whole", "note": "or rice, to serve" }
+    ],
+    "steps": [
+      "Blend the spices, chillies, orange juice, vinegar, salt and garlic until smooth, then add the lemon juice.",
+      "Put the pork in a big zip-lock bag with the marinade, coat well and refrigerate 8 to 24 hours.",
+      "Heat the oven to 160°C. Tip the pork and marinade into a roasting tin lined with banana leaves or foil and wrap very tightly so no steam escapes.",
+      "Bake for 4 hours until the meat shreds easily.",
+      "Shred and serve in tortillas or over rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cochinita Pibil (Mexican Braised Pork)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cochinita_Pibil_(Mexican_Braised_Pork)", "revision": 4510059, "extra": "Paprika offered for annatto; ground spices used; tequila left out" }
+  },
+  {
+    "id": "enchiladas-rojas-wb", "name": "Enchiladas Rojas (Chorizo Red Enchiladas)",
+    "description": "Tortillas dipped in a creamy red chilli-tomato sauce, rolled around spicy chorizo and baked with cheese.",
+    "cuisine": "Mexican", "mealType": ["dinner"], "servings": 6, "prepMins": 40, "cookMins": 30, "difficulty": "medium", "spice": 2, "emoji": "🌯",
+    "tip": "Swap the chorizo for 3 cups of leftover shredded chicken or pork, stirred straight into the sauce.",
+    "tags": ["taco-night", "family"], "diet": [],
+    "ingredients": [
+      { "item": "chilli-powder", "qty": 2, "unit": "tbsp", "note": "or 6 dried ancho chillies, soaked" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "cup" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "cup", "note": "diced" },
+      { "item": "garlic", "qty": 1, "unit": "tsp", "note": "finely chopped" },
+      { "item": "dried-oregano", "qty": 0.5, "unit": "tsp", "note": "in place of epazote" },
+      { "item": "white-sugar", "qty": 1, "unit": "pinch" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "thickened-cream", "qty": 1, "unit": "cup" },
+      { "item": "chorizo", "qty": 350, "unit": "g", "note": "skinned and chopped" },
+      { "item": "feta", "qty": 1, "unit": "cup", "note": "crumbled, or queso blanco or parmesan" },
+      { "item": "tortillas", "qty": 12, "unit": "whole" },
+      { "item": "spring-onion", "qty": 0.5, "unit": "cup", "note": "chopped" }
+    ],
+    "steps": [
+      "Blend the chilli, tomatoes, onion, garlic, oregano, sugar, salt and pepper with 1 cup water until smooth.",
+      "Heat 1 tbsp oil in a frying pan and cook the sauce for 5 minutes, stirring. Take off the heat.",
+      "Beat the eggs and cream, then slowly stir into the sauce. Set aside.",
+      "Fry the chorizo about 5 minutes until browned. Drain, then mix with 3 tbsp sauce and half the cheese.",
+      "Heat the oven to 175°C. Dip each tortilla in sauce, fry a minute each side in hot oil, fill with chorizo and roll up.",
+      "Lay seam-side down in a dish, pour over the remaining sauce, top with spring onion and cheese and bake 15 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Enchiladas Rojas", "url": "https://en.wikibooks.org/wiki/Cookbook:Enchiladas_Rojas", "revision": 4518904, "extra": "Chilli powder offered for dried anchos; oregano for epazote; feta for queso blanco" }
+  },
+  {
+    "id": "flour-tortillas-wb", "name": "Homemade Flour Tortillas",
+    "description": "Soft, chewy wheat tortillas cooked in a hot dry pan. Far better than shop-bought.",
+    "cuisine": "Mexican", "mealType": ["side", "baking"], "servings": 12, "prepMins": 25, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🫓",
+    "tip": "Stack them in a tea towel as they come off the pan to keep them soft.",
+    "tags": ["taco-night", "budget", "pantry"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp", "note": "or lard" },
+      { "item": "water", "qty": 1.5, "unit": "cup", "note": "warm" },
+      { "item": "baking-powder", "qty": 4, "unit": "tsp", "note": "for thicker, chewier tortillas", "optional": true }
+    ],
+    "steps": [
+      "Stir together the flour, salt and baking powder.",
+      "Work in the oil or lard until absorbed.",
+      "Add enough warm water to make a soft but not sticky dough, then knead 5 minutes.",
+      "Divide into ¼-cup balls and roll each into a thin 15 cm round.",
+      "Cook one at a time in a hot dry frying pan until spotted brown, about 1 minute each side. Keep warm in a cloth."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Homemade Wheat Tortillas", "url": "https://en.wikibooks.org/wiki/Cookbook:Homemade_Wheat_Tortillas", "revision": 4512692, "extra": "Oil offered in place of lard" }
+  },
+  {
+    "id": "homemade-tortilla-chips-wb", "name": "Homemade Tortilla Chips",
+    "description": "Corn tortillas cut into wedges and fried until crisp and golden. Perfect with salsa or guacamole.",
+    "cuisine": "Mexican", "mealType": ["snack", "side"], "servings": 4, "prepMins": 5, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🌽",
+    "tip": "Season while they're still hot so the salt sticks.",
+    "tags": ["party", "fried", "dip"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "tortillas", "qty": 12, "unit": "whole", "note": "corn" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat 5 cm of oil in a pot to 180°C.",
+      "Stack the tortillas and cut into quarters, then eighths.",
+      "Fry a handful at a time, stirring gently, until golden, about 2 minutes.",
+      "Drain on paper towel and season with salt."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Homemade Tortilla Chips", "url": "https://en.wikibooks.org/wiki/Cookbook:Homemade_Tortilla_Chips", "revision": 4343796 }
+  },
+  {
+    "id": "machacado-con-huevo-wb", "name": "Machacado con Huevo (Shredded Beef and Eggs)",
+    "description": "Shredded beef scrambled with eggs, served in warm tortillas with beans, cheese and salsa.",
+    "cuisine": "Mexican", "mealType": ["breakfast"], "servings": 5, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 1, "emoji": "🌮",
+    "tip": "A brilliant use for leftover slow-cooked beef. Add chopped tomato, onion and jalapeño for extra flavour.",
+    "tags": ["brunch", "leftovers", "taco-night"], "diet": [],
+    "ingredients": [
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "large, lightly beaten" },
+      { "item": "beef-chuck", "qty": 2, "unit": "cup", "note": "cooked and shredded" },
+      { "item": "tortillas", "qty": 10, "unit": "whole", "note": "flour, warmed" },
+      { "item": "canned-black-beans", "qty": 1, "unit": "can", "note": "warmed and mashed, or refried beans" },
+      { "item": "tasty-cheese", "qty": 2, "unit": "cup", "note": "grated" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "chopped, as a quick salsa" }
+    ],
+    "steps": [
+      "Heat the butter in a large frying pan over medium-high heat.",
+      "Add the eggs and cook, stirring, for 2 to 3 minutes until just starting to set.",
+      "Stir in the beef and cook 2 to 3 minutes more until the eggs are done and the beef is hot.",
+      "Serve with warm tortillas, beans, cheese and salsa."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Machacado con Huevo (Eggs with Shredded Beef)", "url": "https://en.wikibooks.org/wiki/Cookbook:Machacado_con_Huevo_(Eggs_with_Shredded_Beef)", "revision": 4515177, "extra": "Black beans offered for refried beans" }
+  },
+  {
+    "id": "camotes-enmielados-wb", "name": "Camotes Enmielados (Caramel Sweet Potatoes)",
+    "description": "Sweet potatoes baked in a dark, syrupy brown-sugar and cinnamon caramel.",
+    "cuisine": "Mexican", "mealType": ["dessert", "side"], "servings": 4, "prepMins": 5, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍠",
+    "tip": "Piloncillo is traditional; dark brown sugar works well.",
+    "tags": ["budget", "pantry"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "sweet-potato", "qty": 1, "unit": "whole", "note": "large, thickly sliced" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup", "note": "dark, or 1 piloncillo cone" },
+      { "item": "cinnamon-sticks", "qty": 4, "unit": "whole" },
+      { "item": "water", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Lay the sweet potato in a baking dish.",
+      "Top with the sugar, then add the water and cinnamon.",
+      "Cover and bake about 60 minutes, basting with the syrup now and then, until dark and sticky."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Camotes Enmielados (Mexican Sweet Yams)", "url": "https://en.wikibooks.org/wiki/Cookbook:Camotes_Enmielados_(Mexican_Sweet_Yams)", "revision": 4541097, "extra": "Oven temperature added" }
+  },
+  {
+    "id": "bizcochitos-wb", "name": "Bizcochitos (Cinnamon Anise Biscuits)",
+    "description": "Crisp, crumbly biscuits flavoured with aniseed and dusted with cinnamon sugar.",
+    "cuisine": "Mexican", "mealType": ["baking", "snack"], "servings": 24, "prepMins": 20, "cookMins": 12, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Lard gives the classic short texture, but butter tastes lovely too.",
+    "tags": ["christmas", "morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 500, "unit": "g", "note": "or lard" },
+      { "item": "white-sugar", "qty": 1.5, "unit": "cup", "note": "plus extra with cinnamon for dusting" },
+      { "item": "anise-seeds", "qty": 2, "unit": "tsp", "note": "crushed" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "beaten" },
+      { "item": "plain-flour", "qty": 400, "unit": "g" },
+      { "item": "baking-powder", "qty": 3, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp", "note": "for dusting" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Cream the butter, sugar and anise, then beat in the eggs.",
+      "Mix the flour, baking powder and salt and add gradually to make a stiff dough.",
+      "Knead lightly, pat or roll 5 to 10 mm thick and cut into shapes.",
+      "Bake 10 to 12 minutes until golden.",
+      "Dust with cinnamon sugar while hot and let cool."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bizcochito (Cinnamon Anise Cookies) I", "url": "https://en.wikibooks.org/wiki/Cookbook:Bizcochito_(Cinnamon_Anise_Cookies)_I", "revision": 4516756, "extra": "Butter offered in place of lard" }
   }
 ]

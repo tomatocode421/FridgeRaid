@@ -1,0 +1,109 @@
+[
+  {
+    "id": "ghormeh-sabzi-wb", "name": "Ghormeh Sabzi (Persian Herb Stew)",
+    "description": "Iran's beloved slow-cooked stew of lamb, kidney beans and masses of fresh herbs, tart with lime.",
+    "cuisine": "Persian", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 180, "difficulty": "medium", "spice": 0, "emoji": "🌿",
+    "tip": "Dried black limes (from Middle Eastern grocers) give the classic sourness; lemon is a fine stand-in. Best the next day.",
+    "tags": ["slow", "comfort", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-kidney-beans", "qty": 2, "unit": "can", "note": "drained (or 200 g dried, boiled 1 hour)" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "lamb-leg", "qty": 800, "unit": "g", "note": "or beef, in pieces" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "parsley", "qty": 2, "unit": "bunch", "note": "finely chopped" },
+      { "item": "spinach", "qty": 1, "unit": "bunch", "note": "finely chopped" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "finely chopped" },
+      { "item": "chives", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "juiced, or 8 dried limes" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "basmati, to serve" },
+      { "item": "saffron", "qty": 1, "unit": "pinch", "optional": true }
+    ],
+    "swaps": { "lamb-leg": ["beef-chuck"] },
+    "steps": [
+      "Trim the meat and cut into small pieces.",
+      "Heat the oil in a big lidded pot, fry the onions for 1 to 2 minutes on high, then stir in the meat for another 1 to 2 minutes.",
+      "Turn the heat right down. Fry the herbs in a separate pan with a little oil until dark and fragrant (about 10 minutes), then stir them into the meat.",
+      "Add about ½ litre boiling water and the beans and simmer, covered, for 2 to 3 hours. The longer the better.",
+      "Add the turmeric, lemon juice (or pierced, soaked dried limes), salt and pepper and simmer 30 minutes more.",
+      "Serve with steamed basmati rice, some tossed with saffron water for colour."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ghormeh Sabzi (Iranian Herb Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ghormeh_Sabzi_(Iranian_Herb_Stew)", "revision": 4524744, "extra": "Fresh herbs fried at home in place of tinned ghormeh sabzi herbs; lemon offered for dried limes; tinned beans offered" }
+  },
+  {
+    "id": "kabab-barg-wb", "name": "Kabab Barg (Saffron Lamb Skewers)",
+    "description": "Strips of lamb marinated overnight in onion, garlic and saffron, then grilled over fire.",
+    "cuisine": "Persian", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍢",
+    "tip": "Serve with buttery rice, grilled tomatoes and a sprinkle of sumac.",
+    "tags": ["bbq", "marinate"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "grated" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "crushed" },
+      { "item": "saffron", "qty": 0.5, "unit": "tsp", "note": "ground and steeped in 2 tbsp hot water" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "lamb-leg", "qty": 1, "unit": "kg", "note": "in 1 × 5 cm strips" },
+      { "item": "sumac", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Mix the oil, onion, garlic, saffron, salt and pepper for the marinade.",
+      "Toss the lamb in it, cover and refrigerate overnight.",
+      "Thread the lamb onto metal skewers.",
+      "Brush with marinade and grill over a hot fire for 5 to 10 minutes each side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kabab Barg (Persian Grilled Meat)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kabab_Barg_(Persian_Grilled_Meat)", "revision": 4516302 }
+  },
+  {
+    "id": "zereshk-polo-wb", "name": "Zereshk Polo (Barberry Rice with Chicken)",
+    "description": "Fluffy saffron rice studded with sweet-tart barberries, with tender chicken and a golden crispy base.",
+    "cuisine": "Persian", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 75, "difficulty": "medium", "spice": 0, "emoji": "🍚",
+    "tip": "Dried cranberries work if you can't find barberries. Cook 15 minutes longer for a crunchy tahdig base.",
+    "tags": ["celebration", "weekend"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 4, "unit": "cup", "note": "basmati" },
+      { "item": "salt", "qty": 0.25, "unit": "cup", "note": "for soaking, plus ½ tsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "chicken-breast", "qty": 2, "unit": "whole", "note": "on the bone, skin removed" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "butter", "qty": 115, "unit": "g" },
+      { "item": "barberries", "qty": 1, "unit": "cup", "note": "or dried cranberries" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup", "note": "less if using cranberries" },
+      { "item": "saffron", "qty": 0.25, "unit": "tsp", "note": "ground" },
+      { "item": "vegetable-oil", "qty": 5, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Rinse the rice 3 times, then soak in warm water with ¼ cup salt for up to 5 hours (at least 1). Drain.",
+      "Boil 8 cups water, add the rice and cook 8 to 10 minutes until just softening. Drain.",
+      "Soften the onion in 2 tbsp oil, add the chicken, ½ cup water, ½ tsp salt and the pepper. Cover and simmer until cooked. Pull the meat off the bones and keep warm in the broth.",
+      "Rinse the barberries, sauté in the butter for 1 minute, add the sugar for 1 minute more, then stir in the saffron dissolved in ½ cup hot water.",
+      "Heat 3 tbsp oil in the big pot, add the rice, fluffing it, and pour over the barberry mixture. Cover and cook on low for about 30 minutes (45 for a crispy base).",
+      "Spoon onto a platter, mixing the barberries through, and top with the chicken."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zereshk Palau (Iranian Rice with Barberries) II", "url": "https://en.wikibooks.org/wiki/Cookbook:Zereshk_Palau_(Iranian_Rice_with_Barberries)_II", "revision": 4509488 }
+  },
+  {
+    "id": "salad-shirazi-wb", "name": "Salad Shirazi (Persian Cucumber Salad)",
+    "description": "Finely chopped cucumber, tomato and onion with lemon and dried mint.",
+    "cuisine": "Persian", "mealType": ["side"], "servings": 4, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🥒",
+    "tip": "Chop everything very small. It's meant to be almost spoonable.",
+    "tags": ["no-cook", "quick", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "cucumber", "qty": 2, "unit": "whole", "note": "small" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "small" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced, or 2 tbsp vinegar" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "mint", "qty": 1, "unit": "tsp", "note": "dried" }
+    ],
+    "steps": [
+      "Finely chop the cucumbers, tomatoes and onion.",
+      "Toss with the lemon juice and leave for a few minutes.",
+      "Season with salt and pepper and sprinkle with dried mint."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salad Shirazi", "url": "https://en.wikibooks.org/wiki/Cookbook:Salad_Shirazi", "revision": 4531774, "extra": "Quantities added" }
+  }
+]

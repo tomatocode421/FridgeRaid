@@ -8,7 +8,7 @@ $sneaky = @(
   @{ label = 'eggplant as a step word';   find = 'Toast the sourdough'; replace = 'Grill some eggplant, then toast the sourdough' },
   @{ label = 'aubergine in a description'; find = 'at home in ten minutes'; replace = 'with Aubergine, at home in ten minutes' },
   @{ label = 'brinjal as a note';          find = '"note": "whites only'; replace = '"note": "brinjal, whites only' },
-  @{ label = 'baba ganoush in a name';     find = 'Golden Oat Anzac Biscuits'; replace = 'Baba Ganoush Biscuits' }
+  @{ label = 'baba ganoush in a name';     find = '"name": "Anzac Biscuits"'; replace = '"name": "Baba Ganoush Biscuits"' }
 )
 $allCaught = $true
 foreach ($case in $sneaky) {

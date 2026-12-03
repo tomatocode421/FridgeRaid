@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bacalhau-gomes-de-sa-wb", "name": "Bacalhau à Gomes de Sá (Salt Cod and Potato Bake)",
+    "description": "Porto's classic layered bake of flaked salt cod, sliced potato and golden onion, topped with egg and olives.",
+    "cuisine": "Portuguese", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🐟",
+    "tip": "Start soaking the salt cod the day before, changing the water 3 or 4 times.",
+    "tags": ["seafood", "weekend"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "salt-cod", "qty": 900, "unit": "g" },
+      { "item": "olive-oil", "qty": 1, "unit": "cup" },
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "medium, sliced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "finely chopped" },
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "medium" },
+      { "item": "kalamata-olives", "qty": 20, "unit": "whole", "note": "pitted" },
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "hard-boiled, sliced" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "finely chopped" }
+    ],
+    "swaps": { "salt-cod": ["white-fish", "smoked-fish"] },
+    "steps": [
+      "Soak the salt cod in the fridge for 16 to 24 hours, changing the water 3 or 4 times.",
+      "Rinse, cover with water in a saucepan, bring to the boil and simmer about 20 minutes until it flakes. Drain and flake, removing skin and bones.",
+      "Boil the potatoes in their skins until just tender. Cool, peel and slice 6 mm thick.",
+      "Heat ½ cup oil and cook the onions for 6 to 7 minutes until soft and lightly golden. Stir in the garlic.",
+      "Heat the oven to 200°C. Layer half the potatoes, half the cod and half the onion in a casserole; repeat, then drizzle with the remaining oil.",
+      "Bake for about 20 minutes until lightly browned. Top with olives, sliced egg and parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salt_Cod_and_Potato_Casserole_(Bacalhau_%C3%A0_Gomes_de_S%C3%A1)", "revision": 4517424 }
+  }
+]

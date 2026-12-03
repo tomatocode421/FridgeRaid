@@ -1,0 +1,269 @@
+[
+  {
+    "id": "chicken-karahi-wb", "name": "Chicken Karahi",
+    "description": "Garlicky chicken cooked down with tomatoes in a wok, finished with green chillies and coriander.",
+    "cuisine": "Pakistani", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 35, "difficulty": "easy", "spice": 3, "emoji": "🍛",
+    "tip": "Marinate for a few hours if you can. Serve with naan.",
+    "tags": ["curry", "spicy", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "crushed to a paste" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "pieces, on the bone if you like" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "note": "or 5 whole dried red chillies" },
+      { "item": "tomato", "qty": 500, "unit": "g", "note": "diced" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "green-chilli", "qty": 6, "unit": "whole", "note": "sliced" }
+    ],
+    "steps": [
+      "Rub the chicken with the garlic paste and salt and leave to marinate for several hours.",
+      "Heat the oil in a wok (karahi) and brown the dried chillies.",
+      "Add the chicken and cook over low heat until it starts to become tender.",
+      "Add the tomatoes, mix well, and cook on low for 15 minutes until thick.",
+      "Finish with green chillies and coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Karahi (Pakistani Chicken with Tomato and Peppers)", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Karahi_(Pakistani_Chicken_with_Tomato_and_Peppers)", "revision": 4493839 }
+  },
+  {
+    "id": "aloo-samosa-wb", "name": "Potato and Pea Samosas",
+    "description": "Crisp, golden pastry pyramids filled with spiced potato, peas, onion, mint and coriander.",
+    "cuisine": "Pakistani", "mealType": ["snack"], "servings": 6, "prepMins": 60, "cookMins": 30, "difficulty": "medium", "spice": 2, "emoji": "🥟",
+    "tip": "Serve with raita or coriander chutney.",
+    "tags": ["street-food", "party", "fried"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 250, "unit": "g" },
+      { "item": "frozen-peas", "qty": 0.5, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" },
+      { "item": "mint", "qty": 2, "unit": "whole", "note": "leaves" },
+      { "item": "coriander", "qty": 2, "unit": "sprig" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 0.5, "unit": "cup", "note": "about" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "cup", "note": "for deep-frying" }
+    ],
+    "steps": [
+      "Steam the potatoes and peas separately and cut the potatoes small.",
+      "Sauté the onion and chillies in a little oil until soft, then add the potato, peas, garam masala and salt and cook through. Stir in the mint and coriander.",
+      "Mix the flour with enough water to make a stiff dough, then knead in 1 tbsp oil and a pinch of salt.",
+      "Roll into 3.5 cm balls, roll each into a circle and cut in half.",
+      "Put a spoonful of filling on each half-circle and fold into a cone or pyramid, sealing with water.",
+      "Deep-fry until golden and crisp."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Samosa", "url": "https://en.wikibooks.org/wiki/Cookbook:Samosa", "revision": 4506436, "extra": "Quantities and garam masala added" }
+  },
+  {
+    "id": "yoghurt-naan-wb", "name": "Yoghurt Naan",
+    "description": "Soft, puffy flatbreads made with yoghurt, baked hot and brushed with butter.",
+    "cuisine": "Pakistani", "mealType": ["side"], "servings": 8, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🫓",
+    "tip": "A preheated pizza stone or upturned heavy tray gets closest to a tandoor.",
+    "tags": ["bread", "curry-side"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 450, "unit": "g" },
+      { "item": "plain-yoghurt", "qty": 240, "unit": "ml" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "water", "qty": 180, "unit": "ml", "note": "about" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "melted" }
+    ],
+    "steps": [
+      "Knead together the flour, yoghurt, bicarb and salt with enough water to make a soft dough.",
+      "Wrap in a damp cloth and leave 2 to 3 hours.",
+      "Heat the oven as hot as it goes. Divide the dough into balls and roll or stretch into ovals.",
+      "Brush with water and bake for 4 to 5 minutes until puffed and spotted brown.",
+      "Brush with butter and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Naan", "url": "https://en.wikibooks.org/wiki/Cookbook:Naan", "revision": 4512549 }
+  },
+  {
+    "id": "cucumber-raita-wb", "name": "Cucumber Raita",
+    "description": "Cool yoghurt with grated cucumber, mint and coriander to tame a spicy curry.",
+    "cuisine": "Pakistani", "mealType": ["side"], "servings": 2, "prepMins": 5, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🥒",
+    "tip": "Squeeze the cucumber well so it doesn't go watery.",
+    "tags": ["no-cook", "quick", "curry-side"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "cucumber", "qty": 0.25, "unit": "whole", "note": "grated" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup" },
+      { "item": "mint", "qty": 3, "unit": "whole", "note": "leaves, chopped" },
+      { "item": "coriander", "qty": 1, "unit": "sprig", "note": "chopped" },
+      { "item": "red-onion", "qty": 1, "unit": "tbsp", "note": "finely chopped", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "ground-cumin", "qty": 1, "unit": "pinch" },
+      { "item": "chilli-powder", "qty": 1, "unit": "pinch", "optional": true }
+    ],
+    "steps": [
+      "Squeeze the grated cucumber to remove the liquid.",
+      "Stir into the yoghurt with the mint, coriander and onion.",
+      "Season with salt and sprinkle with cumin and chilli powder.",
+      "Chill and serve cold."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Raita", "url": "https://en.wikibooks.org/wiki/Cookbook:Raita", "revision": 4518927 }
+  },
+  {
+    "id": "kheer-wb", "name": "Kheer (Cardamom Rice Pudding)",
+    "description": "Rice simmered in milk with sugar, cardamom and sultanas, finished with almonds and rose water.",
+    "cuisine": "Pakistani", "mealType": ["dessert"], "servings": 6, "prepMins": 5, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍮",
+    "tip": "Stir often so the milk doesn't catch. Good warm or chilled.",
+    "tags": ["festival", "comfort"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "milk", "qty": 1, "unit": "l" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "long-grain" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "sultanas", "qty": 0.25, "unit": "cup" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp", "note": "or seeds from 6 pods" },
+      { "item": "almonds", "qty": 0.25, "unit": "cup", "note": "slivered" },
+      { "item": "rose-water", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Bring the milk to the boil, stirring so it doesn't scorch.",
+      "Add the rice and simmer slowly, stirring often, until thick (about 20 minutes).",
+      "Stir in the sugar, sultanas and cardamom and cook 5 minutes.",
+      "Take off the heat, stir in the almonds and rose water, and cover until ready to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kheer (Rice Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kheer_(Rice_Pudding)", "revision": 4587270 }
+  },
+  {
+    "id": "gulab-jamun-wb", "name": "Gulab Jamun (Syrup-Soaked Milk Dumplings)",
+    "description": "Soft little fried milk dumplings soaked in fragrant cardamom syrup.",
+    "cuisine": "Pakistani", "mealType": ["dessert"], "servings": 8, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🟤",
+    "tip": "Fry them low and slow so they cook through before getting too dark. They're best soaked overnight.",
+    "tags": ["festival", "fried"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk-powder", "qty": 3, "unit": "cup" },
+      { "item": "self-raising-flour", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 3, "unit": "tbsp", "note": "melted" },
+      { "item": "milk", "qty": 200, "unit": "ml", "note": "warm" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "cup", "note": "for frying" },
+      { "item": "water", "qty": 2, "unit": "cup", "note": "for the syrup" },
+      { "item": "white-sugar", "qty": 2.5, "unit": "cup", "note": "for the syrup" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp", "note": "or 4 pods, crushed" }
+    ],
+    "steps": [
+      "Heat oil 4 to 5 cm deep in a small saucepan over medium-low heat.",
+      "Mix the milk powder, flour and melted butter, then add the warm milk 2 tbsp at a time to make a firm, moist dough that isn't sticky.",
+      "Roll quickly into even balls.",
+      "Fry a few at a time, stirring, until they float and turn dark brown all over. Drain.",
+      "Heat the water, sugar and cardamom for 10 minutes without letting it caramelise.",
+      "Soak the dumplings in the warm syrup, ideally overnight. Serve warm or cold."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gulab Jamun (Fried Milk Balls in Syrup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Gulab_Jamun_(Fried_Milk_Balls_in_Syrup)", "revision": 4587325, "extra": "Self-raising flour and extra butter used in place of Bisquick baking mix" }
+  },
+  {
+    "id": "matar-paneer-wb", "name": "Matar Paneer (Peas and Paneer Curry)",
+    "description": "Golden fried paneer cubes and peas in a smooth spiced tomato and onion gravy.",
+    "cuisine": "Pakistani", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 35, "difficulty": "easy", "spice": 2, "emoji": "🧀",
+    "tip": "Haloumi makes a surprisingly good stand-in for paneer.",
+    "tags": ["curry", "vegetarian"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 6, "unit": "tbsp" },
+      { "item": "paneer", "qty": 200, "unit": "g", "note": "in 2.5 cm cubes" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed with the ginger" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "brown-onion", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "puréed" },
+      { "item": "green-chilli", "qty": 3, "unit": "whole", "note": "seeded, chopped" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp", "note": "or cumin seeds" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "frozen-peas", "qty": 0.5, "unit": "cup" },
+      { "item": "water", "qty": 200, "unit": "ml" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "note": "chopped" }
+    ],
+    "swaps": { "paneer": ["haloumi", "firm-tofu"] },
+    "steps": [
+      "Fry the paneer in the oil over medium-low heat until golden on all sides. Drain on paper towel.",
+      "Pour off most of the oil. Fry the ginger and garlic, then the onion until translucent. Add the tomatoes and cook until the liquid has gone. Cool slightly, then blend smooth with the chillies.",
+      "Heat a little oil, add the cumin, turmeric, chilli powder, ground coriander and garam masala and stir over low heat.",
+      "Add the blended purée and cook over medium heat. Season, add the peas and water, cover and simmer until the peas are cooked.",
+      "Add the paneer and heat through, adding water if needed. Scatter with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Matar Paneer", "url": "https://en.wikibooks.org/wiki/Cookbook:Matar_Paneer", "revision": 4514693 }
+  },
+  {
+    "id": "sheer-khurma-wb", "name": "Sheer Khurma (Eid Vermicelli Pudding)",
+    "description": "Toasted vermicelli simmered in sweet milk with dates, nuts, sultanas and cardamom.",
+    "cuisine": "Pakistani", "mealType": ["dessert"], "servings": 6, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥛",
+    "tip": "Traditionally made for Eid morning. It thickens as it cools, so thin with milk to reheat.",
+    "tags": ["festival", "comfort"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 50, "unit": "g", "note": "thin vermicelli, broken" },
+      { "item": "butter", "qty": 75, "unit": "g", "note": "or ghee" },
+      { "item": "dates", "qty": 25, "unit": "g", "note": "soaked, pitted and thinly sliced" },
+      { "item": "almonds", "qty": 25, "unit": "g", "note": "slivered" },
+      { "item": "sultanas", "qty": 25, "unit": "g" },
+      { "item": "cashews", "qty": 25, "unit": "g", "note": "halved" },
+      { "item": "milk", "qty": 3, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "ground-cardamom", "qty": 1.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Fry the cashews in the butter over low heat until browned. Turn off the heat, add the sultanas until they swell, then lift both out.",
+      "Heat the butter again and fry the vermicelli, stirring, until golden-brown.",
+      "Pour in the milk and water and return the cashews and sultanas.",
+      "Add the dates and almonds and cook about 2 minutes until the vermicelli softens, then add the sugar.",
+      "Simmer 2 minutes more, then stir in the cream and cardamom. Serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sheer Khurma", "url": "https://en.wikibooks.org/wiki/Cookbook:Sheer_Khurma", "revision": 4587249, "extra": "Quantities scaled down to a quarter; thin spaghetti offered for vermicelli" }
+  },
+  {
+    "id": "chicken-tikka-masala-wb", "name": "Chicken Tikka Masala",
+    "description": "Chargrilled tikka chicken in a creamy, spiced tomato sauce with garlic, chilli and coriander.",
+    "cuisine": "Pakistani", "mealType": ["dinner"], "servings": 4, "prepMins": 40, "cookMins": 25, "difficulty": "medium", "spice": 2, "emoji": "🍛",
+    "tip": "Use leftover chicken tikka skewers for a fast weeknight version.",
+    "tags": ["curry", "takeaway-at-home"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 675, "unit": "g", "note": "in chunks" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup", "note": "for the tikka marinade" },
+      { "item": "garam-masala", "qty": 2, "unit": "tbsp", "note": "1 for the marinade, 1 for the sauce" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "large, finely chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "curry-powder", "qty": 2, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "malt-vinegar", "qty": 1, "unit": "tbsp", "note": "or tamarind" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "thickened-cream", "qty": 120, "unit": "ml" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Marinate the chicken in the yoghurt, 1 tbsp garam masala and a pinch of salt for at least 30 minutes, then grill or pan-sear until charred and cooked.",
+      "Heat the oil in a wok or large pan and stir-fry the garlic and onion until browned.",
+      "Add the curry powder with a splash of water and mix well.",
+      "Add the chicken and stir-fry 2 minutes, then add the tomatoes, vinegar, tomato paste and chillies and simmer 5 minutes, adding water if needed.",
+      "Stir in the cream, the remaining garam masala and the coriander and simmer a few minutes more. Serve with naan or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Tikka Masala", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Tikka_Masala", "revision": 4614347, "extra": "A quick tikka marinade written in (the original uses ready-cooked chicken tikka); curry powder used in place of curry and tandoori pastes" }
+  },
+  {
+    "id": "puri-wb", "name": "Puri (Puffed Fried Bread)",
+    "description": "Small rounds of wholemeal dough that puff up into golden balloons in hot oil.",
+    "cuisine": "Pakistani", "mealType": ["side", "breakfast"], "servings": 4, "prepMins": 40, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🫓",
+    "tip": "Press gently on each puri with a slotted spoon as it fries to help it puff.",
+    "tags": ["bread", "fried", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "wholemeal-flour", "qty": 60, "unit": "g" },
+      { "item": "plain-flour", "qty": 60, "unit": "g" },
+      { "item": "semolina", "qty": 60, "unit": "g", "note": "fine" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 500, "unit": "ml", "note": "1 tbsp for the dough, the rest for frying" },
+      { "item": "water", "qty": 0.33, "unit": "cup", "note": "about" }
+    ],
+    "steps": [
+      "Mix the flours, semolina and salt, drizzle over 1 tbsp oil and rub it in.",
+      "Gradually add water to make a stiff dough and knead for a few minutes. Cover and rest 30 minutes.",
+      "Heat the oil in a wok. Divide the dough into 8 balls and roll each into a 7.5 cm circle.",
+      "Test the oil with a scrap of dough. It should rise straight away. Lay in a puri, press gently with a slotted spoon so it puffs, and fry until golden.",
+      "Drain on a rack or paper towel and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Puri (Indian Fried Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Puri_(Indian_Fried_Flatbread)", "revision": 4503536 }
+  }
+]

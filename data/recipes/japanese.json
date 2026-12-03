@@ -562,5 +562,63 @@
       "Serve with rice, dipping each bite in egg yolk if you like, and keep adding more as you eat."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sukiyaki", "url": "https://en.wikibooks.org/wiki/Cookbook:Sukiyaki", "revision": 4630370, "extra": "Quantities added" }
+  },
+  {
+    "id": "prawn-vegetable-tempura-wb", "name": "Prawn and Vegetable Tempura",
+    "description": "Prawns and vegetables in an ice-cold, lacy batter fried until light and crisp.",
+    "cuisine": "Japanese", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 20, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🍤",
+    "tip": "Keep the water ice cold and don't overmix. Lumps make it crispier.",
+    "tags": ["fried", "seafood", "date-night"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "ice cold" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "cornflour", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for deep-frying" },
+      { "item": "prawns", "qty": 12, "unit": "whole", "note": "peeled, tails on" },
+      { "item": "sweet-potato", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "mushrooms", "qty": 6, "unit": "whole", "note": "halved" },
+      { "item": "green-beans", "qty": 100, "unit": "g" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp", "note": "for dipping" }
+    ],
+    "swaps": { "prawns": ["white-fish"] },
+    "steps": [
+      "Heat the oil in a deep pan to about 175°C. Score the underside of the prawns a few times so they don't curl.",
+      "Beat the egg into the ice-cold water.",
+      "Add the flour (and cornflour) and mix lightly, leaving lumps.",
+      "Dip the prawns and vegetables in the batter and fry a few at a time until pale golden.",
+      "Drain and serve hot with soy for dipping, or over rice or noodle soup."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tempura", "url": "https://en.wikibooks.org/wiki/Cookbook:Tempura", "revision": 4587100, "extra": "Specific fillings and a dipping sauce suggested" }
+  },
+  {
+    "id": "makizushi-wb", "name": "Makizushi (Sushi Rolls)",
+    "description": "Seasoned sushi rice and fillings rolled in nori and sliced into neat rounds.",
+    "cuisine": "Japanese", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 45, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍣",
+    "tip": "Wet your hands and knife. Slice from the middle out so the fillings stay centred.",
+    "tags": ["lunchbox", "party", "fresh"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "short-grain sushi rice" },
+      { "item": "rice-vinegar", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "nori", "qty": 4, "unit": "sheet" },
+      { "item": "salmon", "qty": 150, "unit": "g", "note": "sashimi-grade or smoked, in strips" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "in strips" },
+      { "item": "avocado", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp", "note": "for dipping" },
+      { "item": "pickled-ginger", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "salmon": ["canned-tuna"] },
+    "steps": [
+      "Cook the rice, then fold through the vinegar, sugar and salt and let cool to room temperature.",
+      "Lay a sheet of nori shiny side down on a bamboo mat. With wet hands, spread rice about 6 mm thick, leaving a 2 cm strip bare at the far edge.",
+      "Lay a row of fillings across the middle.",
+      "Roll away from you with the mat, tucking the fillings under, and press gently to firm up.",
+      "Slice with a wet knife from the centre out into 6 or 8 pieces.",
+      "Serve with soy, pickled ginger and wasabi."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Makizushi (Maki Roll)", "url": "https://en.wikibooks.org/wiki/Cookbook:Makizushi_(Maki_Roll)", "revision": 4518737, "extra": "Sushi rice seasoning and specific fillings written in" }
   }
 ]

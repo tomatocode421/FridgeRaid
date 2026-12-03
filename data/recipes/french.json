@@ -215,5 +215,296 @@
       "Lay the pastry over the top and tuck the edges down inside the pan. Bake for 25 minutes until puffed and golden.",
       "Rest for 5 minutes, then put a large plate on top and carefully flip it over. Serve warm with ice cream."
     ]
+  },
+  {
+    "id": "boeuf-bourguignon-wb",
+    "name": "Boeuf Bourguignon",
+    "description": "Beef slowly braised in red wine with onions, carrots, mushrooms and herbs until meltingly tender.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 180, "difficulty": "medium", "spice": 0, "emoji": "🍷",
+    "tip": "Even better the next day. Serve with mash, boiled potatoes or crusty bread.",
+    "tags": ["slow", "comfort", "weekend"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg", "note": "in 5 cm chunks" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "large, chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "carrot", "qty": 300, "unit": "g", "note": "chopped" },
+      { "item": "mushrooms", "qty": 300, "unit": "g", "note": "button" },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "rosemary", "qty": 1, "unit": "sprig" },
+      { "item": "red-wine", "qty": 750, "unit": "ml" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "beef-chuck": ["beef-rump"] },
+    "steps": [
+      "Season the beef with salt, pepper and a little olive oil.",
+      "Brown it a few pieces at a time in a heavy casserole until golden all over. Set aside.",
+      "Cook the onion and garlic in the same pot until golden, then sprinkle over the flour and cook a few minutes more.",
+      "Add about 2 cups of the wine, bring to the boil and simmer for 5 minutes.",
+      "Return the beef with the carrots, herbs (tied together) and mushrooms, then add the rest of the wine and enough water to cover.",
+      "Simmer gently for 2 to 3 hours, stirring now and then and skimming the top, until the beef is very tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Boeuf Bourguignon", "url": "https://en.wikibooks.org/wiki/Cookbook:Boeuf_Bourguignon", "revision": 4610364, "extra": "Basil left out of the herb bundle" }
+  },
+  {
+    "id": "bouillabaisse-wb",
+    "name": "Bouillabaisse (Marseille Fish Stew)",
+    "description": "A saffron fish and tomato stew poured over garlic toast spread with rouille.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 6, "prepMins": 40, "cookMins": 40, "difficulty": "hard", "spice": 1, "emoji": "🐟",
+    "tip": "Use at least four kinds of firm white fish. Ask your fishmonger for a mix of fillets and cutlets.",
+    "tags": ["seafood", "weekend", "celebration"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 2, "unit": "kg", "note": "a mix of at least four firm white fish, on the bone if possible" },
+      { "item": "potatoes", "qty": 1, "unit": "kg", "note": "peeled, thickly sliced" },
+      { "item": "garlic", "qty": 9, "unit": "clove", "note": "7 for the soup, 2 for the rouille" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "sliced" },
+      { "item": "tomato", "qty": 5, "unit": "whole", "note": "ripe, peeled, seeded and quartered" },
+      { "item": "olive-oil", "qty": 2, "unit": "cup", "note": "1 for the soup, 1 for the rouille" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "saffron", "qty": 1, "unit": "pinch", "note": "about 18 threads" },
+      { "item": "baguette", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "yolk, for the rouille" },
+      { "item": "chilli-powder", "qty": 1, "unit": "pinch", "note": "cayenne" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Clean the fish and cut into large pieces, keeping the bones.",
+      "Warm 1 cup olive oil in a big, deep pan. Add the onions, 6 crushed garlic cloves and the tomatoes and cook gently for 5 minutes.",
+      "Add the fish, larger pieces first. Cover with boiling water and add salt, cayenne, the herbs and most of the saffron. Simmer gently, stirring now and then, until the oil and water have blended and the fish is cooked.",
+      "For the rouille, pound 2 garlic cloves to a paste, add the egg yolk and remaining saffron, then work in 1 cup olive oil a little at a time to make a thick mayonnaise.",
+      "Boil the potatoes in salted water for 15 to 20 minutes.",
+      "Rub the bread with the last garlic clove and spread with rouille. Put two slices in each bowl, ladle over the hot broth, and serve the fish and potatoes on a platter alongside."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bouillabaisse", "url": "https://en.wikibooks.org/wiki/Cookbook:Bouillabaisse", "revision": 4518578, "extra": "A mix of white fish used in place of the six Mediterranean species; octopus, sea urchins and fennel left out" }
+  },
+  {
+    "id": "cassoulet-wb",
+    "name": "Cassoulet",
+    "description": "A slow-baked Languedoc casserole of white beans, sausage and pork with garlic and herbs.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 8, "prepMins": 30, "cookMins": 270, "difficulty": "medium", "spice": 0, "emoji": "🫘",
+    "tip": "Tinned cannellini beans work if you're short of time. Halve the baking time and use less water.",
+    "tags": ["slow", "comfort", "weekend", "batch-cook"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-cannellini", "qty": 4, "unit": "can", "note": "or 500 g dried white beans, soaked" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "sausages", "qty": 500, "unit": "g", "note": "garlicky Toulouse-style" },
+      { "item": "pork-shoulder", "qty": 500, "unit": "g", "note": "or duck legs, in chunks" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp", "note": "or duck fat" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "white-wine", "qty": 1, "unit": "cup", "note": "or stock" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "garlic", "qty": 1, "unit": "whole", "note": "a head, peeled" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chicken-stock", "qty": 3, "unit": "cup", "note": "about, or water" }
+    ],
+    "swaps": { "pork-shoulder": ["pork-belly", "chicken-thigh"] },
+    "steps": [
+      "If using dried beans, blanch them in boiling water for a few minutes, then drain. Sprinkle the beans with cumin.",
+      "Brown the sausages and pork in the oil, outside only, then set aside.",
+      "Fry the onion in the same pan until deep golden. Pour off the fat and deglaze the pan with the wine, scraping up the brown bits.",
+      "In a deep casserole, layer the beans, meat, onion, garlic cloves and herbs. Pour in the pan juices and enough hot stock to cover the beans by 2.5 cm. Season.",
+      "Bake at 120°C for about 4 hours (90°C for 4½ hours is traditional), topping up with hot water if needed, until a light crust forms and the beans are tender.",
+      "Rest for up to an hour before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cassoulet", "url": "https://en.wikibooks.org/wiki/Cookbook:Cassoulet", "revision": 4534256, "extra": "Pig's ear, cloves and juniper berries left out; tinned beans offered" }
+  },
+  {
+    "id": "coq-au-vin-wb",
+    "name": "Coq au Vin",
+    "description": "Chicken braised in red wine with mushrooms, carrot, garlic and thyme.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 90, "difficulty": "medium", "spice": 0, "emoji": "🍗",
+    "tip": "Bone-in thighs and drumsticks stay the juiciest.",
+    "tags": ["comfort", "weekend"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 1.5, "unit": "kg", "note": "or a jointed chicken" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "mushrooms", "qty": 200, "unit": "g", "note": "small" },
+      { "item": "red-wine", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "minced" },
+      { "item": "basil", "qty": 1, "unit": "tsp", "note": "chopped" },
+      { "item": "thyme", "qty": 1, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"] },
+    "steps": [
+      "Mix the flour, salt and pepper, and coat the chicken, onion and carrot in it.",
+      "Sauté the mushrooms in a little oil and set aside.",
+      "Brown the chicken a few pieces at a time and set aside, then brown the onion and carrot.",
+      "Put everything back in a large casserole over medium-high heat.",
+      "Mix the wine, garlic, basil and thyme and pour over the chicken.",
+      "Cover and cook gently for 1 to 1½ hours, stirring now and then, until the chicken is tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Coq au Vin I", "url": "https://en.wikibooks.org/wiki/Cookbook:Coq_au_Vin_I", "revision": 4610547 }
+  },
+  {
+    "id": "flammekueche-wb",
+    "name": "Flammekueche (Alsace Bacon and Onion Tart)",
+    "description": "A crisp, paper-thin flatbread spread with sour cream and topped with onion and bacon.",
+    "cuisine": "French", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 30, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🫓",
+    "tip": "Get the oven as hot as it goes. Blackened edges are traditional.",
+    "tags": ["weekend", "party"], "diet": [],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2.25, "unit": "cup" },
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "warm" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "beer", "qty": 0.25, "unit": "cup" },
+      { "item": "milk", "qty": 6, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "medium, finely chopped" },
+      { "item": "sour-cream", "qty": 1, "unit": "cup", "note": "or crème fraîche" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "bacon", "qty": 85, "unit": "g", "note": "cut into matchsticks" }
+    ],
+    "steps": [
+      "Mix ¼ cup flour with the warm water, sugar and yeast. Cover and leave somewhere warm for 30 minutes until bubbly.",
+      "Stir in the beer and milk, then mix with the remaining 2 cups flour and 1 tsp salt into a smooth, elastic dough. Leave to rise until doubled, knock back and rise again.",
+      "Meanwhile cook the onion gently in 1 tbsp oil for 5 minutes until golden, then cool. Mix the sour cream with ½ tsp salt, the pepper, nutmeg and onion.",
+      "Fry the bacon in the remaining oil until lightly browned and drain.",
+      "Heat the oven to 250°C or as hot as it goes. Roll the dough very thin onto an oiled 35 × 40 cm tray.",
+      "Spread with the onion cream, leaving a small rim, scatter with bacon and bake for 8 to 15 minutes until browned and bubbling. Serve very hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Flammekueche (Bacon and Onion Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Flammekueche_(Bacon_and_Onion_Flatbread)", "revision": 4511053, "extra": "Sour cream offered for crème fraîche; dough made by hand rather than in a food processor" }
+  },
+  {
+    "id": "potage-parmentier-wb",
+    "name": "Potage Parmentier (Leek and Potato Soup)",
+    "description": "Silky French leek and potato soup, finished with a little cream and chives.",
+    "cuisine": "French", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "It's lovely hot or cold and tastes even better the next day. Onions or spring onions work if leeks are dear.",
+    "tags": ["soup", "comfort", "budget", "batch-cook"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "leek", "qty": 450, "unit": "g", "note": "sliced (3 to 4 cups)" },
+      { "item": "potatoes", "qty": 800, "unit": "g", "note": "floury, peeled, thickly sliced" },
+      { "item": "water", "qty": 2, "unit": "l", "note": "or light stock" },
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "unit": "to taste", "note": "white pepper if you have it" },
+      { "item": "thickened-cream", "qty": 5, "unit": "tbsp" },
+      { "item": "chives", "qty": 1, "unit": "handful", "note": "snipped, to serve", "optional": true },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true }
+    ],
+    "swaps": { "leek": ["brown-onion", "spring-onion"] },
+    "steps": [
+      "Trim the leeks, keeping the white and pale green, and wash very well to remove grit.",
+      "Put the leeks, potatoes, water and salt in a pot, bring to the boil, then simmer partly covered for 45 to 50 minutes until the vegetables mash easily against the side.",
+      "Purée through a food mill, or pulse briefly in a blender (don't overdo it or it turns gluey).",
+      "Reheat gently, or chill to serve cold.",
+      "Stir in about 2 teaspoons of cream per bowl just before serving, season, and scatter with chives."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potage Parmentier", "url": "https://en.wikibooks.org/wiki/Cookbook:Potage_Parmentier", "revision": 4518488 }
+  },
+  {
+    "id": "pommes-anna-wb",
+    "name": "Pommes Anna (Buttery Potato Cake)",
+    "description": "Thin slices of potato layered with lots of melted butter and baked into a crisp golden cake.",
+    "cuisine": "French", "mealType": ["side"], "servings": 4, "prepMins": 20, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "A mandoline makes quick work of the slicing. Turn it out onto a plate to show off the golden top.",
+    "tags": ["sunday-roast", "classic"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 4, "unit": "whole" },
+      { "item": "butter", "qty": 100, "unit": "g", "note": "melted" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 250°C and melt the butter.",
+      "Slice the potatoes very thinly and press them dry with paper towel.",
+      "Brush a 23 cm round tin with butter. Layer in the potato slices in overlapping circles, brushing each layer with butter and seasoning lightly. Finish with butter.",
+      "Cover and bake for 20 minutes, then uncover and bake for another 30 minutes until crisp and golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potatoes Anna", "url": "https://en.wikibooks.org/wiki/Cookbook:Potatoes_Anna", "revision": 4502892 }
+  },
+  {
+    "id": "tartiflette-wb",
+    "name": "Tartiflette",
+    "description": "Potatoes, bacon and onion baked in cream under a whole melting washed-rind cheese.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 4, "prepMins": 30, "cookMins": 75, "difficulty": "medium", "spice": 0, "emoji": "🧀",
+    "tip": "Reblochon is traditional; a ripe brie or camembert makes a good Aussie stand-in.",
+    "tags": ["comfort", "winter", "weekend"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 800, "unit": "g", "note": "waxy, all the same size" },
+      { "item": "bacon", "qty": 160, "unit": "g", "note": "slab or thick-cut, in lardons" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "medium, finely chopped" },
+      { "item": "white-wine", "qty": 0.25, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 6, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "brie", "qty": 225, "unit": "g", "note": "reblochon if you can find it" }
+    ],
+    "steps": [
+      "Boil the potatoes in their skins for exactly 20 minutes, then rinse in cold water. Peel while warm and cut into rough cubes.",
+      "Meanwhile melt the butter and fry the bacon until crisp and golden. Lift out, leaving the fat.",
+      "Heat the oven to 180°C. Cook the onion in the bacon fat until soft and golden, then drain off the fat.",
+      "Return the bacon and onion, add the wine and boil until nearly gone. Add the potatoes, cream, salt and pepper and stir for a minute.",
+      "Tip into a buttered baking dish. Halve the cheese horizontally and lay it rind-side up on top.",
+      "Cover with foil and bake for 1 hour. Uncover, stir the melted cheese through, and grill until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tartiflette", "url": "https://en.wikibooks.org/wiki/Cookbook:Tartiflette", "revision": 4517434, "extra": "Brie offered in place of reblochon; quantities converted" }
+  },
+  {
+    "id": "pot-au-feu-wb",
+    "name": "Pot-au-Feu (French Beef and Vegetable Pot)",
+    "description": "Beef and winter vegetables simmered into a golden broth: soup first, then meat and vegetables.",
+    "cuisine": "French", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 180, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Char the cut onion halves in a dry pan first: it gives the broth its golden colour. Better the next day.",
+    "tags": ["slow", "comfort", "soup", "winter"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "halved" },
+      { "item": "carrot", "qty": 4, "unit": "whole", "note": "in large pieces" },
+      { "item": "turnip", "qty": 2, "unit": "whole", "note": "in large pieces" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "stalks" },
+      { "item": "leek", "qty": 2, "unit": "whole", "note": "cut in 2 or 3" },
+      { "item": "cabbage", "qty": 0.25, "unit": "whole", "note": "in one piece" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "parsley", "qty": 3, "unit": "sprig" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch", "optional": true },
+      { "item": "baguette", "qty": 1, "unit": "whole", "note": "toasted, to serve", "optional": true }
+    ],
+    "swaps": { "turnip": ["potatoes"] },
+    "steps": [
+      "Char the cut side of the onion halves in a dry foil-lined frying pan until black.",
+      "Put the onions, carrots, turnips, celery, leeks, cabbage, herbs (tied together), salt and pepper in a big pot and cover with water.",
+      "Simmer for 30 minutes (or 20 minutes in a pressure cooker). Lift out the vegetables and set aside, and throw away the onions and herbs.",
+      "Add the beef to the broth and simmer gently for 2 to 2½ hours (or 60 to 75 minutes under pressure) until very tender.",
+      "Return the vegetables to warm through while you slice the beef.",
+      "Serve the broth first with a pinch of nutmeg and toasted bread, then the meat and vegetables."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pot-au-feu (Boiled Meat and Vegetables)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pot-au-feu_(Boiled_Meat_and_Vegetables)", "revision": 4630342, "extra": "Stovetop times added alongside pressure-cooker times; cloves and marrowbone left out" }
+  },
+  {
+    "id": "teurgoule-wb", "name": "Teurgoule (Normandy Cinnamon Rice Pudding)",
+    "description": "Rice, milk, sugar and cinnamon baked very slowly until creamy under a dark golden skin.",
+    "cuisine": "French", "mealType": ["dessert"], "servings": 8, "prepMins": 5, "cookMins": 300, "difficulty": "easy", "spice": 0, "emoji": "🍚",
+    "tip": "Don't open the oven while it bakes. It's best at room temperature.",
+    "tags": ["slow", "comfort", "make-ahead"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 200, "unit": "g" },
+      { "item": "arborio-rice", "qty": 175, "unit": "g", "note": "or any short-grain rice" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "milk", "qty": 2, "unit": "l", "note": "full cream" }
+    ],
+    "steps": [
+      "Heat the oven to 150°C.",
+      "Mix the sugar, milk, rice, salt and cinnamon in a deep ovenproof dish.",
+      "Bake for 5 hours without opening the door. The rice should soak up about three-quarters of the milk under a brown skin.",
+      "Cool and serve at room temperature."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Teurgoule (Norman Cinnamon Rice Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Teurgoule_(Norman_Cinnamon_Rice_Pudding)", "revision": 4522390 }
   }
 ]

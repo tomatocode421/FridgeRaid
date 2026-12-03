@@ -657,5 +657,33 @@
       "Turn out onto a plate and serve with extra berries and whipped cream."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Summer Pudding", "url": "https://en.wikibooks.org/wiki/Cookbook:Summer_Pudding", "revision": 4587366, "extra": "Frozen mixed berries used in place of fresh currants; blackcurrant cordial top-up left out" }
+  },
+  {
+    "id": "cullen-skink-wb", "name": "Cullen Skink (Smoked Haddock Soup)",
+    "description": "A rich Scottish soup of smoked fish, onion, milk and potato, with butter melting through.",
+    "cuisine": "British", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Any smoked white fish or even kippers will do. Serve with toast.",
+    "tags": ["soup", "comfort", "winter"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "smoked-fish", "qty": 900, "unit": "g", "note": "smoked haddock if you can find it" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "medium, finely chopped" },
+      { "item": "milk", "qty": 850, "unit": "ml" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "boiled and mashed (about 225 g)" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "water", "qty": 2, "unit": "cup" }
+    ],
+    "steps": [
+      "Lay the fish skin-side down in a shallow pan, cover with water, bring to the boil and simmer 5 minutes, turning once.",
+      "Lift out the fish, remove skin and bones, flake it and return the bones and skin to the stock.",
+      "Add the onion, bay leaf, salt and pepper and simmer 10 minutes. Strain the stock.",
+      "Add the milk to the stock and bring to the boil, then stir in the mashed potato to make a thick soup.",
+      "Add the fish and check the seasoning.",
+      "Serve with small pieces of butter melting on top and chopped parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cullen Skink (Haddock and Potato Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cullen_Skink_(Haddock_and_Potato_Soup)", "revision": 4518384 }
   }
 ]

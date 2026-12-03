@@ -3,7 +3,8 @@
     "Australian", "Italian", "Mexican", "Indian", "Chinese", "Japanese", "Korean",
     "Thai", "Vietnamese", "Middle Eastern", "Greek", "French", "American", "African",
     "Caribbean", "South American", "Spanish", "British", "German", "Malaysian",
-    "Indonesian", "Filipino", "Sri Lankan", "Turkish", "Pacific Islander", "Fusion"
+    "Indonesian", "Filipino", "Sri Lankan", "Turkish", "Pacific Islander", "Eastern European",
+    "Austrian", "Persian", "Pakistani", "Irish", "Portuguese", "Fusion"
   ],
   "mealTypes": ["breakfast", "lunch", "dinner", "snack", "side", "dessert", "baking", "drink"],
   "difficulties": ["easy", "medium", "hard"],
@@ -43,7 +44,7 @@
     },
     "gluten-free": {
       "categories": ["bakery"],
-      "items": ["plain-flour", "self-raising-flour", "spaghetti", "short-pasta", "egg-noodles", "udon", "couscous", "breadcrumbs", "panko", "soy-sauce", "oyster-sauce", "hoisin-sauce", "worcestershire-sauce", "rolled-oats", "puff-pastry", "savoiardi", "bbq-sauce", "beef-stock", "kecap-manis", "hundreds-and-thousands"],
+      "items": ["plain-flour", "self-raising-flour", "spaghetti", "short-pasta", "egg-noodles", "udon", "couscous", "breadcrumbs", "panko", "soy-sauce", "oyster-sauce", "hoisin-sauce", "worcestershire-sauce", "rolled-oats", "puff-pastry", "savoiardi", "bbq-sauce", "beef-stock", "kecap-manis", "hundreds-and-thousands", "pearl-barley", "lasagne-sheets", "beer"],
       "exceptItems": []
     },
     "dairy-free": {

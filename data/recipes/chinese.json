@@ -588,5 +588,35 @@
       "Dip again and cook 1 minute more a side on lower heat with the lid down. Serve straight away."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Soy Mustard Lamb Chops", "url": "https://en.wikibooks.org/wiki/Cookbook:Soy_Mustard_Lamb_Chops", "revision": 4613384 }
+  },
+  {
+    "id": "general-tsos-chicken-wb", "name": "General Tso's Chicken",
+    "description": "Crispy battered chicken tossed in a glossy sweet, sour and garlicky sauce with chilli and spring onion.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 20, "difficulty": "medium", "spice": 2, "emoji": "🍗",
+    "tip": "Shallow-frying works just as well as deep-frying and is less fuss.",
+    "tags": ["takeaway-at-home", "stir-fry", "fried"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 750, "unit": "g", "note": "boneless, skinless" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp", "note": "1 light for the batter, 2 dark for the sauce" },
+      { "item": "cornflour", "qty": 4, "unit": "tbsp", "note": "3 for the batter, 1 for the sauce" },
+      { "item": "vegetable-oil", "qty": 700, "unit": "ml", "note": "for frying" },
+      { "item": "rice-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "dry-sherry", "qty": 1, "unit": "tbsp", "note": "or Shaoxing wine" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 3, "unit": "tbsp" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "garlic", "qty": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "chopped" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tbsp", "note": "or chopped dried chillies" }
+    ],
+    "steps": [
+      "Cut the chicken into 2 cm cubes. Beat the egg with 1 tbsp soy, add the chicken and stir in 3 tbsp cornflour to coat.",
+      "Mix the sauce: 2 tbsp soy, vinegar, sherry, sugar, stock, ginger, garlic and 1 tbsp cornflour.",
+      "Heat the oil in a wok to 180°C and fry the chicken in batches until crisp, about 3 minutes. Drain.",
+      "Empty and wipe the wok, add 2 tbsp oil and fry the spring onions and chilli for 30 seconds.",
+      "Add the chicken and stir-fry until browned, then pour in the sauce and cook about 1 minute until thick and glossy. Serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "General Tso's Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:General_Tso%27s_Chicken", "revision": 4511945, "extra": "Dry sherry offered for Shaoxing wine" }
   }
 ]

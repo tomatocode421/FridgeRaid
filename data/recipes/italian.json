@@ -670,5 +670,52 @@
       "Serve warm with basil."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baked Penne", "url": "https://en.wikibooks.org/wiki/Cookbook:Baked_Penne", "revision": 4605234, "extra": "Cream of tartar left out" }
+  },
+  {
+    "id": "souffle-lasagne-wb", "name": "Fluffy Cheese Lasagne",
+    "description": "Layers of pasta and tomato sauce with a light, soufflé-like ricotta and egg topping.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 35, "difficulty": "medium", "spice": 0, "emoji": "🍝",
+    "tip": "Make sure the bowl is spotless when whipping the whites, or they won't stiffen.",
+    "tags": ["family", "meat-free"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "separated" },
+      { "item": "ricotta", "qty": 2, "unit": "cup", "note": "or grated mozzarella or cheddar" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp", "note": "white if you have it" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "lasagne-sheets", "qty": 500, "unit": "g", "note": "cooked" },
+      { "item": "canned-tomatoes", "qty": 1.5, "unit": "cup", "note": "or your favourite tomato pasta sauce" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C. Whip the egg whites to stiff peaks.",
+      "Mix the yolks, cheese, salt, pepper and cream, then gently fold in the whites.",
+      "Lay half the pasta in a baking dish, add a layer of tomato sauce, then a layer of cheese mixture. Repeat, finishing with cheese.",
+      "Cover with foil and bake 15 minutes, then uncover and bake 20 minutes more.",
+      "Rest 10 minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Basic Lasagna", "url": "https://en.wikibooks.org/wiki/Cookbook:Basic_Lasagna", "revision": 4605279 }
+  },
+  {
+    "id": "ricotta-calzone-wb", "name": "Ricotta and Ham Calzone",
+    "description": "A folded pizza stuffed with ricotta, mozzarella, oregano and your choice of ham or salami.",
+    "cuisine": "Italian", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 12, "difficulty": "easy", "spice": 0, "emoji": "🥟",
+    "tip": "Serve with warm tomato sauce for dipping.",
+    "tags": ["quick", "family"], "diet": [],
+    "ingredients": [
+      { "item": "ricotta", "qty": 1, "unit": "cup" },
+      { "item": "mozzarella", "qty": 1, "unit": "cup", "note": "grated" },
+      { "item": "ham", "qty": 115, "unit": "g", "note": "or salami, bacon or sausage", "optional": true },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "pizza-dough", "qty": 1, "unit": "pack", "note": "store-bought" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "warmed, for dipping", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 200°C.",
+      "Mix the ricotta, mozzarella, ham and oregano.",
+      "Roll the dough out between two sheets of baking paper.",
+      "Spoon the filling into the middle, wet the edges, fold over and seal with a fork.",
+      "Bake until golden, 10 to 12 minutes. Serve with tomato sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Calzone", "url": "https://en.wikibooks.org/wiki/Cookbook:Calzone", "revision": 4605278 }
   }
 ]

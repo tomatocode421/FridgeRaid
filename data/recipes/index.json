@@ -26,6 +26,12 @@
     "pacific-islander.json",
     "spanish.json",
     "sri-lankan.json",
-    "turkish.json"
+    "turkish.json",
+    "portuguese.json",
+    "austrian.json",
+    "eastern-european.json",
+    "irish.json",
+    "pakistani.json",
+    "persian.json"
   ]
 }

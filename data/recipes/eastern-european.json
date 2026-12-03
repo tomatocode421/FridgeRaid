@@ -1,0 +1,343 @@
+[
+  {
+    "id": "bliny-wb", "name": "Bliny (Russian Yeasted Pancakes)",
+    "description": "Thin, lacy yeasted pancakes, perfect with sour cream, jam, smoked fish or honey.",
+    "cuisine": "Eastern European", "mealType": ["breakfast", "dessert"], "servings": 8, "prepMins": 20, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🥞",
+    "tip": "Stack them as you cook with a little butter between each one to keep them soft.",
+    "tags": ["weekend", "brunch"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 4, "unit": "cup", "note": "warmed" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 25, "unit": "g", "note": "melted" },
+      { "item": "dried-yeast", "qty": 2.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "separated" },
+      { "item": "plain-flour", "qty": 5, "unit": "cup" },
+      { "item": "olive-oil", "qty": 5, "unit": "tsp", "note": "for the pan" },
+      { "item": "sour-cream", "qty": 1, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Dissolve the yeast in 3 cups of the warm milk. Add half the sugar, the salt, the egg yolk and the melted butter.",
+      "Stir in half the flour, cover and leave somewhere warm for 1½ to 2 hours until doubled.",
+      "Warm the remaining milk to about 50°C and mix it in with the rest of the flour and sugar. Fold in the egg white, whisked to stiff peaks. Leave to rise again.",
+      "Heat an oiled frying pan and pour a ladle of batter into the centre so it spreads into a circle.",
+      "When the edges lift and curl, flip and cook the other side.",
+      "Stack on a plate and serve warm with sour cream, jam or honey."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bliny", "url": "https://en.wikibooks.org/wiki/Cookbook:Bliny", "revision": 4522408, "extra": "Fresh yeast converted to dried; salt reduced from 1 tbsp" }
+  },
+  {
+    "id": "borscht-wb", "name": "Borscht (Beetroot Soup)",
+    "description": "A ruby-red soup of beetroot, cabbage, potato and carrot, sweet-sour and topped with sour cream and dill.",
+    "cuisine": "Eastern European", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 25, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "It's even better the next day. Add a little extra vinegar or honey to balance it to your taste.",
+    "tags": ["soup", "comfort", "budget", "batch-cook"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "small, thinly sliced" },
+      { "item": "beetroot", "qty": 1, "unit": "cup", "note": "thinly sliced" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, chopped" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "cabbage", "qty": 3, "unit": "cup", "note": "shredded" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "dill", "qty": 1, "unit": "bunch", "note": "half for the soup, half to serve" },
+      { "item": "apple-cider-vinegar", "qty": 1.5, "unit": "tbsp" },
+      { "item": "honey", "qty": 1.5, "unit": "tbsp", "note": "or brown sugar" },
+      { "item": "tomato-paste", "qty": 0.33, "unit": "cup" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "note": "or yoghurt, to serve" }
+    ],
+    "steps": [
+      "Simmer the potatoes and beetroot in the water, covered, for 20 to 30 minutes until tender.",
+      "Meanwhile, melt the butter in a soup pot and cook the onion with the salt for 8 to 10 minutes until soft.",
+      "Add the celery, carrot, cabbage and 2 cups of the beetroot cooking water. Cover and cook 8 to 10 minutes.",
+      "Add the beetroot and potatoes with the rest of their water, plus the pepper, some dill, vinegar, honey and tomato paste. Simmer at least 15 minutes more.",
+      "Taste and adjust the sweet-sour balance.",
+      "Serve hot with sour cream and more dill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Borscht", "url": "https://en.wikibooks.org/wiki/Cookbook:Borscht", "revision": 4630235 }
+  },
+  {
+    "id": "syrniki-wb", "name": "Syrniki (Cottage Cheese Pancakes)",
+    "description": "Golden little fritters of sweetened cottage cheese, served with sour cream and jam.",
+    "cuisine": "Eastern European", "mealType": ["breakfast", "dessert"], "servings": 3, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🥞",
+    "tip": "Drain the cottage cheese well (or use ricotta) so the mixture holds its shape.",
+    "tags": ["quick", "brunch", "kids"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "cottage-cheese", "qty": 500, "unit": "g", "note": "well drained" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "plain-flour", "qty": 6, "unit": "tbsp", "note": "plus extra for shaping" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "for frying" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "note": "to serve" },
+      { "item": "strawberry-jam", "qty": 3, "unit": "tbsp", "note": "or apple sauce", "optional": true }
+    ],
+    "swaps": { "cottage-cheese": ["ricotta"] },
+    "steps": [
+      "Mix the cottage cheese, eggs, flour, sugar and salt.",
+      "With floured hands, shape spoonfuls into small flat rounds.",
+      "Fry in butter over medium heat until golden underneath, then flip.",
+      "When both sides are golden, serve with sour cream and jam."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sirniki (Russian Cheese Fritters)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sirniki_(Russian_Cheese_Fritters)", "revision": 4655348, "extra": "Salt reduced from 1 tsp" }
+  },
+  {
+    "id": "shashlik-wb", "name": "Shashlik (Russian Pork Skewers)",
+    "description": "Pork marinated in honey, mustard and a splash of vodka, skewered with vegetables and grilled.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 5, "prepMins": 200, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍢",
+    "tip": "Serve with a potato salad and pickles. No vodka? Use a splash of apple cider vinegar.",
+    "tags": ["bbq", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-shoulder", "qty": 1, "unit": "kg", "note": "in large cubes" },
+      { "item": "vodka", "qty": 100, "unit": "ml" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "in wedges" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "in squares" },
+      { "item": "mushrooms", "qty": 150, "unit": "g", "note": "small", "optional": true },
+      { "item": "bacon", "qty": 100, "unit": "g", "note": "in pieces", "optional": true }
+    ],
+    "swaps": { "vodka": ["apple-cider-vinegar"] },
+    "steps": [
+      "Mix the honey, mustard, vodka, salt and pepper in a deep bowl and add the pork. Refrigerate for 3 hours.",
+      "Thread the pork onto skewers with pieces of onion, capsicum, mushroom and bacon in between.",
+      "Grill over hot coals or on a barbecue, turning, until cooked through and charred at the edges.",
+      "Serve with salads."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Shashlik (Russian Skewered Meat)", "url": "https://en.wikibooks.org/wiki/Cookbook:Shashlik_(Russian_Skewered_Meat)", "revision": 4615168 }
+  },
+  {
+    "id": "bigos-wb", "name": "Bigos (Polish Hunter's Stew)",
+    "description": "A rich, slow-cooked stew of fresh cabbage, sauerkraut, pork, sausage, bacon and mushrooms.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 10, "prepMins": 30, "cookMins": 300, "difficulty": "easy", "spice": 0, "emoji": "🥬",
+    "tip": "The longer it cooks the better. Many Polish cooks simmer it a few hours a day for three days.",
+    "tags": ["slow", "batch-cook", "freezer-friendly", "winter"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "cabbage", "qty": 1.25, "unit": "kg", "note": "chopped" },
+      { "item": "sauerkraut", "qty": 1, "unit": "kg" },
+      { "item": "pork-shoulder", "qty": 500, "unit": "g", "note": "chopped" },
+      { "item": "sausages", "qty": 250, "unit": "g", "note": "smoked kielbasa if you can, sliced" },
+      { "item": "bacon", "qty": 250, "unit": "g", "note": "chopped" },
+      { "item": "mushrooms", "qty": 200, "unit": "g", "note": "or a handful of dried" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "whole peppercorns" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" }
+    ],
+    "swaps": { "pork-shoulder": ["beef-chuck"] },
+    "steps": [
+      "Put the cabbage, sauerkraut, pepper, salt, half the mushrooms and the bay leaves in a big pot with a little water and simmer for 2 to 3 hours until very soft.",
+      "Fry the bacon until the fat runs, then fry the pork and sausage in the bacon fat until browned.",
+      "Drain any excess water from the cabbage, then add the meat, bacon, pan fat and remaining mushrooms.",
+      "Stew gently for as long as you can (at least another 2 hours), stirring now and then, until thick and not watery.",
+      "It should be mildly sour and smoky. Reheat the next day for the best flavour."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bigos (Polish Cabbage Meat Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Bigos_(Polish_Cabbage_Meat_Stew)", "revision": 4506523, "extra": "Quantities halved" }
+  },
+  {
+    "id": "pierogi-ruskie-wb", "name": "Pierogi (Potato and Cheese Dumplings)",
+    "description": "Soft Polish dumplings filled with potato, cheese and onion, boiled then fried in butter.",
+    "cuisine": "Eastern European", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 90, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Freeze a tray of boiled pierogi, then fry them straight from frozen in butter with onion.",
+    "tags": ["freezer-friendly", "weekend", "comfort"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3.5, "unit": "cup", "note": "plus extra for rolling" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "water", "qty": 1.5, "unit": "cup", "note": "½ cup cold, then up to 1 cup more" },
+      { "item": "butter", "qty": 4, "unit": "tbsp", "note": "1½ melted for the dough, the rest for frying" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "boiled and mashed, for the filling" },
+      { "item": "cottage-cheese", "qty": 200, "unit": "g", "note": "or tasty cheese, for the filling" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped and fried, half for the filling" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Beat 1 tsp salt and the eggs with ½ cup cold water and mix into the flour by hand. Slowly add more water until the dough feels moist.",
+      "Add 1½ tbsp melted butter and knead for about 15 minutes until very smooth. Cover and refrigerate for at least 1 hour (overnight is best).",
+      "For the filling, mix the mashed potato, cheese, half the fried onion, the remaining salt and plenty of pepper.",
+      "Roll the dough out 3 mm thick and cut circles with a glass. Put a spoonful of filling in each, fold into half-moons and pinch tightly closed.",
+      "Boil in batches in salted water for 5 to 10 minutes, then drain and rinse lightly.",
+      "Serve as they are, or fry in butter with the rest of the onion, with sour cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pierogi I", "url": "https://en.wikibooks.org/wiki/Cookbook:Pierogi_I", "revision": 4502870, "extra": "A potato, cheese and onion (ruskie) filling written in; the original refers to separate filling recipes" }
+  },
+  {
+    "id": "rosol-wb", "name": "Rosół (Polish Chicken Soup)",
+    "description": "A clear, golden Polish chicken broth with carrots and parsley, served over thin noodles.",
+    "cuisine": "Eastern European", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 20, "cookMins": 150, "difficulty": "easy", "spice": 0, "emoji": "🍜",
+    "tip": "Keep it at a bare simmer, never a boil, for a crystal-clear broth.",
+    "tags": ["soup", "comfort", "sick-day"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "quartered" },
+      { "item": "water", "qty": 3, "unit": "l" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "halved" },
+      { "item": "leek", "qty": 1, "unit": "whole", "note": "small" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "sliced lengthwise" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "stalks" },
+      { "item": "parsnip", "qty": 1, "unit": "whole" },
+      { "item": "parsley", "qty": 1, "unit": "bunch" },
+      { "item": "cabbage", "qty": 0.125, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "ground-allspice", "qty": 0.25, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "egg-noodles", "qty": 200, "unit": "g", "note": "thin, to serve" }
+    ],
+    "steps": [
+      "Put the chicken in a stockpot with the cold water. Bring to the boil, then simmer 30 to 45 minutes, skimming off the froth.",
+      "Add the garlic, carrots, parsnip, celery, leek, cabbage and most of the parsley.",
+      "Char the onion halves in a dry pan and add them (this gives a golden colour).",
+      "Simmer very gently, without boiling, for about 2 hours.",
+      "Season with salt, pepper, bay leaves and allspice and simmer a little longer. Lift out the cabbage, parsley and onion.",
+      "Serve the broth hot over cooked noodles with the carrots, shredded chicken and fresh parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rosół (Polish Meat Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ros%C3%B3%C5%82_(Polish_Meat_Soup)", "revision": 4523434, "extra": "Parsnip used for parsley root and celery stalks for celery root; juniper and dried mushrooms left out" }
+  },
+  {
+    "id": "zupa-ogorkowa-wb", "name": "Zupa Ogórkowa (Polish Dill Pickle Soup)",
+    "description": "A tangy, comforting soup of chicken broth, potatoes, root vegetables and grated dill pickles.",
+    "cuisine": "Eastern European", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🥒",
+    "tip": "Use proper sour (fermented or brined) dill pickles, not sweet ones.",
+    "tags": ["soup", "comfort", "budget"], "diet": [],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 4, "unit": "whole", "note": "or wings" },
+      { "item": "water", "qty": 1.5, "unit": "l" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "ground-allspice", "qty": 0.25, "unit": "tsp" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "peeled" },
+      { "item": "parsnip", "qty": 1, "unit": "whole", "note": "peeled" },
+      { "item": "leek", "qty": 1, "unit": "whole", "note": "small, or an onion" },
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "medium, in 6 mm dice" },
+      { "item": "pickles", "qty": 3, "unit": "whole", "note": "large sour dill pickles, grated" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 1, "unit": "tsp" },
+      { "item": "sour-cream", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "swaps": { "chicken-drumsticks": ["chicken-thigh"] },
+    "steps": [
+      "Put the chicken, salt, pepper, bay leaves and allspice in a pot with the cold water. Bring to the boil and simmer 25 minutes.",
+      "Add the carrots, parsnip and leek and simmer 10 minutes more.",
+      "Take out the leek, add the potatoes and simmer 10 to 12 minutes until cooked.",
+      "Meanwhile sauté the grated pickles in the butter for 2 minutes, stir in the flour, then add ½ cup water and keep stirring.",
+      "Stir the pickle mixture into the soup and simmer 3 to 5 minutes. Season.",
+      "Stir a little soup into the sour cream, then mix it back in, if using."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zupa Ogórkowa (Polish Cucumber Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Zupa_Og%C3%B3rkowa_(Polish_Cucumber_Soup)", "revision": 4631505, "extra": "Celery root left out" }
+  },
+  {
+    "id": "hungarian-goulash-wb", "name": "Hungarian Goulash",
+    "description": "Beef layered with onion, capsicum, tomato, garlic and plenty of sweet paprika, simmered with potatoes.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 150, "difficulty": "easy", "spice": 1, "emoji": "🥘",
+    "tip": "It needs almost no stirring. Just keep it at a gentle simmer and top up the water only if needed.",
+    "tags": ["slow", "comfort", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "chopped" },
+      { "item": "beef-chuck", "qty": 750, "unit": "g", "note": "cubed" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "paprika", "qty": 2, "unit": "tbsp", "note": "sweet Hungarian" },
+      { "item": "black-pepper", "qty": 5, "unit": "whole", "note": "peppercorns" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "chopped" }
+    ],
+    "steps": [
+      "Fry half the onions in the oil in a heavy pot.",
+      "Layer in some beef, then raw onion, capsicum, tomato, garlic, spices and salt. Repeat until everything except the potatoes is in.",
+      "Just cover with water, put the lid on and simmer on low until the beef is tender (about 2 hours), adding water only if needed.",
+      "Add the potatoes with a little more water to cover and cook 15 minutes more until tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Goulash", "url": "https://en.wikibooks.org/wiki/Cookbook:Goulash", "revision": 4592335 }
+  },
+  {
+    "id": "chicken-paprikash-wb", "name": "Chicken Paprikash",
+    "description": "Chicken simmered in a sweet paprika and onion sauce, finished with sour cream.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍗",
+    "tip": "Use sweet, not hot, paprika: it's a lot, but it's for flavour and colour. Serve with spätzle, rice or mash.",
+    "tags": ["comfort", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "1 to 1.5 kg, cut into 8" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "medium, chopped" },
+      { "item": "paprika", "qty": 3, "unit": "tbsp", "note": "sweet" },
+      { "item": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "item": "sour-cream", "qty": 1, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 0.33, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "black-pepper", "qty": 6, "unit": "whole", "note": "peppercorns" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "sliced", "optional": true },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "thinly sliced", "optional": true }
+    ],
+    "swaps": { "whole-chicken": ["chicken-thigh", "chicken-drumsticks"] },
+    "steps": [
+      "Sauté the onions in the oil for 3 to 4 minutes until they turn yellow.",
+      "Add the chicken, peppercorns, salt and paprika and stir quickly, then add water straight away to just cover the meat.",
+      "Simmer on low, adding the capsicum and carrot after 10 minutes if using. Stir now and then until the chicken is tender, about 40 minutes. Add water only sparingly.",
+      "Stir the sour cream and cream into the sauce and scatter with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Paprika Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Paprika_Chicken", "revision": 4494451 }
+  },
+  {
+    "id": "rakott-krumpli-wb", "name": "Rakott Krumpli (Hungarian Layered Potatoes)",
+    "description": "Layers of potato, boiled egg and sausage baked under a blanket of sour cream.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 4, "prepMins": 25, "cookMins": 55, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "Leave out the sausage for a vegetarian version.",
+    "tags": ["comfort", "bake", "budget"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "medium" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "hard-boiled" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "sausages", "qty": 1, "unit": "whole", "note": "smoked (kolbász) or 1 cup diced ham", "optional": true },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "sour-cream", "qty": 350, "unit": "g" }
+    ],
+    "swaps": { "sausages": ["ham", "chorizo"] },
+    "steps": [
+      "Boil the potatoes for 15 to 20 minutes, then peel. Peel the eggs.",
+      "Slice the potatoes, eggs and sausage.",
+      "Heat the oven to 200°C. Oil a baking dish and layer potato, egg and sausage, salting as you go.",
+      "Drizzle with oil and spread the sour cream over the top.",
+      "Bake for about 35 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Casserole (Rakott Krumpli)", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Casserole_(Rakott_Krumpli)", "revision": 4592334 }
+  },
+  {
+    "id": "jam-kifli-wb", "name": "Kifli (Jam-Filled Crescents)",
+    "description": "Tender, buttery yeasted crescents rolled around jam and coated in sugar.",
+    "cuisine": "Eastern European", "mealType": ["baking", "dessert"], "servings": 40, "prepMins": 150, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🥐",
+    "tip": "Apricot or raspberry jam is classic. A ground walnut, sugar and cinnamon filling is lovely too.",
+    "tags": ["christmas", "biscuit-tin"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 0.25, "unit": "cup", "note": "warmed" },
+      { "item": "dried-yeast", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup", "note": "plus extra for rolling" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "butter", "qty": 225, "unit": "g", "note": "cold" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "baking-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "yolks only" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 0.5, "unit": "tsp" },
+      { "item": "strawberry-jam", "qty": 0.75, "unit": "cup", "note": "or any thick jam" }
+    ],
+    "steps": [
+      "Mix the warm milk, yeast and 1 tsp sugar and set aside.",
+      "Rub the butter into the flour and salt until crumbly, then mix in 3½ tbsp sugar and the baking powder.",
+      "Whisk the egg yolks with the yeast mixture, sour cream and vanilla, then mix into the dry ingredients to a soft dough. Knead well and leave somewhere warm for 2 hours.",
+      "Heat the oven to 160°C. Divide into 5 balls. Roll each into a 30 cm circle on a sugared board, flip, sugar again, and cut into 8 wedges.",
+      "Put a teaspoon of jam at the wide end of each wedge and roll up towards the point.",
+      "Bake for about 15 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yeasted Kifli", "url": "https://en.wikibooks.org/wiki/Cookbook:Yeasted_Kifli", "revision": 4587237 }
+  }
+]

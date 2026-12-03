@@ -1,0 +1,106 @@
+[
+  {
+    "id": "beef-guinness-champ-wb", "name": "Beef and Guinness Casserole with Champ",
+    "description": "Beef slow-cooked in stout with vegetables and thyme, ladled over buttery spring-onion mash.",
+    "cuisine": "Irish", "mealType": ["dinner"], "servings": 4, "prepMins": 30, "cookMins": 180, "difficulty": "medium", "spice": 0, "emoji": "🍺",
+    "tip": "Freshly ground pepper makes all the difference here. Take your time grinding it.",
+    "tags": ["slow", "comfort", "winter", "pub-classic"], "diet": [],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg", "note": "in 2.5 cm pieces" },
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "medium" },
+      { "item": "celery", "qty": 4, "unit": "whole", "note": "stalks" },
+      { "item": "carrot", "qty": 4, "unit": "whole", "note": "medium" },
+      { "item": "beer", "qty": 500, "unit": "ml", "note": "Guinness or other stout" },
+      { "item": "canned-tomatoes", "qty": 500, "unit": "ml", "note": "passata (not ketchup)" },
+      { "item": "thyme", "qty": 1, "unit": "handful" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "thinly sliced" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "plain-flour", "qty": 0.25, "unit": "cup" },
+      { "item": "black-pepper", "qty": 2, "unit": "tbsp", "note": "freshly ground" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "beef-stock", "qty": 1, "unit": "l" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "spring-onion", "qty": 1, "unit": "bunch", "note": "for the champ" },
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "floury, for the champ" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "for the champ" },
+      { "item": "milk", "qty": 0.25, "unit": "cup", "note": "for the champ" }
+    ],
+    "steps": [
+      "Trim the beef and cut the vegetables into similar-sized pieces (carrots a little bigger).",
+      "Mix the pepper and salt; set half aside for the champ. Mix the rest into the flour and coat the beef.",
+      "Brown the beef in batches in plenty of oil. Then soften the onion, celery, garlic and carrot in a little more oil.",
+      "Put everything in a casserole with the stock, stout, tomato, bay leaves and thyme. Bring to the boil, cover and bake at 150°C for about 2½ to 3 hours.",
+      "About 40 minutes before it's ready, boil the potatoes until soft, drain and steam dry. Mash with the butter, a little milk, the reserved seasoning and finely sliced spring onion.",
+      "Serve the champ in deep bowls with the casserole ladled over."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Beef and Guinness Casserole", "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_and_Guinness_Casserole", "revision": 4522785 }
+  },
+  {
+    "id": "irish-stew-wb", "name": "Irish Stew",
+    "description": "Layers of lamb, potato, onion and carrot slowly simmered until the potatoes thicken the broth.",
+    "cuisine": "Irish", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 150, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Keep the heat very low. It barely needs touching.",
+    "tags": ["slow", "comfort", "one-pot", "budget"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "lamb-chops", "qty": 1.1, "unit": "kg", "note": "boneless shoulder or neck, in chunks" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "large, thickly sliced" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, thickly sliced" },
+      { "item": "carrot", "qty": 4, "unit": "whole", "note": "thickly sliced" },
+      { "item": "parsley", "qty": 1, "unit": "sprig", "note": "chopped" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "swaps": { "lamb-chops": ["lamb-leg", "beef-chuck"] },
+    "steps": [
+      "In a pot with a tight lid, layer the ingredients, starting and finishing with potatoes.",
+      "Pour in the water and season.",
+      "Cover and cook on very low heat for about 2½ hours until the lamb is tender and the potatoes have thickened the liquid."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Irish Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Irish_Stew", "revision": 4518631, "extra": "Lamb shoulder suggested in place of mutton" }
+  },
+  {
+    "id": "crispy-hash-browns-wb", "name": "Crispy Hash Browns",
+    "description": "Grated potato and onion pressed into thin patties and fried until golden and crunchy.",
+    "cuisine": "Irish", "mealType": ["breakfast", "side"], "servings": 2, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "Squeeze out as much water as you can. Wet potato steams instead of crisping.",
+    "tags": ["brunch", "quick"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "finely chopped", "optional": true },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp", "note": "or 1 egg" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Grate the potatoes into a bowl, cover with water and leave 10 minutes.",
+      "Drain very well and squeeze dry.",
+      "Mix in the onion, the flour (or egg) and a pinch of salt.",
+      "Heat a thin layer of oil in a frying pan over medium-high heat. Press handfuls of potato into patties 6 to 12 mm thick.",
+      "Fry 5 to 8 minutes until crisp and brown, flip, and cook 3 to 5 minutes more."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hash Browns", "url": "https://en.wikibooks.org/wiki/Cookbook:Hash_Browns", "revision": 4501537 }
+  },
+  {
+    "id": "homemade-baked-beans-wb", "name": "Homemade Baked Beans with Bacon",
+    "description": "White beans slow-baked with bacon, onion, brown sugar and molasses until rich and sticky.",
+    "cuisine": "Irish", "mealType": ["breakfast", "side"], "servings": 8, "prepMins": 10, "cookMins": 150, "difficulty": "easy", "spice": 0, "emoji": "🫘",
+    "tip": "Freezes well. Great on toast or with a big breakfast.",
+    "tags": ["brunch", "batch-cook", "freezer-friendly"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-cannellini", "qty": 4, "unit": "can", "note": "or 900 g dried white beans, soaked" },
+      { "item": "bacon", "qty": 450, "unit": "g", "note": "diced" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, chopped" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup" },
+      { "item": "golden-syrup", "qty": 0.5, "unit": "cup", "note": "or molasses" },
+      { "item": "chicken-stock", "qty": 2, "unit": "cup", "note": "about, or water" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C.",
+      "Stir everything together in a casserole or Dutch oven.",
+      "Add just enough stock to barely cover. Tinned beans need less.",
+      "Bake for 2½ hours, checking after an hour and adding water if it looks dry. If too wet, take the lid off for the last part."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baked Beans", "url": "https://en.wikibooks.org/wiki/Cookbook:Baked_Beans", "revision": 4534255, "extra": "Sugar reduced; golden syrup offered for molasses; tinned beans used" }
+  }
+]

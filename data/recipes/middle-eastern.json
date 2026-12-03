@@ -244,5 +244,201 @@
       "Chop the lettuce, tomatoes, cucumbers, radishes and spring onions, and roughly chop the herbs.",
       "Toss everything with the dressing, add the crispy pita and serve straight away with an extra sprinkle of sumac."
     ]
+  },
+  {
+    "id": "lebanese-garlic-chicken-wb", "name": "Lebanese Garlic Lemon Chicken with Toum",
+    "description": "Chicken marinated in lemon and garlic, slow-baked with potatoes and served with fluffy garlic sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 315, "difficulty": "easy", "spice": 1, "emoji": "🍋",
+    "tip": "Start marinating the night before. The toum keeps for a week in the fridge.",
+    "tags": ["marinate", "slow", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "lemon", "qty": 3, "unit": "whole", "note": "2 juiced for the marinade, 1 for the toum" },
+      { "item": "garlic", "qty": 10, "unit": "clove", "note": "6 for the marinade, 4 for the toum" },
+      { "item": "salt", "qty": 1.25, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "basil", "qty": 1, "unit": "tsp", "note": "dried" },
+      { "item": "chilli-powder", "qty": 0.25, "unit": "tsp", "note": "cayenne, plus a dash for the toum" },
+      { "item": "chicken-breast", "qty": 4, "unit": "whole", "note": "skin on" },
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "large, sliced 6 mm thick" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup", "note": "for the toum" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole", "note": "warm, to serve", "optional": true }
+    ],
+    "swaps": { "chicken-breast": ["chicken-thigh"] },
+    "steps": [
+      "Mix the juice of 2 lemons, 6 crushed garlic cloves, 1 tsp salt, pepper, basil and cayenne. Pour over the chicken, cover and marinate overnight, turning once in the morning.",
+      "Heat the oven to 190°C. Drain the marinade into a jug and roast the chicken for 10 to 15 minutes, just to brown it.",
+      "Pour the marinade back over, cover tightly with foil and turn the oven down to 120°C. Bake for 4 hours, basting every hour.",
+      "Add the potatoes, baste everything, cover again and bake for another hour.",
+      "For the toum, blend 4 garlic cloves, the olive oil, ¼ cup lemon juice, ¼ tsp salt and a dash of cayenne until smooth and fluffy.",
+      "Serve the chicken and potatoes with the toum and warm pita."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Garlic Lemon Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Garlic_Lemon_Chicken", "revision": 4510299 }
+  },
+  {
+    "id": "mejadra-wb", "name": "Mejadra (Lentils and Rice with Crispy Onions)",
+    "description": "Spiced lentils and rice piled with deeply golden fried onions: humble, filling and delicious.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🧅",
+    "tip": "Take your time with the onions. Deep golden and crisp is where the flavour is. Great with yoghurt.",
+    "tags": ["vegan", "budget", "pantry"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "brown-lentils", "qty": 1, "unit": "cup" },
+      { "item": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp", "note": "or baharat spice mix" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "white-rice", "qty": 0.5, "unit": "cup" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "cut into thin strips" }
+    ],
+    "steps": [
+      "Fry the lentils in a little oil for 3 to 4 minutes, stirring, until a few just start to scorch. Season with salt, allspice, cumin and a pinch of cardamom.",
+      "Add 2 cups water, cover, bring to the boil and simmer for 20 minutes until the water is absorbed.",
+      "In another pot, fry the rice in a little oil for 3 to 4 minutes until the grains change colour. Season with salt, pepper and cardamom.",
+      "Add 2 cups water, cover and bring to the boil. Simmer 5 minutes, then turn off the heat and leave covered for 10 minutes.",
+      "Meanwhile fry the onions slowly in plenty of oil until crisp and deeply golden.",
+      "Mix two parts lentils to one part rice and top with the fried onions."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rice and Lentils (Mejadra)", "url": "https://en.wikibooks.org/wiki/Cookbook:Rice_and_Lentils_(Mejadra)", "revision": 4656171, "extra": "Allspice offered in place of baharat" }
+  },
+  {
+    "id": "date-maamoul-wb", "name": "Ma'amoul (Date-Filled Shortbread)",
+    "description": "Buttery rose-scented shortbread pastries stuffed with soft date paste and dusted with icing sugar.",
+    "cuisine": "Middle Eastern", "mealType": ["baking", "dessert"], "servings": 30, "prepMins": 60, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍪",
+    "tip": "Take them out while they still look pale and a little underdone. They firm up as they cool.",
+    "tags": ["festival", "biscuit-tin"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dates", "qty": 500, "unit": "g", "note": "pitted, chopped" },
+      { "item": "water", "qty": 0.5, "unit": "cup", "note": "plus 2 tbsp for the dough" },
+      { "item": "plain-flour", "qty": 500, "unit": "g", "note": "up to a quarter can be fine semolina" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "butter", "qty": 250, "unit": "g", "note": "unsalted, nearly melted" },
+      { "item": "rose-water", "qty": 2, "unit": "tbsp", "note": "or orange blossom water" },
+      { "item": "icing-sugar", "qty": 0.5, "unit": "cup", "note": "for dusting" }
+    ],
+    "steps": [
+      "For the filling, bring the dates and ½ cup water to the boil, mashing them against the pan until it's a fairly smooth paste. Cool.",
+      "Mix the flour, sugar and salt, then work in the soft butter to a crumbly texture. Cover and leave at room temperature for a few hours or overnight.",
+      "Break up the dough and add the rose water and 2 tbsp water until it's malleable. Knead into a smooth ball.",
+      "Heat the oven to 180°C (160°C fan). Hollow a walnut-sized ball of dough into a thin cup with your thumb, fill three-quarters full with date paste, pinch closed and pat into a ball. Press a pattern on top with a fork, or use a ma'amoul mould.",
+      "Bake on an ungreased tray for 20 minutes. They should stay pale and look slightly underdone.",
+      "Cool, then dust with icing sugar. Store in an airtight tin."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ma'amoul (Arabian Filled Pastries)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ma%27amoul_(Arabian_Filled_Pastries)", "revision": 4587208, "extra": "Date filling chosen from the three fillings given" }
+  },
+  {
+    "id": "lamb-shawarma-wb", "name": "Grilled Lamb Shawarma",
+    "description": "Chunks of lamb marinated in warm spices, lemon and garlic, grilled and stuffed into pita.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 130, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🥙",
+    "tip": "Serve with tabbouleh or salad, tzatziki and chilli sauce in warm pita.",
+    "tags": ["bbq", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "lamb-leg", "qty": 1.5, "unit": "kg", "note": "in 4 cm chunks" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 1, "unit": "tsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp", "note": "cayenne" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "½ cup juice" },
+      { "item": "white-vinegar", "qty": 0.25, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "pita-bread", "qty": 6, "unit": "whole" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "sliced, to serve" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "to serve" }
+    ],
+    "swaps": { "lamb-leg": ["lamb-chops", "chicken-thigh"] },
+    "steps": [
+      "Mix the nutmeg, cinnamon, cardamom, 3 crushed garlic cloves, pepper, cayenne, lemon juice and vinegar and pour over the lamb.",
+      "Marinate for at least 2 hours.",
+      "Grill the onions with the last garlic clove for a few minutes.",
+      "Drain the lamb, pat dry and grill until golden brown.",
+      "Serve in pita with tomato, onion, lettuce and your choice of sauces."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lamb Shawarma", "url": "https://en.wikibooks.org/wiki/Cookbook:Lamb_Shawarma", "revision": 4510330 }
+  },
+  {
+    "id": "israeli-salad-wb", "name": "Israeli Chopped Salad",
+    "description": "Finely diced cucumber, tomato and onion with parsley, lemon and a pinch of za'atar.",
+    "cuisine": "Middle Eastern", "mealType": ["side", "breakfast"], "servings": 3, "prepMins": 10, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🥗",
+    "tip": "Cut everything the same small size. That's the secret.",
+    "tags": ["no-cook", "quick", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "in 1 cm cubes" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "in 1 cm cubes" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "in 1 cm cubes" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "chopped" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "2 tbsp juice" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 0.25, "unit": "tsp", "note": "or 1 tsp za'atar" }
+    ],
+    "steps": [
+      "Mix the cucumber, tomato, onion and parsley.",
+      "Whisk the oil, lemon juice, salt, pepper and thyme or za'atar.",
+      "Pour over the vegetables and adjust the seasoning."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Israeli Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Israeli_Salad", "revision": 4518147 }
+  },
+  {
+    "id": "seafood-kebabs-zhoug-wb", "name": "Seafood Kebabs with Zhoug",
+    "description": "Prawn, fish and squid skewers marinated in lemon and garlic, chargrilled with a fiery green herb sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 6, "prepMins": 40, "cookMins": 15, "difficulty": "medium", "spice": 3, "emoji": "🍢",
+    "tip": "Zhoug keeps in the fridge for a week. Try it on eggs, grilled chicken or in sandwiches.",
+    "tags": ["bbq", "seafood", "marinate"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "prawns", "qty": 500, "unit": "g", "note": "large, peeled" },
+      { "item": "white-fish", "qty": 500, "unit": "g", "note": "fillets in 2.5 cm cubes" },
+      { "item": "squid", "qty": 500, "unit": "g", "note": "cleaned, in 2.5 cm pieces" },
+      { "item": "garlic", "qty": 13, "unit": "clove", "note": "5 for the marinade, 8 for the zhoug" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "green-chilli", "qty": 10, "unit": "whole", "note": "jalapeños, seeded; 2 for the marinade, 8 for the zhoug" },
+      { "item": "lemon", "qty": 5, "unit": "whole", "note": "1 cup juice" },
+      { "item": "black-pepper", "qty": 2, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 1, "unit": "cup" },
+      { "item": "white-wine", "qty": 0.75, "unit": "cup", "note": "or white grape juice" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "parsley", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" }
+    ],
+    "swaps": { "squid": ["prawns", "white-fish"] },
+    "steps": [
+      "Mix 5 chopped garlic cloves, the bay leaves, 2 chopped chillies, the lemon juice, 1 tsp pepper, ¾ cup oil and the wine. Add the seafood, stir to coat, and refrigerate overnight.",
+      "For the zhoug, blend the coriander, parsley, cumin, cardamom, 1 tsp pepper, garam masala, 8 garlic cloves, 8 chillies and ¼ cup oil with ½ cup water to a thick paste.",
+      "Simmer the paste in a saucepan, stirring, until the water has cooked off. Cool and chill.",
+      "Drain the seafood, keeping the marinade, and thread onto skewers.",
+      "Chargrill over hot coals for about 10 minutes, basting and turning often.",
+      "Serve with the zhoug for dipping."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Seafood Kebabs with Zhoug Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Seafood_Kebabs_with_Zhoug_Sauce", "revision": 4630218, "extra": "Ground spices used in place of toasting and grinding whole seeds; caraway left out" }
+  },
+  {
+    "id": "yerushalmi-kugel-wb", "name": "Yerushalmi Kugel (Sweet and Peppery Noodle Bake)",
+    "description": "Egg noodles tossed in dark caramel with cinnamon, black pepper and sultanas, baked until golden.",
+    "cuisine": "Middle Eastern", "mealType": ["side", "dessert"], "servings": 8, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 1, "emoji": "🍝",
+    "tip": "The black pepper is the point. Sweet and peppery is the traditional Jerusalem style.",
+    "tags": ["festival", "make-ahead"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "egg-noodles", "qty": 200, "unit": "g" },
+      { "item": "white-sugar", "qty": 0.66, "unit": "cup" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "sultanas", "qty": 1, "unit": "handful" },
+      { "item": "black-pepper", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 3, "unit": "whole" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Cook the noodles as the packet says and drain.",
+      "Heat the oil in a frying pan, add ⅓ cup sugar and stir until it starts to brown. Take off the heat and let it darken to a thick caramel.",
+      "Toss the caramel through the noodles.",
+      "Stir in the remaining sugar, the eggs, cinnamon, pepper and sultanas.",
+      "Spread in a baking dish and bake for about 40 minutes until the top browns."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yerushalmi Kugel (Sweet Noodle Casserole)", "url": "https://en.wikibooks.org/wiki/Cookbook:Yerushalmi_Kugel_(Sweet_Noodle_Casserole)", "revision": 4587153 }
   }
 ]

@@ -258,5 +258,335 @@
       "Mix the juice, sugar syrup and the rest of the water in a jug. Taste and adjust.",
       "Serve over ice with mint, topping each glass with soda water if you like it fizzy."
     ]
+  },
+  {
+    "id": "one-two-three-four-cake-wb", "name": "1-2-3-4 Cake (Classic Butter Cake)",
+    "description": "A simple golden butter cake named for its easy ratio: 1 cup butter, 2 sugar, 3 flour, 4 eggs.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 12, "prepMins": 20, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🎂",
+    "tip": "Easy to remember and easy to dress up. Try chocolate icing or a dusting of icing sugar.",
+    "tags": ["family", "morning-tea", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 240, "unit": "g", "note": "softened" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "cup" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "baking-powder", "qty": 3, "unit": "tsp" },
+      { "item": "salt", "qty": 3, "unit": "pinch" },
+      { "item": "eggs", "qty": 4, "unit": "whole" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and grease and flour a large cake tin.",
+      "Cream the butter and sugar until pale and fluffy.",
+      "Beat in the vanilla, then the eggs one at a time, mixing well after each.",
+      "Sift in the flour, baking powder and salt a little at a time, alternating with splashes of milk.",
+      "Spoon into the tin and bake until a skewer comes out clean, about 40 to 50 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "1-2-3-4 Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:1-2-3-4_Cake", "revision": 4608393 }
+  },
+  {
+    "id": "oven-spare-ribs-wb", "name": "Sticky Oven-Barbecued Spare Ribs",
+    "description": "Pork ribs marinated overnight in soy, honey, hoisin and garlic, then roasted until sticky.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍖",
+    "tip": "For fall-apart ribs, roast at 190°C for 20 minutes then 160°C for an hour.",
+    "tags": ["bbq", "marinate", "game-day"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-ribs", "qty": 910, "unit": "g", "note": "spare ribs" },
+      { "item": "soy-sauce", "qty": 0.25, "unit": "cup" },
+      { "item": "honey", "qty": 2, "unit": "tbsp" },
+      { "item": "hoisin-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "white-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "sake", "qty": 1, "unit": "tbsp", "note": "or dry sherry" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "chicken-stock", "qty": 2, "unit": "tbsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Lay the ribs in a baking dish in one layer. Mix everything else and pour over, coating both sides. Marinate overnight, basting now and then.",
+      "Heat the oven to 190°C. Put a roasting pan with 1 cm of water on the oven floor and set the ribs on a rack above it.",
+      "Roast for 45 minutes.",
+      "Turn the oven up to 230°C and roast 15 minutes more. Serve hot or cold."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Barbecued Spare Ribs", "url": "https://en.wikibooks.org/wiki/Cookbook:Barbecued_Spare_Ribs", "revision": 4591990, "extra": "Chicken stock used in place of pork stock" }
+  },
+  {
+    "id": "beef-barley-stew-wb", "name": "Beef and Barley Stew",
+    "description": "A hearty pot of beef, barley, mushrooms, potatoes and vegetables with thyme and marjoram.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 8, "prepMins": 30, "cookMins": 180, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Freezes beautifully. Make the full pot and stash half.",
+    "tags": ["comfort", "batch-cook", "freezer-friendly", "winter"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1.25, "unit": "kg", "note": "cubed" },
+      { "item": "plain-flour", "qty": 0.25, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "beef-stock", "qty": 2, "unit": "l" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "stalks, sliced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "halved" },
+      { "item": "carrot", "qty": 4, "unit": "whole", "note": "large, sliced" },
+      { "item": "pearl-barley", "qty": 1, "unit": "cup" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "cubed" },
+      { "item": "mushrooms", "qty": 450, "unit": "g", "note": "sliced" },
+      { "item": "green-beans", "qty": 250, "unit": "g", "note": "frozen is fine" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "small, diced" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp", "note": "or marjoram" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Dust the beef with flour, season, and brown in the oil in batches. Move to a big pot and deglaze the pan with a splash of stock, pouring it in too.",
+      "Briefly sauté the celery, garlic and onion and add to the pot with the remaining stock, herbs, paprika and enough water to cover. Simmer 1½ hours.",
+      "Add the barley and carrots and simmer 30 minutes.",
+      "Add the potatoes, mushrooms, beans, tomatoes, tomato paste and Worcestershire and simmer 1 hour more.",
+      "Stir in the parsley before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Beef and Barley Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_and_Barley_Stew", "revision": 4535144, "extra": "Variation I, with oregano offered for marjoram" }
+  },
+  {
+    "id": "shrimp-and-grits-wb", "name": "Low Country Prawns and Grits",
+    "description": "Prawns and smoky bacon in a creamy, peppery sauce spooned over soft, buttery grits.",
+    "cuisine": "American", "mealType": ["dinner", "breakfast"], "servings": 4, "prepMins": 15, "cookMins": 30, "difficulty": "medium", "spice": 1, "emoji": "🍤",
+    "tip": "Polenta makes a great stand-in for grits. Simmer the prawn shells in water for a quick stock.",
+    "tags": ["brunch", "seafood", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "bacon", "qty": 4, "unit": "slice", "note": "thick, smoky, in 2.5 cm pieces" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "minced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "prawns", "qty": 450, "unit": "g", "note": "large, peeled (keep the shells for stock)" },
+      { "item": "dry-sherry", "qty": 2, "unit": "tbsp" },
+      { "item": "thickened-cream", "qty": 1, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 1, "unit": "cup", "note": "or prawn stock" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "paprika", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "pinch" },
+      { "item": "lime", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "polenta", "qty": 1, "unit": "cup", "note": "coarse, or hominy grits" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "sliced" }
+    ],
+    "steps": [
+      "Start the grits or polenta so they finish when the prawns do: whisk into 4 cups simmering salted water and cook, stirring, until thick, then beat in a knob of butter.",
+      "Fry the bacon until not quite crisp; set aside. Soften the onion and garlic in the bacon fat for 2 to 3 minutes.",
+      "Season the prawns and sauté until just turning pink. Set aside with the bacon.",
+      "Deglaze the pan with sherry, add the cream, boil and reduce. Add the stock and reduce until thickened.",
+      "Season with salt, pepper, chilli and paprika. Return the bacon and prawns and cook gently until the prawns are just done. Add the lime juice.",
+      "Serve over the grits, scattered with spring onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Low Country Shrimp and Grits", "url": "https://en.wikibooks.org/wiki/Cookbook:Low_Country_Shrimp_and_Grits", "revision": 4511869, "extra": "Quantities simplified; polenta offered for grits; stock may be chicken" }
+  },
+  {
+    "id": "easy-peach-cobbler-wb", "name": "Easy Peach Cobbler",
+    "description": "Sweet tinned peaches under a buttery, golden crust, about as easy as dessert gets.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 6, "prepMins": 10, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍑",
+    "tip": "Best warm with a scoop of vanilla ice cream.",
+    "tags": ["pantry", "family", "budget"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "cold" },
+      { "item": "milk", "qty": 0.25, "unit": "cup" },
+      { "item": "canned-peaches", "qty": 2, "unit": "can", "note": "425 g each" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-ice-cream", "qty": 1, "unit": "cup", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 175°C.",
+      "Rub the butter into the flour, then add the milk and bring together into a dough.",
+      "Pour the peaches into a baking dish and sprinkle with the sugar.",
+      "Roll out the dough and lay it over the peaches.",
+      "Bake until lightly browned, about 50 to 60 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Peach Cobbler", "url": "https://en.wikibooks.org/wiki/Cookbook:Peach_Cobbler", "revision": 4587255 }
+  },
+  {
+    "id": "maple-pumpkin-pie-wb", "name": "Maple Pumpkin Pie",
+    "description": "Smooth spiced pumpkin custard sweetened with maple syrup in a crisp pastry shell.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 30, "cookMins": 45, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Roast the pumpkin instead of boiling it so the filling isn't watery. Serve with whipped cream.",
+    "tags": ["christmas", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1.5, "unit": "cup", "note": "1¼ cups for the pastry, 1 tbsp for the filling" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "cold, for the pastry" },
+      { "item": "water", "qty": 3, "unit": "tbsp", "note": "iced, for the pastry" },
+      { "item": "milk", "qty": 2, "unit": "cup", "note": "scalded" },
+      { "item": "pumpkin", "qty": 450, "unit": "g", "note": "roasted and puréed (about 2 cups)" },
+      { "item": "maple-syrup", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "ground" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp", "optional": true },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "large, beaten" }
+    ],
+    "steps": [
+      "For the pastry, rub the butter into 1¼ cups flour and a pinch of salt, then add iced water until it just comes together. Chill 30 minutes, roll out and line a 23 cm pie dish.",
+      "Heat the oven to 180°C.",
+      "Blend the milk, pumpkin, maple syrup, sugar, 1 tbsp flour, salt, spices and eggs until smooth.",
+      "Pour into the unbaked pie shell.",
+      "Bake for 45 minutes until just set. Cool before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pumpkin Pie I", "url": "https://en.wikibooks.org/wiki/Cookbook:Pumpkin_Pie_I", "revision": 4634152, "extra": "A simple shortcrust written in for the pie shell" }
+  },
+  {
+    "id": "sloppy-joes-wb", "name": "Sloppy Joes",
+    "description": "Saucy beef mince simmered with ketchup and barbecue sauce, piled into toasted buns.",
+    "cuisine": "American", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 5, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🍔",
+    "tip": "Messy is the point. Have plenty of napkins.",
+    "tags": ["quick", "kid-friendly", "budget", "game-day"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 450, "unit": "g" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "cup" },
+      { "item": "bbq-sauce", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced, or 1 tbsp garlic powder" },
+      { "item": "chilli-powder", "qty": 2, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 0.25, "unit": "cup", "note": "chopped", "optional": true },
+      { "item": "green-capsicum", "qty": 0.25, "unit": "cup", "note": "chopped", "optional": true },
+      { "item": "burger-buns", "qty": 4, "unit": "whole", "note": "toasted" }
+    ],
+    "steps": [
+      "Brown the mince, onion and capsicum in a frying pan over medium heat.",
+      "Drain off the liquid and return to the pan.",
+      "Stir in the tomato sauce, barbecue sauce, garlic and chilli powder.",
+      "Simmer for 20 minutes.",
+      "Spoon onto toasted buns."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sloppy Joes", "url": "https://en.wikibooks.org/wiki/Cookbook:Sloppy_Joes", "revision": 4518282, "extra": "Chilli powder reduced; fresh garlic offered" }
+  },
+  {
+    "id": "southwestern-scramble-wb", "name": "Southwestern Scramble",
+    "description": "Fluffy scrambled eggs with red onion, jalapeño and green capsicum, with hot sauce on the side.",
+    "cuisine": "American", "mealType": ["breakfast"], "servings": 4, "prepMins": 5, "cookMins": 8, "difficulty": "easy", "spice": 2, "emoji": "🍳",
+    "tip": "Take the eggs off while they still look a little wet. They keep cooking on the plate.",
+    "tags": ["quick", "brunch", "spicy"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 8, "unit": "whole" },
+      { "item": "milk", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "jalapeño, seeded and chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "sriracha", "qty": 1, "unit": "tbsp", "note": "or any hot sauce, to serve", "optional": true }
+    ],
+    "steps": [
+      "Beat the eggs and milk together.",
+      "Melt the butter in a large frying pan over medium heat and sauté the onion, chilli and capsicum for 2 to 4 minutes.",
+      "Pour in the eggs and let them just begin to set, 30 seconds to 1 minute.",
+      "Turn the heat up and scramble, scraping the bottom and sides of the pan.",
+      "Plate while still moist, season and serve hot with hot sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Southwestern Scramble", "url": "https://en.wikibooks.org/wiki/Cookbook:Southwestern_Scramble", "revision": 4523445 }
+  },
+  {
+    "id": "smores-wb", "name": "S'mores",
+    "description": "Toasted marshmallow and melting chocolate squashed between two crunchy biscuits.",
+    "cuisine": "American", "mealType": ["dessert", "snack"], "servings": 4, "prepMins": 5, "cookMins": 2, "difficulty": "easy", "spice": 0, "emoji": "🔥",
+    "tip": "No campfire? 15 to 25 seconds in the microwave does the trick.",
+    "tags": ["kid-friendly", "quick", "bbq"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "marshmallows", "qty": 4, "unit": "whole" },
+      { "item": "plain-sweet-biscuits", "qty": 8, "unit": "whole", "note": "graham crackers or digestives" },
+      { "item": "milk-chocolate", "qty": 55, "unit": "g" }
+    ],
+    "steps": [
+      "Break the chocolate into four pieces and lay each on a biscuit.",
+      "Toast a marshmallow on a stick over a fire (or a gas flame) until golden.",
+      "Slide it onto the chocolate and press a second biscuit on top so the chocolate melts.",
+      "Indoors: put the marshmallow on the chocolate and microwave 15 to 25 seconds, then top and squish."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "S'mores", "url": "https://en.wikibooks.org/wiki/Cookbook:S%27mores", "revision": 4637961 }
+  },
+  {
+    "id": "grilled-peanut-butter-sandwich-wb", "name": "Toasted Peanut Butter Sandwich",
+    "description": "Peanut butter sandwiched in buttery, pan-fried bread until golden and melty.",
+    "cuisine": "American", "mealType": ["lunch", "snack"], "servings": 1, "prepMins": 2, "cookMins": 5, "difficulty": "easy", "spice": 0, "emoji": "🥪",
+    "tip": "Add sliced banana (and crispy bacon, if you're feeling like Elvis).",
+    "tags": ["quick", "kid-friendly", "budget"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "peanut-butter", "qty": 2, "unit": "tbsp" },
+      { "item": "white-bread", "qty": 2, "unit": "slice" },
+      { "item": "butter", "qty": 1, "unit": "tbsp", "note": "softened" },
+      { "item": "banana", "qty": 0.5, "unit": "whole", "note": "sliced", "optional": true }
+    ],
+    "steps": [
+      "Spread peanut butter between the slices of bread (add banana if you like).",
+      "Butter the outsides.",
+      "Cook in a non-stick pan over medium heat, turning a few times, until golden and the peanut butter melts."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Grilled Peanut Butter Sandwiches", "url": "https://en.wikibooks.org/wiki/Cookbook:Grilled_Peanut_Butter_Sandwiches", "revision": 4518253 }
+  },
+  {
+    "id": "hamburger-deluxe-wb", "name": "Hamburger Deluxe",
+    "description": "Juicy beef and lamb burgers with cumin and Dijon, topped with cheddar, mushrooms, onions and sour cream.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 25, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🍔",
+    "tip": "The egg and oats hold the patties together on the grill.",
+    "tags": ["bbq", "weekend", "family"], "diet": [],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 350, "unit": "g", "note": "lean" },
+      { "item": "lamb-mince", "qty": 110, "unit": "g" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "rolled-oats", "qty": 0.5, "unit": "cup" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "worcestershire-sauce", "qty": 0.5, "unit": "tsp" },
+      { "item": "bbq-sauce", "qty": 1, "unit": "tbsp", "note": "smoky, or a pinch of chipotle" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "tasty-cheese", "qty": 4, "unit": "slice", "note": "smoked cheddar is best" },
+      { "item": "sour-cream", "qty": 4, "unit": "tbsp" },
+      { "item": "cream-cheese", "qty": 50, "unit": "g", "note": "thinly sliced", "optional": true },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "coarsely chopped" },
+      { "item": "mushrooms", "qty": 110, "unit": "g", "note": "button, thinly sliced" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "burger-buns", "qty": 4, "unit": "whole" }
+    ],
+    "steps": [
+      "Sauté the onion and mushrooms in butter until lightly browned. Set aside.",
+      "Mix all the burger ingredients well and rest for 15 minutes.",
+      "Heat a grill or barbecue to medium-high.",
+      "Shape into 4 patties about 2.5 cm thick.",
+      "Grill, turning every few minutes, adding the cheese after the last flip.",
+      "Serve in buns with the onions and mushrooms, a dollop of sour cream and a slice of cream cheese."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hamburger Deluxe", "url": "https://en.wikibooks.org/wiki/Cookbook:Hamburger_Deluxe", "revision": 4613427 }
+  },
+  {
+    "id": "deep-dish-pizza-wb", "name": "Deep Dish Pizza",
+    "description": "A thick, raised homemade crust filled with tomato sauce and a deep layer of melted mozzarella.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 90, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍕",
+    "tip": "A dark tin gives a crisper crust. Add pepperoni, sausage or capsicum under the cheese.",
+    "tags": ["family", "weekend", "game-day"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 435, "unit": "ml", "note": "warm" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "polenta", "qty": 4, "unit": "tbsp", "note": "cornmeal, for the tin", "optional": true },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "or pizza sauce" },
+      { "item": "mozzarella", "qty": 450, "unit": "g", "note": "shredded" },
+      { "item": "parmesan", "qty": 0.25, "unit": "cup", "note": "grated", "optional": true }
+    ],
+    "steps": [
+      "Mix the yeast with ¾ cup warm water and stand a few minutes.",
+      "Mix in 1 cup flour, the oil, sugar and salt to a smooth batter, then add the remaining flour and water to make a slightly sticky dough. Knead until springy.",
+      "Leave to rise in an oiled bowl until doubled, then punch down.",
+      "Heat the oven to 220°C. Press the dough into an oiled deep pizza tin (dusted with cornmeal) and up the sides.",
+      "Spread with sauce, add any toppings, then cover with mozzarella and parmesan, leaving the edge bare.",
+      "Bake 25 to 30 minutes until the crust and cheese are golden. Cut into 8 wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Deep Dish Pizza", "url": "https://en.wikibooks.org/wiki/Cookbook:Deep_Dish_Pizza", "revision": 4614747, "extra": "Romano left out" }
   }
 ]
