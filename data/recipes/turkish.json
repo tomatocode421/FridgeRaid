@@ -292,5 +292,88 @@
       "Brush the tops with butter and bake for about 15 minutes until golden."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Börek (Turkish Filled Pastries)", "url": "https://en.wikibooks.org/wiki/Cookbook:B%C3%B6rek_(Turkish_Filled_Pastries)", "revision": 4620487, "extra": "Simple white cheese filling written in, and baking chosen over frying" }
+  },
+  {
+    "id": "homemade-doner-kebab-wb", "name": "Homemade Döner Kebab",
+    "description": "Peppery spiced mince slow-baked into a loaf, shaved thin and stuffed into pita with salad and garlic yoghurt.",
+    "cuisine": "Turkish", "mealType": ["dinner", "lunch"], "servings": 10, "prepMins": 20, "cookMins": 240, "difficulty": "easy", "spice": 1, "emoji": "🥙",
+    "tip": "Squeeze out as much air as you can when shaping. That gives the classic dense, sliceable texture.",
+    "tags": ["takeaway-at-home", "party", "batch-cook"], "diet": [],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 2, "unit": "kg" },
+      { "item": "salt", "qty": 4, "unit": "tsp", "note": "or chicken salt" },
+      { "item": "black-pepper", "qty": 6, "unit": "tsp" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "chopped" },
+      { "item": "chilli-powder", "qty": 1, "unit": "pinch", "optional": true },
+      { "item": "pita-bread", "qty": 10, "unit": "whole" },
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "shredded" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "sliced" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "sliced" }
+    ],
+    "steps": [
+      "Mix the mince, salt and pepper and knead hard to drive out the air.",
+      "Shape into a tight loaf and wrap in at least three layers of foil.",
+      "Bake at 100°C for 4 hours (even if you halve the recipe).",
+      "Cool a little, unwrap and shave into thin slices.",
+      "Stir the garlic and a pinch of salt and chilli into the yoghurt. Stuff warm pita with meat, salad and sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Döner Kebab", "url": "https://en.wikibooks.org/wiki/Cookbook:D%C3%B6ner_Kebab", "revision": 4534304, "extra": "Salt reduced; garlic yoghurt simplified" }
+  },
+  {
+    "id": "breakfast-durum-wb", "name": "Breakfast Dürüm Wrap",
+    "description": "A toasted flatbread wrapped around a mushroom-spinach omelette, crispy potato, onion and steak.",
+    "cuisine": "Turkish", "mealType": ["breakfast"], "servings": 1, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🌯",
+    "tip": "Rinse the grated potato twice in hot water and squeeze dry for the crispiest result.",
+    "tags": ["brunch", "leftovers"], "diet": [],
+    "ingredients": [
+      { "item": "tortillas", "qty": 1, "unit": "whole", "note": "large, or lavash" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "grated" },
+      { "item": "butter", "qty": 4, "unit": "tbsp" },
+      { "item": "mushrooms", "qty": 0.5, "unit": "cup", "note": "thinly sliced" },
+      { "item": "spinach", "qty": 1, "unit": "handful" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "large" },
+      { "item": "milk", "qty": 1, "unit": "tbsp" },
+      { "item": "tasty-cheese", "qty": 0.25, "unit": "cup", "note": "grated" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "diced" },
+      { "item": "beef-rump", "qty": 5, "unit": "slice", "note": "cooked, thin" },
+      { "item": "salt", "qty": 2, "unit": "pinch" },
+      { "item": "paprika", "qty": 2, "unit": "pinch" },
+      { "item": "ground-cumin", "qty": 1, "unit": "pinch" },
+      { "item": "chilli-powder", "qty": 1, "unit": "pinch" },
+      { "item": "black-pepper", "qty": 2, "unit": "pinch" }
+    ],
+    "steps": [
+      "Brush the flatbread with water and toast in a dry pan until browned at the edges.",
+      "Soak the grated potato in hot water for 3 minutes, drain, repeat, then squeeze dry.",
+      "Sauté the mushrooms in 1 tbsp butter, add the spinach to wilt, then pour over the eggs whisked with milk and the seasonings. Sprinkle with cheese, fold and slide out.",
+      "Heat the remaining butter on high and fry the potato, onion and steak until crisp and browned.",
+      "Lay everything on the flatbread and roll up tightly."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Breakfast Dürüm", "url": "https://en.wikibooks.org/wiki/Cookbook:Breakfast_D%C3%BCr%C3%BCm", "revision": 4639030, "extra": "Nutmeg left out" }
+  },
+  {
+    "id": "turkish-delight-wb", "name": "Turkish Delight (Lokum)",
+    "description": "Soft, chewy rose-scented cubes of sugar jelly dusted with icing sugar, with pistachios if you like.",
+    "cuisine": "Turkish", "mealType": ["dessert", "snack"], "servings": 24, "prepMins": 10, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🍬",
+    "tip": "A sugar thermometer helps: you want firm-ball stage, 120°C.",
+    "tags": ["christmas", "party"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 2, "unit": "cup" },
+      { "item": "cornflour", "qty": 0.5, "unit": "cup", "note": "plus extra for dusting" },
+      { "item": "water", "qty": 1.5, "unit": "cup" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced, in place of cream of tartar" },
+      { "item": "rose-water", "qty": 2, "unit": "tbsp" },
+      { "item": "pistachios", "qty": 0.5, "unit": "cup", "note": "toasted and chopped", "optional": true },
+      { "item": "icing-sugar", "qty": 0.5, "unit": "cup", "note": "for dusting" }
+    ],
+    "steps": [
+      "Boil the sugar, 1 cup water, lemon juice and rose water over medium-low heat for 20 to 30 minutes until it reaches 120°C.",
+      "Mix the cornflour with ½ cup hot water and slowly stir into the syrup.",
+      "Keep stirring on low heat until thick and turning clearer. Stir in the pistachios.",
+      "Pour into an oiled tin and leave to set.",
+      "Cut into cubes and roll in icing sugar mixed with a little cornflour. Store airtight at room temperature."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Turkish Delight", "url": "https://en.wikibooks.org/wiki/Cookbook:Turkish_Delight", "revision": 4587329, "extra": "Lemon juice used in place of cream of tartar" }
   }
 ]

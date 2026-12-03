@@ -424,5 +424,66 @@
       "Season with palm sugar, fish sauce and tamarind to taste. Serve with rice."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pineapple Curry", "url": "https://en.wikibooks.org/wiki/Cookbook:Pineapple_Curry", "revision": 4541099 }
+  },
+  {
+    "id": "khao-pad-gai-wb", "name": "Khao Pad Gai (Thai Chicken Fried Rice)",
+    "description": "Wok-fried jasmine rice with chicken, egg, onion, tomato and coriander, seasoned with fish sauce.",
+    "cuisine": "Thai", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍚",
+    "tip": "Cold, day-old rice is the key. Serve with cucumber, lime and chilli fish sauce on the side.",
+    "tags": ["quick", "leftovers", "stir-fry"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp", "note": "peanut oil if you have it" },
+      { "item": "chicken-breast", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "white-rice", "qty": 4, "unit": "cup", "note": "cooked jasmine, refrigerated overnight" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "in strips" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "in strips" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "thinly sliced" },
+      { "item": "coriander", "qty": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "fish-sauce", "qty": 1.5, "unit": "tbsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "palm-sugar", "qty": 1, "unit": "tbsp", "note": "or white sugar" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced and fried" },
+      { "item": "cucumber", "qty": 0.5, "unit": "whole", "note": "sliced, to serve" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "wedges, to serve" }
+    ],
+    "steps": [
+      "Have everything ready by the stove. Heat the oil in a wok until almost smoking.",
+      "Stir-fry the chicken until it starts to brown, push it aside and scramble the eggs, then mix together.",
+      "Add the rice and onion and toss hard, breaking up clumps, until hot.",
+      "Add the fish sauce, soy, sugar and tomato and toss, then the spring onion, coriander and fried garlic.",
+      "Serve with cucumber and lime wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Khao Pad Gai (Thai Chicken Fried Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Khao_Pad_Gai_(Thai_Chicken_Fried_Rice)", "revision": 4605286, "extra": "Salt and MSG left out" }
+  },
+  {
+    "id": "pattaya-fried-rice-wb", "name": "Khao Pad Pattaya (Fried Rice in an Omelette)",
+    "description": "Chicken fried rice with peas, carrot and chilli, wrapped up in a thin omelette parcel.",
+    "cuisine": "Thai", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 15, "difficulty": "medium", "spice": 2, "emoji": "🍳",
+    "tip": "Day-old rice fries best.",
+    "tags": ["leftovers", "quick"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "eschalot", "qty": 2, "unit": "whole", "note": "finely sliced" },
+      { "item": "chicken-breast", "qty": 2, "unit": "whole", "note": "in small pieces" },
+      { "item": "frozen-peas", "qty": 1, "unit": "cup" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "cooked" },
+      { "item": "tomato-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "fish-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" }
+    ],
+    "steps": [
+      "Fry the garlic and eschalots in 2 tbsp oil until golden.",
+      "Add the chicken, carrot, peas and chilli and stir-fry 2 minutes.",
+      "Add the rice, fish sauce, tomato sauce and pepper and toss until hot. Stir in the spring onion.",
+      "Beat the eggs and cook a thin omelette in the remaining oil.",
+      "Pile the rice in the middle, fold the omelette edges over to make a parcel and flip onto a plate."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pattaya Fried Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:Pattaya_Fried_Rice", "revision": 4517690, "extra": "Salt reduced (fish sauce is salty)" }
   }
 ]

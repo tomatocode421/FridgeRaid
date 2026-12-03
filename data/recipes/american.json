@@ -588,5 +588,1299 @@
       "Bake 25 to 30 minutes until the crust and cheese are golden. Cut into 8 wedges."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Deep Dish Pizza", "url": "https://en.wikibooks.org/wiki/Cookbook:Deep_Dish_Pizza", "revision": 4614747, "extra": "Romano left out" }
+  },
+  {
+    "id": "pecan-pie-wb", "name": "Pecan Pie",
+    "description": "A buttery crust filled with a gooey brown-sugar custard and plenty of toasted pecans.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 45, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Toasting the pecans first makes a big difference. Let it cool fully so it slices cleanly.",
+    "tags": ["christmas", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup", "note": "for the crust" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tsp" },
+      { "item": "butter", "qty": 250, "unit": "g", "note": "165 g cold for the crust, 85 g for the filling" },
+      { "item": "water", "qty": 0.5, "unit": "cup", "note": "iced" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup", "note": "dark, packed" },
+      { "item": "golden-syrup", "qty": 0.75, "unit": "cup", "note": "or light corn syrup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tbsp" },
+      { "item": "pecans", "qty": 2, "unit": "cup" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "large" }
+    ],
+    "steps": [
+      "Toast the pecans at 175°C for 10 minutes, cool and chop coarsely.",
+      "For the crust, rub the cold butter into the flour, 1 tsp salt and the sugar until pea-sized, then add iced water until it comes together. Chill 30 minutes, roll out and line a 23 cm pie dish. Chill again.",
+      "Melt 85 g butter with the brown sugar and ½ tsp salt, then stir in the syrup and vanilla. Cool slightly and whisk in the eggs.",
+      "Scatter the pecans in the crust and pour over the filling.",
+      "Bake at 175°C for 50 to 60 minutes until set with a slight wobble. Cool completely before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pecan Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Pecan_Pie", "revision": 4603932, "extra": "All-butter crust; bourbon left out; golden syrup offered for corn syrup" }
+  },
+  {
+    "id": "classic-french-toast-wb", "name": "Classic French Toast",
+    "description": "Bread soaked in vanilla-cinnamon custard and fried golden in butter.",
+    "cuisine": "American", "mealType": ["breakfast"], "servings": 2, "prepMins": 5, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Slightly stale, thick bread soaks up the custard without falling apart.",
+    "tags": ["brunch", "quick", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "white-bread", "qty": 4, "unit": "slice", "note": "thick" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "maple-syrup", "qty": 3, "unit": "tbsp", "note": "to serve" },
+      { "item": "strawberries", "qty": 1, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Whisk the eggs, milk, vanilla, cinnamon, sugar and salt until smooth.",
+      "Heat a frying pan over medium-low and melt some butter.",
+      "Dip each slice in the egg mix just long enough to soak in a little.",
+      "Fry, turning once, until golden on both sides and cooked through.",
+      "Serve with maple syrup and berries."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "French Toast", "url": "https://en.wikibooks.org/wiki/Cookbook:French_Toast", "revision": 4655023 }
+  },
+  {
+    "id": "three-sisters-stew-wb", "name": "Three Sisters Stew",
+    "description": "A Native American-inspired stew of roast pumpkin, beans and corn with tomato, chilli, cumin and oregano.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 75, "difficulty": "easy", "spice": 1, "emoji": "🎃",
+    "tip": "Even better made a couple of hours ahead and reheated.",
+    "tags": ["vegan", "comfort", "make-ahead"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "pumpkin", "qty": 1, "unit": "kg", "note": "or butternut" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-capsicum", "qty": 0.5, "unit": "whole", "note": "in thin strips" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "diced" },
+      { "item": "canned-kidney-beans", "qty": 1, "unit": "can", "note": "or pinto beans, drained" },
+      { "item": "corn", "qty": 2, "unit": "cup", "note": "kernels" },
+      { "item": "vegetable-stock", "qty": 1, "unit": "cup" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "seeded and minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "coriander", "qty": 3, "unit": "tbsp", "note": "minced" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Halve and seed the pumpkin, cover with foil and roast cut-side up 40 to 50 minutes until just tender. Scoop out and dice.",
+      "Soften the onion in the oil, then add the garlic until golden.",
+      "Add the pumpkin and everything else except the coriander. Bring to a simmer.",
+      "Cover and simmer gently 20 to 25 minutes until all the vegetables are tender. Season.",
+      "Stir in the coriander just before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Three Sisters Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Three_Sisters_Stew", "revision": 4520342 }
+  },
+  {
+    "id": "new-mexico-chili-verde-wb", "name": "New Mexico Green Chile Stew",
+    "description": "Pork mince and green chillies simmered with tomatoes, cumin, coriander and oregano, thickened with a browned roux.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 2, "emoji": "🌶️",
+    "tip": "Roast the green chillies first for a smoky flavour. Serve with warm tortillas.",
+    "tags": ["comfort", "spicy", "one-pot"], "diet": [],
+    "ingredients": [
+      { "item": "green-capsicum", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole", "note": "large, mild, chopped" },
+      { "item": "water", "qty": 5, "unit": "cup" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "chicken-stock", "qty": 2, "unit": "tbsp", "note": "powder, or swap some water for stock" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tbsp" },
+      { "item": "pork-mince", "qty": 225, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "butter", "qty": 6, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 0.33, "unit": "cup" }
+    ],
+    "steps": [
+      "Simmer the capsicums, chillies, water, tomatoes, stock, oregano, cumin and coriander until the peppers are tender.",
+      "Meanwhile brown the pork with the onion about 10 minutes. Drain and add to the pot. Simmer 20 minutes.",
+      "Melt the butter over medium-low heat, add the flour and cook, stirring, until it browns, about 2 minutes.",
+      "Stir the roux into the stew and keep stirring until thickened to your liking."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "New Mexico Chili Verde", "url": "https://en.wikibooks.org/wiki/Cookbook:New_Mexico_Chili_Verde", "revision": 4518787 }
+  },
+  {
+    "id": "maple-cornbread-wb", "name": "Sweet Maple Cornbread",
+    "description": "A tender, cakey cornbread sweetened with maple syrup and brown sugar.",
+    "cuisine": "American", "mealType": ["side", "baking"], "servings": 9, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🌽",
+    "tip": "Perfect with chilli or barbecue. Warm it and add butter.",
+    "tags": ["bbq", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "polenta", "qty": 1, "unit": "cup", "note": "fine cornmeal" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup", "note": "about" },
+      { "item": "baking-powder", "qty": 1.5, "unit": "tsp" },
+      { "item": "maple-syrup", "qty": 0.5, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "butter", "qty": 125, "unit": "g", "note": "softened" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C and grease a 20 cm square tin.",
+      "Lightly beat the eggs and mix in the butter, then the sugar, maple syrup and salt.",
+      "Mix the cornmeal and baking powder and stir into the wet mix.",
+      "Add flour gradually until you have a soft cake-batter texture.",
+      "Pour into the tin and bake 15 to 25 minutes until golden and a skewer comes out clean."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sweet Cornbread", "url": "https://en.wikibooks.org/wiki/Cookbook:Sweet_Cornbread", "revision": 4523493 }
+  },
+  {
+    "id": "banana-choc-chip-muffins-wb", "name": "Banana Choc Chip Muffins",
+    "description": "Moist banana muffins with a little wholemeal flour and plenty of chocolate chips.",
+    "cuisine": "American", "mealType": ["baking", "breakfast", "snack"], "servings": 12, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🧁",
+    "tip": "Use very spotty bananas for the best flavour, and don't overmix.",
+    "tags": ["lunchbox", "kid-friendly", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "wholemeal-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.25, "unit": "cup" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "baking-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "banana", "qty": 2, "unit": "whole", "note": "very ripe, mashed (1 cup)" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "buttermilk", "qty": 0.25, "unit": "cup" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "melted" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup", "note": "light" },
+      { "item": "milk-chocolate", "qty": 1, "unit": "cup", "note": "chips" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and line a 12-hole muffin tin.",
+      "Whisk the flours, sugars, bicarb, baking powder and salt.",
+      "Whisk the banana, egg, vanilla, buttermilk, butter and oil.",
+      "Stir the dry into the wet until just combined, then fold in the chocolate chips.",
+      "Fill the cases ⅔ full and bake about 20 minutes until a skewer comes out clean."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Banana Chocolate Chip Muffins", "url": "https://en.wikibooks.org/wiki/Cookbook:Banana_Chocolate_Chip_Muffins", "revision": 4582841, "extra": "Brand-specific flours and sugars simplified" }
+  },
+  {
+    "id": "chocolate-swirl-cheesecake-wb", "name": "Chocolate Swirl Cheesecake",
+    "description": "A baked brown-sugar cheesecake swirled with dark chocolate on a chocolate crumb base, topped with chocolate sour cream.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 12, "prepMins": 25, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🍰",
+    "tip": "Cover with foil after 30 minutes to stop the top cracking. Make a day ahead.",
+    "tags": ["celebration", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 5, "unit": "tbsp", "note": "melted" },
+      { "item": "plain-sweet-biscuits", "qty": 2, "unit": "cup", "note": "chocolate biscuit crumbs" },
+      { "item": "cream-cheese", "qty": 705, "unit": "g", "note": "room temperature" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup", "note": "packed" },
+      { "item": "eggs", "qty": 5, "unit": "whole" },
+      { "item": "dark-chocolate", "qty": 365, "unit": "g", "note": "semi-sweet, melted (215 g swirl, 150 g topping)" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 150°C. Mix the crumbs and butter and press into a 23 cm springform tin.",
+      "Beat the sugar and eggs, then slowly beat in the cream cheese until smooth.",
+      "Spoon half into the crust. Stir 215 g melted chocolate into the rest, drizzle over and swirl with a spoon.",
+      "Bake 50 minutes, covering with foil after 30. Cool completely, then chill at least 2 hours.",
+      "Mix the remaining melted chocolate with the sour cream and spread over the top."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Cheesecake", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Cheesecake", "revision": 4516815 }
+  },
+  {
+    "id": "banana-cream-pie-wb", "name": "Banana Cream Pie",
+    "description": "A crisp pastry shell layered with sliced bananas and silky vanilla custard, topped with whipped cream.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 8, "prepMins": 30, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Dip the banana slices in lemon juice so they stay bright.",
+    "tags": ["retro", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 1, "unit": "sheet", "note": "or shortcrust, blind-baked" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "plain-flour", "qty": 6, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "milk", "qty": 600, "unit": "ml" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp", "note": "divided" },
+      { "item": "banana", "qty": 4, "unit": "whole", "note": "ripe" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (¼ cup)" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "icing-sugar", "qty": 1.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Line a 23 cm pie dish with pastry and blind-bake until golden. Cool.",
+      "Whisk the sugar, flour, salt and milk in a heatproof bowl over simmering water and stir until thickened, then cook covered 10 minutes.",
+      "Temper the beaten egg with a little hot custard, stir it all back in and cook 2 minutes. Off the heat, stir in the butter and ½ tsp vanilla.",
+      "Slice two bananas, dip in lemon juice and lay in the shell. Pour over half the custard, repeat with the remaining bananas and custard. Chill.",
+      "Whip the cream with the icing sugar and remaining vanilla and spread over the top."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Banana Cream Pie I", "url": "https://en.wikibooks.org/wiki/Cookbook:Banana_Cream_Pie_I", "revision": 4587269, "extra": "Ready-made pastry offered" }
+  },
+  {
+    "id": "molasses-hermits-wb", "name": "Hermits (Spiced Molasses Raisin Bars)",
+    "description": "Chewy New England spice bars with molasses, ginger, cinnamon and raisins, baked in strips and sliced.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 16, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Pull them out while still soft in the middle. They get chewier as they cool.",
+    "tags": ["lunchbox", "christmas"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "sultanas", "qty": 0.66, "unit": "cup", "note": "raisins" },
+      { "item": "brown-sugar", "qty": 0.66, "unit": "cup", "note": "dark, packed" },
+      { "item": "ginger", "qty": 2.5, "unit": "tsp", "note": "ground" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 1, "unit": "tsp", "note": "or ground cloves" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "molasses", "qty": 0.5, "unit": "cup" },
+      { "item": "butter", "qty": 6, "unit": "tbsp", "note": "melted" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and line a tray.",
+      "Stir the flour, raisins, sugar, spices, baking powder and salt together, breaking up any sugar lumps.",
+      "Stir in the molasses, butter, vanilla and egg.",
+      "Shape into two 15 × 7 cm strips on the tray, well apart.",
+      "Bake 12 to 15 minutes. Cool completely, then cut into 4 cm bars."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hermits", "url": "https://en.wikibooks.org/wiki/Cookbook:Hermits", "revision": 4517016 }
+  },
+  {
+    "id": "lemon-pound-cake-wb", "name": "Lemon Pound Cake",
+    "description": "A buttery, close-crumbed loaf cake full of lemon zest, with an optional tangy lemon glaze.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 10, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍋",
+    "tip": "Brush the glaze over while the cake is still warm so it soaks in.",
+    "tags": ["morning-tea", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1.5, "unit": "cup", "note": "cake flour if you have it, plus extra for the tin" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 240, "unit": "g", "note": "melted, plus extra for the tin" },
+      { "item": "white-sugar", "qty": 1.75, "unit": "cup", "note": "1¼ cups for the cake, ½ cup for the glaze" },
+      { "item": "lemon", "qty": 3, "unit": "whole", "note": "zested and juiced" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "vanilla-extract", "qty": 1.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C. Butter and flour a 23 × 13 cm loaf tin.",
+      "Whisk the flour, baking powder and salt.",
+      "Blend the sugar and zest, then add 2 tsp lemon juice, the eggs and vanilla, and drizzle in the melted butter.",
+      "Sift the flour over in three lots, whisking gently. Pour into the tin.",
+      "Bake 15 minutes, then 160°C for about 35 minutes until golden. Cool 10 minutes, turn out, and brush with the remaining lemon juice simmered with ½ cup sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lemon Pound Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Lemon_Pound_Cake", "revision": 4517066 }
+  },
+  {
+    "id": "hot-bacon-potato-salad-wb", "name": "Warm Bacon Potato Salad",
+    "description": "Tender potatoes and crispy bacon tossed in a tangy, sweet boiled vinegar dressing with egg and parsley.",
+    "cuisine": "American", "mealType": ["side"], "servings": 6, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "Good warm or at room temperature. Great at a barbecue.",
+    "tags": ["bbq", "picnic", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "bacon", "qty": 6, "unit": "slice" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, finely chopped (in place of celery seed)" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "hard-boiled" },
+      { "item": "plain-flour", "qty": 0.25, "unit": "cup" },
+      { "item": "white-vinegar", "qty": 0.5, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "parsley", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "paprika", "qty": 1, "unit": "pinch" }
+    ],
+    "steps": [
+      "Fry the bacon until crisp and chop.",
+      "Boil the potatoes until just tender, cut into chunks and cool to room temperature.",
+      "Mix the flour, celery, parsley, onion, salt and pepper.",
+      "Bring the water, vinegar and sugar to the boil, whisk in the flour mixture and stir until thick.",
+      "Toss with the potatoes and bacon, fold in the broken-up eggs and sprinkle with paprika."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Salad", "revision": 4525019, "extra": "Fresh celery used in place of celery seed" }
+  },
+  {
+    "id": "fried-apple-hand-pies-wb", "name": "Fried Apple Hand Pies",
+    "description": "Spiced stewed apple sealed in soft dough half-moons, fried golden and dusted with icing sugar.",
+    "cuisine": "American", "mealType": ["dessert", "snack"], "servings": 10, "prepMins": 40, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Cool the filling completely before filling so the dough doesn't go soft.",
+    "tags": ["fried", "retro"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "apple", "qty": 2, "unit": "cup", "note": "peeled and chopped" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "juiced, in place of apple juice (½ cup)" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.5, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.75, "unit": "tsp" },
+      { "item": "butter", "qty": 70, "unit": "g", "note": "or shortening" },
+      { "item": "milk", "qty": 0.75, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten with 1 tsp water" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "l", "note": "for frying" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Boil the apple, sugar, juice and spices, then cover and simmer 30 minutes, stirring. Cool completely.",
+      "Rub the butter into the flour, baking powder and salt, then mix in the milk and knead 10 to 20 times.",
+      "Roll 1 cm thick and cut 12 cm circles.",
+      "Spoon filling onto each, brush the edges with egg, fold over and seal with a fork.",
+      "Fry in 175°C oil until golden on both sides, drain and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fried Apple Pies", "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Apple_Pies", "revision": 4587196, "extra": "Butter offered for shortening; orange juice for apple juice" }
+  },
+  {
+    "id": "oat-choc-chip-cookies-wb", "name": "Big-Batch Oat Choc Chip Cookies",
+    "description": "Chewy brown-sugar oat cookies packed with chocolate chips. Makes a huge batch for sharing.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 60, "prepMins": 20, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Keep adding oats until the dough is stiff and almost crumbly. Freeze balls of dough to bake later.",
+    "tags": ["lunchbox", "party", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 340, "unit": "g", "note": "softened" },
+      { "item": "brown-sugar", "qty": 450, "unit": "g" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "bicarb-soda", "qty": 2, "unit": "tsp" },
+      { "item": "milk-chocolate", "qty": 340, "unit": "g", "note": "semi-sweet chips" },
+      { "item": "rolled-oats", "qty": 8, "unit": "cup", "note": "about" }
+    ],
+    "steps": [
+      "Cream the butter and both sugars until smooth.",
+      "Beat in the water, eggs and vanilla.",
+      "Sift in the flour and bicarb and mix to a dough.",
+      "Stir in the chocolate chips and 6 cups oats, then more oats until stiff.",
+      "Roll into balls on lined trays and bake at 175°C for about 10 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Oatmeal Chocolate Chip Cookies II", "url": "https://en.wikibooks.org/wiki/Cookbook:Oatmeal_Chocolate_Chip_Cookies_II", "revision": 4524796 }
+  },
+  {
+    "id": "spiced-pumpkin-bread-wb", "name": "Spiced Pumpkin Bread",
+    "description": "A moist, warmly spiced loaf of pumpkin purée, cinnamon, nutmeg and chopped nuts.",
+    "cuisine": "American", "mealType": ["baking", "breakfast"], "servings": 16, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🎃",
+    "tip": "Makes two loaves. Freeze one for later.",
+    "tags": ["morning-tea", "freezer-friendly"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "cup" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "beaten" },
+      { "item": "pumpkin", "qty": 425, "unit": "g", "note": "roasted and puréed" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "baking-powder", "qty": 0.75, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp", "note": "or ground cloves" },
+      { "item": "ground-nutmeg", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 0.75, "unit": "tsp" },
+      { "item": "walnuts", "qty": 0.5, "unit": "cup", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and grease two loaf tins.",
+      "Beat the sugar and oil, then the eggs and pumpkin.",
+      "Mix in the flour, then the raising agents, spices, salt and nuts.",
+      "Divide between the tins.",
+      "Bake 40 to 45 minutes until a skewer comes out clean. Cool before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pumpkin Bread III", "url": "https://en.wikibooks.org/wiki/Cookbook:Pumpkin_Bread_III", "revision": 4517192 }
+  },
+  {
+    "id": "creamy-tomato-bean-soup-wb", "name": "Creamy Tomato and White Bean Soup",
+    "description": "A quick, velvety tomato soup blended with white beans, garlic, sage and cream cheese, finished with fresh basil.",
+    "cuisine": "American", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍅",
+    "tip": "The beans make it thick and filling. Perfect with a toasted cheese sandwich.",
+    "tags": ["soup", "quick", "pantry"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "roughly chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "canned-cannellini", "qty": 1, "unit": "can", "note": "with liquid" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "halved" },
+      { "item": "dried-oregano", "qty": 0.5, "unit": "tsp" },
+      { "item": "basil", "qty": 15, "unit": "whole", "note": "leaves, torn (plus 2 sage leaves if you have them)" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can" },
+      { "item": "tomato-paste", "qty": 170, "unit": "g" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "pinch" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "cream-cheese", "qty": 225, "unit": "g" }
+    ],
+    "steps": [
+      "Soften the onion in the oil with salt and pepper for 2 minutes.",
+      "Add the beans and their liquid, garlic and oregano (and sage) and simmer 3 to 5 minutes.",
+      "Add the tomatoes, paste, chilli and water and simmer 5 to 10 minutes.",
+      "Off the heat, stir in the cream cheese, cool 1 to 2 minutes, then blend until smooth.",
+      "Serve topped with torn basil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Creamy Tomato and Bean Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Creamy_Tomato_and_Bean_Soup", "revision": 4571234 }
+  },
+  {
+    "id": "chicken-and-dumplings-wb", "name": "Chicken and Dumplings",
+    "description": "A Southern comfort classic: chicken and vegetables in thyme-scented stock, topped with fluffy steamed dumplings.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Keep the lid on for the last 15 minutes so the dumplings steam and puff up.",
+    "tags": ["comfort", "leftovers", "one-pot"], "diet": [],
+    "ingredients": [
+      { "item": "chicken-stock", "qty": 2, "unit": "l" },
+      { "item": "chicken-breast", "qty": 1, "unit": "kg", "note": "cooked, bite-sized" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, chopped" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "plain-flour", "qty": 150, "unit": "g", "note": "for the dumplings" },
+      { "item": "baking-powder", "qty": 1.5, "unit": "tsp" },
+      { "item": "butter", "qty": 20, "unit": "g" },
+      { "item": "milk", "qty": 150, "unit": "ml" }
+    ],
+    "steps": [
+      "Put all the stew ingredients in a big pot and bring to the boil, then simmer.",
+      "Mix the flour, baking powder and ½ tsp salt and rub in the butter until grainy.",
+      "Stir in the milk just until it comes together.",
+      "Drop spoonfuls of dough onto the simmering stew.",
+      "Simmer 5 minutes uncovered, then 15 to 20 minutes with the lid on."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken and Dumplings", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_and_Dumplings", "revision": 4581551 }
+  },
+  {
+    "id": "chicken-jambalaya-wb", "name": "Easy Chicken Jambalaya",
+    "description": "A one-pan Louisiana rice dish with chicken, tomatoes, celery and a punchy herb and cumin blend.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🍛",
+    "tip": "Perfect for leftover roast chicken or turkey. Add sliced chorizo for extra kick.",
+    "tags": ["one-pot", "leftovers", "quick"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp", "note": "or basil" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1.5, "unit": "tsp" },
+      { "item": "celery", "qty": 0.33, "unit": "cup", "note": "chopped" },
+      { "item": "butter", "qty": 0.5, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "white-rice", "qty": 0.66, "unit": "cup", "note": "long-grain" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "cup" },
+      { "item": "chicken-breast", "qty": 2, "unit": "cup", "note": "cooked and chopped" },
+      { "item": "mushrooms", "qty": 100, "unit": "g", "note": "sliced", "optional": true }
+    ],
+    "steps": [
+      "Mix the salt, oregano, thyme and cumin.",
+      "Soften the celery in the butter in a wide lidded pan without browning.",
+      "Add everything else and bring to the boil.",
+      "Cover and simmer about 20 minutes until the rice has soaked up the liquid. Remove the bay leaf."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Jambalaya I", "url": "https://en.wikibooks.org/wiki/Cookbook:Jambalaya_I", "revision": 4610544, "extra": "Oregano used in place of savory and basil" }
+  },
+  {
+    "id": "key-lime-pie-wb", "name": "Key Lime Meringue Pie",
+    "description": "A tangy, creamy lime filling in a biscuit crust, topped with toasted meringue peaks.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 8, "prepMins": 25, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Regular limes work fine if you can't find Key limes.",
+    "tags": ["summer", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-sweet-biscuits", "qty": 250, "unit": "g", "note": "crushed, for the base" },
+      { "item": "butter", "qty": 100, "unit": "g", "note": "melted, for the base" },
+      { "item": "sweetened-condensed-milk", "qty": 1, "unit": "can" },
+      { "item": "lime", "qty": 4, "unit": "whole", "note": "juiced (½ cup)" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated" },
+      { "item": "caster-sugar", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the biscuit crumbs and butter, press into a 23 cm pie dish and bake at 180°C for 8 minutes.",
+      "Beat the condensed milk, lime juice and yolks and pour into the crust. Bake 8 minutes.",
+      "Meanwhile whip the whites to soft peaks, then gradually beat in the sugar until stiff and glossy.",
+      "Spoon the meringue over the hot pie, making peaks.",
+      "Bake 10 to 15 minutes until golden. Cool, then chill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Key Lime Meringue Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Key_Lime_Meringue_Pie", "revision": 4629295, "extra": "Biscuit crust written in" }
+  },
+  {
+    "id": "molasses-cookies-wb", "name": "Soft Molasses Cookies",
+    "description": "Dark, soft, gently spiced cookies made with molasses, cinnamon and ginger.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 36, "prepMins": 20, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Chill the dough for an hour so it's easy to handle. Press walnuts or raisins on top.",
+    "tags": ["christmas", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-vinegar", "qty": 0.5, "unit": "tbsp" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "or shortening" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "molasses", "qty": 1, "unit": "cup" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup", "note": "about" },
+      { "item": "bicarb-soda", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "ginger", "qty": 0.25, "unit": "tsp", "note": "ground" }
+    ],
+    "steps": [
+      "Stir the vinegar into the milk. Mix the bicarb, spices and 2½ cups flour.",
+      "Cream the sugar and butter, then beat in the molasses and egg.",
+      "Mix in the dry ingredients and milk alternately, then add more flour until the dough is soft but manageable.",
+      "Chill at least 1 hour.",
+      "Scoop onto lined trays, flatten with a sugared glass and bake at 190°C for 8 to 10 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Molasses Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Molasses_Cookies", "revision": 4517104 }
+  },
+  {
+    "id": "lemon-meringue-pie-wb", "name": "Lemon Meringue Pie",
+    "description": "A crisp pastry shell filled with zesty lemon curd and piled with golden meringue.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 40, "cookMins": 35, "difficulty": "medium", "spice": 0, "emoji": "🍋",
+    "tip": "Spread the meringue right to the pastry edge so it doesn't shrink.",
+    "tags": ["celebration", "retro"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 1, "unit": "sheet", "note": "or shortcrust, blind-baked" },
+      { "item": "water", "qty": 1.5, "unit": "cup", "note": "cold" },
+      { "item": "white-sugar", "qty": 1.4, "unit": "cup", "note": "1 cup for the filling, 6 tbsp for the meringue" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp" },
+      { "item": "cornflour", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "juiced (½ cup) and zested" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated" }
+    ],
+    "steps": [
+      "Line a 23 cm pie dish with pastry and blind-bake until golden. Cool.",
+      "Whisk the water, 1 cup sugar, flour, cornflour, salt, lemon juice and zest in a pan until smooth, then cook over medium heat, stirring, until simmering. Stir in the butter.",
+      "Whisk a little hot mixture into the yolks, then pour it all back and simmer 2 minutes, stirring, until thick. Pour into the shell.",
+      "Whip the whites to foamy, then gradually beat in 6 tbsp sugar until stiff. Spread over the filling, sealing to the edge.",
+      "Bake at 180°C for 10 to 12 minutes until golden. Cool completely before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lemon Meringue Pie (American)", "url": "https://en.wikibooks.org/wiki/Cookbook:Lemon_Meringue_Pie_(American)", "revision": 4587268, "extra": "Ready-made pastry used; turmeric and cream of tartar left out" }
+  },
+  {
+    "id": "oatmeal-stout-brownies-wb", "name": "Stout Cheesecake Brownies",
+    "description": "Fudgy dark chocolate brownies made with stout and swirled with a vanilla cream cheese layer.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 24, "prepMins": 25, "cookMins": 35, "difficulty": "medium", "spice": 0, "emoji": "🍫",
+    "tip": "The batter looks thin before baking. That's normal.",
+    "tags": ["party", "game-day"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "cocoa-powder", "qty": 0.75, "unit": "cup" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "butter", "qty": 85, "unit": "g" },
+      { "item": "dark-chocolate", "qty": 225, "unit": "g", "note": "chopped" },
+      { "item": "milk-chocolate", "qty": 150, "unit": "g", "note": "or white chocolate chips" },
+      { "item": "eggs", "qty": 5, "unit": "whole", "note": "large" },
+      { "item": "caster-sugar", "qty": 1.8, "unit": "cup", "note": "1½ cups for the brownie, ⅓ cup for the topping" },
+      { "item": "beer", "qty": 300, "unit": "ml", "note": "oatmeal stout" },
+      { "item": "cream-cheese", "qty": 225, "unit": "g", "note": "softened" },
+      { "item": "vanilla-extract", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and line a 23 × 33 cm tin.",
+      "Whisk the flour, cocoa and salt. Gently melt the butter, dark chocolate and white chocolate together.",
+      "Beat 4 eggs and 1½ cups sugar until fluffy, beat in the chocolate, then the flour mix, then whisk in the stout. Pour into the tin.",
+      "Beat the cream cheese with ⅓ cup sugar, the vanilla and remaining egg. Dollop over the batter and swirl with a knife.",
+      "Bake 30 to 35 minutes. Cool fully before cutting."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Oatmeal Stout Brownies", "url": "https://en.wikibooks.org/wiki/Cookbook:Oatmeal_Stout_Brownies", "revision": 4587455, "extra": "Extra chocolate chips left out" }
+  },
+  {
+    "id": "cioppino-wb", "name": "Cioppino (San Francisco Seafood Stew)",
+    "description": "A big pot of mussels, scallops and white fish in a fennel, tomato and white wine broth.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 50, "difficulty": "medium", "spice": 1, "emoji": "🦐",
+    "tip": "Mop it up with chewy sourdough. Add crab or prawns if you like.",
+    "tags": ["seafood", "date-night", "weekend"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "fennel", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "stalks, chopped" },
+      { "item": "eschalot", "qty": 3, "unit": "whole", "note": "chopped" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "finely chopped" },
+      { "item": "chilli-flakes", "qty": 0.75, "unit": "tsp" },
+      { "item": "tomato-paste", "qty": 170, "unit": "g" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can", "note": "diced" },
+      { "item": "white-wine", "qty": 1.5, "unit": "cup" },
+      { "item": "water", "qty": 5, "unit": "cup" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "mussels", "qty": 900, "unit": "g", "note": "scrubbed" },
+      { "item": "scallops", "qty": 450, "unit": "g" },
+      { "item": "white-fish", "qty": 680, "unit": "g", "note": "firm, in chunks" },
+      { "item": "sourdough-bread", "qty": 1, "unit": "whole", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Heat the oil in a very large pot and sauté the fennel, onion, eschalots and salt until translucent.",
+      "Add the garlic and chilli for 2 minutes, then stir in the tomato paste.",
+      "Add the tomatoes, wine, water, celery and bay leaf, cover and simmer 30 minutes.",
+      "Add the mussels and cook 5 minutes until they start to open.",
+      "Add the scallops and fish and simmer gently about 10 minutes until just cooked. Discard any closed mussels and serve with bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cioppino (Italian Seafood Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cioppino_(Italian_Seafood_Stew)", "revision": 4630394, "extra": "Crab left out" }
+  },
+  {
+    "id": "crispy-french-fries-wb", "name": "Crispy Homemade Chips",
+    "description": "Thin-cut potatoes parboiled, dried and deep-fried until golden and crunchy.",
+    "cuisine": "American", "mealType": ["side", "snack"], "servings": 4, "prepMins": 20, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🍟",
+    "tip": "Floury potatoes like Russet or Maris Piper give the fluffiest insides. Dry them well before frying.",
+    "tags": ["fried", "kid-friendly", "budget"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg", "note": "floury" },
+      { "item": "vegetable-oil", "qty": 1.5, "unit": "l", "note": "for frying" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Peel the potatoes and cut into thin chips. Rinse well to wash off the starch.",
+      "Simmer in water for about 10 to 15 minutes until just tender. Drain and dry thoroughly.",
+      "Deep-fry at 175°C for 4 to 5 minutes until golden and crisp.",
+      "Drain on paper towel and shake with salt."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "French Fries", "url": "https://en.wikibooks.org/wiki/Cookbook:French_Fries", "revision": 4523449 }
+  },
+  {
+    "id": "new-york-cheesecake-wb", "name": "New York Cheesecake",
+    "description": "A tall, dense and creamy baked cheesecake with lemon and vanilla on a buttery biscuit base.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 12, "prepMins": 30, "cookMins": 90, "difficulty": "medium", "spice": 0, "emoji": "🍰",
+    "tip": "Have everything at room temperature and don't overbeat, or it cracks.",
+    "tags": ["celebration", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-sweet-biscuits", "qty": 140, "unit": "g", "note": "digestives, crushed" },
+      { "item": "white-sugar", "qty": 2, "unit": "cup", "note": "3 tbsp for the base, 1¾ cups for the filling" },
+      { "item": "butter", "qty": 4, "unit": "tbsp", "note": "melted" },
+      { "item": "cream-cheese", "qty": 1.1, "unit": "kg", "note": "softened" },
+      { "item": "cornflour", "qty": 1, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zested" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 7, "unit": "whole", "note": "5 whole and 2 yolks, large" },
+      { "item": "thickened-cream", "qty": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the crumbs, 3 tbsp sugar and butter and press into a buttered 25 cm springform tin. Chill 1 hour.",
+      "Heat the oven to 245°C. Mix the remaining sugar with the flour and cornflour.",
+      "Beat the cream cheese with the sugar mix, zest and vanilla until smooth, then the eggs and yolks one at a time, gently. Stir in the cream.",
+      "Pour onto the base and set on a tray. Bake 15 minutes, then 110°C for 1 hour, then 120°C for 15 minutes.",
+      "Cool, then chill at least a few hours before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "New York Cheesecake", "url": "https://en.wikibooks.org/wiki/Cookbook:New_York_Cheesecake", "revision": 4517122 }
+  },
+  {
+    "id": "french-dip-sandwich-wb", "name": "French Dip (Beef au Jus Sandwich)",
+    "description": "Slow-cooked shredded beef piled into crusty rolls with a bowl of rich onion broth for dunking.",
+    "cuisine": "American", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 10, "cookMins": 360, "difficulty": "easy", "spice": 0, "emoji": "🥖",
+    "tip": "Dip as you go so the bread stays crisp.",
+    "tags": ["slow", "game-day", "family"], "diet": [],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "beef-chuck", "qty": 1.2, "unit": "kg" },
+      { "item": "beef-stock", "qty": 4, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "sliced, in place of tinned onion soup" },
+      { "item": "butter", "qty": 125, "unit": "g" },
+      { "item": "beer", "qty": 375, "unit": "ml", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "baguette", "qty": 2, "unit": "whole", "note": "or 6 crusty rolls" }
+    ],
+    "steps": [
+      "Dust the beef with the seasoned flour.",
+      "Put everything except the bread in a slow cooker.",
+      "Cook on low at least 6 hours until the beef falls apart.",
+      "Shred the beef and pile into split rolls.",
+      "Serve with bowls of the hot cooking juices for dipping."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Au Jus Sandwich", "url": "https://en.wikibooks.org/wiki/Cookbook:Au_Jus_Sandwich", "revision": 4518226, "extra": "Fresh onions and stock used in place of tinned soup and consommé; butter halved" }
+  },
+  {
+    "id": "banana-pudding-wb", "name": "Southern Banana Pudding",
+    "description": "Layers of vanilla custard, sliced banana and soft biscuits under a toasted meringue.",
+    "cuisine": "American", "mealType": ["dessert"], "servings": 6, "prepMins": 30, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🍌",
+    "tip": "Best after a few hours in the fridge, when the biscuits soften into the custard.",
+    "tags": ["family", "retro"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 1.1, "unit": "cup", "note": "1 cup for the custard, 2 tbsp for the meringue" },
+      { "item": "butter", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated" },
+      { "item": "cornflour", "qty": 2, "unit": "tbsp" },
+      { "item": "savoiardi", "qty": 18, "unit": "whole", "note": "or vanilla wafers" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (¼ cup)" },
+      { "item": "banana", "qty": 2, "unit": "whole", "note": "ripe" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Heat the milk, 1 cup sugar, butter, salt and vanilla until the butter melts.",
+      "Temper the yolks with a little hot milk, then whisk into the pan. Mix the cornflour with 2 tbsp cold water, whisk in and stir until thick.",
+      "Whip the whites with 2 tbsp sugar to stiff peaks.",
+      "In a baking dish layer biscuits, half the lemon juice, half the custard and half the sliced bananas. Repeat.",
+      "Top with meringue and coconut and bake at 180°C for 10 to 15 minutes until golden. Chill before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Banana Pudding", "url": "https://en.wikibooks.org/wiki/Cookbook:Banana_Pudding", "revision": 4523329, "extra": "Baking step written in for the meringue" }
+  },
+  {
+    "id": "chocolate-crinkles-wb", "name": "Chocolate Crinkle Cookies",
+    "description": "Fudgy chocolate cookies rolled in icing sugar that crack into snowy crinkles as they bake.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 48, "prepMins": 20, "cookMins": 12, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Chill the dough well, or it's too sticky to roll.",
+    "tags": ["christmas", "kid-friendly"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "dark-chocolate", "qty": 115, "unit": "g", "note": "unsweetened or 85%, melted" },
+      { "item": "white-sugar", "qty": 2, "unit": "cup" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "icing-sugar", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the oil, chocolate and sugar, then beat in the eggs one at a time and the vanilla.",
+      "Stir in the flour, baking powder and salt.",
+      "Chill several hours or overnight.",
+      "Heat the oven to 175°C. Roll teaspoonfuls in icing sugar, shape into balls and space 5 cm apart on greased trays.",
+      "Bake 10 to 12 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Crinkles", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Crinkles", "revision": 4516826 }
+  },
+  {
+    "id": "raspberry-almond-bars-wb", "name": "Raspberry Almond Shortbread Bars",
+    "description": "A tender almond-maple shortbread base with jammy raspberry filling and a crumbly almond topping.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 16, "prepMins": 25, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍓",
+    "tip": "Naturally gluten-free and dairy-free. Cool completely before cutting.",
+    "tags": ["lunchbox", "morning-tea", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "almond-meal", "qty": 2, "unit": "cup" },
+      { "item": "coconut-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "maple-syrup", "qty": 0.5, "unit": "cup", "note": "⅓ cup for the base, 2 tbsp for the jam" },
+      { "item": "frozen-berries", "qty": 2, "unit": "cup", "note": "raspberries" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "tapioca-flour", "qty": 1, "unit": "tsp" },
+      { "item": "almonds", "qty": 0.25, "unit": "cup", "note": "chopped" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Mix the almond meal, coconut oil, salt, 1 tsp vanilla and ⅓ cup maple syrup into a crumbly dough. Set a quarter aside.",
+      "Press the rest into a lined 20 cm tin, prick and bake 15 minutes.",
+      "Cook the raspberries with 2 tbsp maple syrup for 5 minutes, then add the lemon juice, remaining vanilla and tapioca and cook until thick. Cool.",
+      "Spread the jam over the base, crumble over the reserved dough mixed with the chopped almonds.",
+      "Bake 15 to 20 minutes until golden. Cool completely, then slice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Raspberry Almond Shortbread Bars", "url": "https://en.wikibooks.org/wiki/Cookbook:Raspberry_Almond_Shortbread_Bars", "revision": 4618210, "extra": "Chia seeds left out" }
+  },
+  {
+    "id": "tomato-beef-stew-wb", "name": "Old-Fashioned Tomato Beef Stew",
+    "description": "Floured beef browned and simmered in tomato juice and stock with potatoes, carrots, celery and herbs.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Stir often near the end so it doesn't catch on the bottom.",
+    "tags": ["comfort", "batch-cook", "winter"], "diet": [],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 900, "unit": "g", "note": "in 2.5 cm chunks" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp", "note": "or half marjoram" },
+      { "item": "canned-tomatoes", "qty": 3, "unit": "can", "note": "blended, or 1.4 l tomato juice" },
+      { "item": "beef-stock", "qty": 1.25, "unit": "cup", "note": "double strength" },
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "large" },
+      { "item": "carrot", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "celery", "qty": 4, "unit": "whole", "note": "stalks" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Shake the beef in a bag with the flour to coat.",
+      "Brown it in the oil in batches in a wide pot.",
+      "Return all the beef with the herbs, tomatoes and stock. Cover and simmer at least 1 hour, stirring often.",
+      "Add the carrots in beef-sized chunks and simmer a bit more, then the potatoes and celery.",
+      "Cook until everything is soft but not falling apart. Remove the bay leaf and season."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Beef Stew I", "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_Stew_I", "revision": 4518573 }
+  },
+  {
+    "id": "chewy-ginger-cookies-wb", "name": "Chewy Ginger Molasses Cookies",
+    "description": "Soft, crackly-topped cookies with molasses, ginger, cinnamon and a sugar crust.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 48, "prepMins": 20, "cookMins": 11, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Pull them out when the cracks still look slightly underdone. They firm up as they cool.",
+    "tags": ["christmas", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 180, "unit": "g", "note": "softened" },
+      { "item": "brown-sugar", "qty": 2, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "molasses", "qty": 0.25, "unit": "cup" },
+      { "item": "bicarb-soda", "qty": 2, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2.5, "unit": "cup" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "ground" },
+      { "item": "ground-allspice", "qty": 1, "unit": "tsp", "note": "or ground cloves" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 0.25, "unit": "cup", "note": "for rolling" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C.",
+      "Cream the butter and brown sugar, beat in the egg, then the molasses.",
+      "Mix the bicarb, flour, spices and salt and stir into the wet mix.",
+      "Roll into 2.5 cm balls, roll in sugar and space 4 cm apart on greased trays. Don't flatten.",
+      "Bake about 11 minutes until cracked but still soft in the cracks. Cool on the tray."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chewy Ginger Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Chewy_Ginger_Cookies", "revision": 4683838 }
+  },
+  {
+    "id": "baked-ziti-wb", "name": "Baked Ziti",
+    "description": "Pasta tossed in marinara with herby ricotta and mozzarella, topped with Parmesan and crumbs and baked until bubbling.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "Assemble ahead and bake when you're ready. Add browned sausage for a meaty version.",
+    "tags": ["family", "make-ahead", "meat-free"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "short-pasta", "qty": 450, "unit": "g", "note": "ziti or penne" },
+      { "item": "canned-tomatoes", "qty": 1.5, "unit": "cup", "note": "or marinara sauce" },
+      { "item": "mozzarella", "qty": 450, "unit": "g", "note": "grated" },
+      { "item": "ricotta", "qty": 225, "unit": "g" },
+      { "item": "parmesan", "qty": 110, "unit": "g", "note": "grated" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "basil", "qty": 3, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "parsley", "qty": 3, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "breadcrumbs", "qty": 0.5, "unit": "cup" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "pinch", "optional": true },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 220°C and oil a large baking dish.",
+      "Mix the ricotta, egg, herbs and half the mozzarella and Parmesan. Season.",
+      "Cook the pasta until al dente and drain.",
+      "Toss with the sauce and chilli, then fold in the ricotta mix and spread in the dish.",
+      "Top with the remaining cheeses and the breadcrumbs. Bake 20 minutes until golden and bubbling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baked Ziti", "url": "https://en.wikibooks.org/wiki/Cookbook:Baked_Ziti", "revision": 4605227, "extra": "Dried oregano used" }
+  },
+  {
+    "id": "rich-walnut-brownies-wb", "name": "Rich Walnut Brownies",
+    "description": "Dense, fudgy chocolate brownies loaded with chunky walnuts.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 24, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "They're done when they pull away from the sides of the tin. Don't overbake.",
+    "tags": ["party", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dark-chocolate", "qty": 110, "unit": "g", "note": "unsweetened or 85%" },
+      { "item": "butter", "qty": 160, "unit": "g" },
+      { "item": "white-sugar", "qty": 2, "unit": "cup" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 1.25, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "walnuts", "qty": 1, "unit": "cup", "note": "coarsely chopped" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and line a 33 × 23 cm tin.",
+      "Melt the chocolate and butter together over low heat. Take off the heat.",
+      "Mix in the sugar, eggs and vanilla.",
+      "Stir in the flour, baking powder and salt, then the walnuts.",
+      "Spread in the tin and bake about 30 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rich Brownies", "url": "https://en.wikibooks.org/wiki/Cookbook:Rich_Brownies", "revision": 4587287 }
+  },
+  {
+    "id": "fresh-peach-pie-wb", "name": "Fresh Peach Pie",
+    "description": "Juicy sliced peaches with cinnamon and a hint of almond in a flaky double-crust pie.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 45, "cookMins": 55, "difficulty": "medium", "spice": 0, "emoji": "🍑",
+    "tip": "Starting hot then lowering the heat crisps the base before the filling bubbles.",
+    "tags": ["summer", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3, "unit": "cup", "note": "plus 2 tbsp for the filling" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup", "note": "1 tbsp for the crust, the rest for the filling" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "butter", "qty": 280, "unit": "g", "note": "250 g cold for the crust, 30 g for the filling" },
+      { "item": "water", "qty": 0.33, "unit": "cup", "note": "iced" },
+      { "item": "white-vinegar", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "peaches", "qty": 1, "unit": "kg", "note": "ripe, peeled and sliced" },
+      { "item": "lemon", "qty": 0.25, "unit": "whole", "note": "juiced (1 tsp)" },
+      { "item": "vanilla-extract", "qty": 0.25, "unit": "tsp", "note": "or almond extract" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Rub the cold butter into the flour, 1 tbsp sugar and 1 tsp salt until crumbly. Beat the water, vinegar and egg and cut in to make a dough. Chill 30 minutes.",
+      "Roll out half and line a 23 cm pie dish.",
+      "Heat the oven to 230°C. Toss the fruit with the lemon and extract, then with the remaining sugar, 2 tbsp flour, cinnamon and ½ tsp salt.",
+      "Pile into the crust, dot with butter, and cover with the rolled top crust. Crimp and cut steam vents.",
+      "Bake 15 minutes, then 175°C for 35 to 40 minutes until golden and bubbling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Peach Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Peach_Pie", "revision": 4541041, "extra": "Butter used in place of shortening; quantities scaled to one pie" }
+  },
+  {
+    "id": "brined-barbecue-chicken-wb", "name": "Brined Barbecue Chicken",
+    "description": "Chicken pieces brined, rubbed with smoky paprika and herbs, and grilled with a honey tomato glaze.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 40, "difficulty": "medium", "spice": 2, "emoji": "🍗",
+    "tip": "Brining keeps the meat juicy. Don't go longer than 2 hours or it gets too salty.",
+    "tags": ["bbq", "marinate", "summer"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 6, "unit": "whole", "note": "plus 2 thighs and 2 breasts" },
+      { "item": "salt", "qty": 1, "unit": "cup", "note": "for the brine" },
+      { "item": "water", "qty": 1, "unit": "l" },
+      { "item": "brown-sugar", "qty": 0.6, "unit": "cup", "note": "½ cup for the brine, 2 tbsp for the rub" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "zested" },
+      { "item": "chicken-stock", "qty": 1, "unit": "l", "note": "salt-free" },
+      { "item": "tomato-paste", "qty": 1, "unit": "cup" },
+      { "item": "honey", "qty": 0.25, "unit": "cup" },
+      { "item": "apple-cider-vinegar", "qty": 0.25, "unit": "cup" },
+      { "item": "worcestershire-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "paprika", "qty": 2, "unit": "tbsp" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tbsp" },
+      { "item": "rosemary", "qty": 1.5, "unit": "tsp", "note": "dried" },
+      { "item": "dried-thyme", "qty": 1.5, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tbsp", "note": "cayenne, less if you like" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Stir the salt, ½ cup brown sugar, garlic and lemon zest into the water and stock. Brine the chicken in the fridge for 2 hours.",
+      "Boil the tomato paste, honey, vinegar and Worcestershire until reduced by half.",
+      "Rinse and dry the chicken, massage with the mixed rub ingredients and chill 30 minutes.",
+      "Grill over medium heat, turning often, brushing with sauce, until cooked through (75°C inside).",
+      "Rest 7 minutes under foil and serve with the remaining sauce, boiled again for 5 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Barbecue Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Barbecue_Chicken", "revision": 4511900, "extra": "Cayenne reduced" }
+  },
+  {
+    "id": "one-pan-wholemeal-choc-cake-wb", "name": "One-Pan Wholemeal Chocolate Nut Cake",
+    "description": "A super-simple chocolate cake mixed right in the tin, topped with chocolate chips and nuts.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 9, "prepMins": 10, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Only one tin to wash. Stir in some cream cheese for an extra-moist cake.",
+    "tags": ["family", "lunchbox", "quick"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "dark-chocolate", "qty": 55, "unit": "g", "note": "unsweetened or 85%" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup", "note": "or ½ cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "wholemeal-flour", "qty": 1.25, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 0.5, "unit": "tsp" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "milk-chocolate", "qty": 0.75, "unit": "cup", "note": "chips" },
+      { "item": "walnuts", "qty": 0.5, "unit": "cup", "note": "chopped" }
+    ],
+    "steps": [
+      "Put the oil and chocolate in a 20 cm square tin and warm in a 180°C oven until the chocolate melts.",
+      "Add the sugar, egg, flour, salt, bicarb, vanilla and water to the tin.",
+      "Beat with a fork about 2 minutes until smooth, scrape down the sides and level.",
+      "Scatter with chocolate chips and nuts.",
+      "Bake 30 to 40 minutes until a skewer comes out clean. Cool in the tin."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Whole-Wheat Chocolate Cake with Nuts", "url": "https://en.wikibooks.org/wiki/Cookbook:Whole-Wheat_Chocolate_Cake_with_Nuts", "revision": 4516887 }
+  },
+  {
+    "id": "three-mushroom-soup-wb", "name": "Three-Mushroom Soup with Sherry",
+    "description": "Portobello, shiitake and button mushrooms in a rich, velvety beef stock with a splash of sherry.",
+    "cuisine": "American", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍄",
+    "tip": "Use vegetable stock for a vegetarian version.",
+    "tags": ["soup", "winter", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "butter", "qty": 110, "unit": "g", "note": "divided" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup", "note": "divided" },
+      { "item": "beef-stock", "qty": 1.5, "unit": "l" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "mushrooms", "qty": 4, "unit": "cup", "note": "portobello and button, sliced" },
+      { "item": "dried-shiitake", "qty": 30, "unit": "g", "note": "soaked and sliced, or 2 cups fresh" },
+      { "item": "dry-sherry", "qty": 0.25, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Melt half the butter in a big pot, stir in half the flour and cook 5 minutes to a pale roux.",
+      "Slowly whisk in the stock, bring to the boil and simmer.",
+      "Melt the remaining butter with the oil in a frying pan and sauté all the mushrooms 5 to 10 minutes until tender.",
+      "Off the heat, toss the mushrooms with the remaining flour, then stir into the soup with the sherry.",
+      "Simmer 10 minutes, stirring, until slightly thickened. Season."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mushroom Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Mushroom_Soup", "revision": 4610476, "extra": "Halved" }
+  },
+  {
+    "id": "new-england-clam-chowder-wb", "name": "New England Clam Chowder",
+    "description": "A creamy, milky soup of tender clams, potato, onion and crisp salty pork.",
+    "cuisine": "American", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Don't let it boil after adding the milk. Serve with crackers.",
+    "tags": ["soup", "seafood", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "clams", "qty": 450, "unit": "g", "note": "tinned or frozen, minced, with their liquid" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "medium, diced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "boiling" },
+      { "item": "bacon", "qty": 85, "unit": "g", "note": "or salt pork, diced" },
+      { "item": "milk", "qty": 1.5, "unit": "l", "note": "scalded" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "crackers", "qty": 1, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Fry the bacon in a heavy pot until brown and crisp. Lift out.",
+      "Sauté the onion in the fat until light brown.",
+      "Stir in the flour, then slowly add the boiling water, salt, pepper and potato. Cover and simmer 10 minutes until tender.",
+      "Add the clams and their liquid.",
+      "Just before serving, stir in the hot milk and butter and heat through without boiling. Top with the bacon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "New England Clam Chowder", "url": "https://en.wikibooks.org/wiki/Cookbook:New_England_Clam_Chowder", "revision": 4523405, "extra": "Bacon offered for salt pork" }
+  },
+  {
+    "id": "crispy-gingerbread-cookies-wb", "name": "Crispy Gingerbread Cookies",
+    "description": "Thin, snappy gingerbread cut-outs made with molasses and warm spices, just right for decorating.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 40, "prepMins": 30, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "Chill the dough well so it rolls thin without sticking.",
+    "tags": ["christmas", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "brown-sugar", "qty": 0.66, "unit": "cup", "note": "light, packed" },
+      { "item": "molasses", "qty": 0.66, "unit": "cup" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "ground" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 1.5, "unit": "tsp" },
+      { "item": "butter", "qty": 150, "unit": "g" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" }
+    ],
+    "steps": [
+      "Bring the sugar, molasses, spices and salt to the boil in a large saucepan, then take off the heat.",
+      "Stir in the bicarb and butter until melted.",
+      "Quickly stir in the egg, then the flour, and mix well.",
+      "Chill several hours until firm.",
+      "Roll thin, cut shapes and bake at 170°C for about 15 minutes. Cool on racks."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Crispy Gingerbread Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Crispy_Gingerbread_Cookies", "revision": 4674781 }
+  },
+  {
+    "id": "creamy-potato-soup-wb", "name": "Creamy Potato and Carrot Soup",
+    "description": "A thick, homely soup of potatoes and carrots in a buttery onion and milk base with parsley and thyme.",
+    "cuisine": "American", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "Top with grated cheddar, crispy bacon or chives.",
+    "tags": ["soup", "budget", "comfort"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "peeled and diced" },
+      { "item": "milk", "qty": 3, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "vegetable-stock", "qty": 3, "unit": "cup", "note": "or chicken stock" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "parsley", "qty": 1, "unit": "tbsp", "note": "dried, or 3 tbsp fresh" },
+      { "item": "dried-thyme", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Cook the onion in the butter until tender.",
+      "Meanwhile boil the potatoes and carrots in the stock about 10 minutes until tender. Add the pepper.",
+      "Stir the flour into the onions to make a paste, then gradually stir in the milk over low heat until smooth and warm.",
+      "Add the potato mixture with its stock, then the parsley and thyme.",
+      "Heat through and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Soup", "revision": 4524034, "extra": "Stock used in place of bouillon cubes and water" }
+  },
+  {
+    "id": "classic-caesar-salad-wb", "name": "Simple Caesar Salad",
+    "description": "Crisp cos lettuce tossed in olive oil, vinegar, Worcestershire and soft egg with garlic croutons and Parmesan.",
+    "cuisine": "American", "mealType": ["lunch", "side"], "servings": 4, "prepMins": 15, "cookMins": 8, "difficulty": "easy", "spice": 0, "emoji": "🥗",
+    "tip": "Toss after each addition so every leaf gets coated.",
+    "tags": ["salad", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "lettuce", "qty": 1, "unit": "whole", "note": "cos (romaine), roughly chopped" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup", "note": "divided" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "red-wine-vinegar", "qty": 1, "unit": "tsp" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "soft-boiled" },
+      { "item": "sourdough-bread", "qty": 2, "unit": "slice", "note": "cubed, for croutons" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "crushed, for croutons" },
+      { "item": "parmesan", "qty": 0.25, "unit": "cup", "note": "shaved", "optional": true }
+    ],
+    "steps": [
+      "Fry the bread cubes in 2 tbsp oil with the garlic until golden and crisp.",
+      "Drizzle the lettuce with the remaining oil and toss.",
+      "Add the salt, pepper and vinegar, toss, then the Worcestershire, and toss again.",
+      "Crack in the soft-boiled eggs and toss to coat.",
+      "Top with croutons and Parmesan."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Caesar Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Caesar_Salad", "revision": 4518113, "extra": "Homemade croutons and Parmesan added" }
+  },
+  {
+    "id": "simple-coleslaw-wb", "name": "Simple Creamy Coleslaw",
+    "description": "Shredded cabbage and red onion in a tangy mayonnaise and cider vinegar dressing.",
+    "cuisine": "American", "mealType": ["side"], "servings": 8, "prepMins": 15, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🥬",
+    "tip": "Let it sit for a couple of hours so the flavours come together.",
+    "tags": ["bbq", "no-cook", "picnic"], "diet": ["vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "mayonnaise", "qty": 4, "unit": "tbsp", "note": "or 200 ml olive oil" },
+      { "item": "apple-cider-vinegar", "qty": 0.25, "unit": "cup", "optional": true },
+      { "item": "cabbage", "qty": 1, "unit": "whole", "note": "white" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix the vinegar into the mayonnaise.",
+      "Shred the cabbage as finely or coarsely as you like.",
+      "Toss the cabbage and onion with the dressing in a large bowl.",
+      "Leave at least 20 minutes (ideally a couple of hours) before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Coleslaw I", "url": "https://en.wikibooks.org/wiki/Cookbook:Coleslaw_I", "revision": 4630331 }
+  },
+  {
+    "id": "broccoli-bacon-salad-wb", "name": "Broccoli, Bacon and Raisin Salad",
+    "description": "Crunchy broccoli with crispy bacon, red onion, apple, raisins and pecans in a sweet-tangy dressing.",
+    "cuisine": "American", "mealType": ["side"], "servings": 8, "prepMins": 20, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥦",
+    "tip": "Best made the day before so the dressing soaks in.",
+    "tags": ["picnic", "make-ahead", "bbq"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "broccoli", "qty": 750, "unit": "g", "note": "florets" },
+      { "item": "bacon", "qty": 8, "unit": "slice", "note": "fried crisp and crumbled" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "apple", "qty": 1, "unit": "whole", "note": "chopped", "optional": true },
+      { "item": "sultanas", "qty": 1, "unit": "cup", "note": "plumped in boiling water" },
+      { "item": "mayonnaise", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "pecans", "qty": 0.5, "unit": "cup", "note": "or sunflower seeds" },
+      { "item": "apple-cider-vinegar", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Whisk the mayonnaise, sugar and vinegar.",
+      "Combine everything else in a large bowl.",
+      "Fold through the dressing.",
+      "Cover and refrigerate overnight before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Broccoli Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Broccoli_Salad", "revision": 4518111, "extra": "Sugar reduced" }
+  },
+  {
+    "id": "soft-hamburger-buns-wb", "name": "Soft Homemade Burger Buns",
+    "description": "Easy-to-remember buns: one of each of seven ingredients makes soft, golden rolls for burgers.",
+    "cuisine": "American", "mealType": ["baking", "side"], "servings": 8, "prepMins": 90, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍔",
+    "tip": "Brush with egg and scatter sesame seeds before baking for a classic look.",
+    "tags": ["bbq", "bread", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 450, "unit": "g", "note": "about" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "softened" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "warm" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Mix everything except the water, then add most of the water and knead until smooth and soft, adding a little flour if sticky.",
+      "Cover and rise somewhere warm until doubled, about 1 hour.",
+      "Divide into 8, shape into balls and flatten slightly on a lined tray.",
+      "Rise 30 minutes, then brush with water or egg and scatter with sesame seeds.",
+      "Bake at 200°C for 12 to 15 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hamburger Buns", "url": "https://en.wikibooks.org/wiki/Cookbook:Hamburger_Buns", "revision": 4658413 }
+  },
+  {
+    "id": "chicken-tetrazzini-wb", "name": "Chicken Tetrazzini",
+    "description": "A baked spaghetti casserole of shredded chicken, mushrooms and peas in a lemony Parmesan cream sauce.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "A great way to use up a store-bought roast chicken.",
+    "tags": ["family", "leftovers", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "salt", "qty": 1, "unit": "tbsp", "note": "for the pasta water" },
+      { "item": "butter", "qty": 6, "unit": "tbsp" },
+      { "item": "mushrooms", "qty": 225, "unit": "g", "note": "sliced" },
+      { "item": "brown-onion", "qty": 1, "unit": "cup", "note": "or eschalot, finely chopped" },
+      { "item": "thyme", "qty": 2, "unit": "tsp", "note": "leaves" },
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "roasted, meat shredded (4 cups)" },
+      { "item": "spaghetti", "qty": 340, "unit": "g" },
+      { "item": "plain-flour", "qty": 4, "unit": "tbsp" },
+      { "item": "chicken-stock", "qty": 2, "unit": "cup" },
+      { "item": "parmesan", "qty": 0.75, "unit": "cup", "note": "grated" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "frozen-peas", "qty": 2, "unit": "cup", "note": "thawed" },
+      { "item": "breadcrumbs", "qty": 0.5, "unit": "cup" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 230°C and grease a baking dish.",
+      "Sauté the mushrooms and onion in 2 tbsp butter until the liquid evaporates, add the thyme, salt and pepper and cook until browned. Set aside.",
+      "Cook the spaghetti in salted water until just al dente and drain.",
+      "Melt 4 tbsp butter, whisk in the flour, then gradually whisk in the stock and simmer until thick. Off the heat, stir in the Parmesan and lemon juice.",
+      "Toss everything together, spread in the dish, top with breadcrumbs and bake about 15 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Tetrazzini", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Tetrazzini", "revision": 4514949 }
+  },
+  {
+    "id": "texas-chili-wb", "name": "Texas Red Chili (Chili con Carne, No Beans)",
+    "description": "Chunks of beef slow-simmered with chillies, cumin, oregano and garlic, thickened with a little cornmeal.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 180, "difficulty": "medium", "spice": 3, "emoji": "🌶️",
+    "tip": "Real Texas chili has no beans or tomatoes. Taste often near the end and adjust the heat.",
+    "tags": ["slow", "spicy", "game-day"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1.3, "unit": "kg", "note": "in 2 cm cubes" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "chilli-powder", "qty": 3, "unit": "tbsp", "note": "or 4 dried chillies, soaked and blended" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "or 1 tsp cayenne" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "chopped" },
+      { "item": "polenta", "qty": 2, "unit": "tbsp", "note": "or masa harina" },
+      { "item": "water", "qty": 1, "unit": "l", "note": "as needed" }
+    ],
+    "steps": [
+      "Sear the beef in the oil until lightly browned.",
+      "Put the beef in a heavy pot with the chilli and just enough water to stop it catching. Bring to the boil, cover and simmer 1 hour.",
+      "Add the oregano, cumin, salt, chilli and garlic and simmer another hour with the lid on, adding a little water if needed.",
+      "Skim off the fat.",
+      "Stir in the cornmeal and simmer 30 minutes more until thick and the beef is tender. Taste and adjust."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Original Texas-Style Chili", "url": "https://en.wikibooks.org/wiki/Cookbook:Original_Texas-Style_Chili", "revision": 4518786, "extra": "Suet left out; chilli powder offered for whole chilli pods" }
+  },
+  {
+    "id": "pan-seared-steak-wb", "name": "Pan-Seared Steak",
+    "description": "A simple salt-and-pepper crusted steak seared hot in a heavy pan and finished in the oven.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 2, "prepMins": 30, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥩",
+    "tip": "Open a window. It gets smoky. Rest the steak as long as you cooked it.",
+    "tags": ["quick", "date-night"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-scotch-fillet", "qty": 2, "unit": "whole", "note": "steaks, about 3 cm thick" },
+      { "item": "salt", "qty": 1, "unit": "tsp", "note": "coarse" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "coarsely ground" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Bring the steaks to room temperature and pat dry.",
+      "Coat lightly with oil and rub both sides with the ground salt and pepper.",
+      "Heat the oven as high as your pan can handle, and heat an ovenproof pan on the stove until very hot.",
+      "Sear the steaks 2 to 3 minutes each side, then transfer the pan to the oven for 2 to 4 minutes.",
+      "Rest on a warm plate for 5 minutes before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pan-fried Beef Steak", "url": "https://en.wikibooks.org/wiki/Cookbook:Pan-fried_Beef_Steak", "revision": 4620645 }
+  },
+  {
+    "id": "sausage-ricotta-lasagne-wb", "name": "Sausage and Ricotta Lasagne",
+    "description": "An Italian-American lasagne with a long-simmered sausage and beef tomato sauce, ricotta and sliced mozzarella.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 10, "prepMins": 40, "cookMins": 150, "difficulty": "medium", "spice": 0, "emoji": "🍝",
+    "tip": "The sauce takes time but freezes well, so make double.",
+    "tags": ["family", "celebration", "make-ahead"], "diet": [],
+    "ingredients": [
+      { "item": "sausages", "qty": 450, "unit": "g", "note": "sweet Italian, skins removed" },
+      { "item": "beef-mince", "qty": 230, "unit": "g" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "basil", "qty": 1.5, "unit": "tsp", "note": "dried" },
+      { "item": "fennel", "qty": 0.5, "unit": "tsp", "note": "seeds" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "chopped, divided" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "kg", "note": "whole" },
+      { "item": "tomato-paste", "qty": 340, "unit": "g" },
+      { "item": "water", "qty": 0.5, "unit": "cup" },
+      { "item": "ricotta", "qty": 600, "unit": "g" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "lasagne-sheets", "qty": 450, "unit": "g" },
+      { "item": "mozzarella", "qty": 450, "unit": "g", "note": "thinly sliced" },
+      { "item": "parmesan", "qty": 3, "unit": "tbsp", "note": "grated" }
+    ],
+    "steps": [
+      "Brown the sausage and mince with the onion and garlic. Add the sugar, most of the salt, basil, fennel, pepper and half the parsley.",
+      "Add the tomatoes, paste and water, mashing the tomatoes, then cover and simmer 1½ hours, stirring now and then.",
+      "Mix the ricotta, egg, remaining parsley and a little salt.",
+      "In a 33 × 23 cm dish layer sauce, pasta, half the ricotta, a third of the mozzarella; repeat, then finish with pasta, sauce, mozzarella and Parmesan.",
+      "Bake covered at 180°C for 45 minutes, uncover for 15 minutes, then rest 15 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ricotta Lasagne", "url": "https://en.wikibooks.org/wiki/Cookbook:Ricotta_Lasagne", "revision": 4605247, "extra": "Sugar and salt reduced; standard oven temperature" }
   }
 ]

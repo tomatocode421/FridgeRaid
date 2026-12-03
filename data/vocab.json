@@ -4,7 +4,7 @@
     "Thai", "Vietnamese", "Middle Eastern", "Greek", "French", "American", "African",
     "Caribbean", "South American", "Spanish", "British", "German", "Malaysian",
     "Indonesian", "Filipino", "Sri Lankan", "Turkish", "Pacific Islander", "Eastern European",
-    "Austrian", "Persian", "Pakistani", "Irish", "Portuguese", "Fusion"
+    "Austrian", "Persian", "Pakistani", "Irish", "Portuguese", "Nordic", "Canadian", "Dutch & Belgian", "Swiss", "Nepali", "Fusion"
   ],
   "mealTypes": ["breakfast", "lunch", "dinner", "snack", "side", "dessert", "baking", "drink"],
   "difficulties": ["easy", "medium", "hard"],

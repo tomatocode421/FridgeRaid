@@ -473,5 +473,62 @@
       "Boil the water and remaining sugar for 10 minutes, cool, stir in 2 tablespoons lemon juice and brush over the pastry before serving."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Galaktoboureko (Greek Semolina Custard Pastry)", "url": "https://en.wikibooks.org/wiki/Cookbook:Galaktoboureko_(Greek_Semolina_Custard_Pastry)", "revision": 4587377 }
+  },
+  {
+    "id": "kotopoulo-kapama-wb", "name": "Kotopoulo Kapama (Greek Cinnamon Chicken)",
+    "description": "Chicken slow-braised in a rich tomato and red wine sauce with cinnamon, cloves and bay, served over pasta.",
+    "cuisine": "Greek", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🍗",
+    "tip": "Cook low and slow without stirring too much so the chicken stays in pieces. Top with grated kefalotyri or Parmesan.",
+    "tags": ["slow", "sunday", "comfort"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 4, "unit": "whole", "note": "or 4 bone-in pieces" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "finely chopped" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "cinnamon-sticks", "qty": 1, "unit": "whole" },
+      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
+      { "item": "parsley", "qty": 0.5, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "red-wine", "qty": 0.5, "unit": "cup" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "thickly sliced" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, in thin strips" },
+      { "item": "ground-allspice", "qty": 0.25, "unit": "tsp", "note": "or ground cloves" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Brown the onion well in the oil.",
+      "Add the chicken, bay leaves and cinnamon and brown the chicken thoroughly on all sides.",
+      "Add the tomatoes, garlic, wine, tomato paste and a little water and bring to a simmer.",
+      "Add the parsley, celery, carrot and cloves and just enough water to cover.",
+      "Cook very gently for about 2 hours, without much stirring. Season and serve with thin pasta."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cinnamon-braised Chicken (Kotopoulo Kapama)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cinnamon-braised_Chicken_(Kotopoulo_Kapama)", "revision": 4507907 }
+  },
+  {
+    "id": "walnut-baklava-wb", "name": "Walnut Baklava",
+    "description": "Crisp layers of buttered filo and cinnamon walnuts, drenched in lemon-vanilla syrup.",
+    "cuisine": "Greek", "mealType": ["dessert", "baking"], "servings": 30, "prepMins": 45, "cookMins": 90, "difficulty": "medium", "spice": 0, "emoji": "🍯",
+    "tip": "Pour cool syrup over hot baklava so it soaks in and stays crisp.",
+    "tags": ["celebration", "make-ahead", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "filo-pastry", "qty": 450, "unit": "g" },
+      { "item": "walnuts", "qty": 4, "unit": "cup", "note": "coarsely chopped" },
+      { "item": "white-sugar", "qty": 3.5, "unit": "cup", "note": "½ cup for the nuts, 3 cups for the syrup" },
+      { "item": "ground-allspice", "qty": 0.25, "unit": "tsp", "note": "or ground cloves" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 340, "unit": "g", "note": "melted" },
+      { "item": "water", "qty": 2.5, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (3 tsp)" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix the walnuts, cinnamon, allspice and ½ cup sugar.",
+      "Brush a 36 × 27 cm tin with butter. Lay in 5 sheets of filo, brushing each with butter.",
+      "Sprinkle with nut mixture, add 2 buttered sheets, more nuts, and repeat until the nuts are used. Finish with 6 buttered sheets.",
+      "Cut into diamonds and bake at 150°C for about 1½ hours until lightly golden.",
+      "Boil the water, 3 cups sugar, lemon juice and vanilla 10 minutes, cool, and pour over the hot baklava."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baklava I", "url": "https://en.wikibooks.org/wiki/Cookbook:Baklava_I", "revision": 4617976 }
   }
 ]

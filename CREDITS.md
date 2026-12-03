@@ -14,7 +14,7 @@ to its original Wikibooks page, and the in-app **Credits** page lists them all.
 
 ## Photos
 
-Photos in `images/recipes/` come from [Wikimedia Commons](https://commons.wikimedia.org/), plus 103 Creative Commons photos from Flickr found through [Openverse](https://openverse.org/) (some are non-commercial or no-derivatives licences, which suit this free personal app). Each photo's
+Photos in `images/recipes/` come from [Wikimedia Commons](https://commons.wikimedia.org/), plus 301 Creative Commons photos from Flickr found through [Openverse](https://openverse.org/) (some are non-commercial or no-derivatives licences, which suit this free personal app). Each photo's
 photographer, licence and original page are recorded in `data/photos.json` and shown under the photo in the app.
 The photos were resized for phones; otherwise they are unchanged.
 

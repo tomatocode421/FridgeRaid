@@ -389,5 +389,179 @@
       "Bake for 15 to 20 minutes until golden. Cool, rolling in icing sugar if you like."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Polvorones (Spanish Shortbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Polvorones_(Spanish_Shortbread)", "revision": 4517181, "extra": "Butter offered for margarine; icing sugar finish added" }
+  },
+  {
+    "id": "paella-de-marisco-wb", "name": "Paella de Marisco (Seafood Paella)",
+    "description": "Saffron rice cooked in a rich seafood broth with prawns, squid and mussels, with a crispy golden base.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 50, "difficulty": "hard", "spice": 0, "emoji": "🥘",
+    "tip": "Don't stir once the rice is in. Let the bottom toast into the prized socarrat.",
+    "tags": ["seafood", "weekend", "party"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "squid", "qty": 400, "unit": "g", "note": "diced" },
+      { "item": "prawns", "qty": 400, "unit": "g", "note": "shelled (keep the heads and shells for the broth)" },
+      { "item": "mussels", "qty": 12, "unit": "whole", "note": "scrubbed" },
+      { "item": "tomato", "qty": 400, "unit": "g", "note": "grated" },
+      { "item": "garlic", "qty": 5, "unit": "clove" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "quartered, for the broth" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "saffron", "qty": 1, "unit": "pinch" },
+      { "item": "arborio-rice", "qty": 400, "unit": "g", "note": "or Spanish paella rice" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "wedges, to serve" }
+    ],
+    "steps": [
+      "Simmer the prawn heads and shells, onion, bay leaf and 2 garlic cloves in 2 litres water for 30 minutes. Strain and keep hot.",
+      "Heat the oil in a wide paella pan. Sear the prawns briefly and set aside.",
+      "Fry the squid until golden, then add the remaining garlic, the tomato and paprika and cook until jammy.",
+      "Pour in about 1.2 litres hot broth with the saffron and salt and bring to the boil. Scatter the rice evenly and don't stir again.",
+      "Simmer hard 10 minutes, then lower the heat, tuck in the mussels and prawns and cook 8 to 10 minutes more until the liquid is absorbed.",
+      "Turn the heat up for a minute to crisp the base, then rest under a clean tea towel for 5 minutes. Serve with lemon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Paella de Marisco", "url": "https://en.wikibooks.org/wiki/Cookbook:Paella_de_Marisco", "revision": 4630321, "extra": "Simplified for a home stove; Norway lobsters and crab left out" }
+  },
+  {
+    "id": "paella-valenciana-wb", "name": "Paella Valenciana (Chicken and Bean Paella)",
+    "description": "The original Valencian paella: chicken, green beans and white beans with saffron, paprika and rosemary.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🥘",
+    "tip": "Rabbit is traditional alongside the chicken, if you can get it.",
+    "tags": ["weekend", "party", "one-pan"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "in pieces (or half rabbit)" },
+      { "item": "salt", "qty": 4, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 8, "unit": "tbsp" },
+      { "item": "green-beans", "qty": 125, "unit": "g", "note": "flat or runner beans" },
+      { "item": "canned-cannellini", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp" },
+      { "item": "tomato", "qty": 500, "unit": "g", "note": "grated" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "water", "qty": 2, "unit": "l" },
+      { "item": "saffron", "qty": 10, "unit": "pinch", "note": "8–10 threads" },
+      { "item": "arborio-rice", "qty": 400, "unit": "g", "note": "or Valencian rice" },
+      { "item": "rosemary", "qty": 2, "unit": "sprig" }
+    ],
+    "steps": [
+      "Heat the oil in a wide paella pan, season the chicken with salt and brown it slowly all over.",
+      "Add the green beans and garlic and fry a few minutes, then make a space in the middle, add the paprika and tomato and cook until jammy.",
+      "Pour in the water, add the saffron and white beans and simmer 30 minutes. Taste for salt.",
+      "Scatter the rice evenly and don't stir again. Cook on high 10 minutes, then lower for 8 to 10 minutes until the liquid is gone. Lay the rosemary on top for the last few minutes.",
+      "Crisp the base for a minute over high heat, then rest 5 minutes under a tea towel."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Paella Valenciana", "url": "https://en.wikibooks.org/wiki/Cookbook:Paella_Valenciana", "revision": 4540448, "extra": "Snails left out; method simplified" }
+  },
+  {
+    "id": "arroz-negro-wb", "name": "Arroz Negro (Black Squid Rice)",
+    "description": "A dramatic Valencian rice dish coloured jet black with squid ink, cooked with squid, garlic and green capsicum.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🦑",
+    "tip": "Squid ink comes in little sachets at fishmongers. Serve with garlicky aioli.",
+    "tags": ["seafood", "date-night"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "squid", "qty": 700, "unit": "g", "note": "diced" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "minced" },
+      { "item": "arborio-rice", "qty": 2, "unit": "cup", "note": "or Valencian rice" },
+      { "item": "squid-ink", "qty": 3, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 1.25, "unit": "l", "note": "or fish stock" }
+    ],
+    "steps": [
+      "Heat the oil in a wide pan and fry the squid until it gives up its liquid and starts to colour.",
+      "Add the capsicum and garlic and cook until soft, then stir in the paprika.",
+      "Pour in the hot stock, squid ink and salt and bring to the boil.",
+      "Scatter in the rice, stir once, then cook without stirring: 10 minutes on high and about 8 on low, until absorbed.",
+      "Rest 5 minutes under a tea towel before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Arroz Negro (Valencian Squid Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Arroz_Negro_(Valencian_Squid_Rice)", "revision": 4630308, "extra": "Shop stock used in place of homemade crab broth" }
+  },
+  {
+    "id": "galician-chickpea-soup-wb", "name": "Galician Chickpea Soup",
+    "description": "A thick, comforting soup of chickpeas, half puréed, with vegetables, cumin, saffron, tomato and a splash of vinegar.",
+    "cuisine": "Spanish", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 20, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Puréeing most of the chickpeas makes it creamy without any cream.",
+    "tags": ["soup", "vegan", "pantry"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 3, "unit": "can", "note": "rinsed, divided" },
+      { "item": "vegetable-stock", "qty": 4.5, "unit": "cup", "note": "divided" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "cup", "note": "chopped" },
+      { "item": "garlic", "qty": 1, "unit": "tbsp", "note": "minced, divided" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "small waxy, diced" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, diced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "dijon-mustard", "qty": 2, "unit": "tsp", "note": "or dry mustard" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "saffron", "qty": 1, "unit": "pinch", "optional": true },
+      { "item": "frozen-peas", "qty": 0.5, "unit": "cup" },
+      { "item": "red-wine-vinegar", "qty": 3, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "basil", "qty": 1, "unit": "tbsp", "note": "minced, to garnish" }
+    ],
+    "steps": [
+      "Blend two-thirds of the chickpeas with 2 cups stock until mostly smooth.",
+      "Soften the onion in the oil 5 to 8 minutes, then add half the garlic, the potato, carrot, celery and a pinch of salt for 5 to 8 minutes.",
+      "Add the purée, remaining stock and whole chickpeas, the bay leaf, mustard, cumin and saffron. Bring to the boil, then cover and simmer 30 minutes.",
+      "Stir in the remaining garlic, peas, vinegar and tomatoes and heat through.",
+      "Season with pepper and garnish with basil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Galician Garbanzo Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Galician_Garbanzo_Soup", "revision": 4615180 }
+  },
+  {
+    "id": "peach-tomato-gazpacho-wb", "name": "Peach and Tomato Gazpacho",
+    "description": "A chilled summer soup of ripe tomatoes and sweet peaches blended with shallot, tarragon, olive oil and vinegar.",
+    "cuisine": "Spanish", "mealType": ["lunch", "side"], "servings": 4, "prepMins": 15, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🍑",
+    "tip": "Keep a little chopped tomato and peach back and pulse it in at the end for texture.",
+    "tags": ["no-cook", "summer", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 630, "unit": "g", "note": "in sections" },
+      { "item": "peaches", "qty": 454, "unit": "g", "note": "pitted" },
+      { "item": "ice", "qty": 0.25, "unit": "cup", "note": "crushed" },
+      { "item": "eschalot", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "red-wine-vinegar", "qty": 1.5, "unit": "tsp", "note": "or white wine vinegar" },
+      { "item": "basil", "qty": 1, "unit": "tbsp", "note": "chopped, or tarragon" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Blend two-thirds of the tomatoes until smooth. Set the rest aside.",
+      "Add half the peaches and blend, keeping the rest aside.",
+      "Add the shallot and herbs and blend, then the oil, vinegar, salt and pepper.",
+      "Add the ice and blend 30 seconds on high.",
+      "Add the reserved tomato and peach and pulse briefly for texture. Serve well chilled."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Peach and Tomato Gazpacho", "url": "https://en.wikibooks.org/wiki/Cookbook:Peach_and_Tomato_Gazpacho", "revision": 4525008, "extra": "Basil offered for tarragon" }
+  },
+  {
+    "id": "fabes-con-almejas-wb", "name": "Fabes con Almejas (White Beans with Clams)",
+    "description": "Creamy white beans slow-cooked with garlic, saffron and paprika, finished with sweet briny clams.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 100, "difficulty": "medium", "spice": 0, "emoji": "🫘",
+    "tip": "Tinned beans cut the cooking time to about 20 minutes. Serve with crusty bread.",
+    "tags": ["seafood", "comfort"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-cannellini", "qty": 3, "unit": "can", "note": "or 450 g dried, soaked" },
+      { "item": "clams", "qty": 24, "unit": "whole", "note": "live, scrubbed" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole" },
+      { "item": "saffron", "qty": 1, "unit": "pinch" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp", "note": "sweet" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "baguette", "qty": 1, "unit": "whole", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Put the beans in a wide pan with the onion, garlic, a little parsley, bay leaves and oil. Just cover with water and simmer (90 minutes for soaked dried beans, 15 for tinned), topping up the water.",
+      "Steam the clams in a covered pan with 2 cm water, lifting each out as it opens. Strain the broth to remove any grit.",
+      "Add the clam broth, saffron, paprika, remaining parsley and salt to the beans and cook 5 to 10 minutes.",
+      "Stir in the clams and serve in bowls with bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fabes con Almejas (Spanish Beans with Clams)", "url": "https://en.wikibooks.org/wiki/Cookbook:Fabes_con_Almejas_(Spanish_Beans_with_Clams)", "revision": 4630305, "extra": "Tinned beans offered" }
   }
 ]

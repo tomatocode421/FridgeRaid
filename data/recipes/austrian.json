@@ -270,5 +270,112 @@
       "Bake for 10 minutes until lightly browned on top. Serve straight away."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salzburger Nockerl (Sweet Austrian Soufflé)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salzburger_Nockerl_(Sweet_Austrian_Souffl%C3%A9)", "revision": 4587380, "extra": "Vanilla extract used in place of vanilla sugar" }
+  },
+  {
+    "id": "reindling-wb", "name": "Reindling (Austrian Cinnamon Easter Cake)",
+    "description": "A soft yeast cake swirled with butter, cinnamon sugar, raisins and nuts, baked in a ring tin.",
+    "cuisine": "Austrian", "mealType": ["baking", "dessert"], "servings": 12, "prepMins": 70, "cookMins": 55, "difficulty": "medium", "spice": 0, "emoji": "🥮",
+    "tip": "Only turn it out once completely cold, or it breaks.",
+    "tags": ["morning-tea", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tbsp" },
+      { "item": "milk", "qty": 1.5, "unit": "cup", "note": "lukewarm" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "white-sugar", "qty": 180, "unit": "g", "note": "80 g for the dough, 100 g for the filling" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "butter", "qty": 230, "unit": "g", "note": "120 g for the dough, 50 g melted for the filling, 60 g for the top" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tbsp" },
+      { "item": "sultanas", "qty": 100, "unit": "g" },
+      { "item": "almonds", "qty": 100, "unit": "g", "note": "finely ground", "optional": true }
+    ],
+    "steps": [
+      "Mix the flour and yeast with a splash of milk and a little sugar to a smooth starter. Cover and leave somewhere warm for 30 minutes.",
+      "Add the rest of the milk and dough sugar, the eggs, butter and salt and knead to a smooth dough. Rest 10 minutes.",
+      "Roll out about a thumb thick, brush with melted butter and scatter with cinnamon sugar, sultanas and nuts.",
+      "Roll up tightly and lay in a greased ring or bundt tin. Rise 20 minutes.",
+      "Dot with butter and bake at 180°C for 50 to 60 minutes. Cool completely before turning out."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Reindling (Austrian Yeasted Easter Cake)", "url": "https://en.wikibooks.org/wiki/Cookbook:Reindling_(Austrian_Yeasted_Easter_Cake)", "revision": 4587220, "extra": "Dried yeast used in place of fresh" }
+  },
+  {
+    "id": "strawberry-quark-dumplings-wb", "name": "Erdbeerknödel (Strawberry Quark Dumplings)",
+    "description": "Whole strawberries wrapped in soft quark dough, poached and rolled in buttery toasted sweet crumbs.",
+    "cuisine": "Austrian", "mealType": ["dessert"], "servings": 4, "prepMins": 30, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🍓",
+    "tip": "Keep your hands well floured when shaping. Cottage cheese pushed through a sieve works if you can't find quark.",
+    "tags": ["summer", "weekend"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 50, "unit": "g" },
+      { "item": "breadcrumbs", "qty": 200, "unit": "g" },
+      { "item": "white-sugar", "qty": 50, "unit": "g" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "cottage-cheese", "qty": 500, "unit": "g", "note": "quark or farmer's cheese" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "plain-flour", "qty": 125, "unit": "g", "note": "plus extra for shaping" },
+      { "item": "strawberries", "qty": 12, "unit": "whole", "note": "medium, hulled" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Melt the butter, add the breadcrumbs and sugar and toast, stirring, until golden brown.",
+      "Mix the egg, quark and salt until smooth, then stir in the flour until the dough comes away from the bowl. Rest 5 minutes.",
+      "With floured hands, flatten a tablespoon of dough, wrap it around a strawberry and roll into a smooth ball.",
+      "Simmer the dumplings in gently boiling salted water for about 10 minutes until they float and puff.",
+      "Roll in the toasted crumbs and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Strawberry Dumplings", "url": "https://en.wikibooks.org/wiki/Cookbook:Strawberry_Dumplings", "revision": 4587381 }
+  },
+  {
+    "id": "tafelspitz-wb", "name": "Tafelspitz (Viennese Boiled Beef)",
+    "description": "Beef simmered slowly with garlic, carrots, onion and parsley until meltingly tender, served sliced with its broth.",
+    "cuisine": "Austrian", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 170, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Serve with apple-horseradish sauce, boiled potatoes and a bowl of the broth as a starter.",
+    "tags": ["slow", "comfort", "sunday"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1.2, "unit": "kg", "note": "brisket, silverside or topside" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "lightly crushed" },
+      { "item": "black-pepper", "qty": 3, "unit": "pinch", "note": "3 whole peppercorns" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole", "note": "or 2 juniper berries" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "medium, whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "unpeeled, halved" },
+      { "item": "parsley", "qty": 3, "unit": "sprig" },
+      { "item": "salt", "qty": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Bring a big pot of salted water to the boil.",
+      "Add the beef, garlic, peppercorns and bay, cover and return to the boil.",
+      "Add the carrots, onion and parsley, cover and simmer 1 hour.",
+      "Turn the meat, add a little more salt and simmer covered 1½ hours more.",
+      "Turn off the heat and let it steep 20 minutes, then slice across the grain and serve with the vegetables and broth."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Table Point Boiled Beef and Vegetables (Tafelspitz)", "url": "https://en.wikibooks.org/wiki/Cookbook:Table_Point_Boiled_Beef_and_Vegetables_(Tafelspitz)", "revision": 4494414 }
+  },
+  {
+    "id": "frittatensuppe-wb", "name": "Frittatensuppe (Austrian Pancake Soup)",
+    "description": "Clear, rich beef broth filled with ribbons of thin pancake and a scatter of chives.",
+    "cuisine": "Austrian", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 20, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🍜",
+    "tip": "Shortcut: use good shop-bought beef stock and just make the pancakes.",
+    "tags": ["soup", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "water", "qty": 2.5, "unit": "l" },
+      { "item": "beef-chuck", "qty": 400, "unit": "g", "note": "plus a few beef bones if you have them" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "halved" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "leek", "qty": 1, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "chives", "qty": 1, "unit": "bunch", "note": "minced" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 400, "unit": "ml" },
+      { "item": "plain-flour", "qty": 180, "unit": "g" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Simmer the beef (and bones) in the cold water for 1½ hours, skimming.",
+      "Brown the halved onion in a dry pan for colour, then add to the broth with the vegetables and a pinch of salt. Cook 20 minutes and strain.",
+      "Whisk the eggs, milk, flour and a pinch of salt. Cook thin pancakes in buttered pan, flipping once.",
+      "Cool the pancakes, roll up and slice into thin strips.",
+      "Put pancake strips in bowls, ladle over the hot broth and top with chives."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Frittaten Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Frittaten_Soup", "revision": 4524760, "extra": "Lovage left out" }
   }
 ]

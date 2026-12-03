@@ -440,5 +440,289 @@
       "Spread in a baking dish and bake for about 40 minutes until the top browns."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yerushalmi Kugel (Sweet Noodle Casserole)", "url": "https://en.wikibooks.org/wiki/Cookbook:Yerushalmi_Kugel_(Sweet_Noodle_Casserole)", "revision": 4587153 }
+  },
+  {
+    "id": "sweet-sour-fish-bake-wb", "name": "Sweet and Sour Baked Fish with Tomatoes",
+    "description": "White fish baked on layers of golden onion, capsicum, chilli and tomato under a tangy lemon, tomato and turmeric sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 35, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "Lovely served at room temperature too, with bread to soak up the sauce.",
+    "tags": ["seafood", "one-pan"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "juiced (½ cup)" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tbsp", "note": "heaped" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "tomato", "qty": 6, "unit": "whole", "note": "medium, sliced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "thinly sliced" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-fish", "qty": 600, "unit": "g", "note": "fillets" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Mix the lemon juice, tomato paste, sugar and turmeric until smooth. Heat the oven to 180°C.",
+      "Fry the onions in the oil until golden and layer in a baking dish. Briefly fry the capsicum and chilli and layer on top.",
+      "Add half the tomato slices, the garlic and half the salt and pepper.",
+      "Sear the fish 1 minute and lay it on top. Season, cover with the remaining tomato and pour over the sauce.",
+      "Bake 25 to 30 minutes until the fish flakes. Scatter with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sweet and Sour Fish Casserole", "url": "https://en.wikibooks.org/wiki/Cookbook:Sweet_and_Sour_Fish_Casserole", "revision": 4517432 }
+  },
+  {
+    "id": "mahshi-malfoof-wb", "name": "Mahshi Malfoof (Egyptian Stuffed Cabbage Rolls)",
+    "description": "Tender cabbage leaves rolled around spiced beef and rice, simmered in tomato sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 6, "prepMins": 45, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🥬",
+    "tip": "Pack the rolls snugly so they don't unroll as they simmer.",
+    "tags": ["family", "comfort"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "cabbage", "qty": 1, "unit": "whole" },
+      { "item": "beef-mince", "qty": 500, "unit": "g", "note": "or lamb" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "washed and drained" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-stock", "qty": 2, "unit": "cup", "note": "or water" }
+    ],
+    "steps": [
+      "Core the cabbage and boil it whole for 10 minutes until the outer leaves soften. Peel off the leaves.",
+      "Mix the mince, rice, onion, garlic, oil, spices, salt and pepper.",
+      "Put a spoonful of filling on each leaf, fold in the sides and roll up tightly.",
+      "Stir the tomatoes, paste and stock in a big pot and lay the rolls in snugly.",
+      "Bring to the boil, cover and simmer on low 45 to 50 minutes until the rice is tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Cabbage Rolls (Mahshi Malfoof)", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Cabbage_Rolls_(Mahshi_Malfoof)", "revision": 4587495 }
+  },
+  {
+    "id": "egyptian-roast-lamb-wb", "name": "Egyptian Spiced Roast Lamb",
+    "description": "A whole leg of lamb rubbed with garlic, lemon, cumin, coriander, paprika and cinnamon, then slow-roasted.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 8, "prepMins": 15, "cookMins": 150, "difficulty": "easy", "spice": 0, "emoji": "🍖",
+    "tip": "Marinate overnight for the most flavour, and rest it well before carving.",
+    "tags": ["roast", "celebration", "marinate"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (2 tbsp)" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "lamb-leg", "qty": 2.5, "unit": "kg", "note": "whole, bone in" }
+    ],
+    "steps": [
+      "Mix the garlic, oil, lemon juice, spices, salt and pepper.",
+      "Rub all over the lamb, cover and refrigerate at least 2 hours or overnight.",
+      "Bring to room temperature for 30 minutes and heat the oven to 180°C.",
+      "Roast about 55 minutes per kg for medium-rare (60°C inside), longer if you like it well done.",
+      "Rest under foil for 15 to 20 minutes, then carve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Roast Lamb (Kharouf Mahshi)", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Roast_Lamb_(Kharouf_Mahshi)", "revision": 4510089 }
+  },
+  {
+    "id": "koshari-wb", "name": "Koshari (Egyptian Rice, Lentils and Pasta)",
+    "description": "Egypt's favourite street food: rice, lentils and macaroni layered with spiced tomato sauce and crispy fried onions.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 1, "emoji": "🍝",
+    "tip": "Cheap, filling and vegan. A splash of garlicky vinegar on top is traditional.",
+    "tags": ["street-food", "vegan", "budget"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "brown-lentils", "qty": 1, "unit": "cup" },
+      { "item": "short-pasta", "qty": 1, "unit": "cup", "note": "small macaroni" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Cook the rice, the lentils (until tender but not mushy) and the pasta separately. Drain.",
+      "Fry the onion in the oil until golden and crispy. Drain on paper towel.",
+      "In the same pan, fry the garlic a minute, then add the tomatoes, paste, cumin, cinnamon, salt, pepper and chilli. Simmer 10 to 15 minutes.",
+      "Layer rice, lentils and pasta in bowls and spoon over the sauce.",
+      "Top with the crispy onions and parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Koshari (Egyptian Rice with Pasta and Lentils)", "url": "https://en.wikibooks.org/wiki/Cookbook:Koshari_(Egyptian_Rice_with_Pasta_and_Lentils)", "revision": 4515104 }
+  },
+  {
+    "id": "warak-enab-wb", "name": "Warak Enab (Stuffed Vine Leaves)",
+    "description": "Vine leaves rolled around herby lemon rice and gently simmered until tender.",
+    "cuisine": "Middle Eastern", "mealType": ["side", "snack"], "servings": 6, "prepMins": 60, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🍃",
+    "tip": "Weigh the rolls down with a plate while they simmer so they hold their shape.",
+    "tags": ["party", "vegan", "make-ahead"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vine-leaves", "qty": 1, "unit": "pack", "note": "jar in brine, rinsed" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "long-grain" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "dill", "qty": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "mint", "qty": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (2 tbsp)" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Blanch the vine leaves in boiling water for 1 to 2 minutes and drain.",
+      "Mix the rice, onion, herbs, oil, lemon juice, spices, salt and pepper.",
+      "Lay a leaf shiny side down, add a tablespoon of filling, fold in the sides and roll up tightly.",
+      "Line a pot with a few spare leaves and pack the rolls in tightly in layers.",
+      "Just cover with water, weigh down with a plate and simmer gently 45 to 50 minutes until the rice is tender. Cool in the pot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Stuffed Grape Leaves (Warak Enab Mahshi)", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Stuffed_Grape_Leaves_(Warak_Enab_Mahshi)", "revision": 4531805 }
+  },
+  {
+    "id": "basbousa-wb", "name": "Basbousa (Syrup-Soaked Semolina Cake)",
+    "description": "A golden coconut and semolina cake soaked in lemon syrup and topped with nuts.",
+    "cuisine": "Middle Eastern", "mealType": ["dessert", "baking"], "servings": 16, "prepMins": 15, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Pour cool syrup over the warm cake (or warm over cool) so it soaks in without going soggy.",
+    "tags": ["morning-tea", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "semolina", "qty": 1, "unit": "cup", "note": "fine" },
+      { "item": "desiccated-coconut", "qty": 0.5, "unit": "cup" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "melted" },
+      { "item": "white-sugar", "qty": 1.75, "unit": "cup", "note": "¾ cup for the cake, 1 cup for the syrup" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 0.5, "unit": "tsp" },
+      { "item": "almonds", "qty": 16, "unit": "whole", "note": "or pistachios" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced (1 tbsp)" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C and grease a 23 cm square tin.",
+      "Mix the semolina, coconut, butter, ¾ cup sugar, yoghurt, baking powder and vanilla to a smooth batter. Spread in the tin.",
+      "Score into diamonds and press an almond into each.",
+      "Bake 30 to 35 minutes until golden. Meanwhile boil the water, 1 cup sugar and lemon juice until dissolved, then cool.",
+      "Pour the syrup over the warm cake and let it soak in before cutting."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Basbousa (Egyptian Semolina Cake)", "url": "https://en.wikibooks.org/wiki/Cookbook:Basbousa_(Egyptian_Semolina_Cake)", "revision": 4587491 }
+  },
+  {
+    "id": "egyptian-mahshi-wb", "name": "Mahshi (Egyptian Rice-Stuffed Vegetables)",
+    "description": "Zucchini, capsicums and tomatoes stuffed with herby tomato rice and baked until tender.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "side"], "servings": 6, "prepMins": 40, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🫑",
+    "tip": "Leave room at the top of each vegetable. The rice swells as it cooks.",
+    "tags": ["vegan", "family", "meat-free"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "zucchini", "qty": 3, "unit": "whole" },
+      { "item": "red-capsicum", "qty": 3, "unit": "whole" },
+      { "item": "tomato", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "medium-grain" },
+      { "item": "tomato-paste", "qty": 0.5, "unit": "cup" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "mint", "qty": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cut the tops off the vegetables and scoop out the insides (hollow the zucchini lengthways). Keep the flesh.",
+      "Mix the rice, tomato paste, oil, herbs, garlic, spices, salt and pepper.",
+      "Fill the vegetables, leaving space at the top, and stand them snugly in a baking dish, filling gaps with the scooped flesh.",
+      "Pour in water to come partway up, cover tightly with foil.",
+      "Bake at 180°C for about 1 hour until the rice and vegetables are tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mahshi (Egyptian Stuffed Vegetables)", "url": "https://en.wikibooks.org/wiki/Cookbook:Mahshi_(Egyptian_Stuffed_Vegetables)", "revision": 4531803, "extra": "Made with zucchini, capsicum and tomato" }
+  },
+  {
+    "id": "egyptian-okra-stew-wb", "name": "Bamia (Egyptian Okra and Tomato Stew)",
+    "description": "Tender okra simmered in a cumin and coriander-spiced tomato sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 1, "emoji": "🍅",
+    "tip": "Leave the okra pods whole and stir gently so they don't turn slimy.",
+    "tags": ["vegan", "budget", "one-pot"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "okra", "qty": 450, "unit": "g", "note": "ends trimmed" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "cup", "note": "crushed" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.25, "unit": "tsp", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion in the oil until golden, then the garlic for a minute.",
+      "Add the tomatoes, spices, salt and pepper and simmer 10 minutes.",
+      "Stir in the okra gently, cover and simmer on low 20 to 25 minutes until tender.",
+      "Rest a few minutes, then serve with rice or bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Okra Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Okra_Stew", "revision": 4525638 }
+  },
+  {
+    "id": "ful-medames-wb", "name": "Ful Medames (Egyptian Garlic Fava Beans)",
+    "description": "Warm, soft fava beans mashed with garlic, lemon, cumin and olive oil. Egypt's classic breakfast.",
+    "cuisine": "Middle Eastern", "mealType": ["breakfast", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🫘",
+    "tip": "Top with chopped tomato, a boiled egg and a drizzle of tahini for a bigger meal.",
+    "tags": ["vegan", "quick", "budget"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "fava-beans", "qty": 2, "unit": "can", "note": "drained, or 2 cups dried, soaked and boiled" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" }
+    ],
+    "steps": [
+      "Warm the beans in a pan with a splash of water (or simmer dried soaked beans 1 to 1½ hours until tender, then drain).",
+      "Add the garlic, oil, lemon juice, cumin, salt and pepper and roughly mash some of the beans.",
+      "Heat gently a few minutes so the flavours meld.",
+      "Spoon into a dish, scatter with parsley and serve with warm pita."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ful Medames (Egyptian Fava Beans)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ful_Medames_(Egyptian_Fava_Beans)", "revision": 4618776, "extra": "Tinned beans offered" }
+  },
+  {
+    "id": "om-ali-wb", "name": "Om Ali (Egyptian Pastry and Nut Pudding)",
+    "description": "Baked puff pastry broken up with nuts, coconut and raisins, soaked in sweet hot milk and topped with cream.",
+    "cuisine": "Middle Eastern", "mealType": ["dessert"], "servings": 10, "prepMins": 20, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🥮",
+    "tip": "Egypt's answer to bread and butter pudding. Serve hot from the oven.",
+    "tags": ["comfort", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 500, "unit": "g", "note": "thawed" },
+      { "item": "walnuts", "qty": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "pecans", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "hazelnuts", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "sultanas", "qty": 1, "unit": "cup", "note": "raisins" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup", "note": "flaked" },
+      { "item": "white-sugar", "qty": 1.25, "unit": "cup", "note": "divided" },
+      { "item": "milk", "qty": 1, "unit": "l" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C. Bake the pastry sheets until crisp and golden, then break into pieces.",
+      "Mix the nuts, raisins, coconut and ¼ cup sugar, toss with the pastry and spread in a buttered 23 × 33 cm dish.",
+      "Boil the milk with ½ cup sugar and pour over.",
+      "Whip the cream with the remaining sugar and spread on top.",
+      "Grill about 10 minutes until golden. Serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Puff Pastry with Nuts and Whipped Cream (Om Ali)", "url": "https://en.wikibooks.org/wiki/Cookbook:Puff_Pastry_with_Nuts_and_Whipped_Cream_(Om_Ali)", "revision": 4587217 }
   }
 ]

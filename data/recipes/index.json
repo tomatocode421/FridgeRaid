@@ -32,6 +32,11 @@
     "eastern-european.json",
     "irish.json",
     "pakistani.json",
-    "persian.json"
+    "persian.json",
+    "nordic.json",
+    "canadian.json",
+    "nepali.json",
+    "dutch-belgian.json",
+    "swiss.json"
   ]
 }

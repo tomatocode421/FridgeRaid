@@ -102,5 +102,30 @@
       "Bake for 2½ hours, checking after an hour and adding water if it looks dry. If too wet, take the lid off for the last part."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baked Beans", "url": "https://en.wikibooks.org/wiki/Cookbook:Baked_Beans", "revision": 4534255, "extra": "Sugar reduced; golden syrup offered for molasses; tinned beans used" }
+  },
+  {
+    "id": "irish-soda-bread-wb", "name": "Irish Soda Bread",
+    "description": "A quick, tender buttermilk loaf raised with bicarb and baking powder. No yeast and no kneading.",
+    "cuisine": "Irish", "mealType": ["baking", "side"], "servings": 10, "prepMins": 10, "cookMins": 70, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Mix only until just moistened. Overmixing makes it tough. Wrap overnight for the best flavour.",
+    "tags": ["bread", "pantry"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "lightly beaten" },
+      { "item": "buttermilk", "qty": 2, "unit": "cup" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "melted" }
+    ],
+    "steps": [
+      "Heat the oven to 160°C and grease and flour a 23 × 13 cm loaf tin.",
+      "Mix the flour, baking powder, bicarb, sugar and salt.",
+      "Whisk the egg and buttermilk, pour in all at once and mix until just moistened.",
+      "Stir in the butter and pour into the tin.",
+      "Bake 65 to 70 minutes until a skewer comes out clean and the base sounds hollow. Cool on a rack."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Irish Soda Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Irish_Soda_Bread", "revision": 4541030 }
   }
 ]

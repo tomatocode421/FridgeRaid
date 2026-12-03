@@ -1,0 +1,60 @@
+[
+  {
+    "id": "fish-waterzooi-wb", "name": "Waterzooi (Belgian Creamy Fish Stew)",
+    "description": "A Ghent classic: fish and julienned vegetables poached in stock and finished with cream and egg yolk.",
+    "cuisine": "Dutch & Belgian", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🐟",
+    "tip": "Don't let it boil after adding the yolk, or it scrambles. Chicken is a popular alternative to fish.",
+    "tags": ["seafood", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 500, "unit": "g", "note": "firm fillets" },
+      { "item": "butter", "qty": 75, "unit": "g" },
+      { "item": "chicken-stock", "qty": 1.25, "unit": "l", "note": "or fish stock" },
+      { "item": "leek", "qty": 1, "unit": "whole", "note": "julienned" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "julienned" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "in 2 cm pieces" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "black-pepper", "qty": 10, "unit": "pinch", "note": "10 peppercorns" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "yolk only" },
+      { "item": "thickened-cream", "qty": 300, "unit": "ml" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "parsley", "qty": 1, "unit": "tbsp", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Melt the butter in a large pot and gently cook the vegetables, bay leaf and peppercorns for 5 minutes without browning.",
+      "Add the stock and bring to the boil.",
+      "Lower the heat, add the fish and simmer 10 minutes. Lift out the fish and break into pieces.",
+      "Whisk a ladle of hot stock into the yolk, then stir it back into the pot with the cream. Heat to just below boiling.",
+      "Return the fish, season and serve in shallow bowls."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Waterzooi", "url": "https://en.wikibooks.org/wiki/Cookbook:Waterzooi", "revision": 4494372, "extra": "Stock and cream scaled down to serve 4" }
+  },
+  {
+    "id": "oliebollen-wb", "name": "Oliebollen (Dutch Apple Doughnut Balls)",
+    "description": "Fluffy fried yeast dough balls with apple and raisins, rolled in cinnamon sugar. A New Year's Eve treat.",
+    "cuisine": "Dutch & Belgian", "mealType": ["dessert", "snack"], "servings": 12, "prepMins": 90, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍩",
+    "tip": "Dip your spoons in the hot oil before scooping so the sticky dough slides off.",
+    "tags": ["fried", "party", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 1, "unit": "cup", "note": "¼ cup for the dough, ¾ cup with cinnamon for rolling" },
+      { "item": "water", "qty": 0.6, "unit": "cup", "note": "warm" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "milk", "qty": 0.5, "unit": "cup", "note": "scalded and cooled" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "softened" },
+      { "item": "plain-flour", "qty": 2.5, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "apple", "qty": 1, "unit": "whole", "note": "Granny Smith, diced" },
+      { "item": "sultanas", "qty": 0.25, "unit": "cup", "optional": true },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1.5, "unit": "l", "note": "for frying" }
+    ],
+    "steps": [
+      "Dissolve a pinch of the sugar in the warm water, sprinkle over the yeast and leave 10 minutes.",
+      "Beat the egg with the milk, yeast and butter, then mix in the flour, ¼ cup sugar and salt. Fold in the apple and sultanas.",
+      "Leave somewhere warm until doubled.",
+      "Mix the remaining sugar with cinnamon. Heat 10 cm of oil to 190°C.",
+      "Drop in big spoonfuls of dough and fry, turning, until golden. Drain and roll in cinnamon sugar while warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Dutch Apple Fritters (Oliebollen)", "url": "https://en.wikibooks.org/wiki/Cookbook:Dutch_Apple_Fritters_(Oliebollen)", "revision": 4587190, "extra": "Scaled down to a quarter" }
+  }
+]

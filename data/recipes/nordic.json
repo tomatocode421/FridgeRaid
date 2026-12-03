@@ -1,0 +1,146 @@
+[
+  {
+    "id": "alexandertorte-wb", "name": "Alexandertorte (Raspberry Pastry Bars)",
+    "description": "Buttery pastry layers sandwiched with raspberry jam and topped with a thin lemon icing, cut into fingers.",
+    "cuisine": "Nordic", "mealType": ["baking", "snack"], "servings": 24, "prepMins": 40, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍓",
+    "tip": "Ice while the pastry is still slightly warm, then cut once set.",
+    "tags": ["morning-tea", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 255, "unit": "g", "note": "225 g chilled, 30 g for the trays" },
+      { "item": "plain-flour", "qty": 3.5, "unit": "cup" },
+      { "item": "white-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "strawberry-jam", "qty": 1.5, "unit": "cup", "note": "raspberry jam, sieved" },
+      { "item": "icing-sugar", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "cold" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced (2 tsp)" }
+    ],
+    "steps": [
+      "Rub the chilled butter into 3 cups flour and the sugar until flaky, then beat in the egg to a smooth pastry. Wrap and chill.",
+      "Warm the jam 3 to 5 minutes until it thickens slightly.",
+      "Heat the oven to 180°C. Halve the pastry and roll each half into a 25 × 38 cm rectangle on buttered, floured trays.",
+      "Bake 15 to 20 minutes until pale golden. While warm, spread one sheet with jam and lay the other on top.",
+      "Mix the icing sugar, water and lemon juice, spread thinly over the top, let set, then cut into fingers."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Raspberry Filled Pastry Strips (Alexandertorte)", "url": "https://en.wikibooks.org/wiki/Cookbook:Raspberry_Filled_Pastry_Strips_(Alexandertorte)", "revision": 4587328, "extra": "Oven temperature raised to a standard bake" }
+  },
+  {
+    "id": "gravlax-wb", "name": "Gravlax (Dill-Cured Salmon)",
+    "description": "Silky salmon cured for four days in salt, sugar, pepper and fresh dill. Slice thin for bread or crackers.",
+    "cuisine": "Nordic", "mealType": ["lunch", "snack"], "servings": 8, "prepMins": 15, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🐟",
+    "tip": "Freeze the salmon for at least 4 days first (and thaw) to make it safe to eat raw. Great with mustard-dill sauce on rye.",
+    "tags": ["no-cook", "make-ahead", "christmas"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 800, "unit": "g", "note": "thick fillet, previously frozen" },
+      { "item": "salt", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp", "note": "crushed, white if you have it" },
+      { "item": "dill", "qty": 1, "unit": "bunch" }
+    ],
+    "steps": [
+      "Cut the salmon into two equal pieces.",
+      "Mix the salt and sugar and rub it over the flesh, then the pepper, then cover with dill.",
+      "Sandwich the pieces flesh to flesh in a zip-lock bag with any leftover cure.",
+      "Refrigerate 4 days, turning the bag once or twice a day.",
+      "Scrape off the dill, slice very thinly at an angle and serve. Keeps a couple of days in a fresh container."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gravlax", "url": "https://en.wikibooks.org/wiki/Cookbook:Gravlax", "revision": 4508844, "extra": "Juniper berries and gin left out" }
+  },
+  {
+    "id": "lussekatter-wb", "name": "Lussekatter (Swedish Saffron Buns)",
+    "description": "Golden, soft saffron buns curled into S-shapes with raisins, baked for St Lucia's Day in December.",
+    "cuisine": "Nordic", "mealType": ["baking", "breakfast"], "servings": 16, "prepMins": 150, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🌀",
+    "tip": "Crush the saffron with a pinch of sugar to get the most colour out of it.",
+    "tags": ["christmas", "morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 4.5, "unit": "tsp" },
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "lukewarm" },
+      { "item": "saffron", "qty": 0.5, "unit": "tsp", "note": "crushed" },
+      { "item": "milk", "qty": 0.75, "unit": "cup", "note": "lukewarm, or half milk half cream" },
+      { "item": "butter", "qty": 120, "unit": "g", "note": "melted" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "2 for the dough, 1 to glaze" },
+      { "item": "white-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 4.5, "unit": "cup", "note": "about" },
+      { "item": "sultanas", "qty": 32, "unit": "whole", "note": "raisins, to decorate" }
+    ],
+    "steps": [
+      "Mix the yeast with the water. Stir the saffron into the warm milk.",
+      "Combine both, then mix in the butter, 2 beaten eggs, sugar and salt.",
+      "Beat in half the flour, then add more until smooth but not too firm. Knead 10 minutes and rise 1½ hours until doubled.",
+      "Divide into 16, roll each into an 18 cm rope and curl both ends in opposite directions into an S. Press a raisin into each curl. Rise 45 minutes.",
+      "Brush with beaten egg and bake at 200°C for 10 to 15 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Luciabullar (Scandinavian Saffron Buns)", "url": "https://en.wikibooks.org/wiki/Cookbook:Luciabullar_(Scandinavian_Saffron_Buns)", "revision": 4505679 }
+  },
+  {
+    "id": "finnish-potato-stew-wb", "name": "Creamy Dill Potato Stew",
+    "description": "Diced potatoes simmered in a simple milk sauce with butter, pepper and plenty of fresh dill.",
+    "cuisine": "Nordic", "mealType": ["side"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "A great use for leftover boiled potatoes. Serve with sausages, meatballs or fish.",
+    "tags": ["quick", "comfort", "leftovers"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 10, "unit": "whole", "note": "small, boiled or raw" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp" },
+      { "item": "milk", "qty": 400, "unit": "ml", "note": "full cream" },
+      { "item": "butter", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste", "note": "white if you have it" },
+      { "item": "dill", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Peel and dice the potatoes into 1 to 2 cm cubes.",
+      "Whisk the flour into the milk a little at a time until smooth.",
+      "Add the butter and bring to the boil, stirring.",
+      "Add the potatoes and simmer gently 5 minutes (about 10 for raw potatoes) until soft.",
+      "Season with salt, pepper and dill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Stew", "revision": 4524035 }
+  },
+  {
+    "id": "rhubarb-kram-wb", "name": "Rhubarb Kräm (Nordic Rhubarb Fool)",
+    "description": "Soft stewed rhubarb thickened into a silky, sweet-tart pudding and served with cold milk.",
+    "cuisine": "Nordic", "mealType": ["dessert"], "servings": 4, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥄",
+    "tip": "Sprinkle a little sugar on top as it cools to stop a skin forming.",
+    "tags": ["summer", "quick", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "rhubarb", "qty": 500, "unit": "g", "note": "fresh or frozen, in 1–3 cm pieces" },
+      { "item": "water", "qty": 400, "unit": "ml" },
+      { "item": "white-sugar", "qty": 0.4, "unit": "cup" },
+      { "item": "cornflour", "qty": 3, "unit": "tbsp", "note": "or potato starch" },
+      { "item": "milk", "qty": 1, "unit": "cup", "note": "cold, to serve", "optional": true }
+    ],
+    "steps": [
+      "Bring the water and sugar to the boil, add the rhubarb and cook 3 to 5 minutes until soft.",
+      "Whisk hard so the rhubarb breaks down into strands.",
+      "Mix the cornflour with a splash of cold water, stir it in off the heat, then bring back to the boil, stirring.",
+      "Pour into bowls and sprinkle with a little sugar. Cool, then chill.",
+      "Serve with cold milk (or cream)."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rhubarb Fool", "url": "https://en.wikibooks.org/wiki/Cookbook:Rhubarb_Fool", "revision": 4587375, "extra": "Cornflour offered for potato starch" }
+  },
+  {
+    "id": "chokladbollar-wb", "name": "Chokladbollar (Swedish Chocolate Oat Balls)",
+    "description": "No-bake balls of oats, cocoa, butter and a splash of coffee, rolled in coconut.",
+    "cuisine": "Nordic", "mealType": ["snack", "dessert"], "servings": 30, "prepMins": 20, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🟤",
+    "tip": "A Swedish fika favourite. Swap the coffee for milk to make them kid-friendly.",
+    "tags": ["no-cook", "kid-friendly", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "rolled-oats", "qty": 500, "unit": "g", "note": "quick oats" },
+      { "item": "white-sugar", "qty": 275, "unit": "g" },
+      { "item": "cocoa-powder", "qty": 6, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 160, "unit": "g", "note": "softened" },
+      { "item": "instant-coffee", "qty": 1, "unit": "tsp", "note": "made up as 6 tbsp cold coffee" },
+      { "item": "desiccated-coconut", "qty": 0.5, "unit": "cup", "note": "for rolling" }
+    ],
+    "steps": [
+      "Mix the oats, sugar and cocoa in a big bowl.",
+      "Work in the butter with your hands until even.",
+      "Add the cold coffee and vanilla and mix in.",
+      "Roll into 3 cm balls and roll in coconut.",
+      "Chill at least 1 hour."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chokladboll (Swedish Chocolate Balls)", "url": "https://en.wikibooks.org/wiki/Cookbook:Chokladboll_(Swedish_Chocolate_Balls)", "revision": 4618912 }
+  }
+]

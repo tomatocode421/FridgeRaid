@@ -618,5 +618,89 @@
       "Add the chicken and stir-fry until browned, then pour in the sauce and cook about 1 minute until thick and glossy. Serve with rice."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "General Tso's Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:General_Tso%27s_Chicken", "revision": 4511945, "extra": "Dry sherry offered for Shaoxing wine" }
+  },
+  {
+    "id": "chicken-egg-rolls-wb", "name": "Crispy Chicken Egg Rolls",
+    "description": "Golden fried rolls stuffed with chicken, bean sprouts, bamboo shoots, bok choy and celery.",
+    "cuisine": "Chinese", "mealType": ["snack", "side"], "servings": 6, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🥢",
+    "tip": "Let the filling cool and drain well before rolling, or the wrappers go soggy.",
+    "tags": ["party", "fried", "takeaway-at-home"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "spring-roll-wrappers", "qty": 12, "unit": "whole", "note": "egg roll wrappers" },
+      { "item": "chicken-breast", "qty": 300, "unit": "g", "note": "or pork, finely diced" },
+      { "item": "bean-sprouts", "qty": 2, "unit": "cup" },
+      { "item": "bamboo-shoots", "qty": 1, "unit": "can", "note": "in matchsticks" },
+      { "item": "bok-choy", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, thinly sliced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "ground or grated" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "white only, for sealing" }
+    ],
+    "steps": [
+      "Stir-fry the chicken in a little oil and sesame oil until cooked.",
+      "Add the bamboo shoots, celery and bok choy and stir-fry 2 minutes, then the bean sprouts, ginger and soy for 1 minute. Drain and cool.",
+      "Lay a wrapper like a diamond, add 2 tablespoons filling near the bottom, fold up the bottom and sides and roll tightly, sealing the tip with egg white.",
+      "Deep-fry at 180°C a few at a time until golden, 3 to 4 minutes. Drain and serve with sweet chilli or sweet and sour sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egg Roll", "url": "https://en.wikibooks.org/wiki/Cookbook:Egg_Roll", "revision": 4499783, "extra": "Quantities added" }
+  },
+  {
+    "id": "prawn-pork-potstickers-wb", "name": "Pork and Prawn Potstickers",
+    "description": "Juicy pork and prawn dumplings with ginger and coriander, fried crisp on the bottom and steamed tender on top.",
+    "cuisine": "Chinese", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 40, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Freeze uncooked dumplings on a tray, then bag them. Cook straight from frozen with a little extra water.",
+    "tags": ["freezer-friendly", "party"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-mince", "qty": 250, "unit": "g", "note": "or chicken mince" },
+      { "item": "prawns", "qty": 375, "unit": "g", "note": "raw, finely chopped" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp", "note": "light, plus more to serve" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "spring-onion", "qty": 3, "unit": "tbsp", "note": "minced" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "minced" },
+      { "item": "coriander", "qty": 3, "unit": "tbsp", "note": "chopped" },
+      { "item": "dumpling-wrappers", "qty": 1, "unit": "pack", "note": "gyoza or wonton wrappers" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the pork, prawns, soy, sesame oil, salt, spring onion, ginger and coriander.",
+      "Wet the edge of a wrapper, add a heaped teaspoon of filling, fold and pinch shut. Repeat.",
+      "Heat the oil in a large frying pan and fry the dumplings flat-side down until golden, about 1 minute.",
+      "Pour in the water, cover and steam 1 minute, then turn off the heat and leave a few minutes to finish cooking.",
+      "Serve with soy or a dipping sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Meat and Shrimp Potstickers", "url": "https://en.wikibooks.org/wiki/Cookbook:Meat_and_Shrimp_Potstickers", "revision": 4507082, "extra": "Water chestnuts left out; salt reduced" }
+  },
+  {
+    "id": "seafood-egg-noodles-wb", "name": "Hong Kong Prawn Fried Noodles",
+    "description": "Egg noodles stir-fried with prawns, cabbage, bean sprouts and spring onion, topped with crispy fried onion.",
+    "cuisine": "Chinese", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍜",
+    "tip": "Have everything chopped before you start. It's all over in minutes.",
+    "tags": ["quick", "stir-fry", "seafood"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "egg-noodles", "qty": 500, "unit": "g", "note": "Hong Kong-style, cooked" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "prawns", "qty": 300, "unit": "g", "note": "peeled (or add sliced fishballs)" },
+      { "item": "cabbage", "qty": 100, "unit": "g", "note": "bite-sized" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "in 1 cm pieces" },
+      { "item": "bean-sprouts", "qty": 150, "unit": "g" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp", "note": "light" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "thinly sliced and fried crisp, to serve" }
+    ],
+    "steps": [
+      "Fry the garlic in hot oil about 10 seconds until golden.",
+      "Add the prawns and stir-fry until they start to turn pink.",
+      "Add the cabbage and spring onion and toss until hot.",
+      "Add the noodles and stir-fry until hot through.",
+      "Add the bean sprouts, soy, salt, sugar and pepper and toss briefly. Serve topped with fried onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Stir Fried Seafood with Noodles", "url": "https://en.wikibooks.org/wiki/Cookbook:Stir_Fried_Seafood_with_Noodles", "revision": 4525512, "extra": "Salt and sugar reduced; fishballs optional" }
   }
 ]

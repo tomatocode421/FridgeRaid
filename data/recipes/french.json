@@ -506,5 +506,202 @@
       "Cool and serve at room temperature."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Teurgoule (Norman Cinnamon Rice Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Teurgoule_(Norman_Cinnamon_Rice_Pudding)", "revision": 4522390 }
+  },
+  {
+    "id": "chocolate-eclairs-wb", "name": "Chocolate Éclairs",
+    "description": "Crisp choux pastry fingers filled with whipped cream and topped with glossy chocolate icing.",
+    "cuisine": "French", "mealType": ["baking", "dessert"], "servings": 12, "prepMins": 40, "cookMins": 30, "difficulty": "hard", "spice": 0, "emoji": "🍫",
+    "tip": "Don't open the oven while they puff, or they'll collapse. Fill just before serving.",
+    "tags": ["celebration", "morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 100, "unit": "g", "note": "75 g for the pastry, 25 g for the icing" },
+      { "item": "water", "qty": 300, "unit": "ml", "note": "200 ml for the pastry, 100 ml for the icing" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "plain-flour", "qty": 100, "unit": "g", "note": "strong flour if you have it" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "beaten" },
+      { "item": "thickened-cream", "qty": 250, "unit": "ml" },
+      { "item": "caster-sugar", "qty": 100, "unit": "g" },
+      { "item": "dark-chocolate", "qty": 50, "unit": "g" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Melt 75 g butter in 200 ml water with the salt, bring to the boil, then tip in the flour all at once and beat until it forms a ball. Cool 3 to 4 minutes.",
+      "Beat in the egg a little at a time until thick, smooth and shiny but still holding its shape.",
+      "Pipe 10 cm fingers onto lined trays and bake 20 to 25 minutes until golden and crisp. Slit the sides to let steam out and cool.",
+      "For the icing, dissolve the sugar in 100 ml water, boil 2 minutes, then off the heat stir in the chocolate and 25 g butter until glossy.",
+      "Whip the cream, pipe into the éclairs and dip the tops in icing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Eclairs", "url": "https://en.wikibooks.org/wiki/Cookbook:Eclairs", "revision": 4587191, "extra": "Icing method condensed" }
+  },
+  {
+    "id": "cream-of-asparagus-soup-wb", "name": "Cream of Asparagus Soup",
+    "description": "A silky, pale green soup of asparagus, shallot and butter finished with cream. Good hot or chilled.",
+    "cuisine": "French", "mealType": ["lunch", "dinner"], "servings": 2, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Push the purée through a sieve for a perfectly smooth, restaurant-style finish.",
+    "tags": ["soup", "light", "date-night"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "asparagus", "qty": 12, "unit": "whole", "note": "thick spears" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "eschalot", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "butter", "qty": 3, "unit": "tbsp" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup", "note": "¼–1 cup, to taste" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chilli-powder", "qty": 1, "unit": "pinch", "note": "cayenne" }
+    ],
+    "steps": [
+      "Snap off the tough ends. Simmer the asparagus in lightly salted water 10 minutes. Lift out and keep the water.",
+      "Gently soften the shallot in the butter without browning.",
+      "Add the asparagus and a cup of the cooking water and simmer 5 minutes.",
+      "Purée with enough cooking water to blend smoothly, then push through a sieve.",
+      "Stir in the cream and more water to taste, season with salt, pepper and cayenne and reheat gently without boiling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Asparagus Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Asparagus_Soup", "revision": 4523683 }
+  },
+  {
+    "id": "french-macarons-wb", "name": "French Macarons",
+    "description": "Delicate almond meringue shells with smooth tops and frilly feet, sandwiched with your favourite filling.",
+    "cuisine": "French", "mealType": ["baking", "dessert"], "servings": 20, "prepMins": 60, "cookMins": 12, "difficulty": "hard", "spice": 0, "emoji": "🍬",
+    "tip": "Let the piped shells dry until a skin forms before baking. That's what gives the feet.",
+    "tags": ["celebration", "date-night"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "icing-sugar", "qty": 125, "unit": "g" },
+      { "item": "almond-meal", "qty": 125, "unit": "g" },
+      { "item": "caster-sugar", "qty": 125, "unit": "g" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "whites only (90 g)" },
+      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup", "note": "or ganache or buttercream, to fill" }
+    ],
+    "steps": [
+      "Sift the almond meal and icing sugar together.",
+      "Whip the egg whites with the caster sugar to stiff peaks (add food colouring now if you like).",
+      "Fold in the almond mixture in three batches until it flows like lava.",
+      "Pipe 3 cm rounds onto baking paper, tap the tray, then leave 30 minutes until a skin forms.",
+      "Bake at 150°C (fan) for 12 minutes. Cool completely, peel off, pair up and sandwich with filling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Basic French Macarons", "url": "https://en.wikibooks.org/wiki/Cookbook:Basic_French_Macarons", "revision": 4516752 }
+  },
+  {
+    "id": "lemon-mille-feuille-wb", "name": "Lemon Mille-Feuille",
+    "description": "Layers of crisp caramelised puff pastry sandwiched with tangy lemon custard.",
+    "cuisine": "French", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 40, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🍋",
+    "tip": "Assemble close to serving so the pastry stays crisp.",
+    "tags": ["celebration", "date-night"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "puff-pastry", "qty": 375, "unit": "g", "note": "ready-made" },
+      { "item": "eggs", "qty": 5, "unit": "whole", "note": "1 beaten to glaze; 3 yolks and 1 whole for the filling" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "caster-sugar", "qty": 75, "unit": "g" },
+      { "item": "milk", "qty": 275, "unit": "ml" },
+      { "item": "plain-flour", "qty": 40, "unit": "g" },
+      { "item": "lemon", "qty": 3, "unit": "whole", "note": "large, zested and juiced" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Roll the pastry to a 30 cm square, prick all over, brush with egg and bake 12 to 15 minutes until crisp.",
+      "Dust with icing sugar and flash under a hot grill to caramelise. Cut into three strips, flip, dust and grill again. Cool.",
+      "Whisk the yolks, whole egg and sugar until pale, then the flour. Heat the milk and whisk it in.",
+      "Return to the pan and stir over medium heat until thick, then beat in the lemon zest and juice. Cover and cool.",
+      "Layer pastry, lemon cream, pastry, lemon cream, pastry. Dust with icing sugar and slice with a serrated knife."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lemon Mille-feuille", "url": "https://en.wikibooks.org/wiki/Cookbook:Lemon_Mille-feuille", "revision": 4587207 }
+  },
+  {
+    "id": "tarbes-salad-wb", "name": "Tarbes Salad (Orange, Walnut and Blue Cheese)",
+    "description": "Crisp lettuce with crispy fried onion, orange, walnuts and blue cheese in a balsamic mustard dressing.",
+    "cuisine": "French", "mealType": ["side", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥗",
+    "tip": "Dry the lettuce really well so the dressing clings.",
+    "tags": ["salad", "quick"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp", "note": "1 for frying, 3 for the dressing" },
+      { "item": "lettuce", "qty": 0.5, "unit": "whole" },
+      { "item": "walnuts", "qty": 5, "unit": "whole", "note": "broken" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "in small pieces" },
+      { "item": "blue-cheese", "qty": 50, "unit": "g", "note": "diced" },
+      { "item": "balsamic-vinegar", "qty": 1.5, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp", "note": "wholegrain" },
+      { "item": "lemon", "qty": 0.25, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Slice the onion into half-moons and fry in 1 tbsp oil until crispy. Squeeze over a little lemon.",
+      "Wash, dry and tear the lettuce.",
+      "Shake the remaining oil, balsamic, mustard, a squeeze of lemon, salt and pepper in a jar.",
+      "Toss the lettuce with the onion, walnuts, orange, cheese and dressing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tarbes Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Tarbes_Salad", "revision": 4630846 }
+  },
+  {
+    "id": "meringue-kisses-wb", "name": "Meringue Kisses",
+    "description": "Crisp, snowy little meringues that melt in the mouth, dried slowly in a low oven.",
+    "cuisine": "French", "mealType": ["baking", "dessert"], "servings": 30, "prepMins": 15, "cookMins": 90, "difficulty": "easy", "spice": 0, "emoji": "☁️",
+    "tip": "Make sure the sugar is fully dissolved. Rub a little between your fingers to check for grit.",
+    "tags": ["gluten-free", "party", "kid-friendly"], "diet": ["vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "whites only" },
+      { "item": "caster-sugar", "qty": 1, "unit": "cup", "note": "or half caster, half icing sugar" },
+      { "item": "lemon", "qty": 0.25, "unit": "whole", "note": "juiced (2 tsp)" },
+      { "item": "vanilla-extract", "qty": 0.25, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 100°C and line two trays with baking paper.",
+      "Whip the egg whites until stiff, then add the lemon juice.",
+      "Add the sugar gradually, beating until thick, shiny and smooth. Beat in the vanilla.",
+      "Drop spoonfuls (or pipe) onto the trays.",
+      "Bake 80 to 90 minutes until dry and barely coloured. Cool in the oven."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Meringue Cookies I", "url": "https://en.wikibooks.org/wiki/Cookbook:Meringue_Cookies_I", "revision": 4587294 }
+  },
+  {
+    "id": "salade-nicoise-wb", "name": "Salade Niçoise",
+    "description": "A Provençal salad of tomato, cucumber, green beans, capsicum, egg, tuna or anchovies, olives and capers.",
+    "cuisine": "French", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 25, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥗",
+    "tip": "Rub the salad bowl with a cut garlic clove first. It's the classic trick.",
+    "tags": ["salad", "summer", "fresh"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 6, "unit": "whole", "note": "quartered" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "green-beans", "qty": 200, "unit": "g", "note": "blanched, or young broad beans" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole", "note": "in thin rings" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "small, thinly sliced" },
+      { "item": "basil", "qty": 6, "unit": "whole", "note": "leaves, finely chopped" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "halved" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "hard-boiled" },
+      { "item": "canned-tuna", "qty": 2, "unit": "can", "note": "or 12 anchovy fillets" },
+      { "item": "kalamata-olives", "qty": 100, "unit": "g", "note": "black" },
+      { "item": "capers", "qty": 1, "unit": "handful" },
+      { "item": "olive-oil", "qty": 6, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Lightly salt the tomato quarters and let them drain.",
+      "Quarter the eggs and break the tuna into chunks.",
+      "Rub a big salad bowl with the cut garlic and add everything except the tomatoes.",
+      "Add the drained tomatoes.",
+      "Whisk the oil with the basil, salt and pepper, pour over and chill briefly before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Niçoise Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:Ni%C3%A7oise_Salad", "revision": 4518156, "extra": "Artichokes left out; tinned tuna offered" }
+  },
+  {
+    "id": "socca-wb", "name": "Socca (Chickpea Flatbread)",
+    "description": "A thin, crisp-edged chickpea pancake from Nice, baked blisteringly hot and cut into wedges.",
+    "cuisine": "French", "mealType": ["snack", "side"], "servings": 4, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🫓",
+    "tip": "Get the pan hot in the oven first. Plenty of black pepper on top is a must.",
+    "tags": ["vegan", "gluten-free", "street-food"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chickpea-flour", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp", "note": "plus extra for the pan" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven as hot as it goes with a cast-iron pan or heavy tray inside.",
+      "Whisk the flour, water, oil, salt and pepper into a thin, lump-free batter.",
+      "Oil the hot pan and pour in a thin layer of batter.",
+      "Bake 8 to 15 minutes (depending on your oven) until crisp and blistered.",
+      "Cut into wedges, grind over more pepper and serve hot. Repeat with the rest."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Socca (Italian Chickpea Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Socca_(Italian_Chickpea_Flatbread)", "revision": 4501211 }
   }
 ]

@@ -640,5 +640,563 @@
       "Mix in everything else and serve very cold."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Borhani (Spiced Yogurt Drink)", "url": "https://en.wikibooks.org/wiki/Cookbook:Borhani_(Spiced_Yogurt_Drink)", "revision": 4615143, "extra": "Herb amounts increased to a handful each; rock salt and white mustard seeds simplified" }
+  },
+  {
+    "id": "chicken-vindaloo-wb", "name": "Chicken Vindaloo",
+    "description": "A fiery Goan-style curry of chicken in a tangy onion, vinegar, garlic and chilli sauce.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 40, "difficulty": "medium", "spice": 3, "emoji": "🌶️",
+    "tip": "Serve with rice, naan and a cooling raita.",
+    "tags": ["curry", "spicy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-breast", "qty": 3, "unit": "whole", "note": "diced" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "ginger", "qty": 2, "unit": "tsp", "note": "grated" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "red-wine-vinegar", "qty": 2, "unit": "tbsp", "note": "or white wine vinegar" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1.5, "unit": "tsp", "note": "freshly ground" },
+      { "item": "mustard-seeds", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "water", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Fry the onions in very hot oil until deep golden. Lift out, leaving the oil, and blend the onions with a splash of water into a paste.",
+      "Blend the chillies, garlic, ginger and vinegar into a paste.",
+      "Heat the oil again and fry the mustard seeds until they pop, then the turmeric, coriander, cinnamon, pepper and garam masala for a minute.",
+      "Add the chilli paste and chicken and fry until sealed.",
+      "Stir in the onion paste, salt and water and simmer 20 to 25 minutes until the chicken is cooked and the sauce thick. Scatter with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Vindaloo", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Vindaloo", "revision": 4615149, "extra": "Method condensed" }
+  },
+  {
+    "id": "rosogulla-wb", "name": "Rosogolla (Bengali Cheese Balls in Syrup)",
+    "description": "Soft, spongy balls of fresh homemade cheese simmered in light sugar syrup.",
+    "cuisine": "Indian", "mealType": ["dessert"], "servings": 6, "prepMins": 40, "cookMins": 25, "difficulty": "hard", "spice": 0, "emoji": "⚪",
+    "tip": "Knead the cheese until perfectly smooth, or the balls crack as they cook.",
+    "tags": ["festival"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 1.1, "unit": "l", "note": "full cream" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced, or ½ tsp citric acid" },
+      { "item": "white-sugar", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 6, "unit": "cup" },
+      { "item": "plain-flour", "qty": 3, "unit": "tsp" },
+      { "item": "rose-water", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Bring 1 litre milk to the boil, take off the heat and stir a few minutes, then add the lemon juice mixed with ½ cup water. Stir gently until it separates into curds and clear whey.",
+      "Strain through muslin, rinse and squeeze out the whey. Knead the curds with the flour for 8 to 10 minutes until smooth.",
+      "Roll into 16 smooth, crack-free balls.",
+      "Boil the sugar, water and remaining milk in a wide pot, skimming off any scum.",
+      "Drop in the balls, cover and boil 15 to 20 minutes until they double in size. Cool in the syrup, add rose water and chill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rosogulla (Bengali Milk Balls in Syrup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Rosogulla_(Bengali_Milk_Balls_in_Syrup)", "revision": 4630286, "extra": "Syrup made lighter; lemon offered for citric acid" }
+  },
+  {
+    "id": "bhuna-khichuri-wb", "name": "Bhuna Khichuri (Bengali Spiced Rice and Lentils)",
+    "description": "Fragrant rice and lentils toasted in ghee with whole spices, ginger and peas, topped with crispy onions.",
+    "cuisine": "Indian", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 40, "cookMins": 35, "difficulty": "easy", "spice": 1, "emoji": "🍚",
+    "tip": "Classic rainy-day comfort food. Serve with fried eggs or a simple curry.",
+    "tags": ["comfort", "budget", "meat-free"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "basmati" },
+      { "item": "red-lentils", "qty": 1, "unit": "cup" },
+      { "item": "frozen-peas", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "butter", "qty": 4, "unit": "tbsp", "note": "or ghee" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "slit" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "water", "qty": 4, "unit": "cup", "note": "hot" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp", "note": "or 4 pods" },
+      { "item": "cinnamon-sticks", "qty": 2, "unit": "whole", "note": "small" },
+      { "item": "ground-cumin", "qty": 0.25, "unit": "tsp", "note": "or cumin seeds" },
+      { "item": "ginger", "qty": 2, "unit": "tsp", "note": "finely chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "chopped" }
+    ],
+    "steps": [
+      "Rinse the rice and lentils. Soak the lentils 30 minutes, drain and toast briefly in a dry pan until fragrant.",
+      "Heat 2 tbsp butter and fry the bay leaves, cardamom and cinnamon until they sizzle, then the ginger and cumin for a minute or two.",
+      "Add the chillies and peas, then the rice, and stir 2 to 3 minutes to coat.",
+      "Add the lentils, turmeric, salt and hot water, cover and simmer on low about 20 minutes until soft.",
+      "Meanwhile fry the onion in the remaining butter until crisp and golden. Serve the khichuri topped with onions and coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bhuna Khichuri (Bengali Rice and Lentils)", "url": "https://en.wikibooks.org/wiki/Cookbook:Bhuna_Khichuri_(Bengali_Rice_and_Lentils)", "revision": 4630283, "extra": "Split chickpeas left out" }
+  },
+  {
+    "id": "murgh-musallam-wb", "name": "Murgh Musallam (Mughlai Spiced Chicken)",
+    "description": "Marinated chicken simmered in a rich, nutty curry of browned onion, almonds, cashews, tomato and whole spices.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 75, "cookMins": 40, "difficulty": "medium", "spice": 2, "emoji": "🍗",
+    "tip": "Roasting and grinding the whole spices yourself makes it really fragrant. Garam masala is a quick swap.",
+    "tags": ["curry", "celebration"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 600, "unit": "g", "note": "in pieces" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated, with garlic, divided" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed, divided" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "chilli-powder", "qty": 3, "unit": "tsp", "note": "divided" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 2, "unit": "tsp", "note": "or roasted ground whole spices" },
+      { "item": "almonds", "qty": 8, "unit": "whole" },
+      { "item": "cashews", "qty": 10, "unit": "whole" },
+      { "item": "brown-onion", "qty": 2, "unit": "cup", "note": "chopped" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "large, puréed" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole", "note": "slit" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "mint", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "water", "qty": 2, "unit": "cup" }
+    ],
+    "steps": [
+      "Marinate the chicken with half the ginger and garlic, the lemon, 2 tsp chilli, pepper, turmeric and salt for 1 to 4 hours.",
+      "Soak the almonds and cashews 15 minutes and grind to a smooth paste. Fry the onions until golden, cool and blend to a paste.",
+      "Heat the oil and fry the onion paste, green chillies and remaining ginger-garlic until the oil separates.",
+      "Add the chicken and cook covered 5 to 6 minutes, then the tomato, nut paste, garam masala and remaining chilli.",
+      "Add the water and simmer about 25 minutes until the chicken is tender and the sauce thick. Stir in the mint."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Murgh Musallam (Indian Stewed Spiced Chicken)", "url": "https://en.wikibooks.org/wiki/Cookbook:Murgh_Musallam_(Indian_Stewed_Spiced_Chicken)", "revision": 4531800, "extra": "Garam masala offered for the homemade spice blend; finishing steps filled in" }
+  },
+  {
+    "id": "murghi-korma-wb", "name": "Murghi Korma (Mild Creamy Chicken Korma)",
+    "description": "A gentle, fragrant curry of chicken braised with whole spices and onion, finished with coconut, cream and saffron.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 70, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍛",
+    "tip": "A great curry for kids or anyone who prefers it mild.",
+    "tags": ["curry", "kid-friendly", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 1, "unit": "kg", "note": "skinless pieces" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "ground-coriander", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "tbsp", "note": "Greek" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp", "note": "or 6 pods" },
+      { "item": "cinnamon-sticks", "qty": 1, "unit": "whole" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "or ghee" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "coconut-milk", "qty": 2, "unit": "tbsp", "note": "or coconut cream" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "saffron", "qty": 1, "unit": "pinch" },
+      { "item": "almonds", "qty": 1, "unit": "tbsp", "note": "toasted flaked, to garnish", "optional": true }
+    ],
+    "steps": [
+      "Mix the chicken with the ginger, garlic, ground coriander, cumin, nutmeg and yoghurt and marinate 1 to 3 hours.",
+      "Fry the onions in the ghee until starting to brown but still soft. Lift out.",
+      "Brown the chicken in the same pan, then add the cardamom, cinnamon and pepper.",
+      "Return the onions with the salt, sugar and a splash of water, cover and simmer 25 to 30 minutes until tender.",
+      "Stir in the coconut, cream and saffron, simmer a few minutes and scatter with almonds."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Murghi Korma (Chicken Korma)", "url": "https://en.wikibooks.org/wiki/Cookbook:Murghi_Korma_(Chicken_Korma)", "revision": 4630284, "extra": "Ground spices offered for whole; finishing steps condensed" }
+  },
+  {
+    "id": "kashmiri-pulao-wb", "name": "Kashmiri Pulao (Saffron Rice with Fruit and Nuts)",
+    "description": "Fragrant saffron rice tossed with dates, raisins, cashews, pistachios and almonds and whole spices.",
+    "cuisine": "Indian", "mealType": ["side", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🍚",
+    "tip": "Stir gently so the rice grains stay whole. Perfect for a celebration spread.",
+    "tags": ["celebration", "festival"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "butter", "qty": 3, "unit": "tbsp", "note": "or ghee" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp", "note": "or 4 pods, plus 5 cloves" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, thinly sliced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated, with garlic" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "split" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "saffron", "qty": 4, "unit": "pinch", "note": "3–4 strands" },
+      { "item": "milk", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 500, "unit": "g", "note": "basmati, cooked and drained" },
+      { "item": "dates", "qty": 100, "unit": "g", "note": "pitted and sliced" },
+      { "item": "sultanas", "qty": 50, "unit": "g" },
+      { "item": "cashews", "qty": 50, "unit": "g" },
+      { "item": "pistachios", "qty": 50, "unit": "g" },
+      { "item": "almonds", "qty": 50, "unit": "g", "note": "blanched and diced" }
+    ],
+    "steps": [
+      "Heat the ghee in a wide pan and add the whole spices and bay leaves.",
+      "Fry the onion until it just starts to brown, then the ginger-garlic and chillies for a minute.",
+      "Add the fruit and nuts and salt, then turn the heat to low.",
+      "Soak the saffron in the milk until orange.",
+      "Add the rice, sprinkle with the saffron milk and fold gently until evenly coloured and hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kashmiri Pulao", "url": "https://en.wikibooks.org/wiki/Cookbook:Kashmiri_Pulao", "revision": 4522413 }
+  },
+  {
+    "id": "kerala-vegetable-stew-wb", "name": "Kerala Vegetable Stew (Ishtu)",
+    "description": "Mixed vegetables gently simmered in mild, peppery coconut milk with ginger, green chilli and whole spices.",
+    "cuisine": "Indian", "mealType": ["dinner", "breakfast"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🥥",
+    "tip": "Traditionally served with appam (lacy rice pancakes), but rice or bread is great too.",
+    "tags": ["vegan", "curry", "comfort"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "diced, boiled" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "diced, boiled" },
+      { "item": "green-beans", "qty": 0.5, "unit": "cup", "note": "boiled" },
+      { "item": "frozen-peas", "qty": 0.25, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "chopped" },
+      { "item": "green-chilli", "qty": 3, "unit": "whole", "note": "split" },
+      { "item": "cinnamon-sticks", "qty": 1, "unit": "whole", "note": "small, plus 4 cloves and 2 cardamom pods" },
+      { "item": "white-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "rice-flour", "qty": 1, "unit": "tbsp", "note": "or cornflour" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "mustard-seeds", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oil and fry the whole spices briefly, then the onion, ginger and chillies until the onion is lightly browned.",
+      "Add the cooked vegetables and stir 1 minute.",
+      "Pour in half the coconut milk thinned with ½ cup water and boil 5 to 7 minutes.",
+      "Add the salt and the flour mixed with a little water, bring back to the boil, then add the rest of the coconut milk and take off the heat as it boils.",
+      "Season with pepper, vinegar and mustard seeds popped in a little hot oil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Keralan Vegetable Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Keralan_Vegetable_Stew", "revision": 4615200, "extra": "Tinned coconut milk used in place of fresh; curry leaves left out" }
+  },
+  {
+    "id": "dal-makhani-wb", "name": "Dal Makhani (Creamy Black Lentils)",
+    "description": "Black lentils and kidney beans simmered low and slow with tomato, ginger and spices, finished with cream and butter.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 90, "difficulty": "easy", "spice": 1, "emoji": "🫘",
+    "tip": "Soak overnight. The longer it simmers, the creamier it gets.",
+    "tags": ["curry", "comfort", "meat-free"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "urad-dal", "qty": 1, "unit": "cup", "note": "whole black lentils, soaked overnight" },
+      { "item": "canned-kidney-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "water", "qty": 6, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "grated, half with garlic as a paste" },
+      { "item": "butter", "qty": 4, "unit": "tbsp", "note": "or ghee" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "cinnamon-sticks", "qty": 0.5, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped", "optional": true },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "crushed" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "finely chopped" },
+      { "item": "ground-coriander", "qty": 2, "unit": "tsp" },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Simmer the soaked lentils in the water with salt, chilli, turmeric and half the ginger until very soft (about 1 hour). Add the kidney beans near the end.",
+      "Heat 3 tbsp butter and fry the bay leaves, cinnamon and onion until golden, then the garlic and remaining ginger.",
+      "Add the tomatoes and ground coriander and cook until mushy.",
+      "Stir in the lentils with a little water and simmer 15 to 20 minutes.",
+      "Add the cream and remaining butter, simmer 5 minutes and scatter with coriander. Serve with naan or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Dal Makhani (Black Gram with Cream)", "url": "https://en.wikibooks.org/wiki/Cookbook:Dal_Makhani_(Black_Gram_with_Cream)", "revision": 4517540, "extra": "Tinned kidney beans offered; asafoetida and cloves left out" }
+  },
+  {
+    "id": "rasam-wb", "name": "Rasam (Tangy Tomato and Tamarind Soup)",
+    "description": "A thin, peppery South Indian soup of tomato, tamarind and lentils, finished with sizzling mustard seeds.",
+    "cuisine": "Indian", "mealType": ["side", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 35, "difficulty": "easy", "spice": 2, "emoji": "🍅",
+    "tip": "Drink it from a cup, or pour it over rice. Brilliant when you have a cold.",
+    "tags": ["soup", "vegan", "budget"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 3, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tbsp", "note": "or toasted coriander seeds" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "note": "or 3 dried red chillies" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "red-lentils", "qty": 2, "unit": "tbsp", "note": "or toor dal" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "quartered" },
+      { "item": "tamarind", "qty": 2, "unit": "tsp", "note": "paste" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "mustard-seeds", "qty": 1, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" }
+    ],
+    "steps": [
+      "Toast the coriander, chilli and cumin in 1 tsp oil until fragrant. Grind if using whole spices.",
+      "Simmer the lentils with the turmeric and double their volume of water until mushy.",
+      "Boil the tomatoes in the 4 cups water with the tamarind, salt and sugar until half cooked, then add the lentils and the spice powder. Simmer 10 minutes.",
+      "Heat the remaining oil and fry the mustard seeds until they pop, then tip into the rasam.",
+      "Scatter with coriander and serve thin and hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rasam (Tamarind and Tomato Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Rasam_(Tamarind_and_Tomato_Soup)", "revision": 4677922, "extra": "Red lentils offered for toor dal; asafoetida and curry leaves left out" }
+  },
+  {
+    "id": "malvani-chicken-curry-wb", "name": "Malvani Chicken Curry",
+    "description": "A coastal Maharashtrian curry of chicken in a toasted coconut, onion and green chilli masala.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 70, "cookMins": 40, "difficulty": "medium", "spice": 3, "emoji": "🥥",
+    "tip": "Toast the coconut slowly until just golden. It's the backbone of the flavour.",
+    "tags": ["curry", "spicy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "green-chilli", "qty": 8, "unit": "whole", "note": "chopped" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "grated to a paste" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "crushed to a paste" },
+      { "item": "chicken-thigh", "qty": 800, "unit": "g", "note": "on the bone, in pieces" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup", "note": "or 1 fresh coconut, grated" },
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "chopped" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 4, "unit": "tsp", "note": "in place of Malvani masala" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Grind half the chillies with the ginger and garlic, rub over the slashed chicken and marinate at least 1 hour.",
+      "Toast the coconut in a little oil until light brown, cool, then blend with half the onions to a paste.",
+      "Fry the remaining onions in the oil until light brown, then add the remaining chillies and the spices for a few seconds.",
+      "Add the chicken and fry 3 minutes until lightly browned.",
+      "Stir in the coconut paste, salt and enough water for a thick sauce. Cover and cook on low 25 minutes until tender. Garnish with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Malvani Chicken Curry", "url": "https://en.wikibooks.org/wiki/Cookbook:Malvani_Chicken_Curry", "revision": 4517550, "extra": "Extra garam masala used in place of Malvani masala; desiccated coconut offered" }
+  },
+  {
+    "id": "gujarati-kadhi-wb", "name": "Kadhi (Sweet and Tangy Yoghurt Curry)",
+    "description": "A silky Gujarati soup-curry of yoghurt and chickpea flour, tempered with cumin and mustard seeds.",
+    "cuisine": "Indian", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🥣",
+    "tip": "Keep stirring as it comes to the boil, or the yoghurt splits. Lovely with rice or khichdi.",
+    "tags": ["comfort", "budget", "meat-free"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "chickpea-flour", "qty": 0.25, "unit": "cup" },
+      { "item": "plain-yoghurt", "qty": 1.5, "unit": "cup" },
+      { "item": "water", "qty": 3, "unit": "cup" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "minced" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "butter", "qty": 2, "unit": "tsp", "note": "or ghee" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp", "note": "or cumin seeds" },
+      { "item": "mustard-seeds", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp", "note": "or 1 dried red chilli" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Whisk the chickpea flour, yoghurt and water until completely smooth.",
+      "Add the ginger, chilli, sugar and salt and bring to the boil, stirring constantly. Simmer 10 minutes.",
+      "Heat the butter and toast the cumin and mustard seeds until they pop, then add the chilli.",
+      "Tip the tempering into the kadhi and simmer a few minutes more.",
+      "Scatter with coriander and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yogurt Curry Soup (Kadhi)", "url": "https://en.wikibooks.org/wiki/Cookbook:Yogurt_Curry_Soup_(Kadhi)", "revision": 4615184, "extra": "Chickpea flour reduced to the usual ratio; curry leaves and asafoetida left out" }
+  },
+  {
+    "id": "jalebi-wb", "name": "Jalebi (Crispy Syrup Spirals)",
+    "description": "Bright orange swirls of fermented batter fried crisp and soaked in rose-scented syrup.",
+    "cuisine": "Indian", "mealType": ["dessert", "snack"], "servings": 12, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🧡",
+    "tip": "The batter needs to sit overnight to ferment. Eat them warm and crunchy.",
+    "tags": ["festival", "fried"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "chickpea-flour", "qty": 0.25, "unit": "cup" },
+      { "item": "baking-powder", "qty": 0.25, "unit": "tsp" },
+      { "item": "water", "qty": 4.5, "unit": "cup", "note": "1½ for the batter, 3 for the syrup" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "cup", "note": "for frying" },
+      { "item": "white-sugar", "qty": 4, "unit": "cup" },
+      { "item": "lemon", "qty": 0.25, "unit": "whole", "note": "juiced, in place of cream of tartar" },
+      { "item": "rose-water", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix the flours, baking powder and 1½ cups water to a smooth batter. Leave uncovered at room temperature overnight.",
+      "Stir the sugar, 3 cups water and lemon juice over moderate heat until dissolved, then boil 5 minutes. Cool and stir in the rose water (and a little orange food colouring if you like).",
+      "Heat the oil to 175°C in a wide pan.",
+      "Pipe the batter through a 6 mm opening into the oil in loops and figure-eights about 7 cm across.",
+      "Fry until golden, drain and soak in the syrup for a minute. Serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Jalebi (Fritters in Syrup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Jalebi_(Fritters_in_Syrup)", "revision": 4517743, "extra": "Lemon used in place of cream of tartar" }
+  },
+  {
+    "id": "chunky-mango-chutney-wb", "name": "Chunky Mango Chutney",
+    "description": "Sweet, tangy and gently spiced chutney of green mango, raisins, ginger and garlic.",
+    "cuisine": "Indian", "mealType": ["side"], "servings": 20, "prepMins": 20, "cookMins": 35, "difficulty": "easy", "spice": 1, "emoji": "🥭",
+    "tip": "Keeps for months in the fridge in sterilised jars. Great with curries, cheese or cold meats.",
+    "tags": ["make-ahead", "vegan", "curry-side"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "mango", "qty": 6, "unit": "whole", "note": "firm, under-ripe, cubed" },
+      { "item": "sultanas", "qty": 75, "unit": "g", "note": "raisins" },
+      { "item": "apple-cider-vinegar", "qty": 1, "unit": "cup" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup", "note": "light, packed" },
+      { "item": "garlic", "qty": 2, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "ginger", "qty": 1.5, "unit": "tbsp", "note": "minced" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.25, "unit": "tsp", "note": "cayenne" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Dissolve the sugar and salt in the vinegar and boil 15 minutes.",
+      "Add the mango, raisins and onion and return to the boil.",
+      "Simmer on low 15 minutes, stirring constantly.",
+      "Add the garlic, ginger and spices and simmer 5 minutes.",
+      "Cool and spoon into clean jars."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mango Chutney (Chunky)", "url": "https://en.wikibooks.org/wiki/Cookbook:Mango_Chutney_(Chunky)", "revision": 4519081 }
+  },
+  {
+    "id": "aloo-masala-wb", "name": "Aloo Masala (South Indian Potato Curry)",
+    "description": "Soft, lightly mashed potatoes with mustard seeds, onion, green chilli and turmeric. The classic dosa filling.",
+    "cuisine": "Indian", "mealType": ["side", "breakfast"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 2, "emoji": "🥔",
+    "tip": "Stuff into dosa or roti, or serve with puri.",
+    "tags": ["vegan", "quick", "budget"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "mustard-seeds", "qty": 0.5, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole", "note": "split" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "large, cubed and parboiled" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "pinch" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oil and fry the mustard seeds until they pop.",
+      "Add the onion and chillies and fry until the onion starts to colour.",
+      "Add the potatoes, sprinkle with turmeric and stir well.",
+      "Cover and cook on medium about 5 minutes, stirring, until the potatoes are very soft and partly mashed.",
+      "Season with salt."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Curry (Aloo Masala)", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Curry_(Aloo_Masala)", "revision": 4615205, "extra": "Chana dal and curry leaves left out" }
+  },
+  {
+    "id": "puran-poli-wb", "name": "Vedhmi (Sweet Lentil-Stuffed Flatbread)",
+    "description": "Soft flatbreads stuffed with a sweet cardamom-scented lentil and brown sugar filling, brushed with ghee.",
+    "cuisine": "Indian", "mealType": ["dessert", "breakfast"], "servings": 10, "prepMins": 60, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🫓",
+    "tip": "Also called puran poli. Dry the filling well so it doesn't burst through the dough.",
+    "tags": ["festival"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 500, "unit": "g", "note": "or toor dal" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 1, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 500, "unit": "g", "note": "or jaggery" },
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 100, "unit": "ml" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "or ghee, to brush" }
+    ],
+    "steps": [
+      "Boil the lentils with ½ tsp salt until very soft, then drain well.",
+      "Add the cardamom and sugar and blend to a fine paste. Stir in a pan until dry enough to roll.",
+      "Knead the flour with ½ tsp salt and water to a soft dough, then knead in the oil.",
+      "Make equal balls of dough and filling. Roll a dough ball into a small round, wrap it around a filling ball, seal, and roll out gently into a flatbread.",
+      "Cook on a hot griddle until spotted brown on both sides and brush with ghee."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Vedhmi (Sweet Stuffed Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Vedhmi_(Sweet_Stuffed_Flatbread)", "revision": 4508061, "extra": "Red lentils and brown sugar offered for toor dal and jaggery" }
+  },
+  {
+    "id": "lamb-chickpea-pilau-wb", "name": "Lamb and Chickpea Pilau Rice",
+    "description": "Basmati rice cooked with deeply caramelised onion, spiced lamb mince, chickpeas, tomato and peas.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 1, "emoji": "🍚",
+    "tip": "Take your time browning the onions. That's where the flavour comes from.",
+    "tags": ["one-pot", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 425, "unit": "ml", "note": "basmati, washed and soaked" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1.5, "unit": "tsp" },
+      { "item": "lamb-mince", "qty": 250, "unit": "g" },
+      { "item": "canned-chickpeas", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "large, diced" },
+      { "item": "frozen-peas", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 575, "unit": "ml" }
+    ],
+    "steps": [
+      "Fry the onion very slowly in the oil until deep brown, stirring often.",
+      "Add the garlic and spices for a minute, then the lamb and cook until browned.",
+      "Stir in the tomato for a minute to deglaze, then the chickpeas and peas.",
+      "Add the drained rice and stir to coat, then the water and salt. Bring to the boil.",
+      "Cover tightly and cook on the lowest heat 15 minutes, then rest 10 minutes without lifting the lid. Fluff with a fork."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Traditional Pilau Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:Traditional_Pilau_Rice", "revision": 4525562 }
+  },
+  {
+    "id": "bangladeshi-chicken-curry-wb", "name": "Bangladeshi Chicken Curry",
+    "description": "Chicken pieces simmered in a golden onion, tomato, ginger and garlic sauce with cumin, coriander and lime.",
+    "cuisine": "Indian", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 50, "difficulty": "easy", "spice": 1, "emoji": "🍛",
+    "tip": "Brown the onions slowly for 10 minutes. It gives the curry its body.",
+    "tags": ["curry", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "tomato", "qty": 5, "unit": "whole", "note": "peeled and chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "finely chopped" },
+      { "item": "green-chilli", "qty": 2, "unit": "whole", "note": "mild, seeded" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "water", "qty": 100, "unit": "ml" },
+      { "item": "chicken-thigh", "qty": 8, "unit": "whole", "note": "pieces, or drumsticks" },
+      { "item": "plain-yoghurt", "qty": 2, "unit": "tbsp" },
+      { "item": "lime", "qty": 1, "unit": "whole" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "small" }
+    ],
+    "steps": [
+      "Fry the onion in the oil over low to medium heat for about 10 minutes until evenly golden.",
+      "Add the ginger, garlic and chilli for a minute, then the ground spices.",
+      "Add the tomatoes, salt, pepper and water and cook down to a thick sauce.",
+      "Add the chicken, turning to coat, then cover and simmer about 30 minutes until cooked.",
+      "Stir in the yoghurt, squeeze over the lime and scatter with coriander. Serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bangladesh Curry", "url": "https://en.wikibooks.org/wiki/Cookbook:Bangladesh_Curry", "revision": 4518850 }
+  },
+  {
+    "id": "vegetable-sambar-wb", "name": "Vegetable Sambar",
+    "description": "A tangy South Indian lentil and vegetable stew with tamarind, finished with popping mustard seeds and red chillies.",
+    "cuisine": "Indian", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 2, "emoji": "🍲",
+    "tip": "Use any vegetables you have: drumstick, pumpkin, carrot, beans and okra are all classic. Serve with rice, idli or dosa.",
+    "tags": ["vegan", "curry", "budget"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 1, "unit": "cup", "note": "or toor dal" },
+      { "item": "water", "qty": 3, "unit": "cup" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "curry-powder", "qty": 2, "unit": "tbsp", "note": "or sambar powder" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "cubed" },
+      { "item": "pumpkin", "qty": 1, "unit": "cup", "note": "cubed" },
+      { "item": "green-beans", "qty": 100, "unit": "g", "note": "in pieces" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "quartered" },
+      { "item": "tamarind", "qty": 1, "unit": "tsp", "note": "concentrate" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "mustard-seeds", "qty": 2, "unit": "tsp" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "note": "or 2 dried red chillies" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Cook the lentils in the water with the salt until completely soft.",
+      "Add the curry powder, sugar, vegetables and onion and simmer until the vegetables are tender. Stir in the tamarind.",
+      "Heat the oil and add the mustard seeds. When they splutter, add the chillies.",
+      "Tip the lentil mixture into the pan, bring to the boil and simmer 5 minutes.",
+      "Scatter with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sambar I", "url": "https://en.wikibooks.org/wiki/Cookbook:Sambar_I", "revision": 4615171, "extra": "More water and specific vegetables; curry leaves left out" }
+  },
+  {
+    "id": "makki-di-roti-wb", "name": "Makki di Roti (Punjabi Cornmeal Flatbread)",
+    "description": "Rustic golden cornmeal flatbreads patted out by hand and cooked on a hot griddle with butter.",
+    "cuisine": "Indian", "mealType": ["side"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🫓",
+    "tip": "Traditionally served with sarson ka saag (mustard greens) and a dollop of white butter. Wet your hands to stop the dough cracking.",
+    "tags": ["bread", "gluten-free"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "polenta", "qty": 2, "unit": "cup", "note": "fine cornmeal" },
+      { "item": "water", "qty": 1, "unit": "cup", "note": "lukewarm, as needed" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "softened, plus extra to serve" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix the cornmeal and salt and gradually add lukewarm water to make a moist but not sticky dough.",
+      "Knead in the soft butter.",
+      "Roll a ball between your palms, then flatten between wet hands into a small plate-sized round.",
+      "Cook on a hot griddle until no longer moist, flip and cook the other side, with a few dark spots.",
+      "Serve hot with a knob of butter."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Makki di Roti (Indian Cornmeal Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Makki_di_Roti_(Indian_Cornmeal_Flatbread)", "revision": 4513129, "extra": "Quantities scaled up; salt added" }
   }
 ]

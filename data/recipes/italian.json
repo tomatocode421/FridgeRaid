@@ -717,5 +717,350 @@
       "Bake until golden, 10 to 12 minutes. Serve with tomato sauce."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Calzone", "url": "https://en.wikibooks.org/wiki/Cookbook:Calzone", "revision": 4605278 }
+  },
+  {
+    "id": "spaghetti-puttanesca-wb", "name": "Spaghetti alla Puttanesca",
+    "description": "Spaghetti in a bold, salty tomato sauce with anchovies, olives, capers, garlic and chilli.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 6, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🍝",
+    "tip": "Leave out the anchovies for the Neapolitan (and vegetarian) version.",
+    "tags": ["quick", "pantry"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 600, "unit": "g" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "anchovies", "qty": 115, "unit": "g", "note": "mashed to a paste" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "finely chopped" },
+      { "item": "kalamata-olives", "qty": 200, "unit": "g", "note": "pitted and chopped" },
+      { "item": "capers", "qty": 2, "unit": "tbsp", "note": "rinsed and chopped" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can", "note": "puréed" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Warm the oil, garlic and anchovy paste in a frying pan over medium heat.",
+      "Before the garlic browns, add the olives, capers, tomatoes and chilli.",
+      "Add a couple of pinches of salt, then simmer 15 to 20 minutes.",
+      "Cook the spaghetti in plenty of salted water until al dente and drain.",
+      "Toss with the sauce and scatter with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spaghetti alla Puttanesca", "url": "https://en.wikibooks.org/wiki/Cookbook:Spaghetti_alla_Puttanesca", "revision": 4622379 }
+  },
+  {
+    "id": "marinara-sauce-wb", "name": "Marinara Sauce",
+    "description": "A quick, fresh tomato sauce with onion, garlic, capsicum, thyme and basil for pasta, seafood or pizza.",
+    "cuisine": "Italian", "mealType": ["dinner", "side"], "servings": 6, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍅",
+    "tip": "Make a double batch and freeze it in portions.",
+    "tags": ["freezer-friendly", "vegan", "batch-cook"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 6, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 225, "unit": "g", "note": "diced" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "thinly sliced" },
+      { "item": "thyme", "qty": 2, "unit": "tsp", "note": "leaves, or ½ tsp dried" },
+      { "item": "basil", "qty": 4, "unit": "tsp", "note": "chopped, or 1 tsp dried" },
+      { "item": "red-capsicum", "qty": 85, "unit": "g", "note": "diced" },
+      { "item": "canned-tomatoes", "qty": 3, "unit": "can", "note": "whole plum, crushed" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a saucepan until it shimmers.",
+      "Sauté the onion and garlic about 2 minutes until translucent.",
+      "Add the thyme, basil and capsicum and cook 5 minutes.",
+      "Add the tomatoes and sugar, bring to the boil and simmer 30 minutes, stirring now and then.",
+      "Season with salt and ladle over pasta, seafood or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Marinara Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Marinara_Sauce", "revision": 4518812 }
+  },
+  {
+    "id": "pancetta-fusilli-shallot-wb", "name": "Pancetta Fusilli with Herb and Shallot Cream",
+    "description": "Fusilli with crispy pancetta, sweet caramelised shallots and a big handful of fresh herbs in a light creamy sauce.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "The shallot sauce can be made hours ahead. Use whatever soft herbs you have.",
+    "tags": ["date-night", "weekend"], "diet": [],
+    "ingredients": [
+      { "item": "bacon", "qty": 250, "unit": "g", "note": "or pancetta, diced" },
+      { "item": "butter", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 1, "unit": "tsp", "note": "minced" },
+      { "item": "eschalot", "qty": 12, "unit": "whole", "note": "about 450 g, sliced" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 0.25, "unit": "cup" },
+      { "item": "parsley", "qty": 0.5, "unit": "cup", "note": "plus basil, rosemary, sage and thyme to make 1 cup" },
+      { "item": "short-pasta", "qty": 500, "unit": "g", "note": "fusilli" },
+      { "item": "parmesan", "qty": 1.5, "unit": "cup", "note": "grated" }
+    ],
+    "steps": [
+      "Cook the pancetta over medium-low heat until crisp, about 15 minutes. Lift out and pour off all but 1 tbsp fat.",
+      "Add the butter, garlic, shallots and sugar, season lightly, cover and cook on the lowest heat 15 minutes until soft. Uncover and cook on medium-high until golden.",
+      "Add the stock and simmer until reduced by a third, scraping the pan. Stir in the cream and simmer 2 minutes.",
+      "Cook the pasta. Add the chopped herbs to the sauce for a minute and season.",
+      "Toss the pasta with the sauce, pancetta and half the Parmesan. Serve with the rest."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pancetta Fusilli with Herb Shallot Cream", "url": "https://en.wikibooks.org/wiki/Cookbook:Pancetta_Fusilli_with_Herb_Shallot_Cream", "revision": 4541068 }
+  },
+  {
+    "id": "fresh-egg-pasta-wb", "name": "Fresh Egg Pasta (Pasta all'Uovo)",
+    "description": "Silky homemade pasta dough from flour, eggs and a little oil, rolled thin by hand or machine.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 60, "cookMins": 3, "difficulty": "medium", "spice": 0, "emoji": "🍝",
+    "tip": "Fresh pasta cooks in 2 to 3 minutes. Toss with butter and Parmesan or your favourite sauce.",
+    "tags": ["weekend", "date-night"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 300, "unit": "g", "note": "or durum semolina" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "water", "qty": 1, "unit": "tsp", "note": "only if needed" }
+    ],
+    "steps": [
+      "Pulse the flour and salt in a food processor and pour in the eggs beaten with the oil until a ball forms (add water a teaspoon at a time if needed).",
+      "Knead 10 minutes on a floured surface until smooth. Wrap and rest in the fridge 30 minutes.",
+      "Knead briefly, halve and roll each piece very thin, turning 90° as you go (or use a pasta machine).",
+      "Cut into ribbons, sheets or shapes and dust with flour.",
+      "Cook in plenty of salted boiling water 2 to 3 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fresh Egg Pasta (Pasta Fresca All'uovo)", "url": "https://en.wikibooks.org/wiki/Cookbook:Fresh_Egg_Pasta_(Pasta_Fresca_All%27uovo)", "revision": 4501508 }
+  },
+  {
+    "id": "tagliatelle-bake-wb", "name": "Creamy Tagliatelle Bake",
+    "description": "Fresh tagliatelle layered with a beef and white-wine ragù, mozzarella, cream and plenty of Parmesan, baked golden.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 70, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "Dried tagliatelle works too. Just cook it slightly less than the packet says.",
+    "tags": ["family", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 500, "unit": "g", "note": "fresh tagliatelle" },
+      { "item": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "carrot", "qty": 0.5, "unit": "whole", "note": "chopped" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stalk, chopped" },
+      { "item": "beef-mince", "qty": 200, "unit": "g" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "white-wine", "qty": 100, "unit": "ml" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "chopped" },
+      { "item": "parmesan", "qty": 200, "unit": "g", "note": "grated" },
+      { "item": "mozzarella", "qty": 200, "unit": "g", "note": "diced" },
+      { "item": "thickened-cream", "qty": 200, "unit": "ml" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "basil", "qty": 6, "unit": "whole", "note": "leaves" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Gently soften the onion, carrot and celery in 3 tbsp oil.",
+      "Brown the mince, add the parsley and wine and cook 5 minutes, then the tomatoes. Season and simmer 30 minutes.",
+      "Cook the pasta until al dente and drain.",
+      "In a greased dish, layer a little sauce, half the pasta, the mozzarella, half the Parmesan and more sauce, then the rest of the pasta and sauce.",
+      "Season the cream with nutmeg, pour over, top with the remaining Parmesan, oil and basil and bake 25 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tagliatelle Bake", "url": "https://en.wikibooks.org/wiki/Cookbook:Tagliatelle_Bake", "revision": 4525546 }
+  },
+  {
+    "id": "tuscan-sausage-bean-soup-wb", "name": "Tuscan Bean, Sausage and Kale Soup",
+    "description": "A rustic soup of beans, Italian sausage, cavolo nero, vegetables, rosemary and sage, finished with Parmesan.",
+    "cuisine": "Italian", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 20, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Add a handful of farro or pearl barley for an even heartier pot. A drizzle of good olive oil to finish is a must.",
+    "tags": ["soup", "comfort", "winter"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "canned-cannellini", "qty": 3, "unit": "can", "note": "or borlotti, drained" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup", "note": "plus extra to drizzle" },
+      { "item": "sausages", "qty": 225, "unit": "g", "note": "sweet Italian, skins removed" },
+      { "item": "kale", "qty": 450, "unit": "g", "note": "cavolo nero, in ribbons" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "large, diced" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "large stalk, diced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "thinly sliced" },
+      { "item": "chicken-stock", "qty": 5, "unit": "cup" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "diced" },
+      { "item": "rosemary", "qty": 1, "unit": "sprig" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "parmesan", "qty": 0.5, "unit": "cup", "note": "grated" }
+    ],
+    "steps": [
+      "Brown the sausage meat in the oil for 3 to 5 minutes, breaking it up.",
+      "Add the kale, onion, carrot, celery and garlic and cook about 10 minutes until softened.",
+      "Add the beans, stock and tomatoes and bring to the boil.",
+      "Add the rosemary (and sage if you have it), lower the heat and simmer 30 minutes.",
+      "Season and serve with Parmesan and a drizzle of olive oil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tuscan Bean Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Tuscan_Bean_Soup", "revision": 4515570, "extra": "Tinned beans used; spelt left out" }
+  },
+  {
+    "id": "pork-prosciutto-asparagus-linguine-wb", "name": "Prosciutto-Wrapped Pork with Asparagus Linguine",
+    "description": "Pork tenderloin wrapped in prosciutto and roasted, served with linguine in a garlicky white wine, asparagus and cream sauce.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍝",
+    "tip": "Wrap the prosciutto tightly so it stays put while browning.",
+    "tags": ["date-night", "weekend"], "diet": [],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 250, "unit": "g", "note": "tenderloin, trimmed" },
+      { "item": "asparagus", "qty": 450, "unit": "g", "note": "sliced on an angle" },
+      { "item": "ham", "qty": 50, "unit": "g", "note": "prosciutto" },
+      { "item": "thickened-cream", "qty": 175, "unit": "ml" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "chopped" },
+      { "item": "eschalot", "qty": 3, "unit": "whole", "note": "diced" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tbsp", "note": "in place of sun-dried tomatoes" },
+      { "item": "spaghetti", "qty": 500, "unit": "g", "note": "linguine" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "white-wine", "qty": 100, "unit": "ml" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Wrap the pork tightly in prosciutto, brown all over in an ovenproof pan with a little oil, then roast about 15 minutes until just cooked. Rest.",
+      "Cook the linguine in salted water.",
+      "Fry the garlic and eschalots in the remaining oil until soft, add the asparagus and tomato paste for 2 to 3 minutes.",
+      "Add the wine and reduce by half, then the cream. Simmer until slightly thickened and season.",
+      "Toss with the drained pasta and serve with the pork sliced on top."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pork Tenderloin with Asparagus and Prosciutto", "url": "https://en.wikibooks.org/wiki/Cookbook:Pork_Tenderloin_with_Asparagus_and_Prosciutto", "revision": 4511076, "extra": "Sauce steps condensed; tomato paste used for sun-dried tomatoes" }
+  },
+  {
+    "id": "risotto-milanese-wb", "name": "Risotto alla Milanese (Saffron Risotto)",
+    "description": "Milan's golden risotto, coloured and scented with saffron and finished with butter and Parmesan.",
+    "cuisine": "Italian", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍚",
+    "tip": "Traditionally served with ossobuco, but it's wonderful on its own.",
+    "tags": ["date-night", "meat-free"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "saffron", "qty": 0.25, "unit": "tsp", "note": "threads" },
+      { "item": "chicken-stock", "qty": 4, "unit": "cup" },
+      { "item": "butter", "qty": 7, "unit": "tbsp", "note": "divided" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "arborio-rice", "qty": 1.5, "unit": "cup" },
+      { "item": "white-wine", "qty": 0.5, "unit": "cup", "note": "dry" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "pinch" },
+      { "item": "parmesan", "qty": 0.25, "unit": "cup", "note": "grated" },
+      { "item": "parsley", "qty": 1, "unit": "tbsp", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Crush the saffron and dissolve it in ½ cup hot stock. Keep the rest of the stock hot.",
+      "Melt 6 tbsp butter and cook the onion 5 minutes until soft.",
+      "Stir in the rice for 2 minutes, then the wine, salt and pepper, and cook until the wine evaporates.",
+      "Add hot stock ½ cup at a time, stirring until absorbed each time. After about 10 minutes add the saffron stock and keep going until the rice is creamy and just tender (about 20 minutes in all).",
+      "Off the heat, stir in the remaining butter and the Parmesan. Garnish with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Risotto alla Milanese", "url": "https://en.wikibooks.org/wiki/Cookbook:Risotto_alla_Milanese", "revision": 4517968 }
+  },
+  {
+    "id": "spaghetti-vongole-wb", "name": "Spaghetti alle Vongole (Spaghetti with Clams)",
+    "description": "Spaghetti tossed with sweet clams, garlic, chilli, tomato and parsley in their own briny juices.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 15, "difficulty": "medium", "spice": 1, "emoji": "🍝",
+    "tip": "Throw out any clams that stay shut after cooking.",
+    "tags": ["seafood", "quick", "date-night"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 450, "unit": "g" },
+      { "item": "salt", "qty": 1, "unit": "tbsp", "note": "for the pasta water" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp" },
+      { "item": "clams", "qty": 1, "unit": "kg", "note": "live, scrubbed" },
+      { "item": "tomato", "qty": 225, "unit": "g", "note": "diced" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "minced" }
+    ],
+    "steps": [
+      "Cook the spaghetti in plenty of salted boiling water until al dente, 7 to 8 minutes.",
+      "Meanwhile, heat the oil in a wide pan and fry the garlic and chilli about a minute until golden.",
+      "Add the clams and tomato, cover and cook about 8 minutes, shaking the pan, until the clams open.",
+      "Drain the pasta and toss it into the pan over low heat with a splash more oil. Season.",
+      "Scatter with parsley and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spaghetti with Clams", "url": "https://en.wikibooks.org/wiki/Cookbook:Spaghetti_with_Clams", "revision": 4630303, "extra": "Tinned clams and clam broth left out" }
+  },
+  {
+    "id": "seafood-risotto-wb", "name": "Seafood Risotto",
+    "description": "Creamy risotto with squid, prawns and scallops marinated in balsamic and oregano, finished with parsley and butter.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 40, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🦐",
+    "tip": "Add stock a ladle at a time and keep stirring. The rice should never swim.",
+    "tags": ["seafood", "date-night"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "squid", "qty": 300, "unit": "g", "note": "tubes, in rings" },
+      { "item": "prawns", "qty": 300, "unit": "g", "note": "peeled" },
+      { "item": "scallops", "qty": 200, "unit": "g" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "balsamic-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chicken-stock", "qty": 1, "unit": "l", "note": "or fish stock" },
+      { "item": "arborio-rice", "qty": 400, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "white-wine", "qty": 1, "unit": "cup", "note": "dry" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "finely chopped" },
+      { "item": "butter", "qty": 25, "unit": "g", "note": "cubed" }
+    ],
+    "steps": [
+      "Marinate the seafood with 1 tbsp oil, the balsamic, oregano, salt and pepper in the fridge for 30 minutes.",
+      "Keep the stock at a bare simmer.",
+      "Gently sweat the onion and garlic in the remaining oil, add the rice and stir until translucent, then add the wine and let it cook away.",
+      "Add hot stock a ladle at a time, stirring, for about 18 minutes until the rice is soft with a little bite.",
+      "Add the seafood for the last 5 minutes. Off the heat, stir in the parsley and butter and rest 1 minute."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Seafood Risotto", "url": "https://en.wikibooks.org/wiki/Cookbook:Seafood_Risotto", "revision": 4525175 }
+  },
+  {
+    "id": "zuppa-toscana-wb", "name": "Zuppa Toscana (Sausage, Potato and Kale Soup)",
+    "description": "A creamy soup of spicy Italian sausage, smoky bacon, potato and kale.",
+    "cuisine": "Italian", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 1, "emoji": "🥣",
+    "tip": "Add the kale right at the end so it stays bright green.",
+    "tags": ["soup", "comfort", "winter"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "sausages", "qty": 450, "unit": "g", "note": "spicy Italian, skins removed" },
+      { "item": "bacon", "qty": 225, "unit": "g", "note": "smoked, chopped" },
+      { "item": "water", "qty": 1, "unit": "l" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "l" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "large, cubed" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "kale", "qty": 2, "unit": "cup", "note": "chopped" },
+      { "item": "thickened-cream", "qty": 1, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Brown the sausage meat, breaking it up, then drain and set aside.",
+      "Brown the bacon, drain and set aside.",
+      "Simmer the water, stock, potatoes, garlic and onion until the potatoes are tender.",
+      "Add the sausage and bacon and simmer 10 minutes.",
+      "Stir in the kale and cream, season and heat through."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zuppa Toscana", "url": "https://en.wikibooks.org/wiki/Cookbook:Zuppa_Toscana", "revision": 4523497 }
+  },
+  {
+    "id": "classic-beef-lasagne-wb", "name": "Classic Beef Lasagne (Ragù and Béchamel)",
+    "description": "Layers of pasta, slow beef and vegetable ragù and creamy thyme béchamel, baked under mozzarella.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 8, "prepMins": 45, "cookMins": 45, "difficulty": "medium", "spice": 0, "emoji": "🍝",
+    "tip": "Rest it 15 minutes after baking so it slices into neat squares.",
+    "tags": ["family", "freezer-friendly", "make-ahead"], "diet": [],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "rosemary", "qty": 1, "unit": "sprig", "note": "leaves minced" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "finely chopped" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "stalks, finely chopped" },
+      { "item": "beef-mince", "qty": 450, "unit": "g" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can", "note": "crushed" },
+      { "item": "basil", "qty": 8, "unit": "whole", "note": "leaves, chopped" },
+      { "item": "plain-flour", "qty": 70, "unit": "g" },
+      { "item": "butter", "qty": 125, "unit": "g" },
+      { "item": "milk", "qty": 950, "unit": "ml", "note": "cold" },
+      { "item": "thyme", "qty": 4, "unit": "sprig" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "lasagne-sheets", "qty": 450, "unit": "g" },
+      { "item": "mozzarella", "qty": 185, "unit": "g", "note": "grated" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Fry the onion and garlic in the oil 2 to 3 minutes, then the rosemary, oregano, carrot and celery for 2 minutes. Brown the mince, then add the tomatoes, basil, salt and pepper and simmer 20 minutes.",
+      "Melt the butter, whisk in the flour and cook 5 minutes without browning. Gradually whisk in the cold milk with the thyme and simmer until thick. Season with salt, pepper and nutmeg and remove the thyme.",
+      "Heat the oven to 180°C. Spread a little ragù in a large baking dish.",
+      "Layer pasta, ragù and béchamel, repeating to fill the dish and finishing with béchamel. Top with mozzarella.",
+      "Bake 40 to 45 minutes until golden and bubbling. Rest before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lasagne with Red and White Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Lasagne_with_Red_and_White_Sauce", "revision": 4605235 }
   }
 ]

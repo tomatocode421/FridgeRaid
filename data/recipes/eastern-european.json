@@ -339,5 +339,111 @@
       "Bake for about 15 minutes until golden."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yeasted Kifli", "url": "https://en.wikibooks.org/wiki/Cookbook:Yeasted_Kifli", "revision": 4587237 }
+  },
+  {
+    "id": "khachapuri-wb", "name": "Khachapuri (Georgian Cheese Bread)",
+    "description": "A soft egg-enriched yeast dough baked around a molten filling of feta, mozzarella, Parmesan and egg.",
+    "cuisine": "Eastern European", "mealType": ["lunch", "snack"], "servings": 8, "prepMins": 90, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🧀",
+    "tip": "Eat it warm, tearing off pieces. Smoked provolone or sulguni cheese is great if you can find it.",
+    "tags": ["bread", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 0.5, "unit": "cup", "note": "warm" },
+      { "item": "dried-yeast", "qty": 2.25, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "3 for the dough, 3 for the filling" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup", "note": "plus extra for dusting" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "feta", "qty": 225, "unit": "g", "note": "crumbled" },
+      { "item": "mozzarella", "qty": 340, "unit": "g", "note": "grated" },
+      { "item": "parmesan", "qty": 55, "unit": "g", "note": "grated" }
+    ],
+    "steps": [
+      "Stir the sugar into the warm water, sprinkle over the yeast and wait 5 minutes.",
+      "Add 3 eggs, the flour and salt and mix, then knead about 5 minutes until smooth. Rise 30 minutes, punch down and rise again.",
+      "Mix the cheeses with 3 eggs.",
+      "Heat the oven to 175°C. Halve the dough and roll each piece to fit a greased baking tray. Lay one sheet on the tray, spread with the filling, and cover with the second sheet, pinching the edges to seal.",
+      "Bake 20 to 25 minutes until golden. Cut into squares and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Khachapuri (Georgian Cheese Bread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Khachapuri_(Georgian_Cheese_Bread)", "revision": 4515084, "extra": "Mozzarella used in place of smoked provolone" }
+  },
+  {
+    "id": "salata-de-boeuf-wb", "name": "Salată de Boeuf (Romanian Beef and Vegetable Salad)",
+    "description": "Tiny diced potato, carrot, beef, peas and gherkins bound in homemade mayonnaise and decorated for a party.",
+    "cuisine": "Eastern European", "mealType": ["side", "lunch"], "servings": 10, "prepMins": 60, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🥗",
+    "tip": "Cut everything the size of a pea. It's the secret to the texture. Shop-bought mayo saves time.",
+    "tags": ["party", "christmas", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "carrot", "qty": 350, "unit": "g", "note": "diced" },
+      { "item": "beef-chuck", "qty": 350, "unit": "g", "note": "boiled and diced" },
+      { "item": "frozen-peas", "qty": 300, "unit": "g" },
+      { "item": "pickles", "qty": 350, "unit": "g", "note": "firm dill gherkins, finely diced" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "2 hard-boiled, 1 raw yolk" },
+      { "item": "vegetable-oil", "qty": 250, "unit": "ml" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp" },
+      { "item": "kalamata-olives", "qty": 6, "unit": "whole", "note": "sliced, to garnish", "optional": true }
+    ],
+    "steps": [
+      "Boil the potatoes in their skins until tender, cool and peel. Boil the carrots and peas until tender.",
+      "Dice the potato, carrot and beef to pea size and finely dice the gherkins. Fold together gently.",
+      "Mash the cooked yolks with the raw yolk, then beat in the oil drop by drop until thick. Add lemon juice and mustard.",
+      "Fold most of the mayonnaise through the salad, smooth into a dome or platter and coat with the rest.",
+      "Decorate with strips of egg white, gherkin and olives. Chill before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salată de Boeuf (Romanian Beef Salad)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salat%C4%83_de_Boeuf_(Romanian_Beef_Salad)", "revision": 4613705 }
+  },
+  {
+    "id": "paczki-wb", "name": "Pączki (Polish Jam Doughnuts)",
+    "description": "Rich, fluffy fried yeast doughnuts filled with jam or custard and dusted with icing sugar.",
+    "cuisine": "Eastern European", "mealType": ["dessert", "snack"], "servings": 12, "prepMins": 150, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍩",
+    "tip": "Fry at 175°C. Any hotter and the outsides brown before the middles cook.",
+    "tags": ["fried", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "softened" },
+      { "item": "milk", "qty": 0.5, "unit": "cup", "note": "warm" },
+      { "item": "vanilla-extract", "qty": 0.25, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "dried-yeast", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "strawberry-jam", "qty": 1, "unit": "cup", "note": "or custard" },
+      { "item": "icing-sugar", "qty": 3, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Whisk the sugar, butter, milk, vanilla, salt and eggs, then the yeast.",
+      "Add the flour ½ cup at a time to make a firm dough and knead 5 minutes. Rise until doubled, about 1½ hours.",
+      "Roll 1 cm thick and cut circles. Rise 30 minutes.",
+      "Fry a few at a time at 175°C until golden, flipping once. Drain.",
+      "Pipe jam into the side of each one and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Polish Doughnuts (Paczki)", "url": "https://en.wikibooks.org/wiki/Cookbook:Polish_Doughnuts_(Paczki)", "revision": 4587214 }
+  },
+  {
+    "id": "honey-gingerbread-cookies-wb", "name": "Perníčky (Iced Honey Spice Cookies)",
+    "description": "Central European honey-spice biscuits, glazed with egg and piped with white royal icing.",
+    "cuisine": "Eastern European", "mealType": ["baking", "snack"], "servings": 40, "prepMins": 60, "cookMins": 10, "difficulty": "medium", "spice": 0, "emoji": "🍪",
+    "tip": "They soften beautifully after a few days in a tin, so make them well before Christmas.",
+    "tags": ["christmas", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "butter", "qty": 125, "unit": "g" },
+      { "item": "icing-sugar", "qty": 340, "unit": "g", "note": "190 g for the dough, 150 g for the icing" },
+      { "item": "honey", "qty": 1, "unit": "tbsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "2 for the dough, 1 to glaze, 1 white for icing" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp", "note": "or 4 ground cloves" }
+    ],
+    "steps": [
+      "Mix the flour, butter, 190 g icing sugar, honey, 2 eggs and spices into a smooth dough.",
+      "Roll out a portion at a time about 3 mm thick and cut shapes. Lay on lined trays.",
+      "Brush with beaten egg and bake at 180°C for a few minutes until light brown.",
+      "Beat the egg white with 150 g icing sugar until stiff enough to pipe.",
+      "Pipe decorations onto the cooled biscuits and let set."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Honey Gingerbread Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Honey_Gingerbread_Cookies", "revision": 4517021 }
   }
 ]

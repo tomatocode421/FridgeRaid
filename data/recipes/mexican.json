@@ -642,5 +642,158 @@
       "Dust with cinnamon sugar while hot and let cool."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bizcochito (Cinnamon Anise Cookies) I", "url": "https://en.wikibooks.org/wiki/Cookbook:Bizcochito_(Cinnamon_Anise_Cookies)_I", "revision": 4516756, "extra": "Butter offered in place of lard" }
+  },
+  {
+    "id": "mexican-chocolate-cake-wb", "name": "Mexican Chocolate Cake with Mocha Buttercream",
+    "description": "A rich cinnamon-spiced chocolate butter cake topped with a coffee-chocolate buttercream.",
+    "cuisine": "Mexican", "mealType": ["dessert", "baking"], "servings": 12, "prepMins": 30, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🍫",
+    "tip": "Dust with cinnamon and cocoa just before serving.",
+    "tags": ["celebration", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dark-chocolate", "qty": 170, "unit": "g", "note": "half semi-sweet, half unsweetened" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup", "note": "cake flour if you have it" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1.5, "unit": "tsp", "note": "plus extra to dust" },
+      { "item": "butter", "qty": 340, "unit": "g", "note": "softened; 225 g cake, 115 g buttercream" },
+      { "item": "white-sugar", "qty": 1.1, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "icing-sugar", "qty": 2, "unit": "cup", "note": "for the buttercream" },
+      { "item": "cocoa-powder", "qty": 3, "unit": "tbsp", "note": "for the buttercream" },
+      { "item": "instant-coffee", "qty": 2, "unit": "tsp", "note": "dissolved in 2 tbsp hot water" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and grease a deep 23 cm springform tin. Melt the chocolate and cool.",
+      "Sift the flour, baking powder, salt and cinnamon.",
+      "Cream 225 g butter and the sugar, beat in the vanilla and eggs one at a time, then the chocolate.",
+      "Fold in the flour in thirds, alternating with the milk. Bake 45 to 50 minutes until a skewer comes out clean. Cool.",
+      "Beat 115 g butter with the icing sugar, cocoa and coffee until fluffy and spread over the cake."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mexican Chocolate Cake with Mocha Buttercream", "url": "https://en.wikibooks.org/wiki/Cookbook:Mexican_Chocolate_Cake_with_Mocha_Buttercream", "revision": 4524817, "extra": "A simple mocha buttercream written in" }
+  },
+  {
+    "id": "chicken-tortilla-soup-wb", "name": "Chicken Tortilla Soup",
+    "description": "A spicy tomato and chicken broth with jalapeño and coriander, topped with crunchy tortilla chips, cheese and olives.",
+    "cuisine": "Mexican", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 2, "emoji": "🥣",
+    "tip": "Works in a slow cooker too: everything in on low for 6 to 9 hours.",
+    "tags": ["soup", "taco-night", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "minced" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "diced" },
+      { "item": "tomato-paste", "qty": 170, "unit": "g" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "l" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "chicken-breast", "qty": 3, "unit": "whole", "note": "boneless, skinless" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "jalapeño, seeded and diced" },
+      { "item": "corn-chips", "qty": 2, "unit": "cup", "note": "tortilla chips" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "cup", "note": "grated, or Monterey Jack" },
+      { "item": "kalamata-olives", "qty": 0.25, "unit": "cup", "note": "sliced black olives" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil.",
+      "Add the tomatoes, paste, stock, coriander, chicken, salt, pepper and jalapeño.",
+      "Simmer about 30 minutes until the chicken is cooked through.",
+      "Lift out the chicken, chop it and return it to the soup.",
+      "Ladle into bowls and top with tortilla chips, cheese and olives."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tortilla Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Tortilla_Soup", "revision": 4600878 }
+  },
+  {
+    "id": "beef-potato-taquitos-wb", "name": "Beef and Potato Taquitos",
+    "description": "Corn tortillas rolled around mashed potato and spiced beef mince, fried crisp and served with a chilli tomato salsa.",
+    "cuisine": "Mexican", "mealType": ["dinner", "snack"], "servings": 6, "prepMins": 40, "cookMins": 30, "difficulty": "medium", "spice": 2, "emoji": "🌯",
+    "tip": "Warm the tortillas first so they roll without cracking. Secure with toothpicks if needed.",
+    "tags": ["taco-night", "fried", "party"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "large" },
+      { "item": "tomato", "qty": 5, "unit": "whole", "note": "4 whole, 1 chopped" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole", "note": "jalapeños" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "halved, ½ whole, ½ chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "coriander", "qty": 0.25, "unit": "cup", "note": "chopped" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "cup", "note": "plus 1 tbsp" },
+      { "item": "beef-mince", "qty": 450, "unit": "g", "note": "lean" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "tortillas", "qty": 20, "unit": "whole", "note": "corn" }
+    ],
+    "steps": [
+      "Boil the potatoes until tender, drain and mash.",
+      "Boil the 4 whole tomatoes, chillies and half onion until soft, then blend with 2 garlic cloves and salt. Stir in the coriander. That's your salsa.",
+      "Brown the mince in 1 tbsp oil with the chopped onion, chopped tomato, 1 crushed garlic clove, pepper, cumin and salt.",
+      "Soften each tortilla 15 to 20 seconds per side in hot oil. Spread with potato, add beef and roll up tightly.",
+      "Fry the rolls seam-side down until crisp, then drain. Serve with the salsa."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ground Beef and Potato Taquitos", "url": "https://en.wikibooks.org/wiki/Cookbook:Ground_Beef_and_Potato_Taquitos", "revision": 4634832, "extra": "Serrano chillies and garlic salt simplified" }
+  },
+  {
+    "id": "beef-fajitas-wb", "name": "Beef Fajitas",
+    "description": "Lime, soy and cumin-marinated skirt steak, chargrilled and sliced with sizzling capsicum and onion.",
+    "cuisine": "Mexican", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🌮",
+    "tip": "Marinate for 24 hours if you can, and slice the steak thinly across the grain.",
+    "tags": ["taco-night", "bbq", "marinate"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup" },
+      { "item": "soy-sauce", "qty": 0.33, "unit": "cup" },
+      { "item": "lime", "qty": 3, "unit": "whole", "note": "2 juiced, 1 in wedges" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "chopped" },
+      { "item": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "beef-rump", "qty": 1, "unit": "kg", "note": "skirt steak" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "small, in wedges" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "tortillas", "qty": 12, "unit": "whole" },
+      { "item": "avocado", "qty": 2, "unit": "whole", "note": "for guacamole", "optional": true }
+    ],
+    "steps": [
+      "Blend the olive oil, soy, lime juice, chilli, cumin, spring onion and sugar. Marinate the steak at least 1 hour, ideally 24.",
+      "Grill the steak over very hot coals or a hot grill pan until medium, flipping once.",
+      "Rest under foil at least 3 minutes, then slice thinly across the grain.",
+      "Meanwhile, toss the onions and capsicums with the oil and cook in a very hot cast-iron pan until charred but still crisp.",
+      "Serve with warm tortillas, guacamole, salsa and lime wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Beef Fajitas", "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_Fajitas", "revision": 4513962 }
+  },
+  {
+    "id": "black-bean-soup-salsa-wb", "name": "Black Bean Soup with Fresh Tomato Salsa",
+    "description": "A thick, smoky black bean soup with cumin and chipotle, topped with a zingy tomato and chilli salsa.",
+    "cuisine": "Mexican", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 20, "cookMins": 90, "difficulty": "easy", "spice": 2, "emoji": "🫘",
+    "tip": "Tinned black beans cut the cooking to about 30 minutes. A dollop of sour cream finishes it nicely.",
+    "tags": ["soup", "vegan", "batch-cook"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-black-beans", "qty": 4, "unit": "can", "note": "or 450 g dried, soaked" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, finely diced" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "minced" },
+      { "item": "water", "qty": 6, "unit": "cup", "note": "less for tinned beans" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "2 chopped for the soup, 1 diced for the salsa" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp", "note": "or 1 tbsp chipotle in adobo" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "small, very finely diced" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "very finely diced" },
+      { "item": "coriander", "qty": 0.25, "unit": "cup", "note": "chopped" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "juiced, for the salsa" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "optional": true }
+    ],
+    "steps": [
+      "Soften the brown onions in the oil about 5 minutes.",
+      "Add the beans, garlic and water, bring to the boil and skim. Simmer until the beans are soft (about 1 hour for dried, 20 minutes for tinned).",
+      "Add the chopped tomato, smoked paprika, cumin, coriander and salt and cook until the beans start to break down and thicken the soup.",
+      "Mix the diced tomato, red onion, chilli, coriander, lime juice and a pinch of salt for the salsa.",
+      "Ladle the soup into bowls and top with salsa and sour cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Black Bean Soup with Tomato-Tomatillo Salsa", "url": "https://en.wikibooks.org/wiki/Cookbook:Black_Bean_Soup_with_Tomato-Tomatillo_Salsa", "revision": 4518352, "extra": "Tomatillos and epazote left out; tinned beans offered" }
   }
 ]

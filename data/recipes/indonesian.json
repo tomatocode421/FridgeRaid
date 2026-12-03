@@ -341,5 +341,64 @@
       "Serve with soy sauce and sliced chilli."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tempe Mendoan I", "url": "https://en.wikibooks.org/wiki/Cookbook:Tempe_Mendoan_I", "revision": 4680603 }
+  },
+  {
+    "id": "lapis-legit-wb", "name": "Lapis Legit (Spiced Thousand-Layer Cake)",
+    "description": "A rich, buttery Indonesian celebration cake built from dozens of thin, golden, spiced layers.",
+    "cuisine": "Indonesian", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 30, "cookMins": 120, "difficulty": "hard", "spice": 0, "emoji": "🍰",
+    "tip": "Use the oven grill on top for each layer. Patience is the main ingredient.",
+    "tags": ["celebration", "christmas"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "ground-nutmeg", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp", "note": "in place of ground cloves" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 10, "unit": "whole", "note": "10 yolks and 4 whites" },
+      { "item": "caster-sugar", "qty": 125, "unit": "g" },
+      { "item": "sweetened-condensed-milk", "qty": 195, "unit": "g" },
+      { "item": "butter", "qty": 500, "unit": "g", "note": "plus extra for brushing" },
+      { "item": "plain-flour", "qty": 125, "unit": "g", "note": "cake flour if you have it" }
+    ],
+    "steps": [
+      "Sift the spices together. Beat the butter until smooth and creamy.",
+      "Whip the yolks with the sugar until fluffy. Whip the whites separately, then fold into the yolks.",
+      "Fold in the spices, vanilla, condensed milk, flour and butter.",
+      "Grease a square cake tin. Spread 30 to 35 ml batter over the base and grill under a hot oven grill until golden, 4 to 5 minutes.",
+      "Brush with butter, add another thin layer and grill again. Repeat to make 30 to 40 layers. Cool before slicing to show off the stripes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lapis Legit (Many-Layered Spiced Cake)", "url": "https://en.wikibooks.org/wiki/Cookbook:Lapis_Legit_(Many-Layered_Spiced_Cake)", "revision": 4517054, "extra": "Allspice used in place of ground cloves" }
+  },
+  {
+    "id": "pepes-ikan-wb", "name": "Pepes Ikan (Indonesian Spiced Fish Parcels)",
+    "description": "Whole fish smothered in a turmeric, ginger, chilli and lemongrass paste, wrapped and steamed, then grilled.",
+    "cuisine": "Indonesian", "mealType": ["dinner"], "servings": 4, "prepMins": 25, "cookMins": 40, "difficulty": "medium", "spice": 2, "emoji": "🐟",
+    "tip": "Banana leaves give the best aroma, but foil works fine. Fillets cook faster: steam them 15 minutes.",
+    "tags": ["seafood", "bbq"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "eschalot", "qty": 4, "unit": "whole" },
+      { "item": "ginger", "qty": 2, "unit": "tsp", "note": "chopped" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "red-chilli", "qty": 4, "unit": "whole" },
+      { "item": "macadamias", "qty": 5, "unit": "whole", "note": "in place of candlenuts" },
+      { "item": "tamarind", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-fish", "qty": 1, "unit": "kg", "note": "whole snapper, cleaned, or fillets" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "spring-onion", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "lemongrass", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "basil", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Blend the garlic, eschalots, ginger, turmeric, chillies, nuts, tamarind, salt and a splash of water into a paste. Stir in the oil and sugar.",
+      "Slash the fish three times on each side and coat inside and out with the paste.",
+      "Scatter with tomato, spring onion, lemongrass and basil and wrap tightly in banana leaves or foil.",
+      "Steam over medium heat for 30 minutes.",
+      "Finish the parcel on a hot grill or barbecue for a few minutes for smoky flavour."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pepes Ikan (Indonesian Steamed Fish)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pepes_Ikan_(Indonesian_Steamed_Fish)", "revision": 4520355, "extra": "Macadamias used for candlenuts; salam leaves left out" }
   }
 ]

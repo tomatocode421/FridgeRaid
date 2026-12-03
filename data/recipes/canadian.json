@@ -1,0 +1,161 @@
+[
+  {
+    "id": "maple-planked-salmon-wb", "name": "Maple and Chipotle Cedar-Plank Salmon",
+    "description": "Salmon brushed with lemon, maple, rosemary and smoky chipotle, grilled on a soaked cedar plank.",
+    "cuisine": "Canadian", "mealType": ["dinner"], "servings": 4, "prepMins": 25, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "Soak the plank for several hours so it smoulders rather than burns. No plank? Bake on a tray at 200°C for 12 minutes.",
+    "tags": ["bbq", "summer", "seafood"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 4, "unit": "whole", "note": "fillets or steaks" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "juiced (4 tbsp), divided" },
+      { "item": "maple-syrup", "qty": 2, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "smoked-paprika", "qty": 1.5, "unit": "tsp", "note": "or chipotle powder, divided" },
+      { "item": "rosemary", "qty": 1, "unit": "tsp", "note": "dried, crushed" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "thinly sliced" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soak a cedar plank in water for several hours.",
+      "Mix 2 tbsp lemon juice, the oil, rosemary, maple syrup and half the chipotle. Coat the salmon and rest 20 minutes.",
+      "Mix the remaining lemon juice and chipotle for drizzling.",
+      "Heat the grill to medium-high, heat the plank a couple of minutes with the lid down, sprinkle it with salt and lay the salmon on.",
+      "Turn the heat to low, close the lid and cook about 15 minutes without turning. Drizzle with the chipotle lemon and scatter with spring onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Maple Syrup Planked Salmon", "url": "https://en.wikibooks.org/wiki/Cookbook:Maple_Syrup_Planked_Salmon", "revision": 4510179, "extra": "Smoked paprika offered for chipotle powder; oven option added" }
+  },
+  {
+    "id": "quebec-pea-soup-wb", "name": "Québécois Yellow Pea Soup with Ham",
+    "description": "A thick, warming soup of yellow split peas simmered in a smoky ham-hock broth with carrot and thyme.",
+    "cuisine": "Canadian", "mealType": ["dinner", "lunch"], "servings": 8, "prepMins": 20, "cookMins": 240, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Freezes perfectly. A spoonful of miso stirred in at the end adds depth.",
+    "tags": ["soup", "winter", "batch-cook", "freezer-friendly"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "ham-hock", "qty": 2, "unit": "whole", "note": "about 800 g" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "1 halved, 1 finely diced" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "1 in chunks, 2 diced" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "stalks", "optional": true },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "water", "qty": 2.4, "unit": "l" },
+      { "item": "split-peas", "qty": 400, "unit": "g", "note": "yellow, soaked overnight" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Roast the ham hocks at 200°C for 30 to 40 minutes until browned.",
+      "Simmer them with the halved onion, carrot chunks, a celery stalk, thyme sprigs, bay leaf and water for 2½ to 3 hours, skimming.",
+      "Lift out the hocks, shred the meat and strain the broth.",
+      "Return the broth to the pot with the peas, diced onion and carrot, celery, garlic and a little thyme. Simmer 60 to 75 minutes until the peas collapse.",
+      "Stir back in the ham and season to taste."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pea Soup (Québécois Style)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pea_Soup_(Qu%C3%A9b%C3%A9cois_Style)", "revision": 4533616 }
+  },
+  {
+    "id": "poutine-wb", "name": "Poutine",
+    "description": "Crispy double-fried chips topped with squeaky cheese curds and hot gravy.",
+    "cuisine": "Canadian", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍟",
+    "tip": "Serve straight away, before the cheese fully melts. Torn fresh mozzarella works if you can't find curds.",
+    "tags": ["comfort", "fried", "game-day"], "diet": [],
+    "ingredients": [
+      { "item": "potatoes", "qty": 5, "unit": "whole", "note": "medium" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" },
+      { "item": "beef-stock", "qty": 1.5, "unit": "cup", "note": "for the gravy" },
+      { "item": "butter", "qty": 2, "unit": "tbsp", "note": "for the gravy" },
+      { "item": "plain-flour", "qty": 2, "unit": "tbsp", "note": "for the gravy" },
+      { "item": "mozzarella", "qty": 2, "unit": "cup", "note": "fresh cheese curds or torn mozzarella" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cut the potatoes into finger-width chips and rinse well. Pat dry.",
+      "Make the gravy: cook the butter and flour 2 minutes, whisk in the stock and simmer until thick. Keep warm.",
+      "Heat the oil to 185°C and fry the chips about 5 minutes. Lift out, then fry again for 1 minute to crisp.",
+      "Drain, salt and pile into bowls, scatter over the cheese and pour over hot gravy."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Poutine", "url": "https://en.wikibooks.org/wiki/Cookbook:Poutine", "revision": 4605229, "extra": "Simple homemade gravy written in" }
+  },
+  {
+    "id": "maple-butter-tarts-wb", "name": "Maple Butter Tarts",
+    "description": "Little flaky pastry cups filled with a runny maple, brown sugar and butter centre and toasted nuts.",
+    "cuisine": "Canadian", "mealType": ["baking", "dessert"], "servings": 12, "prepMins": 45, "cookMins": 18, "difficulty": "medium", "spice": 0, "emoji": "🍁",
+    "tip": "Take them out while the middle is still slightly runny. That's the classic way.",
+    "tags": ["morning-tea", "christmas"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2.5, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "butter", "qty": 345, "unit": "g", "note": "230 g cold for the pastry, 115 g soft for the filling" },
+      { "item": "water", "qty": 7, "unit": "tbsp", "note": "iced" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup", "note": "light, packed" },
+      { "item": "maple-syrup", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "apple-cider-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "pecans", "qty": 0.5, "unit": "cup", "note": "or walnuts, chopped" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C. Pulse the flour, salt and sugar with the cold butter until like pea-meal, then add iced water until it holds. Chill 30 minutes.",
+      "Roll 3 mm thick, cut 10 cm rounds and press into a muffin tin. Chill.",
+      "Cream the soft butter and brown sugar, whisk in the eggs, then the maple syrup, vanilla, vinegar and a pinch of salt.",
+      "Fill the shells two-thirds full and sprinkle with nuts.",
+      "Bake 15 to 18 minutes until the pastry is golden and the centre still a little runny. Cool in the tin."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Maple Butter Tart", "url": "https://en.wikibooks.org/wiki/Cookbook:Maple_Butter_Tart", "revision": 4587522 }
+  },
+  {
+    "id": "nanaimo-bars-wb", "name": "Nanaimo Bars",
+    "description": "A no-bake Canadian slice: chocolate coconut crumb base, custard buttercream middle and chocolate top.",
+    "cuisine": "Canadian", "mealType": ["dessert", "snack"], "servings": 16, "prepMins": 30, "cookMins": 5, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "Let the chocolate cool a little before pouring so it doesn't melt the middle.",
+    "tags": ["no-bake", "party", "christmas"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 255, "unit": "g", "note": "115 g base, 115 g middle, 25 g top" },
+      { "item": "white-sugar", "qty": 0.25, "unit": "cup" },
+      { "item": "cocoa-powder", "qty": 5, "unit": "tbsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "plain-sweet-biscuits", "qty": 1.25, "unit": "cup", "note": "graham or digestive crumbs" },
+      { "item": "almonds", "qty": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 3, "unit": "tbsp" },
+      { "item": "custard-powder", "qty": 2, "unit": "tbsp" },
+      { "item": "icing-sugar", "qty": 2, "unit": "cup" },
+      { "item": "dark-chocolate", "qty": 115, "unit": "g", "note": "semi-sweet" }
+    ],
+    "steps": [
+      "Melt 115 g butter, the sugar and cocoa in a bowl over simmering water. Stir in the egg until thickened.",
+      "Off the heat, stir in the crumbs, coconut and almonds and press firmly into a 20 cm square tin.",
+      "Beat 115 g butter with the cream, custard powder and icing sugar until light. Spread over the base.",
+      "Melt the chocolate with the remaining butter, cool slightly and pour over.",
+      "Chill until set, then cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nanaimo Bars I", "url": "https://en.wikibooks.org/wiki/Cookbook:Nanaimo_Bars_I", "revision": 4622764 }
+  },
+  {
+    "id": "pate-chinois-wb", "name": "Pâté Chinois (Québec Shepherd's Pie)",
+    "description": "Layers of browned beef mince, sweet corn and buttery mashed potato baked until golden.",
+    "cuisine": "Canadian", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🥧",
+    "tip": "Mixing creamed corn with whole kernels gives the classic sweet, saucy middle. Serve with pickled beetroot.",
+    "tags": ["family", "comfort", "budget"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 8, "unit": "whole", "note": "medium" },
+      { "item": "beef-mince", "qty": 900, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "chopped", "optional": true },
+      { "item": "corn", "qty": 2, "unit": "can", "note": "1 creamed, 1 kernels, drained" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "paprika", "qty": 1, "unit": "pinch" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Boil the potatoes in salted water until soft, drain and mash with the butter and enough milk to spread.",
+      "Brown the mince with the onion and capsicum, drain the fat and spread in a baking dish.",
+      "Mix both corns and spread over the beef.",
+      "Top with the mash, sprinkle with paprika, salt and pepper and rough up with a fork.",
+      "Bake at 200°C for about 30 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "French Canadian Shepherd's Pie (Pâté Chinois)", "url": "https://en.wikibooks.org/wiki/Cookbook:French_Canadian_Shepherd%27s_Pie_(P%C3%A2t%C3%A9_Chinois)", "revision": 4522381 }
+  }
+]

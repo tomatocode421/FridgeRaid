@@ -1,0 +1,26 @@
+[
+  {
+    "id": "swiss-cheese-fondue-wb", "name": "Swiss Cheese Fondue (Neuchâtel Style)",
+    "description": "Gruyère melted into garlicky white wine until silky, kept bubbling at the table for dunking bread.",
+    "cuisine": "Swiss", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🧀",
+    "tip": "Stir in a figure-eight and keep the heat low so it doesn't split. Whoever drops their bread buys the next round.",
+    "tags": ["date-night", "winter", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "gruyere", "qty": 800, "unit": "g", "note": "grated (half Emmental if you can)" },
+      { "item": "white-wine", "qty": 2, "unit": "cup", "note": "dry" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "or more" },
+      { "item": "cornflour", "qty": 4, "unit": "tsp" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "baguette", "qty": 2, "unit": "whole", "note": "in bite-sized cubes" }
+    ],
+    "steps": [
+      "Rub the inside of a fondue pot or heavy pan with the cut garlic (or chop it in).",
+      "Warm the wine gently over low heat.",
+      "Toss the cheese with the cornflour and add to the wine.",
+      "Stir constantly in a figure-eight until melted, thick and just bubbling. Season with nutmeg and pepper.",
+      "Set over a spirit burner at the table, keeping it hot but not boiling, and dunk cubes of bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fondue Neuchateloise", "url": "https://en.wikibooks.org/wiki/Cookbook:Fondue_Neuchateloise", "revision": 4518917, "extra": "Kirsch left out; all Gruyère offered" }
+  }
+]

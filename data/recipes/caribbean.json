@@ -269,5 +269,322 @@
       "Rest under foil for 5 minutes and serve with lime."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Jerk Grilled Salmon", "url": "https://en.wikibooks.org/wiki/Cookbook:Jerk_Grilled_Salmon", "revision": 4508849, "extra": "Grains of paradise replaced with extra pepper" }
+  },
+  {
+    "id": "locrio-de-pollo-wb", "name": "Locrio de Pollo (Dominican Chicken and Rice)",
+    "description": "Chicken browned in caramelised sugar, then cooked with rice, tomato, olives and thyme until the base turns crispy.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 8, "prepMins": 15, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🍗",
+    "tip": "The toasty rice stuck to the bottom (concón) is the best bit.",
+    "tags": ["one-pot", "family", "budget"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 0.25, "unit": "cup", "note": "plus 2 tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "chicken-thigh", "qty": 1.8, "unit": "kg", "note": "in pieces" },
+      { "item": "kalamata-olives", "qty": 0.5, "unit": "cup", "note": "pitted, or capers" },
+      { "item": "celery", "qty": 0.5, "unit": "cup", "note": "finely diced" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "cup", "note": "finely diced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "chopped" },
+      { "item": "white-rice", "qty": 4, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 1.3, "unit": "l" },
+      { "item": "tomato-paste", "qty": 0.25, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat ¼ cup oil in a big pot over high heat, add the sugar and let it melt to a light caramel.",
+      "Brown the chicken in the caramel on all sides. Lift out.",
+      "Fry the garlic, onion and celery, then add the rice and chicken.",
+      "Whisk the stock with the tomato paste and stir in with the salt, pepper, thyme, oregano and olives.",
+      "Cook uncovered until the liquid sinks below the rice, then drizzle with 2 tbsp oil, cover and cook on low about 20 minutes, leaving the base to brown."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Locrio (Dominican Chicken and Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Locrio_(Dominican_Chicken_and_Rice)", "revision": 4587144 }
+  },
+  {
+    "id": "cuban-black-beans-rice-wb", "name": "Cuban Black Beans and Rice",
+    "description": "Slow-simmered black beans with a capsicum and onion sofrito, oregano and a splash of vinegar, over fluffy rice.",
+    "cuisine": "Caribbean", "mealType": ["dinner", "side"], "servings": 8, "prepMins": 20, "cookMins": 180, "difficulty": "easy", "spice": 0, "emoji": "🍚",
+    "tip": "Blending a cup of beans into the sofrito makes the pot thick and glossy. Tinned beans work: simmer 30 minutes.",
+    "tags": ["vegan", "budget", "batch-cook"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-black-beans", "qty": 4, "unit": "can", "note": "or 500 g dried, soaked overnight" },
+      { "item": "green-capsicum", "qty": 2, "unit": "whole", "note": "1 halved for the beans, 1 chopped" },
+      { "item": "olive-oil", "qty": 0.5, "unit": "cup", "note": "divided" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "chopped" },
+      { "item": "salt", "qty": 3, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "apple-cider-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "white-wine", "qty": 2, "unit": "tbsp", "note": "or dry sherry" },
+      { "item": "white-rice", "qty": 2, "unit": "cup" }
+    ],
+    "steps": [
+      "Simmer the beans with the halved capsicum (about 1 hour for soaked dried beans in their soaking water).",
+      "Fry the onion, garlic and chopped capsicum in 2 tbsp oil until soft to make a sofrito.",
+      "Blend a cup of beans with some liquid, stir into the sofrito, then tip it all into the beans with the salt, pepper, oregano, bay, sugar, vinegar and wine.",
+      "Simmer until thick (about 1 hour, 30 minutes for tinned), then stir in 2 tbsp oil.",
+      "Meanwhile simmer the rice in 4½ cups water with 2 tbsp oil for 20 minutes, covered. Serve the beans over the rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rice with Black Beans (Arroz con Frijoles Negros)", "url": "https://en.wikibooks.org/wiki/Cookbook:Rice_with_Black_Beans_(Arroz_con_Frijoles_Negros)", "revision": 4525536, "extra": "Tinned beans offered; salt reduced" }
+  },
+  {
+    "id": "soup-joumou-wb", "name": "Soup Joumou (Haitian Freedom Soup)",
+    "description": "Herb and lime-marinated beef simmered with squash, cabbage, potato, turnip, carrot and leek.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 8, "prepMins": 30, "cookMins": 90, "difficulty": "medium", "spice": 2, "emoji": "🎃",
+    "tip": "Haitians eat this on New Year's Day to celebrate independence. Marinate the beef overnight.",
+    "tags": ["soup", "celebration", "batch-cook"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole", "note": "plus extra to garnish" },
+      { "item": "parsley", "qty": 0.25, "unit": "cup", "note": "roughly chopped" },
+      { "item": "dried-thyme", "qty": 0.5, "unit": "tsp" },
+      { "item": "eschalot", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "scotch bonnet, seeded" },
+      { "item": "lime", "qty": 2, "unit": "whole", "note": "1 juiced, 1 in wedges" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "beef-chuck", "qty": 450, "unit": "g", "note": "in 1 cm pieces" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "beef-stock", "qty": 2, "unit": "l" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "in chunks" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "stalks, in chunks" },
+      { "item": "leek", "qty": 1, "unit": "whole", "note": "small, in chunks" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, in chunks" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "large, in chunks" },
+      { "item": "turnip", "qty": 1, "unit": "whole", "note": "in chunks" },
+      { "item": "cabbage", "qty": 0.5, "unit": "whole", "note": "small, in chunks" },
+      { "item": "pumpkin", "qty": 0.5, "unit": "whole", "note": "small kabocha or butternut, in chunks" }
+    ],
+    "steps": [
+      "Blend the garlic, spring onions, parsley, thyme, eschalot, chilli, lime juice, salt, pepper and ½ cup water. Marinate the beef in it at least 4 hours or overnight.",
+      "Lift the beef out, pat dry and brown in the oil.",
+      "Add the stock and the marinade, bring to the boil and simmer 40 minutes.",
+      "Add all the vegetables and simmer 30 to 40 minutes until tender. Mash some of the pumpkin into the broth to thicken it.",
+      "Season and serve with spring onion and lime wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Soup Joumou (Haitian Beef and Squash Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Soup_Joumou_(Haitian_Beef_and_Squash_Soup)", "revision": 4630350, "extra": "Cooking steps condensed" }
+  },
+  {
+    "id": "trini-macaroni-pie-wb", "name": "Caribbean Macaroni Pie",
+    "description": "A firm, sliceable baked macaroni cheese with evaporated milk, egg, onion, carrot and mustard.",
+    "cuisine": "Caribbean", "mealType": ["dinner", "side"], "servings": 6, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🧀",
+    "tip": "A Sunday lunch staple in Trinidad and Barbados. Let it rest before slicing into squares.",
+    "tags": ["family", "comfort", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "short-pasta", "qty": 225, "unit": "g", "note": "macaroni" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "tasty-cheese", "qty": 2.5, "unit": "cup", "note": "grated, divided" },
+      { "item": "evaporated-milk", "qty": 1.5, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, finely chopped" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "grated" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp", "note": "white if you have it" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp", "note": "or yellow mustard" },
+      { "item": "butter", "qty": 1, "unit": "tbsp", "note": "melted" },
+      { "item": "breadcrumbs", "qty": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Boil the macaroni in salted water until tender and drain.",
+      "Beat the eggs until fluffy.",
+      "Mix the macaroni, eggs, 2 cups cheese, evaporated milk, onion, carrot, salt, pepper, mustard and butter.",
+      "Pour into a greased baking dish and top with the remaining cheese and the breadcrumbs.",
+      "Bake at 175°C about 30 minutes until firm. Rest before cutting."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Macaroni Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Macaroni_Pie", "revision": 4654902 }
+  },
+  {
+    "id": "coconut-lime-chicken-wb", "name": "Coconut, Lime and Mint Grilled Chicken",
+    "description": "Chicken marinated in coconut milk, lime, mint, ginger and paprika, grilled crisp and served with coconut rice.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🥥",
+    "tip": "The longer it marinates, the better. Overnight is ideal.",
+    "tags": ["bbq", "marinate", "summer"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 8, "unit": "whole", "note": "or skin-on thighs" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "zested and juiced" },
+      { "item": "mint", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "white-rice", "qty": 4, "unit": "cup", "note": "basmati" },
+      { "item": "butter", "qty": 10, "unit": "g", "optional": true }
+    ],
+    "steps": [
+      "Prick the chicken all over. Mix the coconut milk, lime, mint, paprika, salt and ginger and coat the chicken. Marinate at least 3 hours.",
+      "Grill, barbecue or roast until cooked and crisp, basting often with marinade.",
+      "Boil the rice in salted water until tender, drain and return to the pan.",
+      "Stir about ½ cup of unused coconut marinade (set aside before adding the chicken) and the butter through the rice over low heat.",
+      "Serve the chicken on the coconut rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Coconut Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Coconut_Chicken", "revision": 4531795, "extra": "Cloves left out; a safe way to use the marinade for the rice" }
+  },
+  {
+    "id": "ropa-vieja-wb", "name": "Ropa Vieja (Cuban Shredded Beef)",
+    "description": "Tender shredded beef simmered with capsicums, onion, garlic, tomato and red wine.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 150, "difficulty": "easy", "spice": 0, "emoji": "🥩",
+    "tip": "Its name means 'old clothes', from the ragged strips of meat. Serve with rice and black beans.",
+    "tags": ["slow", "family", "leftovers"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg", "note": "or flank steak" },
+      { "item": "olive-oil", "qty": 0.33, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "in strips" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "in strips" },
+      { "item": "canned-tomatoes", "qty": 1.5, "unit": "cup", "note": "puréed" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "red-wine", "qty": 1, "unit": "cup", "note": "or beer" }
+    ],
+    "steps": [
+      "Simmer the beef in salted water until very tender, about 2 hours (or 15 to 20 minutes in a pressure cooker). Keep 1 cup broth.",
+      "Shred the meat into thin strips with two forks.",
+      "Sauté the garlic and onion in the oil, then add the capsicums.",
+      "Add the meat, tomato, wine, bay leaf and reserved broth.",
+      "Simmer on low 20 to 30 minutes, stirring now and then. Season to taste."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ropa Vieja (Caribbean Shredded Beef)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ropa_Vieja_(Caribbean_Shredded_Beef)", "revision": 4514579 }
+  },
+  {
+    "id": "dominican-flan-wb", "name": "Dominican Flan",
+    "description": "An ultra-rich, dense caramel custard made with condensed and evaporated milk, steamed on the stovetop.",
+    "cuisine": "Caribbean", "mealType": ["dessert"], "servings": 10, "prepMins": 15, "cookMins": 75, "difficulty": "medium", "spice": 0, "emoji": "🍮",
+    "tip": "Chill overnight before turning out for the cleanest finish.",
+    "tags": ["celebration", "make-ahead"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "water", "qty": 0.25, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.25, "unit": "cup" },
+      { "item": "sweetened-condensed-milk", "qty": 2, "unit": "can" },
+      { "item": "evaporated-milk", "qty": 0.5, "unit": "can" },
+      { "item": "eggs", "qty": 8, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Melt the sugar and water in a small pot that fits inside a larger one, then simmer to a light caramel. Swirl to coat the base and cool.",
+      "Beat the eggs, then mix in both milks and the vanilla. Strain onto the caramel.",
+      "Cover with foil poked with a few holes.",
+      "Stand the pot in a larger pot of simmering water, cover and cook until set, about 1 hour (a knife should come out clean).",
+      "Cool completely, chill, then turn out onto a plate."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Dominican Flan", "url": "https://en.wikibooks.org/wiki/Cookbook:Dominican_Flan", "revision": 4587449 }
+  },
+  {
+    "id": "boliche-wb", "name": "Boliche (Cuban Chorizo-Stuffed Pot Roast)",
+    "description": "A beef roast studded with chorizo, braised in a rich tomato, red wine, olive and caper sauce.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 8, "prepMins": 25, "cookMins": 120, "difficulty": "medium", "spice": 0, "emoji": "🥩",
+    "tip": "Slice thickly across the grain so each slice shows a ring of chorizo.",
+    "tags": ["roast", "sunday", "celebration"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-rump", "qty": 1.8, "unit": "kg", "note": "eye round or rump roast" },
+      { "item": "chorizo", "qty": 2, "unit": "whole", "note": "quartered lengthways" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp", "note": "with salt and pepper, in place of adobo" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "saffron", "qty": 2, "unit": "pinch" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tbsp" },
+      { "item": "kalamata-olives", "qty": 3, "unit": "tbsp", "note": "green stuffed olives are traditional" },
+      { "item": "capers", "qty": 3, "unit": "tbsp" },
+      { "item": "red-wine", "qty": 1, "unit": "cup" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can", "note": "puréed" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" }
+    ],
+    "steps": [
+      "Cut slits along the grain of the beef and push in the chorizo pieces. Rub with the cumin, salt and a little garlic.",
+      "Brown the beef all over in the oil and move to a roasting pan.",
+      "In the same pan, sauté the saffron, remaining garlic, onion, capsicum, bay leaves, oregano, olives and capers until the onion is soft.",
+      "Add the wine and simmer 5 minutes, then the tomatoes and coriander.",
+      "Pour over the beef, cover and roast at 160°C for 1½ to 2 hours, turning and basting now and then, until tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Boliche (Cuban Chorizo-Stuffed Roast)", "url": "https://en.wikibooks.org/wiki/Cookbook:Boliche_(Cuban_Chorizo-Stuffed_Roast)", "revision": 4513973, "extra": "Branded seasonings replaced with cumin, salt and saffron" }
+  },
+  {
+    "id": "trinidad-aloo-pies-wb", "name": "Aloo Pies (Trinidad Potato Pies)",
+    "description": "Soft fried dough pockets stuffed with cumin-spiced mashed potato. A Trinidad street-food favourite.",
+    "cuisine": "Caribbean", "mealType": ["snack", "lunch"], "servings": 9, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 1, "emoji": "🥟",
+    "tip": "Serve with tamarind sauce or a mango chutney.",
+    "tags": ["street-food", "fried", "vegan"], "diet": ["vegan", "vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 0.75, "unit": "cup" },
+      { "item": "potatoes", "qty": 600, "unit": "g" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "minced, or to taste" },
+      { "item": "ground-cumin", "qty": 1.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" }
+    ],
+    "steps": [
+      "Mix the flour, baking powder, ½ tsp salt and the water and knead lightly. Cover and rest.",
+      "Boil the potatoes in salted water until tender, peel and mash well. Season with salt, pepper, chilli and cumin.",
+      "Divide the dough into 9 balls and flatten each to a 10 cm circle.",
+      "Fill with potato, fold over and seal the edges with a little water.",
+      "Deep-fry until golden. Drain on paper towel."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato Samosas (Aloo Pies)", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Samosas_(Aloo_Pies)", "revision": 4587215 }
+  },
+  {
+    "id": "caramelised-fried-bananas-wb", "name": "Caramelised Fried Bananas",
+    "description": "Banana slices fried in butter and brown sugar until sticky and golden, with a pinch of cinnamon.",
+    "cuisine": "Caribbean", "mealType": ["dessert"], "servings": 4, "prepMins": 5, "cookMins": 6, "difficulty": "easy", "spice": 0, "emoji": "🍌",
+    "tip": "Use bananas that are ripe but still firm so they hold their shape.",
+    "tags": ["quick", "kid-friendly", "pantry"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "banana", "qty": 4, "unit": "whole", "note": "ripe, sliced" },
+      { "item": "butter", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "vanilla-ice-cream", "qty": 4, "unit": "cup", "note": "scoops, to serve", "optional": true }
+    ],
+    "steps": [
+      "Melt the butter in a frying pan over medium heat.",
+      "Add the bananas and sprinkle with the sugar (and cinnamon).",
+      "Cook 2 to 3 minutes each side until golden and caramelised.",
+      "Serve hot with ice cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fried Bananas", "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Bananas", "revision": 4587508 }
+  },
+  {
+    "id": "dominican-sancocho-wb", "name": "Sancocho (Dominican Chicken and Root Vegetable Soup)",
+    "description": "Citrus and herb-marinated chicken simmered with sweet potato, potato, green plantain and corn.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 45, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Marinating the chicken in orange, herbs and garlic is the secret. Serve with rice and avocado.",
+    "tags": ["soup", "comfort", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "large, juiced" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced (1 tbsp)" },
+      { "item": "parsley", "qty": 0.25, "unit": "bunch" },
+      { "item": "coriander", "qty": 0.25, "unit": "bunch", "note": "plus extra to serve" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp", "note": "or 2 tbsp fresh" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "chicken-breast", "qty": 500, "unit": "g", "note": "bite-sized pieces" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-stock", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 4, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "sweet-potato", "qty": 1, "unit": "whole", "note": "in 1 cm chunks" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "in chunks" },
+      { "item": "plantain", "qty": 1, "unit": "whole", "note": "green, sliced" },
+      { "item": "corn", "qty": 1, "unit": "whole", "note": "cob, quartered" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "seeded and minced" }
+    ],
+    "steps": [
+      "Blend the orange and lemon juice, herbs, garlic, salt and pepper. Marinate the chicken in it for 1 to 2 hours.",
+      "Lift the chicken out (keep the marinade) and cook it in the hot oil until opaque.",
+      "Add the marinade, stock and water and bring to the boil.",
+      "Add the onion, sweet potato, potato, plantain, corn and chilli and simmer about 30 minutes until everything is tender.",
+      "Season and serve with chopped coriander, and rice on the side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sancocho (Dominican Meat and Vegetable Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sancocho_(Dominican_Meat_and_Vegetable_Soup)", "revision": 4525169 }
   }
 ]

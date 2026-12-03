@@ -576,5 +576,177 @@
       "Season well with salt and serve with white rice."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Moqueca de Peixe (Brazilian Seafood Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Moqueca_de_Peixe_(Brazilian_Seafood_Stew)", "revision": 4518657, "extra": "Olive oil and paprika offered where dendê palm oil isn't available; oil halved" }
+  },
+  {
+    "id": "bienmesabe-cake-wb", "name": "Bienmesabe (Venezuelan Coconut Cream Cake)",
+    "description": "Soft sponge soaked in coconut milk, layered with rich coconut custard and topped with meringue.",
+    "cuisine": "South American", "mealType": ["dessert"], "servings": 12, "prepMins": 45, "cookMins": 45, "difficulty": "medium", "spice": 0, "emoji": "🥥",
+    "tip": "Its name means 'tastes good to me'. Make it a day ahead so the layers set.",
+    "tags": ["celebration", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 7, "unit": "whole", "note": "3 whole for the cake; 4 separated for filling and meringue" },
+      { "item": "white-sugar", "qty": 2.75, "unit": "cup", "note": "½ cake, 1½ filling, ¾ meringue" },
+      { "item": "self-raising-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "milk", "qty": 2, "unit": "cup" },
+      { "item": "coconut-milk", "qty": 2.5, "unit": "cup", "note": "2 cups filling, ½ cup to soak" },
+      { "item": "desiccated-coconut", "qty": 0.75, "unit": "cup", "note": "shredded" },
+      { "item": "cornflour", "qty": 0.33, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C. Beat 3 eggs and ½ cup sugar until pale and fluffy, fold in the flour and vanilla, spread in a buttered 23 × 33 cm tin and bake 30 to 35 minutes. Cool.",
+      "Whisk ½ cup sugar, 2 cups coconut milk, 4 yolks, coconut and cornflour. Heat the milk with 1 cup sugar until steaming, whisk into the egg mix, return to the pan and stir 3 to 4 minutes until thick. Cover and cool.",
+      "Split the cake into two layers and soak with the remaining coconut milk.",
+      "Layer cake, custard, cake, custard in a serving dish.",
+      "Whip the 4 whites, gradually adding ¾ cup sugar, to stiff glossy peaks. Spread over the top and brown briefly under a hot grill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Coconut Cream Filled Cake with Meringue (Bienmesabe)", "url": "https://en.wikibooks.org/wiki/Cookbook:Coconut_Cream_Filled_Cake_with_Meringue_(Bienmesabe)", "revision": 4522444, "extra": "Coconut rum left out; meringue sugar reduced" }
+  },
+  {
+    "id": "chicken-corn-empanadas-wb", "name": "Chicken and Corn Empanadas",
+    "description": "Flaky pastry turnovers filled with chicken, sweet corn, capsicum, oregano and melted cheese.",
+    "cuisine": "South American", "mealType": ["lunch", "snack"], "servings": 8, "prepMins": 40, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🥟",
+    "tip": "Great with leftover roast chicken. Chill the pastry rounds so they're easy to fold.",
+    "tags": ["party", "lunchbox", "leftovers"], "diet": [],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "cup", "note": "diced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "corn", "qty": 1.5, "unit": "cup", "note": "frozen kernels" },
+      { "item": "dried-oregano", "qty": 2, "unit": "tsp" },
+      { "item": "chicken-breast", "qty": 3, "unit": "cup", "note": "cooked and diced" },
+      { "item": "tasty-cheese", "qty": 170, "unit": "g", "note": "grated, or Monterey Jack" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "puff-pastry", "qty": 4, "unit": "sheet" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten with 1 tbsp water" }
+    ],
+    "steps": [
+      "Lightly brown the onion in the oil, then add the capsicum, chilli, corn and oregano and cook 5 minutes until the liquid is gone.",
+      "Off the heat, stir in the chicken and cheese, season and chill.",
+      "Cut 13 cm circles from the pastry and chill 30 minutes.",
+      "Put ¼ cup filling on each, brush the edges with egg, fold over and crimp with a fork. Brush the tops with egg.",
+      "Bake at 200°C for 18 to 20 minutes until puffed and golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken and Corn Empanadas", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_and_Corn_Empanadas", "revision": 4587182, "extra": "Puff pastry used in place of crescent roll dough" }
+  },
+  {
+    "id": "frijoles-antioquenos-wb", "name": "Frijoles Antioqueños (Colombian Red Bean Stew)",
+    "description": "Red beans slow-cooked with a tomato and spring onion hogao, cumin, allspice and sweet plantain.",
+    "cuisine": "South American", "mealType": ["dinner"], "servings": 6, "prepMins": 15, "cookMins": 90, "difficulty": "easy", "spice": 0, "emoji": "🫘",
+    "tip": "Add a piece of pork belly or flank steak for a meatier pot. Serve with rice and avocado.",
+    "tags": ["comfort", "budget", "batch-cook"], "diet": ["vegan", "vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-kidney-beans", "qty": 4, "unit": "can", "note": "or 450 g dried red beans, soaked overnight" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "spring-onion", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "vegetable-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-allspice", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 6, "unit": "cup", "note": "less if using tinned beans" },
+      { "item": "plantain", "qty": 1, "unit": "whole", "note": "large, green, in chunks" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Fry the spring onions in the oil until they start to brown, then add the tomato, cumin and allspice. This is the hogao.",
+      "Add the stock, beans and plantain and bring to the boil.",
+      "Simmer until the beans are very tender (about 1½ hours for soaked dried beans, 30 minutes for tinned), topping up the water if needed.",
+      "Season with salt and simmer uncovered to thicken if you like."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Frijoles Antioqueños (Colombian Bean Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Frijoles_Antioque%C3%B1os_(Colombian_Bean_Stew)", "revision": 4518615, "extra": "Stovetop method in place of pressure cooker; spices reduced" }
+  },
+  {
+    "id": "casquinha-de-siri-wb", "name": "Casquinha de Siri (Brazilian Baked Stuffed Crab)",
+    "description": "Creamy crab cooked with tomato and coconut milk, piled into shells and baked with a Parmesan crumb.",
+    "cuisine": "South American", "mealType": ["snack", "dinner"], "servings": 6, "prepMins": 20, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🦀",
+    "tip": "No crab shells? Small ramekins or scallop shells work perfectly.",
+    "tags": ["seafood", "party"], "diet": [],
+    "ingredients": [
+      { "item": "crab-meat", "qty": 900, "unit": "g", "note": "drained if tinned" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "tomato", "qty": 4, "unit": "whole", "note": "peeled, seeded and chopped" },
+      { "item": "coconut-milk", "qty": 0.75, "unit": "cup" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "spring-onion", "qty": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "plain-flour", "qty": 4, "unit": "tbsp" },
+      { "item": "breadcrumbs", "qty": 0.5, "unit": "cup" },
+      { "item": "parmesan", "qty": 0.25, "unit": "cup", "note": "grated" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion in the oil, then stir in the crab for 3 to 5 minutes. Add the tomatoes and simmer 5 to 8 minutes.",
+      "Add the coconut milk, salt and pepper and cook 3 to 5 minutes.",
+      "Off the heat, stir in the flour a little at a time, then cook again, stirring, until creamy. Stir in the parsley and spring onion.",
+      "Fill shells or small ovenproof dishes and top with breadcrumbs mixed with Parmesan.",
+      "Bake at 200°C for 15 to 20 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Stuffed Crabs (Casquinha de Siri)", "url": "https://en.wikibooks.org/wiki/Cookbook:Stuffed_Crabs_(Casquinha_de_Siri)", "revision": 4630330, "extra": "Palm oil left out" }
+  },
+  {
+    "id": "colombian-ajiaco-wb", "name": "Ajiaco (Colombian Chicken and Potato Soup)",
+    "description": "A Bogotá classic of chicken and three kinds of potato, served with corn, cream, avocado and capers.",
+    "cuisine": "South American", "mealType": ["dinner"], "servings": 6, "prepMins": 25, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🥣",
+    "tip": "The floury potatoes melt to thicken the soup. Let everyone add their own toppings at the table.",
+    "tags": ["soup", "comfort", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "chicken-breast", "qty": 750, "unit": "g", "note": "bone-in, skin on" },
+      { "item": "chicken-stock", "qty": 1, "unit": "l" },
+      { "item": "water", "qty": 1, "unit": "l" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "carrot", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 4, "unit": "clove" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "dried-thyme", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "coriander", "qty": 4, "unit": "sprig", "note": "plus extra chopped to serve" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tsp" },
+      { "item": "potatoes", "qty": 1.5, "unit": "kg", "note": "a mix of waxy and floury" },
+      { "item": "frozen-peas", "qty": 0.25, "unit": "cup" },
+      { "item": "corn", "qty": 4, "unit": "whole", "note": "cobs, quartered and cooked" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "note": "or crème fraîche" },
+      { "item": "avocado", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "capers", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Simmer the chicken in the stock with the onion, spring onions, carrots, garlic, bay, thyme, cumin and coriander sprigs, skimming, for about 20 minutes until cooked. Lift out the chicken.",
+      "Strain the broth back into the pot, add the tomato paste and the waxy potatoes and cook 20 minutes until soft.",
+      "Meanwhile boil the floury potatoes in the water until falling apart, then mash into the soup to thicken it.",
+      "Shred the chicken and return it with the peas to heat through.",
+      "Serve with corn, a spoon of cream, avocado, capers and coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Potato and Chicken Stew (Ajiaco)", "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_and_Chicken_Stew_(Ajiaco)", "revision": 4518674, "extra": "Simplified potato varieties" }
+  },
+  {
+    "id": "pan-de-jamon-wb", "name": "Pan de Jamón (Venezuelan Ham Bread)",
+    "description": "A sweet, buttery bread rolled around ham, raisins and stuffed olives. A Venezuelan Christmas favourite.",
+    "cuisine": "South American", "mealType": ["baking", "lunch"], "servings": 10, "prepMins": 120, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍞",
+    "tip": "The salty-sweet mix of ham, olives and raisins is the whole point. Don't skip any of them.",
+    "tags": ["christmas", "celebration"], "diet": [],
+    "ingredients": [
+      { "item": "water", "qty": 0.25, "unit": "cup", "note": "warm" },
+      { "item": "dried-yeast", "qty": 1, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 5, "unit": "tbsp", "note": "melted" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "1 for the dough, 1 to glaze" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup", "note": "plus extra" },
+      { "item": "ham", "qty": 220, "unit": "g", "note": "thinly sliced" },
+      { "item": "olive-oil", "qty": 2, "unit": "tsp" },
+      { "item": "milk", "qty": 0.25, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "sultanas", "qty": 0.25, "unit": "cup", "note": "raisins" },
+      { "item": "kalamata-olives", "qty": 0.25, "unit": "cup", "note": "pimento-stuffed green olives are traditional" }
+    ],
+    "steps": [
+      "Stir 1 tsp sugar into the warm water, sprinkle over the yeast and leave 5 to 8 minutes until foamy. Roughly chop the raisins and olives.",
+      "Mix in 1 cup flour, 1 egg and 4 tbsp butter, then the second cup of flour, milk, remaining sugar, oil and salt. Knead 5 to 6 minutes. Rise 90 minutes.",
+      "Roll into a 30 cm square and brush with the remaining butter.",
+      "Lay the ham over, leaving a 2.5 cm strip bare on one side, scatter with raisins and olives and roll up tightly towards the bare edge. Seal and place seam-down on a tray.",
+      "Brush with beaten egg, prick with a fork and bake at 180°C for about 30 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pan de Jamón", "url": "https://en.wikibooks.org/wiki/Cookbook:Pan_de_Jam%C3%B3n", "revision": 4587210 }
   }
 ]

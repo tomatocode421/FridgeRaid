@@ -685,5 +685,431 @@
       "Serve with small pieces of butter melting on top and chopped parsley."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cullen Skink (Haddock and Potato Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cullen_Skink_(Haddock_and_Potato_Soup)", "revision": 4518384 }
+  },
+  {
+    "id": "cornish-pasties-wb", "name": "Cornish Pasties",
+    "description": "Hand-held pastry parcels of beef, potato, swede and onion baked until golden.",
+    "cuisine": "British", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 40, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Season generously. The filling cooks raw inside the pastry and makes its own gravy.",
+    "tags": ["lunchbox", "picnic", "family"], "diet": [],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 500, "unit": "g", "note": "for the pastry, plus 1 tbsp" },
+      { "item": "butter", "qty": 250, "unit": "g", "note": "cold, for the pastry" },
+      { "item": "water", "qty": 0.5, "unit": "cup", "note": "iced" },
+      { "item": "turnip", "qty": 1, "unit": "whole", "note": "swede, thinly sliced" },
+      { "item": "potatoes", "qty": 4, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "thinly sliced" },
+      { "item": "beef-rump", "qty": 900, "unit": "g", "note": "or skirt, in small strips" },
+      { "item": "milk", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Rub the butter into the flour with a pinch of salt and add iced water to make a firm dough. Chill 30 minutes.",
+      "Heat the oven to 200°C. Dust the beef in seasoned flour.",
+      "Divide the pastry in four and roll each into a big circle.",
+      "Layer the vegetables and meat on one half of each, seasoning well, then fold over, brush the edge with milk and crimp to seal. Cut two small steam holes.",
+      "Brush with milk and bake 45 to 50 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pasties", "url": "https://en.wikibooks.org/wiki/Cookbook:Pasties", "revision": 4587211, "extra": "Simple shortcrust written in; halved onions" }
+  },
+  {
+    "id": "christmas-pudding-wb", "name": "Christmas Pudding",
+    "description": "A rich, dark steamed pudding packed with dried fruit, citrus, spice and almonds.",
+    "cuisine": "British", "mealType": ["dessert"], "servings": 8, "prepMins": 75, "cookMins": 360, "difficulty": "medium", "spice": 0, "emoji": "🎄",
+    "tip": "Make it weeks ahead and steam it again for 1 to 2 hours on the day. Serve with custard or brandy butter.",
+    "tags": ["christmas", "make-ahead", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 100, "unit": "g" },
+      { "item": "sultanas", "qty": 500, "unit": "g", "note": "raisins and currants" },
+      { "item": "apple", "qty": 1, "unit": "whole", "note": "small, chopped" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "zested and juiced" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zested and juiced" },
+      { "item": "butter", "qty": 75, "unit": "g", "note": "plus extra for the basin" },
+      { "item": "brown-sugar", "qty": 100, "unit": "g", "note": "dark muscovado" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "large" },
+      { "item": "mixed-spice", "qty": 1, "unit": "tsp" },
+      { "item": "breadcrumbs", "qty": 40, "unit": "g" },
+      { "item": "almonds", "qty": 40, "unit": "g", "note": "roughly chopped" },
+      { "item": "custard", "qty": 2, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Mix the dried fruit and apple with the citrus zest and juice and leave for an hour.",
+      "Cream the butter and sugar, then beat in the eggs.",
+      "Sift in the flour and spice and fold in with the breadcrumbs, almonds and fruit.",
+      "Spoon into a well-buttered 1.2 litre pudding basin, cover with pleated baking paper and foil and tie with string.",
+      "Steam in a covered pan of simmering water (halfway up the basin) for 6 hours, topping up the water.",
+      "Cool, rewrap and store. Steam again for 1 to 2 hours to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Christmas Pudding I", "url": "https://en.wikibooks.org/wiki/Cookbook:Christmas_Pudding_I", "revision": 4587461, "extra": "Candied peel and brandy left out; steaming time written in" }
+  },
+  {
+    "id": "british-fish-pie-wb", "name": "British Seafood Pie",
+    "description": "Salmon, smoked haddock, prawns, mussels and scallops poached in milk under creamy nutmeg mash and melted cheese.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🥧",
+    "tip": "Fork ridges into the mash so it browns up nicely. A seafood marinara mix is a handy shortcut.",
+    "tags": ["seafood", "comfort", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 200, "unit": "g" },
+      { "item": "smoked-fish", "qty": 200, "unit": "g", "note": "smoked haddock or cod" },
+      { "item": "prawns", "qty": 100, "unit": "g" },
+      { "item": "mussels", "qty": 100, "unit": "g", "note": "meat" },
+      { "item": "scallops", "qty": 5, "unit": "whole" },
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "butter", "qty": 50, "unit": "g" },
+      { "item": "thickened-cream", "qty": 150, "unit": "ml" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 2, "unit": "cup", "note": "about" },
+      { "item": "gruyere", "qty": 50, "unit": "g", "note": "or Emmental, grated" },
+      { "item": "salt", "qty": 1, "unit": "pinch" }
+    ],
+    "steps": [
+      "Put all the seafood in a pan, just cover with milk, add the bay leaves and salt and poach gently 5 minutes.",
+      "Lift out the fish, skin and flake it, and return to the milk.",
+      "Boil the potatoes about 20 minutes until very soft, then mash until smooth with the butter, some of the fishy milk, the cream and nutmeg.",
+      "Spoon the seafood and some milk into a baking dish, spread over the mash and ridge with a fork. Sprinkle with cheese.",
+      "Bake at 200°C for about 25 minutes until golden and bubbling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fish Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Fish_Pie", "revision": 4630363 }
+  },
+  {
+    "id": "rich-christmas-cake-wb", "name": "Rich Christmas Fruit Cake",
+    "description": "A dark, moist fruit cake loaded with currants, sultanas, cherries and almonds, slow-baked for hours.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 24, "prepMins": 40, "cookMins": 270, "difficulty": "medium", "spice": 0, "emoji": "🎂",
+    "tip": "Soak the fruit for at least 3 days (orange juice works instead of spirits). It keeps for months in a tin.",
+    "tags": ["christmas", "make-ahead", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sultanas", "qty": 1.2, "unit": "kg", "note": "a mix of currants, sultanas and raisins" },
+      { "item": "canned-cherries", "qty": 400, "unit": "g", "note": "glacé cherries, quartered" },
+      { "item": "dry-sherry", "qty": 200, "unit": "ml", "note": "or orange juice" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "butter", "qty": 300, "unit": "g", "note": "softened" },
+      { "item": "brown-sugar", "qty": 300, "unit": "g", "note": "dark" },
+      { "item": "self-raising-flour", "qty": 100, "unit": "g" },
+      { "item": "plain-flour", "qty": 200, "unit": "g" },
+      { "item": "almonds", "qty": 100, "unit": "g", "note": "finely chopped" },
+      { "item": "mixed-spice", "qty": 2, "unit": "tsp" },
+      { "item": "molasses", "qty": 2, "unit": "tbsp", "note": "black treacle" }
+    ],
+    "steps": [
+      "Soak the fruit in the sherry in a covered bowl for at least 3 days, stirring daily.",
+      "Beat the sugar and butter with the eggs, then the almonds and treacle.",
+      "Sift in the flours and spice and beat until smooth.",
+      "Fold in the fruit and spoon into a deep 23 cm tin lined with baking paper.",
+      "Bake at 140°C for 4 to 5 hours until a skewer comes out clean. Cool completely in the tin and store airtight."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Christmas Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Christmas_Cake", "revision": 4599172, "extra": "Brandy and kirsch left out; candied peel folded into the fruit" }
+  },
+  {
+    "id": "rhubarb-custard-bread-pudding-wb", "name": "Rhubarb and Custard Bread Pudding",
+    "description": "Buttered bread layered with poached rhubarb and baked in a creamy vanilla custard.",
+    "cuisine": "British", "mealType": ["dessert"], "servings": 8, "prepMins": 25, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🥄",
+    "tip": "Let it stand 10 minutes before baking so the bread soaks up the custard.",
+    "tags": ["comfort", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 0.5, "unit": "cup" },
+      { "item": "caster-sugar", "qty": 0.75, "unit": "cup", "note": "divided" },
+      { "item": "rhubarb", "qty": 400, "unit": "g", "note": "in 3–4 cm pieces" },
+      { "item": "milk", "qty": 625, "unit": "ml" },
+      { "item": "thickened-cream", "qty": 100, "unit": "ml" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "custard-powder", "qty": 4, "unit": "tbsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "butter", "qty": 80, "unit": "g" },
+      { "item": "white-bread", "qty": 10, "unit": "slice", "note": "thick, crusts off, in triangles" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oven to 160°C. Bubble the water with ¼ cup sugar, add the rhubarb and simmer 3 minutes. Leave to soak.",
+      "Heat the milk, cream and vanilla until small bubbles appear.",
+      "Whisk the remaining sugar, custard powder and eggs, then gradually whisk in the hot milk.",
+      "Butter the bread and layer it in a greased 30 × 20 cm dish with the rhubarb. Pour over the custard and stand 10 minutes.",
+      "Bake about 40 minutes until set and golden. Dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rhubarb and Custard Bread Pudding", "url": "https://en.wikibooks.org/wiki/Cookbook:Rhubarb_and_Custard_Bread_Pudding", "revision": 4587483, "extra": "Assembly and baking time filled in" }
+  },
+  {
+    "id": "herb-roast-lamb-gravy-wb", "name": "Herb-Studded Roast Leg of Lamb with Gravy",
+    "description": "A leg of lamb studded with garlic, rested overnight with rosemary and thyme, roasted and served with a mint and marmalade gravy.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 8, "prepMins": 20, "cookMins": 120, "difficulty": "medium", "spice": 0, "emoji": "🍖",
+    "tip": "Prepping the lamb the day before lets the herbs really soak in.",
+    "tags": ["roast", "sunday", "celebration"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "lamb-leg", "qty": 2.5, "unit": "kg" },
+      { "item": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "garlic", "qty": 8, "unit": "clove" },
+      { "item": "rosemary", "qty": 1, "unit": "bunch" },
+      { "item": "thyme", "qty": 1, "unit": "bunch" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "water", "qty": 400, "unit": "ml" },
+      { "item": "white-wine", "qty": 650, "unit": "ml", "note": "400 ml for roasting, 1 cup for the gravy" },
+      { "item": "mint", "qty": 1, "unit": "tsp", "note": "finely chopped, or mint sauce" },
+      { "item": "strawberry-jam", "qty": 1, "unit": "tsp", "note": "orange marmalade is traditional" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "The day before, rub the lamb with 2 tbsp oil, cut 8 slits and push in the garlic. Rub with a few sprigs of herbs, wrap in foil and refrigerate overnight.",
+      "Heat the oven to 190°C. Cover the base of a roasting tin with the remaining herbs and drizzle with oil.",
+      "Salt the lamb, set it on the herbs and pour the water and 400 ml wine around it.",
+      "Roast about 20 minutes per 500 g for pink lamb, basting now and then. Rest under foil 20 minutes.",
+      "Skim the pan juices, add the remaining wine, mint, marmalade, mustard, nutmeg and Worcestershire, simmer until reduced and serve with the lamb."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roast Leg of Lamb with Gravy", "url": "https://en.wikibooks.org/wiki/Cookbook:Roast_Leg_of_Lamb_with_Gravy", "revision": 4613407, "extra": "Lavender left out; roasting time written in" }
+  },
+  {
+    "id": "scottish-stovies-wb", "name": "Stovies (Scottish Potato and Leftover Roast)",
+    "description": "Potatoes slowly 'stoved' in dripping with onions until soft and partly mushy, then tossed with leftover roast meat.",
+    "cuisine": "British", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🥔",
+    "tip": "Slice the potatoes unevenly so some collapse into a mash while others stay whole.",
+    "tags": ["leftovers", "budget", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg", "note": "sliced about 5 mm thick" },
+      { "item": "butter", "qty": 50, "unit": "g", "note": "or beef dripping" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "roughly chopped" },
+      { "item": "beef-chuck", "qty": 250, "unit": "g", "note": "cooked leftover roast beef or lamb, chopped" },
+      { "item": "parsley", "qty": 2, "unit": "tbsp", "note": "or chives, finely chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch", "optional": true }
+    ],
+    "steps": [
+      "Heat the fat in a heavy lidded pot and cook the onions until lightly browned.",
+      "Add the potatoes and stir to coat in the fat.",
+      "Cover and cook over very low heat, shaking the pot now and then, until the potatoes are soft (30 to 40 minutes).",
+      "Stir in the meat and turn up the heat to brown it a little.",
+      "Season and serve scattered with parsley, with brown sauce on the side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Stovies", "url": "https://en.wikibooks.org/wiki/Cookbook:Stovies", "revision": 4506504 }
+  },
+  {
+    "id": "bara-brith-wb", "name": "Bara Brith (Welsh Fruit Bread)",
+    "description": "A lightly spiced yeasted loaf studded with dried fruit and glazed with honey. Lovely sliced and buttered.",
+    "cuisine": "British", "mealType": ["baking", "breakfast"], "servings": 12, "prepMins": 120, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🍞",
+    "tip": "Even better toasted the next day.",
+    "tags": ["morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 225, "unit": "ml", "note": "warm" },
+      { "item": "brown-sugar", "qty": 55, "unit": "g", "note": "plus 1 tsp" },
+      { "item": "dried-yeast", "qty": 4, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 450, "unit": "g", "note": "strong bread flour" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 75, "unit": "g" },
+      { "item": "mixed-spice", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "sultanas", "qty": 350, "unit": "g", "note": "or mixed dried fruit" },
+      { "item": "honey", "qty": 2, "unit": "tbsp", "note": "to glaze" }
+    ],
+    "steps": [
+      "Mix the warm milk, 1 tsp sugar and yeast and leave 15 minutes until frothy.",
+      "Rub the butter into the flour, sugar and salt, stir in the spice, then add the egg and yeast and knead to a smooth dough. Rise until doubled, about 1 hour.",
+      "Knock back and knead in the fruit. Put in a greased 900 g loaf tin and rise 35 to 40 minutes.",
+      "Bake at 190°C for 30 minutes, cover with foil and bake 30 minutes more until it sounds hollow.",
+      "Brush with honey and cool on a rack. Slice thinly and butter."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Welsh Fruit Bread (Bara Brith) I", "url": "https://en.wikibooks.org/wiki/Cookbook:Welsh_Fruit_Bread_(Bara_Brith)_I", "revision": 4522779 }
+  },
+  {
+    "id": "rhubarb-crumble-wb", "name": "Rhubarb Crumble",
+    "description": "Tart rhubarb under a buttery, crunchy wholemeal crumble topping.",
+    "cuisine": "British", "mealType": ["dessert"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🥧",
+    "tip": "Don't press the topping down. Keep it light and crumbly. Serve with custard.",
+    "tags": ["comfort", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "rhubarb", "qty": 400, "unit": "g", "note": "in 1.5 cm pieces" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 75, "unit": "g", "note": "in pieces" },
+      { "item": "plain-flour", "qty": 100, "unit": "g" },
+      { "item": "wholemeal-flour", "qty": 50, "unit": "g" },
+      { "item": "white-sugar", "qty": 50, "unit": "g" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "pinch", "optional": true },
+      { "item": "custard", "qty": 1, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan).",
+      "Toss the rhubarb with the brown sugar in a deep ovenproof dish.",
+      "Rub the butter into the flours until like breadcrumbs, then mix in the sugar and cinnamon.",
+      "Scatter evenly over the fruit without pressing down.",
+      "Bake uncovered 35 to 45 minutes until crisp and golden. Serve with custard."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rhubarb Crumble I", "url": "https://en.wikibooks.org/wiki/Cookbook:Rhubarb_Crumble_I", "revision": 4587314 }
+  },
+  {
+    "id": "caramel-slice-wb", "name": "Caramel Slice (Millionaire's Shortbread)",
+    "description": "Crumbly shortbread, thick golden caramel and a snappy chocolate top.",
+    "cuisine": "British", "mealType": ["baking", "snack"], "servings": 24, "prepMins": 30, "cookMins": 70, "difficulty": "medium", "spice": 0, "emoji": "🍫",
+    "tip": "Stir the caramel constantly so it doesn't scorch. Test a drop in cold water. It should firm up.",
+    "tags": ["morning-tea", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 350, "unit": "g" },
+      { "item": "butter", "qty": 450, "unit": "g", "note": "225 g for the base, 225 g for the caramel" },
+      { "item": "caster-sugar", "qty": 335, "unit": "g", "note": "110 g for the base, 225 g for the caramel" },
+      { "item": "golden-syrup", "qty": 5, "unit": "tbsp" },
+      { "item": "sweetened-condensed-milk", "qty": 1, "unit": "can" },
+      { "item": "milk-chocolate", "qty": 340, "unit": "g", "note": "or dark, melted" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Rub the flour, 225 g butter and 110 g sugar together until like breadcrumbs.",
+      "Press into a lined 25 × 38 cm slice tin and bake 20 minutes until golden. Cool.",
+      "Melt the remaining butter over low heat with the sugar, golden syrup and condensed milk.",
+      "Stir continuously for 40 to 50 minutes until golden and thick. Pour over the base and cool.",
+      "Spread the melted chocolate over the top, let it set, then cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Caramel Squares", "url": "https://en.wikibooks.org/wiki/Cookbook:Caramel_Squares", "revision": 4587360 }
+  },
+  {
+    "id": "lancashire-parkin-wb", "name": "Lancashire Parkin (Sticky Ginger Oat Cake)",
+    "description": "A dense, sticky ginger and oat traybake made with golden syrup. Best after a couple of days in the tin.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 32, "prepMins": 15, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Traditional for Bonfire Night. Wrap and store for 48 hours. It gets stickier and better.",
+    "tags": ["make-ahead", "winter"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "self-raising-flour", "qty": 340, "unit": "g" },
+      { "item": "rolled-oats", "qty": 340, "unit": "g", "note": "or medium oatmeal" },
+      { "item": "caster-sugar", "qty": 220, "unit": "g" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "ground" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "golden-syrup", "qty": 440, "unit": "g" },
+      { "item": "butter", "qty": 220, "unit": "g" }
+    ],
+    "steps": [
+      "Heat the oven to 150°C and line a 30 cm square tin.",
+      "Mix the dry ingredients.",
+      "Warm the golden syrup gently with the butter until melted, without boiling.",
+      "Stir quickly into the dry mix and spread in the tin.",
+      "Bake on the bottom shelf for 2 hours. Cool an hour, then store in a sealed tin for 48 hours before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lancashire Parkin", "url": "https://en.wikibooks.org/wiki/Cookbook:Lancashire_Parkin", "revision": 4534275, "extra": "Butter used in place of hard margarine" }
+  },
+  {
+    "id": "hot-cross-buns-wb", "name": "Hot Cross Buns",
+    "description": "Soft, spiced Easter buns full of currants, marked with a cross and brushed with a sticky glaze.",
+    "cuisine": "British", "mealType": ["baking", "breakfast"], "servings": 12, "prepMins": 110, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "✝️",
+    "tip": "Best split, toasted and buttered.",
+    "tags": ["morning-tea", "celebration"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 4, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp", "note": "or 1 cake fresh yeast" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup", "note": "plus 2 tbsp for the glaze" },
+      { "item": "white-sugar", "qty": 0.33, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "melted" },
+      { "item": "sultanas", "qty": 1, "unit": "cup", "note": "currants" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tsp", "note": "for the glaze" },
+      { "item": "golden-syrup", "qty": 1, "unit": "tbsp", "note": "for the glaze" }
+    ],
+    "steps": [
+      "Warm the milk and water. Mix the yeast with ½ cup flour, stir in the milk and leave somewhere warm 10 to 15 minutes until frothy.",
+      "Mix the remaining flour, sugar, salt and spices. Stir the egg and butter into the yeast, then add the flour mix and fruit.",
+      "Knead well and rise about 1 hour until doubled.",
+      "Knead again, divide into 12 buns, cut a deep cross on top and rise 30 minutes on a tray.",
+      "Bake at 190°C for 15 minutes until golden. Mix the flour, oil and syrup and brush over the warm buns."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hot Cross Bun", "url": "https://en.wikibooks.org/wiki/Cookbook:Hot_Cross_Bun", "revision": 4524023, "extra": "Dried yeast offered" }
+  },
+  {
+    "id": "banoffee-pie-wb", "name": "Banoffee Pie",
+    "description": "A gingernut biscuit base, gooey toffee, sliced banana and a cloud of whipped cream.",
+    "cuisine": "British", "mealType": ["dessert"], "servings": 8, "prepMins": 25, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍌",
+    "tip": "Slice the bananas just before assembling so they don't brown. Grate a little chocolate on top.",
+    "tags": ["no-bake", "party", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-sweet-biscuits", "qty": 250, "unit": "g", "note": "gingernuts or digestives" },
+      { "item": "butter", "qty": 275, "unit": "g", "note": "110 g for the base, the rest for the toffee" },
+      { "item": "sweetened-condensed-milk", "qty": 1, "unit": "can" },
+      { "item": "caster-sugar", "qty": 175, "unit": "g" },
+      { "item": "thickened-cream", "qty": 150, "unit": "ml" },
+      { "item": "banana", "qty": 2, "unit": "whole" }
+    ],
+    "steps": [
+      "Crush the biscuits, mix with 110 g melted butter and press into a 20 cm loose-based tin. Chill.",
+      "Melt the remaining butter with the sugar until the sugar just starts to melt.",
+      "Add the condensed milk and boil, stirring constantly, for 5 minutes to make toffee.",
+      "Slice the bananas over the base and pour over the toffee. Chill at least 1 hour.",
+      "Whip the cream and spread over the top before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Banoffee Pie", "url": "https://en.wikibooks.org/wiki/Cookbook:Banoffee_Pie", "revision": 4587318 }
+  },
+  {
+    "id": "butterfly-fairy-cakes-wb", "name": "Butterfly Fairy Cakes",
+    "description": "Light little vanilla sponge cakes, with tops cut into wings and filled with jam and cream.",
+    "cuisine": "British", "mealType": ["baking", "snack"], "servings": 18, "prepMins": 20, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🧁",
+    "tip": "A perfect first bake for kids. Skip the wings and just ice them if you prefer.",
+    "tags": ["kid-friendly", "party", "morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 125, "unit": "g", "note": "softened" },
+      { "item": "caster-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "self-raising-flour", "qty": 2, "unit": "cup" },
+      { "item": "milk", "qty": 0.5, "unit": "cup" },
+      { "item": "strawberry-jam", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "thickened-cream", "qty": 0.5, "unit": "cup", "note": "whipped", "optional": true },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 180°C and line 18 patty pans.",
+      "Beat the butter, sugar and vanilla until creamy, then the eggs one at a time.",
+      "Fold in the sifted flour alternately with the milk. Fill the cases ¾ full.",
+      "Bake 12 to 15 minutes until risen and golden. Cool.",
+      "Cut a small circle from each top and halve it. Fill the hollow with jam and cream, set the halves in as wings and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fairy Cakes", "url": "https://en.wikibooks.org/wiki/Cookbook:Fairy_Cakes", "revision": 4522393 }
+  },
+  {
+    "id": "sticky-gingerbread-wb", "name": "Sticky Golden Syrup Gingerbread",
+    "description": "A moist, dark traybake gingerbread made with golden syrup, brown sugar and warm spices.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 15, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Leave it a day before cutting. It gets stickier.",
+    "tags": ["make-ahead", "winter", "morning-tea"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 110, "unit": "g" },
+      { "item": "brown-sugar", "qty": 110, "unit": "g" },
+      { "item": "golden-syrup", "qty": 220, "unit": "g" },
+      { "item": "plain-flour", "qty": 220, "unit": "g" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "mixed-spice", "qty": 1, "unit": "tsp" },
+      { "item": "ginger", "qty": 2, "unit": "tsp", "note": "ground" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 120, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the oven to 170°C and grease a 20 cm square tin.",
+      "Gently melt the butter, sugar and syrup together.",
+      "Pour into the dry ingredients and beat well.",
+      "Warm the milk and beat it in, then the beaten eggs.",
+      "Bake 1 hour. Cool 15 minutes in the tin, then turn out. Wait a day before cutting into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Gingerbread", "url": "https://en.wikibooks.org/wiki/Cookbook:Gingerbread", "revision": 4523436 }
+  },
+  {
+    "id": "simple-roast-pork-wb", "name": "Roast Pork with Crackling",
+    "description": "A pork loin or leg roasted on a bed of onion, with the skin crisped separately into crackling.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 8, "prepMins": 15, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🐖",
+    "tip": "Let the meat come to room temperature first and rest it well before carving.",
+    "tags": ["roast", "sunday", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 2.5, "unit": "kg", "note": "or leg, skin on" },
+      { "item": "salt", "qty": 1, "unit": "tsp", "note": "rock salt" },
+      { "item": "black-pepper", "qty": 1, "unit": "pinch" },
+      { "item": "olive-oil", "qty": 0.25, "unit": "cup" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp", "note": "or sage" }
+    ],
+    "steps": [
+      "Bring the pork to room temperature. Heat the oven to 220°C with the roasting tin inside.",
+      "Cut off the skin if you want separate crackling, rub the skin with salt and oil and set it on a rack at the top of the oven.",
+      "Rub the meat with salt, pepper, herbs and oil.",
+      "Spread the onion in the tin with a little water and set the pork on top. Roast about 50 minutes per kg until the juices run clear.",
+      "Rest under foil 15 minutes, then carve and serve with the crackling and pan juices."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roast Pork", "url": "https://en.wikibooks.org/wiki/Cookbook:Roast_Pork", "revision": 4505563 }
   }
 ]

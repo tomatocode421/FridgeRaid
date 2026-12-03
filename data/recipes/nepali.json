@@ -1,0 +1,33 @@
+[
+  {
+    "id": "tibetan-momos-wb", "name": "Tibetan Momos (Steamed Meat Dumplings)",
+    "description": "Pleated homemade dumplings filled with juicy spiced mince, onion, tomato and coriander, then steamed.",
+    "cuisine": "Nepali", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 75, "cookMins": 15, "difficulty": "medium", "spice": 1, "emoji": "🥟",
+    "tip": "Seal the pleats tightly to keep the juices in. Serve with a spicy tomato chutney.",
+    "tags": ["street-food", "party"], "diet": [],
+    "ingredients": [
+      { "item": "lamb-mince", "qty": 450, "unit": "g", "note": "or chicken or pork mince" },
+      { "item": "brown-onion", "qty": 1, "unit": "cup", "note": "finely chopped" },
+      { "item": "spring-onion", "qty": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "coriander", "qty": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "tomato", "qty": 0.5, "unit": "cup", "note": "diced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp", "optional": true },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 4, "unit": "tbsp", "note": "melted, or ghee" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix all the filling ingredients and season.",
+      "Knead the flour, water and a pinch of salt into a smooth dough. Rest 1 hour.",
+      "Roll out thinly and cut 7 to 8 cm circles.",
+      "Put a spoonful of filling in each, gather the edges into pleats and twist closed.",
+      "Steam on an oiled rack (or cabbage leaves) for 10 to 12 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tibetan Meat Momos", "url": "https://en.wikibooks.org/wiki/Cookbook:Tibetan_Meat_Momos", "revision": 4507577 }
+  }
+]

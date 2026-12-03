@@ -327,5 +327,64 @@
       "Serve in one big bowl or individual bowls, with rice on the side."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nilagang Baka (Boiled Beef and Vegetables in Broth)", "url": "https://en.wikibooks.org/wiki/Cookbook:Nilagang_Baka_(Boiled_Beef_and_Vegetables_in_Broth)", "revision": 4630367, "extra": "Timing added; vegetables added in stages so they don't overcook" }
+  },
+  {
+    "id": "sinigang-wb", "name": "Sinigang na Baboy (Filipino Sour Pork Soup)",
+    "description": "Tender pork in a sour tamarind and tomato broth with radish, beans and leafy greens.",
+    "cuisine": "Filipino", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 75, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Add the tamarind a little at a time until it's as sour as you like.",
+    "tags": ["soup", "comfort", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "tamarind", "qty": 3, "unit": "tbsp", "note": "paste, or a sinigang mix" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "1 chopped, 1 quartered" },
+      { "item": "tomato", "qty": 5, "unit": "whole", "note": "quartered" },
+      { "item": "pork-belly", "qty": 750, "unit": "g", "note": "cubed" },
+      { "item": "potatoes", "qty": 250, "unit": "g", "note": "or taro, in chunks" },
+      { "item": "radish", "qty": 4, "unit": "whole", "note": "or daikon, sliced" },
+      { "item": "green-beans", "qty": 200, "unit": "g", "note": "in 2.5 cm pieces" },
+      { "item": "spinach", "qty": 250, "unit": "g", "note": "or water spinach" },
+      { "item": "fish-sauce", "qty": 5, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" },
+      { "item": "green-chilli", "qty": 3, "unit": "whole", "note": "mild" }
+    ],
+    "steps": [
+      "Sauté the chopped onion in a large pot, then add the tomatoes and pork and cook until the pork is no longer pink.",
+      "Cover with water and simmer until the pork is tender, about 45 to 60 minutes.",
+      "Add the potato or taro and simmer until soft.",
+      "Add the radish until tender-crisp, then the beans, quartered onion and greens for 2 to 3 minutes.",
+      "Stir in tamarind to taste, then the fish sauce, salt and pepper. Top with chillies and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sinigang (Philippine Sour Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sinigang_(Philippine_Sour_Soup)", "revision": 4605288, "extra": "Quantities filled in; MSG left out" }
+  },
+  {
+    "id": "filipino-spaghetti-wb", "name": "Filipino-Style Sweet Spaghetti",
+    "description": "A sweet, kid-pleasing spaghetti sauce with pork mince, sliced hot dogs, banana ketchup and lots of cheese.",
+    "cuisine": "Filipino", "mealType": ["dinner"], "servings": 6, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "A birthday-party favourite. Banana ketchup is at Asian grocers, or use tomato sauce with a little extra sugar.",
+    "tags": ["kid-friendly", "party", "family"], "diet": [],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "sausages", "qty": 300, "unit": "g", "note": "hot dogs or frankfurts, sliced" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "pork-mince", "qty": 500, "unit": "g" },
+      { "item": "tomato-paste", "qty": 2.5, "unit": "tbsp" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "cup", "note": "banana ketchup if you have it" },
+      { "item": "canned-tomatoes", "qty": 700, "unit": "g", "note": "puréed" },
+      { "item": "chicken-stock", "qty": 0.5, "unit": "cup" },
+      { "item": "soy-sauce", "qty": 2.5, "unit": "tbsp" },
+      { "item": "spaghetti", "qty": 600, "unit": "g" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "cup", "note": "grated" }
+    ],
+    "steps": [
+      "Brown the sliced hot dogs in the oil for 3 to 4 minutes and lift out.",
+      "Cook the onion with the salt for 5 to 6 minutes until soft, then the garlic for a minute.",
+      "Add the pork, breaking it up, until cooked. Stir in the tomato paste for a minute.",
+      "Return the hot dogs with the ketchup, tomatoes, stock and soy and simmer 10 to 15 minutes, stirring so it doesn't catch.",
+      "Cook the spaghetti, toss with sauce and pile on the cheese."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Filipino-style Spaghetti", "url": "https://en.wikibooks.org/wiki/Cookbook:Filipino-style_Spaghetti", "revision": 4511941 }
   }
 ]

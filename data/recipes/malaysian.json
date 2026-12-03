@@ -275,5 +275,35 @@
       "Stir in the tomato for the last few minutes, check the seasoning and scatter with coriander."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Smore (Eurasian Beef Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Smore_(Eurasian_Beef_Stew)", "revision": 4496872, "extra": "Optional Spam and hot dogs left out" }
+  },
+  {
+    "id": "hainanese-chicken-rice-wb", "name": "Hainanese Chicken Rice",
+    "description": "Silky poached chicken with fragrant rice cooked in chicken stock, ginger and garlic, served with dipping sauces.",
+    "cuisine": "Malaysian", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 70, "difficulty": "medium", "spice": 1, "emoji": "🍚",
+    "tip": "Plunging the chicken into iced water keeps the skin silky and the meat tender.",
+    "tags": ["comfort", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "about 1.5 kg" },
+      { "item": "ginger", "qty": 2, "unit": "tbsp", "note": "half sliced for poaching, half minced" },
+      { "item": "garlic", "qty": 8, "unit": "clove", "note": "half smashed, half minced" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole" },
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "jasmine" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "pandan-leaves", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp", "note": "to serve" },
+      { "item": "red-chilli", "qty": 3, "unit": "whole", "note": "for chilli sauce" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "juiced, for chilli sauce" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp", "note": "for chilli sauce" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "sliced, to serve" }
+    ],
+    "steps": [
+      "Rub the chicken with salt, rest 15 minutes, then rinse and pat dry.",
+      "Bring a big pot of water to the boil with the sliced ginger, smashed garlic and spring onions. Submerge the chicken and poach at a gentle simmer for 40 to 45 minutes. Plunge into iced water for 10 minutes, then drain and carve. Keep the stock.",
+      "Fry half the minced garlic and ginger in 2 tbsp oil, add the rinsed rice and stir 2 minutes. Add 3 cups chicken stock and the pandan and cook covered until tender.",
+      "Blend the chillies with the remaining garlic and ginger, lime juice, sugar and a pinch of salt. Mix the rest of the oil with a little minced ginger for a ginger sauce.",
+      "Serve the chicken on the rice with cucumber, soy, chilli sauce and ginger sauce, and a bowl of hot stock."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hainanese Chicken Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:Hainanese_Chicken_Rice", "revision": 4677961 }
   }
 ]
