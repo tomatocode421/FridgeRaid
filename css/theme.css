@@ -421,3 +421,7 @@ body:has(.sticky-cta) { padding-bottom: calc(var(--nav-h) + var(--nav-gap) + env
 .theme-btn:active { transform: scale(.9) rotate(-20deg); }
 .kitchen-of:empty + .theme-btn { margin-left: auto; }
 html { transition: background-color .3s ease; }
+
+/* ---------- search inside "Raid the shelves" ---------- */
+.aisle-search { margin: 6px 0 12px; }
+.chip .chip-aisle { margin-left: 6px; font-size: .7rem; font-weight: 600; opacity: .55; }

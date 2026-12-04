@@ -681,9 +681,38 @@ function refreshPantryParts() {
       return html;
     }).join('');
     state.aisleAnim = false;
-    quick.innerHTML = `<div class="section-head"><h2>Raid the shelves</h2></div>
-      <p class="hint" style="margin-top:0">Tap an aisle, then tap what you've got.</p>
-      <div class="aisles" style="--cols:${cols}">${tiles}</div>`;
+    // The search box is drawn once and kept, so typing (and the phone keyboard) isn't interrupted when results change.
+    if (!document.getElementById('aisle-q')) {
+      quick.innerHTML = `<div class="section-head"><h2>Raid the shelves</h2></div>
+        <div class="search-wrap small aisle-search">
+          <label class="sr-only" for="aisle-q">Find an ingredient in any aisle</label>
+          <input id="aisle-q" class="search-input" type="search" autocomplete="off" autocapitalize="none" spellcheck="false"
+            enterkeyhint="search" placeholder="Find any ingredient, e.g. feta" value="${h(state.aisleQuery || '')}">
+        </div>
+        <div id="aisle-body"></div>`;
+      const aq = document.getElementById('aisle-q');
+      aq.addEventListener('input', () => { state.aisleQuery = aq.value; refreshPantryParts(); });
+      aq.addEventListener('keydown', (e) => { if (e.key === 'Escape') { aq.value = ''; state.aisleQuery = ''; refreshPantryParts(); } });
+    }
+    const body = document.getElementById('aisle-body');
+    const query = (state.aisleQuery || '').trim();
+    if (query) {
+      // Searching: matching ingredients from every aisle, ready to tap on and off
+      const found = isBanned(query, state.data.bannedRegexes) ? null : searchIngredients(query, state.index, 40).map((r) => ingById.get(r.id)).filter((i) => i && !i.always);
+      body.innerHTML = found === null
+        ? `<p class="hint">${icon('close')} Not in this kitchen. Eggplant is banned for good.</p>`
+        : found.length
+          ? `<p class="hint" style="margin-top:0">Tap what you've got. ${state.staples.length ? 'Staples are already counted.' : ''}</p>
+             <div class="chips">${found.map((it) => {
+               const on = state.pantry.includes(it.id) || state.staples.includes(it.id);
+               const staple = state.staples.includes(it.id);
+               return `<button class="chip ${on ? 'chip-on' : ''}" data-action="${staple ? 'noop' : 'toggle'}" data-id="${h(it.id)}" aria-pressed="${on}">${on ? icon('check') + ' ' : ''}${h(it.name)}${staple ? ' <span class="muted">(staple)</span>' : ''}<span class="chip-aisle">${h(vocab.categories[it.category] || '')}</span></button>`;
+             }).join('')}</div>`
+          : `<p class="hint">No ingredient called “${h(query)}”. Try another name.</p>`;
+    } else {
+      body.innerHTML = `<p class="hint" style="margin-top:0">Or tap an aisle, then tap what you've got.</p>
+        <div class="aisles" style="--cols:${cols}">${tiles}</div>`;
+    }
   }
 
   const staples = document.getElementById('staples');
