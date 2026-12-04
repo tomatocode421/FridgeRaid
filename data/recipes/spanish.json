@@ -563,5 +563,121 @@
       "Stir in the clams and serve in bowls with bread."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fabes con Almejas (Spanish Beans with Clams)", "url": "https://en.wikibooks.org/wiki/Cookbook:Fabes_con_Almejas_(Spanish_Beans_with_Clams)", "revision": 4630305, "extra": "Tinned beans offered" }
+  },
+  {
+    "id": "kawlata-wb", "name": "Kawlata (Maltese Pork and Cabbage Soup)",
+    "description": "A hearty Maltese peasant soup of pork, ham hock, cabbage, potato, pumpkin and carrot in a light tomato broth.",
+    "cuisine": "Spanish", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 25, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🥬",
+    "tip": "Serve the broth and vegetables as a soup, then the meats as a second course, the traditional Maltese way.",
+    "tags": ["winter", "one-pot", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "ham-hock", "qty": 1, "unit": "whole" },
+      { "item": "sausages", "qty": 4, "unit": "whole", "note": "fresh pork" },
+      { "item": "pork-belly", "qty": 300, "unit": "g", "note": "or smoked bacon" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, chopped" },
+      { "item": "cabbage", "qty": 1, "unit": "whole", "note": "medium, in chunks" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "large, in chunks" },
+      { "item": "turnip", "qty": 1, "unit": "whole", "note": "or kohlrabi, in chunks" },
+      { "item": "pumpkin", "qty": 300, "unit": "g", "note": "in chunks" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "in chunks" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "sticks with leaves, chopped" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "flat-leaf, chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Scald the ham hock in boiling water for 10 minutes, then drain.",
+      "Refill the pot with fresh water, bring to the boil and add the hock, sausages and pork belly. Simmer a few minutes, skimming off the scum, then lift out the meats and keep the water.",
+      "In a large pot, soften the onion in the oil without browning.",
+      "Add all the vegetables, season, cover and sweat on low for 5 to 6 minutes.",
+      "Add the tomato paste, the meats and enough of the cooking water for a soup or stew. Simmer gently until the meats are tender, about 1½ hours.",
+      "Adjust the seasoning and stir in the parsley 5 minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kawlata (Maltese Vegetable and Pork Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kawlata_(Maltese_Vegetable_and_Pork_Soup)", "revision": 4518632, "extra": "Maltese sausage replaced with pork sausages and kohlrabi with turnip; listed under Spanish in this app as the closest Mediterranean section" }
+  },
+  {
+    "id": "maltese-rabbit-stew-wb", "name": "Stuffat tal-Fenek (Maltese Rabbit Stew)",
+    "description": "Malta's national dish: rabbit slow-simmered for hours in red wine and tomato with garlic, bay, potatoes and peas.",
+    "cuisine": "Spanish", "mealType": ["dinner"], "servings": 4, "prepMins": 30, "cookMins": 250, "difficulty": "medium", "spice": 1, "emoji": "🍷",
+    "tip": "Ask your butcher to joint the rabbit for you. Chicken thighs work too, with a shorter simmer.",
+    "tags": ["slow-cook", "weekend", "classic"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "rabbit", "qty": 1, "unit": "whole", "note": "about 1.5 kg, jointed into 10–12 pieces" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "potatoes", "qty": 300, "unit": "g", "note": "in chunks" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "small, chopped" },
+      { "item": "canned-tomatoes", "qty": 2, "unit": "can" },
+      { "item": "red-wine", "qty": 200, "unit": "ml" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
+      { "item": "mixed-spice", "qty": 0.5, "unit": "tsp" },
+      { "item": "sriracha", "qty": 1, "unit": "tsp", "note": "or a few drops of Tabasco" },
+      { "item": "frozen-peas", "qty": 100, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a large frying pan and cook the rabbit in batches with a little garlic each time, until cooked through but not very brown.",
+      "Put the rabbit, potatoes, carrot, tomatoes, wine, sugar and bay leaves in a large pot.",
+      "Season carefully with salt, pepper, mixed spice and hot sauce.",
+      "Cover and simmer on very low heat for about 4 hours (or 2 hours for chicken), stirring now and then early on.",
+      "Add the peas for the last 10 minutes. Serve with crusty bread, or the sauce tossed through spaghetti as a first course."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Maltese Rabbit Stew (Stuffat tal-Fenek)", "url": "https://en.wikibooks.org/wiki/Cookbook:Maltese_Rabbit_Stew_(Stuffat_tal-Fenek)", "revision": 4518648, "extra": "Offal step left out; listed under Spanish in this app as the closest Mediterranean section" }
+  },
+  {
+    "id": "gibraltar-minestra-wb", "name": "Minestra (Gibraltar Vegetable Soup with Pesto)",
+    "description": "A thick, puréed vegetable soup from Gibraltar with pumpkin, zucchini and turnip, stirred with pounded garlic and basil, beans and pasta.",
+    "cuisine": "Spanish", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 20, "cookMins": 70, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Serve with lots of grated parmesan over the top.",
+    "tags": ["budget", "healthy", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "zucchini", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "pumpkin", "qty": 500, "unit": "g", "note": "diced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "turnip", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "vegetable-stock", "qty": 1, "unit": "l" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "basil", "qty": 1, "unit": "handful", "note": "leaves" },
+      { "item": "canned-kidney-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "spaghetti", "qty": 150, "unit": "g", "note": "broken into short pieces" },
+      { "item": "parmesan", "qty": 50, "unit": "g", "note": "grated, to serve" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Put the zucchini, pumpkin, onion, turnip, stock and oil in a large pot and simmer for about an hour until very soft (or 10 minutes in a pressure cooker). Purée.",
+      "Pound the garlic and basil in a mortar to a rough paste and stir into the soup. Season.",
+      "Add the beans.",
+      "Cook the pasta until al dente, drain and stir in.",
+      "Serve topped with parmesan."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Minestra", "url": "https://en.wikibooks.org/wiki/Cookbook:Minestra", "revision": 4518655, "extra": "One vegetable left out and kohlrabi replaced with turnip; tinned beans used" }
+  },
+  {
+    "id": "tortilla-pan-rallado-wb", "name": "Tortilla de Pan Rallado (Málaga Breadcrumb Omelette)",
+    "description": "A thrifty Andalusian omelette of eggs, garlic, parsley and breadcrumbs, cooked slowly until puffy and golden.",
+    "cuisine": "Spanish", "mealType": ["breakfast", "lunch"], "servings": 2, "prepMins": 5, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍳",
+    "tip": "Let the breadcrumbs soak in the eggs for a few minutes so they soften and swell.",
+    "tags": ["quick", "budget", "vegetarian"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "minced" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "finely chopped" },
+      { "item": "breadcrumbs", "qty": 25, "unit": "g" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Beat the eggs with the garlic, parsley and salt.",
+      "Stir in the breadcrumbs until evenly mixed and leave for 2 minutes.",
+      "Heat the oil in a small frying pan over low heat and pour in the mixture.",
+      "Cook gently until set underneath, then flip with a plate and cook the other side until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Omelette of Breadcrumbs", "url": "https://en.wikibooks.org/wiki/Cookbook:Omelette_of_Breadcrumbs", "revision": 4517804 }
   }
 ]

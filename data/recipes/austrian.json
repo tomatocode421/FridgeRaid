@@ -377,5 +377,94 @@
       "Put pancake strips in bowls, ladle over the hot broth and top with chives."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Frittaten Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Frittaten_Soup", "revision": 4524760, "extra": "Lovage left out" }
+  },
+  {
+    "id": "apple-strudel-wb", "name": "Apple Strudel (Apfelstrudel)",
+    "description": "Vienna's famous pastry: paper-thin stretched dough rolled around cinnamon apples, raisins and nuts.",
+    "cuisine": "Austrian", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 60, "cookMins": 40, "difficulty": "hard", "spice": 0, "emoji": "🥧",
+    "tip": "Use tart, firm green apples like Granny Smith. Short on time? Use 6 sheets of filo, buttering each layer.",
+    "tags": ["weekend-project", "classic", "baking"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 250, "unit": "g", "note": "for the dough" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "water", "qty": 125, "unit": "ml", "note": "lukewarm" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "apple", "qty": 1, "unit": "kg", "note": "tart green apples, peeled and thinly sliced" },
+      { "item": "breadcrumbs", "qty": 80, "unit": "g", "note": "toasted in a little butter" },
+      { "item": "white-sugar", "qty": 100, "unit": "g" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "sultanas", "qty": 60, "unit": "g" },
+      { "item": "walnuts", "qty": 60, "unit": "g", "note": "chopped" },
+      { "item": "butter", "qty": 80, "unit": "g", "note": "melted" },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp", "note": "to dust" }
+    ],
+    "steps": [
+      "Mix the flour and salt into a mound with a well in the middle. Add the water and oil a little at a time, drawing in the flour, and knead until the dough is smooth and no longer sticky.",
+      "Rub the dough with a little oil, put it in a warmed, floured bowl, cover and rest for 30 minutes. Meanwhile mix the apples with the sugar, cinnamon, sultanas and walnuts.",
+      "Heat the oven to 190°C. Flour a large tea towel or sheet. Roll the dough out a little, then lift it on the backs of your floured hands and gently stretch it from the middle until it's thin enough to see through. Trim off the thick edges.",
+      "Scatter the breadcrumbs over two-thirds of the dough and spread the apple mixture on top. Brush the bare third with melted butter.",
+      "Fold in the sides, then use the cloth to roll the strudel up from the apple end. Slide it onto a lined tray, seam down, and brush with butter.",
+      "Bake for 35 to 40 minutes, brushing with butter halfway, until golden. Cool a little, dust with icing sugar and slice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Apple Strudel", "url": "https://en.wikibooks.org/wiki/Cookbook:Apple_Strudel", "revision": 4658346, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "austrian-goulash-soup-wb", "name": "Austrian Goulash Soup",
+    "description": "A thick, sweet-spicy beef and potato soup loaded with sweet paprika, caraway and marjoram, as served in Austrian inns on cold days.",
+    "cuisine": "Austrian", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 40, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Use plenty of sweet (not hot) paprika: it gives the colour, body and flavour.",
+    "tags": ["comfort", "one-pot", "winter"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 500, "unit": "g", "note": "lean, in 1.5 cm cubes" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "large, in 1.5 cm cubes" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "paprika", "qty": 3, "unit": "tbsp", "note": "sweet" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "caraway-seeds", "qty": 1, "unit": "tsp", "note": "roughly chopped" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp", "note": "or marjoram" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "white-vinegar", "qty": 50, "unit": "ml" },
+      { "item": "beef-stock", "qty": 1, "unit": "l", "note": "warm" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat 1 tbsp oil in a large pot over medium-high heat and fry the beef until brown and crispy. Lift out.",
+      "Turn to medium, add the rest of the oil and toast the caraway for 1 minute. Add the onions, turn to low and cook gently until yellowish and soft.",
+      "Return the beef for 2 minutes, then slowly add the vinegar, stock, potatoes and tomato paste.",
+      "Stir in the sweet paprika well to break up any clumps.",
+      "Add the herbs, chilli powder, bay leaf and pepper and simmer for 30 minutes, until the beef and potatoes are tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Goulash Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Goulash_Soup", "revision": 4518414 }
+  },
+  {
+    "id": "buchteln-wb", "name": "Buchteln (Jam-Filled Austrian Sweet Buns)",
+    "description": "Soft, buttery yeast buns tucked side by side in a pan, each hiding a spoonful of jam, baked golden and dusted with sugar.",
+    "cuisine": "Austrian", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 30, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🍞",
+    "tip": "Brush the buns with melted butter where they touch, so they pull apart cleanly after baking.",
+    "tags": ["baking", "weekend-project", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 250, "unit": "ml", "note": "scalded, then cooled to lukewarm" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "white-sugar", "qty": 60, "unit": "g" },
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "butter", "qty": 80, "unit": "g", "note": "melted, plus extra for the pan" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest only" },
+      { "item": "strawberry-jam", "qty": 150, "unit": "g", "note": "or apricot or plum jam" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp", "note": "to dust" }
+    ],
+    "steps": [
+      "Mix the yeast with a little of the lukewarm milk and 1 tsp sugar and leave until frothy.",
+      "Add it to the flour with the rest of the milk and sugar, the eggs, half the butter, salt and lemon zest. Knead to a smooth, soft dough.",
+      "Cover and leave to rise until well risen, about 1 hour. Butter a deep baking dish.",
+      "Roll the dough out 1 cm thick and cut into 16 squares. Put a little jam on each, pinch the corners together to seal and roll into balls.",
+      "Dip each bun in the remaining melted butter and pack them side by side, seam down, in the dish. Cover and rest for 20 minutes. Heat the oven to 180°C.",
+      "Bake for 25 to 30 minutes until golden. Dust with icing sugar and serve warm, with vanilla custard if you like."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Buchteln (Austrian Sweet Buns)", "url": "https://en.wikibooks.org/wiki/Cookbook:Buchteln_(Austrian_Sweet_Buns)", "revision": 4658359, "extra": "Ingredient amounts filled in, as the page's list was empty" }
   }
 ]

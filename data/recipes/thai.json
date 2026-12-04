@@ -485,5 +485,146 @@
       "Pile the rice in the middle, fold the omelette edges over to make a parcel and flip onto a plate."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pattaya Fried Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:Pattaya_Fried_Rice", "revision": 4517690, "extra": "Salt reduced (fish sauce is salty)" }
+  },
+  {
+    "id": "burmese-pork-curry-wb", "name": "Burmese Pork Curry",
+    "description": "A light, aromatic curry of pork simmered with a lemongrass, galangal and chilli paste, finished with tamarind and fish sauce.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 4, "prepMins": 30, "cookMins": 50, "difficulty": "medium", "spice": 2, "emoji": "🍛",
+    "tip": "Let the pork fry in the paste until it releases its fat and smells fragrant before adding the water.",
+    "tags": ["curry", "slow-simmer"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "red-chilli", "qty": 4, "unit": "whole", "note": "or 8 dried chillies, soaked" },
+      { "item": "ginger", "qty": 3, "unit": "slice" },
+      { "item": "lemongrass", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "galangal", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "shrimp-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "pork-shoulder", "qty": 675, "unit": "g", "note": "diced" },
+      { "item": "water", "qty": 600, "unit": "ml" },
+      { "item": "ground-turmeric", "qty": 2, "unit": "tsp" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tsp" },
+      { "item": "green-beans", "qty": 200, "unit": "g" },
+      { "item": "tamarind", "qty": 1, "unit": "tsp", "note": "concentrate" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "eschalot", "qty": 4, "unit": "whole", "note": "finely chopped" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1.5, "unit": "cup", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Pound the chillies, ginger, lemongrass and galangal to a coarse paste, then grind in the shrimp paste and 1 tbsp sugar until dark and grainy.",
+      "Put the pork in a wok over medium heat and stir in the paste to coat. Cook gently, stirring now and then, until the pork changes colour and the paste smells fragrant.",
+      "Stir in the turmeric, water and soy sauce and simmer uncovered for 40 minutes until tender.",
+      "Steam the beans for about 10 minutes.",
+      "Stir the remaining sugar, tamarind, garlic, eschalots and fish sauce into the curry until dissolved.",
+      "Serve topped with the beans and a little sliced chilli, with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Burmese Pork Curry", "url": "https://en.wikibooks.org/wiki/Cookbook:Burmese_Pork_Curry", "revision": 4535155, "extra": "Listed under Thai in this app, as there is no Burmese section" }
+  },
+  {
+    "id": "chuu-chee-fish-wb", "name": "Chu Chee Fish (Crispy Fish in Red Curry Sauce)",
+    "description": "A golden pan-fried whole fish smothered in a thick, fragrant coconut red curry with makrut lime leaves.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 2, "prepMins": 10, "cookMins": 25, "difficulty": "medium", "spice": 2, "emoji": "🐟",
+    "tip": "Score the fish a few times on each side so it cooks evenly and soaks up the sauce.",
+    "tags": ["banquet", "seafood"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 650, "unit": "g", "note": "whole bream or snapper, cleaned" },
+      { "item": "vegetable-oil", "qty": 250, "unit": "ml", "note": "for frying" },
+      { "item": "red-curry-paste", "qty": 1, "unit": "tbsp", "note": "chu chee or red curry paste" },
+      { "item": "makrut-lime-leaves", "qty": 6, "unit": "whole", "note": "finely shredded" },
+      { "item": "coconut-milk", "qty": 250, "unit": "ml" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "sliced" }
+    ],
+    "steps": [
+      "Heat most of the oil in a wok or large frying pan over high heat and fry the fish until golden on one side, about 5 minutes.",
+      "Lower the heat, turn the fish carefully with tongs, then turn the heat up again and fry until golden. Lift onto a serving plate.",
+      "Pour off the oil, leaving 1 tbsp, and gently stir-fry the curry paste and lime leaves until fragrant.",
+      "Add the coconut milk and fish sauce and simmer for 5 minutes, then add the sugar and simmer 5 minutes more. Taste and adjust.",
+      "Pour the sauce over the fish and scatter with coriander and chilli. Serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chuu Chee Fish", "url": "https://en.wikibooks.org/wiki/Cookbook:Chuu_Chee_Fish", "revision": 4523461 }
+  },
+  {
+    "id": "khanom-mo-keang-wb", "name": "Khanom Mo Keang (Thai Coconut Custard Squares)",
+    "description": "A dense, fragrant baked Thai custard of mung beans, eggs, palm sugar and coconut, topped with crispy fried shallots.",
+    "cuisine": "Thai", "mealType": ["dessert"], "servings": 12, "prepMins": 30, "cookMins": 45, "difficulty": "medium", "spice": 0, "emoji": "🍮",
+    "tip": "The crispy shallots on a sweet custard sound strange but they're the best part. Don't skip them.",
+    "tags": ["make-ahead", "party"], "diet": ["vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "eschalot", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "vegetable-oil", "qty": 80, "unit": "ml" },
+      { "item": "palm-sugar", "qty": 236, "unit": "g" },
+      { "item": "moong-dal", "qty": 300, "unit": "g", "note": "cooked until soft (about ¾ cup raw)" },
+      { "item": "eggs", "qty": 5, "unit": "whole", "note": "4 whole plus 1 extra (or 3 extra yolks)" },
+      { "item": "white-sugar", "qty": 144, "unit": "g" },
+      { "item": "coconut-milk", "qty": 250, "unit": "ml", "note": "coconut cream if you can" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Fry the shallot in the oil over medium-low heat, stirring, until golden and crisp. Lift out and keep the oil.",
+      "Grease a 23 × 33 cm baking tin and heat the oven to 180°C.",
+      "Soften the palm sugar in a pan over medium heat.",
+      "Blend the mung beans, eggs, both sugars, coconut cream, salt and the leftover shallot oil until very smooth. Let it settle for 5 minutes.",
+      "Pour into the tin and bake in the upper third of the oven for 35 to 45 minutes, until just firm in the centre and golden on top.",
+      "Scatter with the fried shallots, cool and cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Khanom Mo Keang (Thai Custard)", "url": "https://en.wikibooks.org/wiki/Cookbook:Khanom_Mo_Keang_(Thai_Custard)", "revision": 4608512 }
+  },
+  {
+    "id": "nam-phrik-ong-wb", "name": "Nam Phrik Ong (Northern Thai Pork and Tomato Dip)",
+    "description": "A chunky, sour-salty-hot dip of pork mince and tomato cooked in a pounded chilli, shallot and garlic paste. Thailand's answer to bolognese.",
+    "cuisine": "Thai", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 20, "cookMins": 20, "difficulty": "easy", "spice": 2, "emoji": "🍅",
+    "tip": "Serve with raw veg (lettuce, cabbage, cucumber, green beans) and sticky rice for scooping.",
+    "tags": ["sharing", "quick"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-chilli", "qty": 6, "unit": "whole", "note": "mild, or dried and soaked" },
+      { "item": "eschalot", "qty": 8, "unit": "whole" },
+      { "item": "garlic", "qty": 10, "unit": "clove" },
+      { "item": "shrimp-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "tbsp", "note": "sliced" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "pork-mince", "qty": 400, "unit": "g" },
+      { "item": "cherry-tomatoes", "qty": 20, "unit": "whole", "note": "halved" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "in sticks, to serve", "optional": true }
+    ],
+    "steps": [
+      "Pound the chillies, shallots and garlic, then pound in the shrimp paste and salt.",
+      "Fry the paste with the coriander in the oil until fragrant.",
+      "Add the pork and stir until cooked, adding a splash of water if it gets dry.",
+      "Bring to the boil, add the tomatoes and cook until they collapse.",
+      "Serve warm with raw vegetables and sticky rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nam Phrik Ong (Thai Pork and Tomato Dip)", "url": "https://en.wikibooks.org/wiki/Cookbook:Nam_Phrik_Ong_(Thai_Pork_and_Tomato_Dip)", "revision": 4518981, "extra": "Quantities of chillies and shallots reduced" }
+  },
+  {
+    "id": "quick-thai-green-curry-wb", "name": "Quick Thai Green Chicken Curry",
+    "description": "A fast weeknight green curry using bought paste, with chicken, lemongrass and lime leaves in creamy coconut milk.",
+    "cuisine": "Thai", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 2, "emoji": "🍛",
+    "tip": "Let it rest a few minutes before serving. The sauce turns creamier and the flavours come through.",
+    "tags": ["quick", "curry", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "green-curry-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "lemongrass", "qty": 1, "unit": "whole", "note": "bashed", "optional": true },
+      { "item": "chicken-thigh", "qty": 750, "unit": "g", "note": "in chunks" },
+      { "item": "makrut-lime-leaves", "qty": 6, "unit": "whole", "note": "torn, or lime zest" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "jasmine, to serve" }
+    ],
+    "steps": [
+      "Heat the oil in a wok and fry the curry paste and sugar for a minute, stirring with the lemongrass.",
+      "Add the chicken and lime leaves and stir to coat.",
+      "Add the coconut milk and fish sauce and simmer 25 to 30 minutes until slightly thickened.",
+      "Stir in the coriander and lime juice and adjust the seasoning.",
+      "Rest a few minutes and serve with jasmine rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Thai Green Curry with Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Thai_Green_Curry_with_Chicken", "revision": 4599053 }
   }
 ]

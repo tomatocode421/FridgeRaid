@@ -620,5 +620,125 @@
       "Serve with soy, pickled ginger and wasabi."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Makizushi (Maki Roll)", "url": "https://en.wikibooks.org/wiki/Cookbook:Makizushi_(Maki_Roll)", "revision": 4518737, "extra": "Sushi rice seasoning and specific fillings written in" }
+  },
+  {
+    "id": "salmon-nigiri-wb", "name": "Salmon Nigiri Sushi",
+    "description": "Hand-pressed fingers of seasoned sushi rice topped with silky raw salmon and a dab of wasabi.",
+    "cuisine": "Japanese", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍣",
+    "tip": "Wet your hands before shaping each one so the rice doesn't stick, and use sashimi-grade fish only.",
+    "tags": ["no-oven", "party"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "short-grain sushi rice" },
+      { "item": "rice-vinegar", "qty": 60, "unit": "ml" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "salmon", "qty": 300, "unit": "g", "note": "sashimi-grade, skinless" },
+      { "item": "pickled-ginger", "qty": 2, "unit": "tbsp", "note": "to serve" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp", "note": "tamari for gluten-free, to serve" }
+    ],
+    "steps": [
+      "Rinse the rice until the water runs clear, then cook with 2¼ cups water. Rest, covered, for 10 minutes.",
+      "Warm the vinegar, sugar and salt until dissolved, then fold through the hot rice while fanning it. Cool to room temperature.",
+      "Slice the salmon across the grain into 3 × 7 cm slices.",
+      "With wet hands, press a tablespoon of rice into a firm oval block. Dab with wasabi if you like.",
+      "Drape a slice of salmon over each and press gently. Serve with soy sauce and pickled ginger."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigiri Sushi", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigiri_Sushi", "revision": 4518739, "extra": "Salmon chosen as the topping; sushi rice seasoning added" }
+  },
+  {
+    "id": "pineapple-teriyaki-chicken-wb", "name": "Pineapple Teriyaki Chicken Stir-Fry",
+    "description": "A quick, sticky-sweet stir-fry of chicken, capsicum, onion and pineapple in a glossy teriyaki sauce over rice.",
+    "cuisine": "Japanese", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍍",
+    "tip": "Put the rice on first. The stir-fry will be ready by the time it's done. Use tofu for a vegetarian version.",
+    "tags": ["quick", "family", "kid-friendly"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "chicken-thigh", "qty": 500, "unit": "g", "note": "cubed (or firm tofu)" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "mushrooms", "qty": 100, "unit": "g", "note": "sliced", "optional": true },
+      { "item": "pineapple", "qty": 1.5, "unit": "cup", "note": "cubed, or a tin, drained (keep the juice)" },
+      { "item": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "mirin", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "cornflour", "qty": 1, "unit": "tbsp", "note": "mixed with ¼ cup pineapple juice or water" }
+    ],
+    "steps": [
+      "Bring the rice and 2 cups water to the boil with a pinch of salt, cover and simmer on low for 20 minutes. Fluff and rest.",
+      "Heat the oil in a wok over high heat and stir-fry the chicken until browned.",
+      "Add the onion and garlic, then the capsicums, mushrooms and pineapple, stir-frying a minute or two between each.",
+      "Mix the soy, mirin and sugar (the teriyaki sauce), add with the cornflour mixture and bring to the boil until glossy. Thin with a little juice if needed.",
+      "Serve over the rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pineapple Teriyaki", "url": "https://en.wikibooks.org/wiki/Cookbook:Pineapple_Teriyaki", "revision": 4610533, "extra": "Bottled teriyaki sauce replaced with soy, mirin and sugar" }
+  },
+  {
+    "id": "spicy-miso-udon-wb", "name": "Spicy Miso Udon Soup",
+    "description": "Thick udon noodles in a spicy, savoury miso broth with sausage, cabbage, capsicum, bean sprouts and a soft egg.",
+    "cuisine": "Japanese", "mealType": ["dinner", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 2, "emoji": "🍜",
+    "tip": "Never boil the broth once the miso is in. Keep it just below a simmer to protect the flavour.",
+    "tags": ["comfort", "quick", "noodles"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "chicken-stock", "qty": 500, "unit": "ml" },
+      { "item": "dashi-powder", "qty": 1, "unit": "tsp" },
+      { "item": "udon", "qty": 2, "unit": "whole", "note": "packs" },
+      { "item": "chorizo", "qty": 0.5, "unit": "whole", "note": "thinly sliced (or any spicy sausage)" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "sliced" },
+      { "item": "cabbage", "qty": 1, "unit": "cup", "note": "shredded" },
+      { "item": "gochujang", "qty": 1, "unit": "tbsp" },
+      { "item": "bean-sprouts", "qty": 1, "unit": "handful" },
+      { "item": "miso-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "honey", "qty": 0.5, "unit": "tbsp" },
+      { "item": "mushrooms", "qty": 100, "unit": "g", "note": "enoki or sliced" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "soft-boiled" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Heat the stock with the dashi powder.",
+      "Cook the udon, rinse under cold water and set aside.",
+      "In a soup pot, stir-fry the sausage, capsicum and onion in the oil. Add the cabbage and gochujang and stir.",
+      "Add the stock and bring to a gentle simmer, then the bean sprouts and mushrooms until just tender.",
+      "Turn the heat right down and stir in the noodles, miso and honey without boiling.",
+      "Serve topped with halved eggs and spring onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spicy Miso Udon", "url": "https://en.wikibooks.org/wiki/Cookbook:Spicy_Miso_Udon", "revision": 4610540, "extra": "Katsuobushi replaced with dashi powder, sucuk with chorizo; sardines left out" }
+  },
+  {
+    "id": "weekend-tonkotsu-ramen-wb", "name": "Weekend Tonkotsu-Style Ramen",
+    "description": "A rich, cloudy pork broth simmered for hours, with ramen noodles, soy-braised pork belly, marinated eggs and spring onion.",
+    "cuisine": "Japanese", "mealType": ["dinner"], "servings": 4, "prepMins": 45, "cookMins": 480, "difficulty": "hard", "spice": 0, "emoji": "🍜",
+    "tip": "A hard rolling boil (not a gentle simmer) is what turns the broth creamy and white. Top up with water as it reduces.",
+    "tags": ["weekend-project", "noodles", "comfort"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "ham-hock", "qty": 2, "unit": "whole", "note": "or 1.5 kg pork bones, blanched" },
+      { "item": "water", "qty": 4, "unit": "l" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "halved" },
+      { "item": "apple", "qty": 1, "unit": "whole" },
+      { "item": "ginger", "qty": 6, "unit": "slice" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "spring-onion", "qty": 6, "unit": "whole", "note": "3 for the broth, 3 sliced to serve" },
+      { "item": "pork-belly", "qty": 500, "unit": "g", "note": "rolled, for the chashu" },
+      { "item": "soy-sauce", "qty": 150, "unit": "ml", "note": "50 ml for the pork, 100 ml for the eggs and seasoning" },
+      { "item": "mirin", "qty": 50, "unit": "ml" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "egg-noodles", "qty": 400, "unit": "g", "note": "fresh ramen noodles" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Blanch the bones in boiling water for 10 minutes, drain and scrub. Return to a big pot with the water, onions, apple, ginger, garlic and 3 spring onions. Boil hard for 6 to 8 hours, topping up with water, until creamy. Strain.",
+      "Meanwhile simmer the pork belly in 500 ml water with 50 ml soy, the mirin and sugar for 2 hours, turning now and then. Keep the liquid.",
+      "Boil the eggs for 6½ minutes, cool in iced water, peel and soak in a mix of the pork liquid and soy for at least 2 hours.",
+      "Season the broth with soy, salt and sesame oil to taste.",
+      "Cook the noodles, divide between bowls and ladle over the hot broth.",
+      "Top with sliced pork, halved eggs and spring onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tonkotsu Ramen", "url": "https://en.wikibooks.org/wiki/Cookbook:Tonkotsu_Ramen", "revision": 4536315, "extra": "Shop-bought fresh noodles used instead of homemade kansui noodles; quantities reduced" }
   }
 ]

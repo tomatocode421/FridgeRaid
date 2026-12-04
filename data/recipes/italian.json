@@ -1062,5 +1062,339 @@
       "Bake 40 to 45 minutes until golden and bubbling. Rest before slicing."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lasagne with Red and White Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Lasagne_with_Red_and_White_Sauce", "revision": 4605235 }
+  },
+  {
+    "id": "almond-biscotti-wb", "name": "Almond Biscotti (Cantucci)",
+    "description": "Crunchy twice-baked Italian almond biscuits, made for dunking in coffee or dessert wine.",
+    "cuisine": "Italian", "mealType": ["baking", "snack"], "servings": 30, "prepMins": 20, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "They keep for weeks in an airtight jar, so they make a great gift.",
+    "tags": ["baking", "gift", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 115, "unit": "g", "note": "softened" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup", "note": "plus 2 tbsp for sprinkling" },
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "almonds", "qty": 1, "unit": "cup", "note": "whole or roughly chopped" },
+      { "item": "milk", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and line a baking tray.",
+      "Cream the butter and 1 cup sugar, then beat in the eggs one at a time and the vanilla.",
+      "Mix the flour, baking powder and salt, add to the butter mixture, then stir in the almonds.",
+      "Halve the dough and shape into two 30 × 8 cm logs on the tray. Brush with milk and sprinkle with the extra sugar.",
+      "Bake for 15 to 20 minutes, until golden and firm. Cool for 15 minutes and turn the oven down to 150°C.",
+      "Slice diagonally 1 cm thick, lay cut side down and bake 10 minutes, turn and bake 10 minutes more. Cool in the turned-off oven with the door ajar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Biscotti", "url": "https://en.wikibooks.org/wiki/Cookbook:Biscotti", "revision": 4658353, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "chicken-pasta-soup-wb", "name": "Chicken, Mushroom and Pasta Soup",
+    "description": "A hearty bowl of browned chicken thigh, mushrooms, peas, carrots and little pasta shells in a herby broth, brightened with lemon.",
+    "cuisine": "Italian", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 20, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍜",
+    "tip": "Add the pasta just before serving. It keeps soaking up broth as it sits.",
+    "tags": ["comfort", "family", "one-pot"], "diet": [],
+    "ingredients": [
+      { "item": "dried-shiitake", "qty": 15, "unit": "g", "note": "or any dried mushrooms" },
+      { "item": "plain-flour", "qty": 60, "unit": "g" },
+      { "item": "chicken-thigh", "qty": 570, "unit": "g", "note": "boneless, halved" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, diced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "dried-thyme", "qty": 0.25, "unit": "tsp" },
+      { "item": "rosemary", "qty": 1, "unit": "sprig", "note": "chopped" },
+      { "item": "chicken-stock", "qty": 1.1, "unit": "l" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "frozen-peas", "qty": 0.75, "unit": "cup" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "sliced into rounds" },
+      { "item": "short-pasta", "qty": 1, "unit": "cup", "note": "small shells or elbows" },
+      { "item": "celery", "qty": 2, "unit": "whole", "note": "sticks, chopped" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cover the dried mushrooms with hot water and leave to soften.",
+      "Dust the chicken in flour. Heat the butter and oil in a large pot and brown the chicken on all sides, 5 to 7 minutes. Lift out.",
+      "Turn the heat to medium and cook the onion, garlic and herbs until the onion starts to brown, about 5 minutes.",
+      "Add the stock and water and bring to a simmer. Cut the chicken into bite-sized pieces. Drain, squeeze and chop the mushrooms.",
+      "Add the chicken, mushrooms, peas and carrots and simmer for 5 minutes, then add the pasta and celery and cook until just tender, about 5 minutes more.",
+      "Stir in the parsley and lemon juice and season to taste."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Soup with Pasta", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Soup_with_Pasta", "revision": 4610522, "extra": "Dried shiitake used in place of dried crimini" }
+  },
+  {
+    "id": "mozzarella-bruschetta-wb", "name": "Tomato and Mozzarella Bruschetta",
+    "description": "Toasted baguette slices topped with Roma tomato, fresh mozzarella and basil, drizzled with oil and balsamic.",
+    "cuisine": "Italian", "mealType": ["snack", "lunch"], "servings": 6, "prepMins": 15, "cookMins": 5, "difficulty": "easy", "spice": 0, "emoji": "🍅",
+    "tip": "Assemble just before serving so the toast stays crisp.",
+    "tags": ["quick", "party", "fresh"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "baguette", "qty": 1, "unit": "whole", "note": "crusty" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "ripe Roma" },
+      { "item": "mozzarella", "qty": 300, "unit": "g", "note": "fresh balls" },
+      { "item": "basil", "qty": 24, "unit": "whole", "note": "leaves" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp", "note": "extra virgin" },
+      { "item": "balsamic-vinegar", "qty": 1, "unit": "tbsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "pinch" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cut the bread on the diagonal into 1 cm slices and toast lightly on both sides in the oven.",
+      "Top each slice with a slice of tomato and a slice of mozzarella.",
+      "Scatter with shredded basil and oregano.",
+      "Whisk the oil and balsamic, drizzle over and season with salt and pepper."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fresh Mozzarella Bruschetta", "url": "https://en.wikibooks.org/wiki/Cookbook:Fresh_Mozzarella_Bruschetta", "revision": 4679629 }
+  },
+  {
+    "id": "italian-bread-wb", "name": "Crusty Italian Bread",
+    "description": "Two slender, shiny-crusted Italian loaves with a soft, chewy crumb, made for picnics with cheese and cold meats.",
+    "cuisine": "Italian", "mealType": ["baking", "side"], "servings": 12, "prepMins": 40, "cookMins": 30, "difficulty": "medium", "spice": 0, "emoji": "🥖",
+    "tip": "The cornflour glaze brushed on before baking gives the classic glossy, crackly crust.",
+    "tags": ["baking", "bread", "picnic"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "water", "qty": 375, "unit": "ml", "note": "warm" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup", "note": "bread flour if you have it" },
+      { "item": "cornflour", "qty": 1, "unit": "tsp", "note": "boiled with 125 ml water for the glaze" }
+    ],
+    "steps": [
+      "Sprinkle the yeast over the warm water and leave for 5 minutes. Stir in the oil, salt and sugar.",
+      "Add 2½ cups flour and beat for about 5 minutes until elastic, then stir in another cup to make a stiff dough.",
+      "Knead on a floured bench with the last of the flour until springy and smooth with small bubbles under the surface, 15 to 20 minutes.",
+      "Leave in a greased, covered bowl until doubled, about an hour. Punch down and halve.",
+      "Shape each half into a slender 38 cm oval loaf on a greased tray. Cover and rise until nearly doubled, 30 to 40 minutes. Heat the oven to 190°C.",
+      "Boil the cornflour with the cool water until thick and clear, brush over the loaves, slash the tops and bake 25 to 30 minutes, until brown and hollow-sounding."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Italian Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Italian_Bread", "revision": 4658410, "extra": "Wheat germ left out; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "meringata-wb", "name": "Meringata (Italian Meringue and Cream Gateau)",
+    "description": "Two crisp meringue discs layered with clouds of whipped cream and topped with little meringue kisses.",
+    "cuisine": "Italian", "mealType": ["dessert"], "servings": 10, "prepMins": 40, "cookMins": 150, "difficulty": "medium", "spice": 0, "emoji": "🍰",
+    "tip": "Assemble no more than an hour before serving, or the meringue softens.",
+    "tags": ["dinner-party", "celebration", "make-ahead"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 10, "unit": "whole", "note": "whites only (about 400 g)" },
+      { "item": "caster-sugar", "qty": 800, "unit": "g" },
+      { "item": "thickened-cream", "qty": 500, "unit": "ml" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "strawberries", "qty": 250, "unit": "g", "optional": true }
+    ],
+    "steps": [
+      "Whisk the egg whites and caster sugar in a bowl over simmering water until warm to the touch (50°C), then take off the heat and whip until cool, thick and glossy.",
+      "Heat the oven to 110°C. Draw two 25 cm circles on baking paper and pipe a spiral of meringue to fill each. Pipe the rest into about 20 small kisses.",
+      "Bake for 2 to 2½ hours until crisp but not coloured. Cool in the oven.",
+      "Whip the cream with the icing sugar and vanilla until it holds soft peaks.",
+      "Set one disc on a plate, spread with half the cream (and strawberries), top with the second disc and the rest of the cream, then dot with the meringue kisses."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Meringata (Cream-filled Meringue Gateaux)", "url": "https://en.wikibooks.org/wiki/Cookbook:Meringata_(Cream-filled_Meringue_Gateaux)", "revision": 4587385, "extra": "Crème pâtissière and Italian meringue filling simplified to sweetened whipped cream" }
+  },
+  {
+    "id": "olive-ascolane-wb", "name": "Olive all'Ascolana (Crumbed Meat-Stuffed Olives)",
+    "description": "A famous starter from Ascoli Piceno: big green olives wrapped around a spiced pork, chicken and parmesan filling, crumbed and fried.",
+    "cuisine": "Italian", "mealType": ["snack"], "servings": 8, "prepMins": 60, "cookMins": 45, "difficulty": "hard", "spice": 0, "emoji": "🫒",
+    "tip": "Chill the filling well before shaping. It's much easier to handle cold.",
+    "tags": ["party", "antipasto", "crispy"], "diet": [],
+    "ingredients": [
+      { "item": "pork-mince", "qty": 350, "unit": "g" },
+      { "item": "chicken-breast", "qty": 350, "unit": "g", "note": "minced or finely chopped" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can", "note": "for poaching the meat" },
+      { "item": "kalamata-olives", "qty": 50, "unit": "whole", "note": "large green olives, pitted and halved, plus ½ cup chopped for the filling" },
+      { "item": "parmesan", "qty": 0.66, "unit": "cup", "note": "grated" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "beaten" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "breadcrumbs", "qty": 1.5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 500, "unit": "ml", "note": "for frying" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the pork and chicken in the tomatoes until cooked, about 20 minutes. Lift out, cool and blitz briefly in a food processor.",
+      "Mix in the chopped olives, parmesan, lemon zest, spices and salt without over-processing. Chill for at least 1 hour.",
+      "Roll the mixture into small-walnut-sized balls and press an olive half onto each side.",
+      "Roll each in flour, then egg, then breadcrumbs.",
+      "Shallow-fry in about 1 cm of hot oil until golden. Drain and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Olive Ascolane (Stuffed Fried Olives)", "url": "https://en.wikibooks.org/wiki/Cookbook:Olive_Ascolane_(Stuffed_Fried_Olives)", "revision": 4514984, "extra": "Quantities halved; meat poached in tinned tomatoes" }
+  },
+  {
+    "id": "ossobuco-milanese-wb", "name": "Ossobuco alla Milanese",
+    "description": "Veal shanks slow-braised in white wine, stock and tomato with soffritto until the meat melts off the bone, finished with zesty gremolata.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 25, "cookMins": 120, "difficulty": "medium", "spice": 0, "emoji": "🍖",
+    "tip": "Serve with saffron risotto, the classic Milanese pairing, and scoop out the marrow.",
+    "tags": ["slow-cook", "dinner-party", "classic"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1.2, "unit": "kg", "note": "4 thick veal (or beef) shank slices, osso buco cut" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stick, finely chopped" },
+      { "item": "white-wine", "qty": 250, "unit": "ml", "note": "dry" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "beef-stock", "qty": 500, "unit": "ml" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest, for the gremolata" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "very finely chopped, for the gremolata" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "finely chopped, for the gremolata" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Tie each shank around the middle with string so it holds its shape. Season and dust with flour.",
+      "Brown well on both sides in the oil in a wide casserole. Lift out.",
+      "Soften the onion, carrot and celery in the same pan, then pour in the wine and let it bubble for a few minutes.",
+      "Add the tomatoes, stock and bay leaf, return the shanks in a single layer, cover and simmer very gently for about 2 hours, turning once, until the meat is falling off the bone.",
+      "Mix the lemon zest, garlic and parsley for the gremolata and scatter over just before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ossobuco Alla Milanese", "url": "https://en.wikibooks.org/wiki/Cookbook:Ossobuco_Alla_Milanese", "revision": 4614652, "extra": "Quantities written for a standard modern version with tomato" }
+  },
+  {
+    "id": "pasta-e-fagioli-wb", "name": "Pasta e Fagioli (Pasta and Bean Soup)",
+    "description": "A classic Italian peasant soup of beans, pasta and tomato with garlic, rosemary and a splash of white wine.",
+    "cuisine": "Italian", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🥣",
+    "tip": "It's even better the next day. Add a splash of water when reheating, as the pasta soaks up the broth.",
+    "tags": ["budget", "comfort", "one-pot"], "diet": [],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "chilli-flakes", "qty": 0.25, "unit": "tsp" },
+      { "item": "white-wine", "qty": 150, "unit": "ml", "note": "dry" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "item": "canned-cannellini", "qty": 2, "unit": "can", "note": "or borlotti, drained" },
+      { "item": "rosemary", "qty": 1, "unit": "sprig" },
+      { "item": "chicken-stock", "qty": 1.5, "unit": "l" },
+      { "item": "short-pasta", "qty": 250, "unit": "g", "note": "small shells or penne" },
+      { "item": "spinach", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "thickened-cream", "qty": 100, "unit": "ml", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Fry the garlic and onion gently in the oil for 3 minutes, until translucent. Stir in the chilli.",
+      "Add the wine and let it bubble briefly.",
+      "Add the stock, tomatoes, tomato paste, rosemary, beans and pasta, season and simmer, stirring now and then, until the pasta is al dente.",
+      "Stir in the spinach, parsley and cream (if using).",
+      "Rest a few minutes before serving with a drizzle of good olive oil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pasta and Bean Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Pasta_and_Bean_Soup", "revision": 4518477, "extra": "Stock cubes and water replaced with stock; cayenne with chilli flakes" }
+  },
+  {
+    "id": "spinach-ricotta-ravioli-wb", "name": "Spinach and Ricotta Ravioli",
+    "description": "Tender homemade ravioli filled with spinach, ricotta and parmesan, quick to make with wonton wrappers or fresh pasta sheets.",
+    "cuisine": "Italian", "mealType": ["dinner"], "servings": 4, "prepMins": 40, "cookMins": 10, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Squeeze the cooked spinach really dry, or the filling turns watery.",
+    "tags": ["weekend", "vegetarian", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dumpling-wrappers", "qty": 40, "unit": "sheet", "note": "square wonton wrappers, or 340 g fresh pasta dough" },
+      { "item": "spinach", "qty": 250, "unit": "g", "note": "wilted and squeezed dry" },
+      { "item": "ricotta", "qty": 250, "unit": "g" },
+      { "item": "parmesan", "qty": 50, "unit": "g", "note": "grated, plus extra to serve" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "yolk only" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "basil", "qty": 8, "unit": "whole", "note": "leaves, or sage" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Chop the spinach finely and mix with the ricotta, parmesan, yolk, nutmeg, salt and pepper.",
+      "Put a tablespoon of filling in the middle of a wrapper, wet the edges and top with another, pressing out the air. Crimp with a fork.",
+      "Cook in a big pot of salted boiling water for 2 to 4 minutes, until they float and are tender.",
+      "Meanwhile melt the butter with the basil until foaming and lightly browned.",
+      "Toss the ravioli in the butter and serve with extra parmesan."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ravioli", "url": "https://en.wikibooks.org/wiki/Cookbook:Ravioli", "revision": 4501075, "extra": "Spinach and ricotta filling chosen; brown butter sauce added" }
+  },
+  {
+    "id": "tiramisu-wb", "name": "Tiramisù",
+    "description": "Italy's 'pick-me-up': espresso-dipped savoiardi layered with light mascarpone cream and dusted with cocoa.",
+    "cuisine": "Italian", "mealType": ["dessert"], "servings": 8, "prepMins": 25, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "☕",
+    "tip": "Dip the biscuits for just a second each side, or they go soggy. It's even better made a day ahead.",
+    "tags": ["no-bake", "make-ahead", "dinner-party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated (2 yolks, 4 whites)" },
+      { "item": "white-sugar", "qty": 100, "unit": "g" },
+      { "item": "mascarpone", "qty": 500, "unit": "g" },
+      { "item": "instant-coffee", "qty": 2, "unit": "tbsp", "note": "in 300 ml hot water, or 4 shots espresso, cooled" },
+      { "item": "water", "qty": 300, "unit": "ml", "note": "hot" },
+      { "item": "savoiardi", "qty": 400, "unit": "g" },
+      { "item": "cocoa-powder", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Make the coffee and let it cool.",
+      "Beat the sugar into 2 egg yolks, then beat in the mascarpone.",
+      "Whip the 4 egg whites to stiff peaks and gently fold into the mascarpone.",
+      "Quickly dip the savoiardi in the coffee and layer them with the cream in a dish, starting with biscuits and finishing with cream.",
+      "Chill for at least 1 to 2 hours. Dust with cocoa just before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tiramisù", "url": "https://en.wikibooks.org/wiki/Cookbook:Tiramis%C3%B9", "revision": 4608624 }
+  },
+  {
+    "id": "vitello-tonnato-wb", "name": "Vitello Tonnato (Cold Veal with Tuna Sauce)",
+    "description": "An elegant Piedmontese starter of thinly sliced, gently poached veal under a smooth, lemony tuna mayonnaise with capers.",
+    "cuisine": "Italian", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 20, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥩",
+    "tip": "The meat must be completely cold before slicing and saucing. Make it the day before.",
+    "tags": ["make-ahead", "dinner-party", "summer"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 800, "unit": "g", "note": "veal fillet if you can, or pork fillet" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "thyme", "qty": 3, "unit": "sprig" },
+      { "item": "mayonnaise", "qty": 400, "unit": "g" },
+      { "item": "canned-tuna", "qty": 1, "unit": "can", "note": "in olive oil, drained" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "capers", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the meat gently in water with the bay leaves and thyme until just cooked, about 15 to 20 minutes.",
+      "Lift out, wrap tightly and chill for at least 3 hours, ideally overnight.",
+      "Blend the mayonnaise and tuna until smooth, then add the lemon juice, salt and pepper. Loosen with a little poaching liquid until pourable.",
+      "Slice the cold meat as thinly as possible and arrange on a platter.",
+      "Spoon over the sauce, scatter with capers and serve with a bean and tomato salad."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Vitello Tonnato (Veal with Tuna Sauce)", "url": "https://en.wikibooks.org/wiki/Cookbook:Vitello_Tonnato_(Veal_with_Tuna_Sauce)", "revision": 4511104, "extra": "Pork fillet offered in place of veal; sauce loosened with poaching liquid instead of cream" }
+  },
+  {
+    "id": "risotto-bianco-wb", "name": "Risotto Bianco (Basic Parmesan Risotto)",
+    "description": "The foundation of every risotto: arborio rice cooked slowly in stock and white wine, then finished with butter and parmesan.",
+    "cuisine": "Italian", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 10, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🍚",
+    "tip": "Keep the stock at a simmer and add it a ladle at a time, stirring often, for the creamiest result.",
+    "tags": ["classic", "comfort", "vegetarian"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "arborio-rice", "qty": 400, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "white-wine", "qty": 150, "unit": "ml", "note": "dry" },
+      { "item": "butter", "qty": 50, "unit": "g", "note": "divided" },
+      { "item": "vegetable-stock", "qty": 1.2, "unit": "l", "note": "simmering" },
+      { "item": "parmesan", "qty": 60, "unit": "g", "note": "grated" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Sweat the onion very gently in half the butter without browning.",
+      "Add the rice and stir for a minute or two until the grains turn translucent at the edges.",
+      "Pour in the wine and stir until absorbed.",
+      "Add the hot stock a ladle at a time, stirring often and letting each addition absorb, for 18 to 20 minutes until creamy and just tender.",
+      "Off the heat, beat in the remaining butter and the parmesan. Rest 2 minutes and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Risotto (Basic)", "url": "https://en.wikibooks.org/wiki/Cookbook:Risotto_(Basic)", "revision": 4525537 }
   }
 ]

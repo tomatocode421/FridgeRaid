@@ -127,5 +127,32 @@
       "Bake 65 to 70 minutes until a skewer comes out clean and the base sounds hollow. Cool on a rack."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Irish Soda Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Irish_Soda_Bread", "revision": 4541030 }
+  },
+  {
+    "id": "slow-cooker-herb-soda-bread-wb", "name": "Slow Cooker Herb Soda Bread",
+    "description": "A soft, herby Irish-style soda bread that 'bakes' in the slow cooker, so there's no oven needed.",
+    "cuisine": "Irish", "mealType": ["baking", "side"], "servings": 8, "prepMins": 15, "cookMins": 120, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "A tea towel under the lid catches condensation so the top doesn't go soggy.",
+    "tags": ["baking", "no-oven", "beginner"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 250, "unit": "g" },
+      { "item": "wholemeal-flour", "qty": 250, "unit": "g" },
+      { "item": "butter", "qty": 50, "unit": "g", "note": "cold" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "chives", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "buttermilk", "qty": 300, "unit": "ml" },
+      { "item": "milk", "qty": 100, "unit": "ml" }
+    ],
+    "steps": [
+      "Line the base and sides of the slow cooker pot with baking paper.",
+      "Rub the butter into the flours until like breadcrumbs, then stir in the salt, sugar, bicarb and herbs.",
+      "Add the buttermilk and milk and mix to a soft dough. Knead briefly and shape into a round to fit the pot.",
+      "Put it in, score a deep cross on top, cover the pot with a tea towel and the lid.",
+      "Cook on high for 2 hours, until set on top and crusty underneath. Cool for 20 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Slow Cooker Soda Bread with Spring Herbs", "url": "https://en.wikibooks.org/wiki/Cookbook:Slow_Cooker_Soda_Bread_with_Spring_Herbs", "revision": 4658385, "extra": "Ingredient amounts filled in, as the page's list was empty" }
   }
 ]

@@ -646,5 +646,53 @@
       "Finish with a squirt of tomato sauce."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pie Floater", "url": "https://en.wikibooks.org/wiki/Cookbook:Pie_Floater", "revision": 4518485, "extra": "Quick homemade pea soup offered in place of tinned" }
+  },
+  {
+    "id": "yeasted-pikelets-wb", "name": "Old-Fashioned Yeasted Pikelets",
+    "description": "Thick, spongy little griddle cakes with a crumpet-like texture, made with a slow yeast batter. Lovely hot with butter.",
+    "cuisine": "Australian", "mealType": ["breakfast", "snack"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥞",
+    "tip": "Turn them when the bubbles on top have dried out.",
+    "tags": ["morning-tea", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 250, "unit": "g", "note": "half bread flour if you have it" },
+      { "item": "bicarb-soda", "qty": 1.5, "unit": "tsp", "note": "divided" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 4, "unit": "g" },
+      { "item": "water", "qty": 250, "unit": "ml", "note": "lukewarm" },
+      { "item": "milk", "qty": 75, "unit": "ml", "note": "lukewarm" },
+      { "item": "butter", "qty": 20, "unit": "g", "note": "for the pan and to serve" }
+    ],
+    "steps": [
+      "Sift the flour with ½ tsp bicarb and the salt into a bowl.",
+      "Dissolve the yeast in the water, pour into the flour and mix to a very thick batter.",
+      "Cover with a warm damp cloth and leave somewhere warm for 2 hours, until frothy.",
+      "Dissolve the rest of the bicarb in the milk and slowly mix it into the batter.",
+      "Heat a lightly greased frying pan until very hot and cook spoonfuls for about 2 minutes a side. Serve hot with butter."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pikelet (Australian Mini Pancakes)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pikelet_(Australian_Mini_Pancakes)", "revision": 4522725, "extra": "Fresh yeast replaced with dried" }
+  },
+  {
+    "id": "beer-battered-fish-wb", "name": "Crispy Beer-Battered Fish",
+    "description": "Thin white fish fillets in a light, crunchy beer batter, fried hot and fast.",
+    "cuisine": "Australian", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🐟",
+    "tip": "Ice-cold beer and very hot oil make the lightest batter. Soda water works instead of beer.",
+    "tags": ["crispy", "seafood", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 4, "unit": "whole", "note": "thin fillets" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "white only" },
+      { "item": "plain-flour", "qty": 1.25, "unit": "cup", "note": "1 cup for the batter, the rest to dust" },
+      { "item": "beer", "qty": 250, "unit": "ml", "note": "ice-cold (or soda water plus ½ tsp baking powder)" },
+      { "item": "vegetable-oil", "qty": 750, "unit": "ml", "note": "for frying" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "wedges" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat 3 cm of oil in a deep frying pan until very hot (190°C).",
+      "Whisk the flour, egg white and beer into a batter.",
+      "Pat the fish dry and dust lightly with flour.",
+      "Dip in the batter and lower gently into the oil, away from you. Fry 2 to 3 minutes a side until golden.",
+      "Drain, salt and serve straight away with lemon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fried Fish", "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Fish", "revision": 4512679, "extra": "Microwave pre-cooking step left out" }
   }
 ]

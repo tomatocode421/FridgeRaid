@@ -724,5 +724,262 @@
       "Grill about 10 minutes until golden. Serve hot."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Puff Pastry with Nuts and Whipped Cream (Om Ali)", "url": "https://en.wikibooks.org/wiki/Cookbook:Puff_Pastry_with_Nuts_and_Whipped_Cream_(Om_Ali)", "revision": 4587217 }
+  },
+  {
+    "id": "samak-tajine-wb", "name": "Samak Tajine (Egyptian Fish in Spiced Tomato)",
+    "description": "Tender fish fillets gently poached in a warmly spiced tomato and lemon sauce with cumin, coriander and cinnamon.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 35, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "Choose firm fish like snapper or barramundi so it holds together in the sauce.",
+    "tags": ["healthy", "one-pan", "seafood"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "vegetable-stock", "qty": 250, "unit": "ml" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "white-fish", "qty": 4, "unit": "whole", "note": "fillets" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a deep, wide lidded pan and soften the onion and garlic.",
+      "Add the spices and toast for a minute.",
+      "Add the tomatoes, stock and lemon juice, season and simmer gently for 10 minutes.",
+      "Nestle in the fish, spoon sauce over, cover and cook for 15 to 20 minutes until it flakes easily.",
+      "Scatter with parsley and serve with bread or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Fish Tagine (Samak Tajine)", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Fish_Tagine_(Samak_Tajine)", "revision": 4511875 }
+  },
+  {
+    "id": "egyptian-lentil-soup-wb", "name": "Egyptian Red Lentil Soup (Shorbet Ads)",
+    "description": "A silky, golden blended soup of red lentils, cumin and turmeric with a squeeze of lemon.",
+    "cuisine": "Middle Eastern", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Top with crispy fried onions and toasted pita for crunch.",
+    "tags": ["budget", "healthy", "freezer-friendly"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-lentils", "qty": 1, "unit": "cup", "note": "rinsed" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "paprika", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 1, "unit": "l" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion in the oil until golden, then add the garlic for a minute.",
+      "Stir in the lentils and spices to coat.",
+      "Add the stock, bring to the boil, cover and simmer for 20 to 25 minutes until the lentils are soft.",
+      "Blend until smooth, then return to low heat.",
+      "Stir in the lemon juice, season and serve scattered with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Lentil Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Lentil_Soup", "revision": 4518400 }
+  },
+  {
+    "id": "egyptian-kofta-wb", "name": "Egyptian Kofta Skewers",
+    "description": "Juicy grilled fingers of spiced beef or lamb packed with parsley, coriander, onion and cumin.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 12, "difficulty": "easy", "spice": 1, "emoji": "🍢",
+    "tip": "Wet your hands before shaping so the mince doesn't stick, and squeeze it firmly around the skewers.",
+    "tags": ["bbq", "family", "quick"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-mince", "qty": 500, "unit": "g", "note": "or lamb mince" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, very finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "finely chopped" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "finely chopped" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp", "note": "for brushing" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix all the ingredients except the oil thoroughly.",
+      "Shape into oval logs and thread onto skewers (soak wooden ones first).",
+      "Heat a grill pan or barbecue over medium heat and brush with oil.",
+      "Cook for 10 to 12 minutes, turning, until browned and cooked through.",
+      "Serve with parsley, pita, salad and tahini or yoghurt."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egyptian Meatballs (Kofta)", "url": "https://en.wikibooks.org/wiki/Cookbook:Egyptian_Meatballs_(Kofta)", "revision": 4507315 }
+  },
+  {
+    "id": "egyptian-fattah-wb", "name": "Fattah (Egyptian Layered Bread, Rice and Lamb)",
+    "description": "A festive bake of crisp torn bread, spiced rice and tender lamb under a garlicky tomato-yoghurt sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Toast the torn bread first so it stays a little crunchy under the sauce. A great way to use leftover roast lamb.",
+    "tags": ["leftovers", "family", "celebration"], "diet": [],
+    "ingredients": [
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "cooked" },
+      { "item": "lamb-leg", "qty": 500, "unit": "g", "note": "cooked, cubed (or beef)" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "puréed" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "mint", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Tear the pita into bite-sized pieces and toast on a tray for 5 minutes, then spread over the base of a baking dish.",
+      "Mix the rice and lamb with the cumin, paprika, salt and pepper and spread over the bread.",
+      "Mix the tomato, yoghurt, garlic and a pinch of salt and pour evenly over the top.",
+      "Bake for 15 to 20 minutes until heated through.",
+      "Cool slightly, scatter with parsley and mint and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fattah (Egyptian Layered Bread Dish)", "url": "https://en.wikibooks.org/wiki/Cookbook:Fattah_(Egyptian_Layered_Bread_Dish)", "revision": 4531799, "extra": "Bread toasted first" }
+  },
+  {
+    "id": "hawawshi-wb", "name": "Hawawshi (Egyptian Spiced Meat-Stuffed Bread)",
+    "description": "Cairo street food: pita pockets stuffed with spiced beef, capsicum and onion, baked until crisp and sizzling.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner", "lunch", "snack"], "servings": 4, "prepMins": 20, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🥙",
+    "tip": "Brush the outside of the pitas with a little oil before baking for an extra-crisp crust.",
+    "tags": ["street-food", "family", "kid-friendly"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp", "note": "plus extra to brush" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "beef-mince", "qty": 500, "unit": "g", "note": "or lamb mince" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "pita-bread", "qty": 4, "unit": "whole" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onions and garlic in the oil, then add the capsicums and cook until soft and slightly caramelised.",
+      "Add the mince, breaking it up, and cook until browned. Season with the spices, salt and pepper.",
+      "Heat the oven to 180°C.",
+      "Cut the pitas in half, open the pockets and stuff generously with the meat. Press closed.",
+      "Brush with oil and bake on a tray for 10 to 15 minutes, until golden and crisp. Cool slightly and serve with pickles or tahini."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hawawshi (Egyptian Meat Pies)", "url": "https://en.wikibooks.org/wiki/Cookbook:Hawawshi_(Egyptian_Meat_Pies)", "revision": 4514086 }
+  },
+  {
+    "id": "roz-bel-laban-wb", "name": "Roz bel Laban (Egyptian Rice Pudding)",
+    "description": "Creamy, vanilla-scented stovetop rice pudding with a hint of cinnamon and nutmeg, topped with chopped pistachios.",
+    "cuisine": "Middle Eastern", "mealType": ["dessert"], "servings": 6, "prepMins": 5, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍚",
+    "tip": "Lovely warm, but traditionally chilled and served in little glasses.",
+    "tags": ["comfort", "make-ahead", "budget"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "short-grain, rinsed" },
+      { "item": "milk", "qty": 1, "unit": "l" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 1, "unit": "pinch" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "pistachios", "qty": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Combine the rice, milk, sugar, vanilla, spices and salt in a saucepan.",
+      "Bring to a gentle simmer over medium heat, stirring so it doesn't catch.",
+      "Turn to low and simmer uncovered, stirring often, for 30 to 40 minutes until thick and creamy.",
+      "Spoon into bowls or glasses and chill if you like.",
+      "Top with pistachios to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roz bel Laban (Egyptian Rice Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Roz_bel_Laban_(Egyptian_Rice_Pudding)", "revision": 4522786 }
+  },
+  {
+    "id": "sayadeya-wb", "name": "Sayadeya (Egyptian Fisherman's Fish and Rice)",
+    "description": "A coastal Egyptian one-pan dish of spiced fish nestled into rice cooked in a cumin and tomato sauce.",
+    "cuisine": "Middle Eastern", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🐟",
+    "tip": "Fry the onions until deeply golden for the classic sweet, dark rice.",
+    "tags": ["one-pan", "seafood", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-fish", "qty": 500, "unit": "g", "note": "fillets, in pieces" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "soaked 15 minutes, drained" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "cup", "note": "puréed" },
+      { "item": "water", "qty": 3, "unit": "cup" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "wedges" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Season the fish with salt, pepper and half the spices.",
+      "Fry the onion and garlic in the oil until golden.",
+      "Stir in the rice, then the tomato, water and remaining spices. Season and bring to the boil.",
+      "Lay the fish on top, cover tightly and cook on low for 20 to 25 minutes until the rice is tender and the fish flakes.",
+      "Scatter with parsley and serve with lemon wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sayadeya (Egyptian Fish with Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sayadeya_(Egyptian_Fish_with_Rice)", "revision": 4513040 }
+  },
+  {
+    "id": "simple-red-lentil-soup-wb", "name": "Simple Red Lentil and Carrot Soup",
+    "description": "A thrifty, comforting soup of red lentils, carrot, onion and garlic that's ready in half an hour.",
+    "cuisine": "Middle Eastern", "mealType": ["lunch", "dinner"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Add cumin and chilli flakes with the onion, and a squeeze of lemon just before serving.",
+    "tags": ["budget", "healthy", "freezer-friendly"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-lentils", "qty": 225, "unit": "g", "note": "rinsed" },
+      { "item": "vegetable-stock", "qty": 1.5, "unit": "l" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil and sauté the onion and carrot until starting to soften, then add the garlic (and cumin).",
+      "Add the lentils, bay leaf and stock.",
+      "Simmer for 20 to 30 minutes until the lentils are soft.",
+      "Season, add lemon juice and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Red Lentil Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Red_Lentil_Soup", "revision": 4518501 }
+  },
+  {
+    "id": "kunafa-wb", "name": "Kunafa (Cheese Pastry with Rose Syrup)",
+    "description": "Crisp, buttery shredded pastry around a gooey layer of melting cheese, soaked in rose and orange-blossom syrup and topped with walnuts.",
+    "cuisine": "Middle Eastern", "mealType": ["dessert"], "servings": 10, "prepMins": 25, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🧀",
+    "tip": "Serve warm, while the cheese is still stretchy.",
+    "tags": ["celebration", "ramadan", "sharing"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "kataifi-pastry", "qty": 450, "unit": "g", "note": "shredded filo, thawed" },
+      { "item": "butter", "qty": 340, "unit": "g", "note": "melted" },
+      { "item": "white-sugar", "qty": 325, "unit": "g" },
+      { "item": "water", "qty": 250, "unit": "ml" },
+      { "item": "mozzarella", "qty": 225, "unit": "g", "note": "grated" },
+      { "item": "cream-cheese", "qty": 140, "unit": "g" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced (2 tbsp)" },
+      { "item": "rose-water", "qty": 1, "unit": "tsp" },
+      { "item": "walnuts", "qty": 85, "unit": "g", "note": "chopped" }
+    ],
+    "steps": [
+      "Boil the sugar and water with the lemon juice for 5 minutes until syrupy. Stir in the rose water and cool.",
+      "Heat the oven to 200°C. Mix the mozzarella and cream cheese.",
+      "Cut the pastry into short lengths and toss thoroughly with the melted butter.",
+      "Press half into a 25 cm ovenproof frying pan or tin, spread with the cheese (leaving a border), then press the rest of the pastry firmly on top.",
+      "Bake 30 to 40 minutes until deep golden. Turn out onto a plate, pour over the syrup and scatter with walnuts."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kanafeh (Egyptian Sweet Cheese Pastry)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kanafeh_(Egyptian_Sweet_Cheese_Pastry)", "revision": 4605269, "extra": "Orange blossom water optional and left out; syrup method filled in" }
   }
 ]

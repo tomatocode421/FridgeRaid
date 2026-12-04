@@ -1519,5 +1519,1145 @@
       "Bring to the boil, cover and simmer on low 20 to 25 minutes until the rice is tender. Garnish with parsley."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Boule-Di (Senegalese Fish and Rice)", "url": "https://en.wikibooks.org/wiki/Cookbook:Boule-Di_(Senegalese_Fish_and_Rice)", "revision": 4513974 }
+  },
+  {
+    "id": "african-cabbage-stew-wb", "name": "African Cabbage Stew",
+    "description": "A thrifty, comforting pot of cabbage, potato and carrot simmered with smoky paprika and herbs.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥬",
+    "tip": "Great with rice, or with a fried egg on top for a heartier meal.",
+    "tags": ["budget", "one-pot", "healthy"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "sticks, finely chopped" },
+      { "item": "cabbage", "qty": 1, "unit": "whole", "note": "medium, sliced" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "chopped" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 375, "unit": "ml" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a large saucepan over medium heat and cook the onion until tender, about 2 minutes.",
+      "Stir in the garlic and celery and cook until fragrant.",
+      "Add the cabbage, potatoes, carrots, herbs, smoked paprika and stock. Cover and bring to the boil.",
+      "Turn down the heat and simmer for about 20 minutes, until the potatoes are tender.",
+      "Taste, adjust the seasoning and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "African Cabbage Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:African_Cabbage_Stew", "revision": 4518569, "extra": "Stock cubes, onion and garlic powder and Italian seasoning replaced with vegetable stock and dried herbs" }
+  },
+  {
+    "id": "akabenz-fried-chicken-wb", "name": "Akabenz (Rwandan Fried Chicken)",
+    "description": "Juicy chicken pieces in a crisp, herby, paprika-spiced coating, fried until golden.",
+    "cuisine": "African", "mealType": ["dinner", "snack"], "servings": 4, "prepMins": 15, "cookMins": 30, "difficulty": "medium", "spice": 1, "emoji": "🍗",
+    "tip": "Fry in batches so the oil stays hot. Crowding the pan makes the coating soggy.",
+    "tags": ["crispy", "family", "party"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "finely grated" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "chicken-drumsticks", "qty": 900, "unit": "g", "note": "or mixed chicken pieces" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for frying" }
+    ],
+    "steps": [
+      "Mix the flour, salt, pepper, paprika, thyme and oregano in a large bowl.",
+      "Rub the chicken with the grated garlic, then coat each piece in the seasoned flour and shake off the excess.",
+      "Heat the oil in a large deep frying pan over medium-high heat until hot but not smoking.",
+      "Fry the chicken in batches for 6 to 8 minutes a side, until deep golden and cooked through (74°C in the middle).",
+      "Drain on paper towel and serve straight away while crisp."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Akabenz (Rwandan Fried Chicken)", "url": "https://en.wikibooks.org/wiki/Cookbook:Akabenz_(Rwandan_Fried_Chicken)", "revision": 4525802, "extra": "Garlic and onion powder replaced with fresh garlic" }
+  },
+  {
+    "id": "ayib-fresh-cheese-wb", "name": "Ayib (Ethiopian Fresh Cheese)",
+    "description": "A mild, crumbly homemade cottage cheese that cools down spicy Ethiopian stews. Just milk, lemon and salt.",
+    "cuisine": "African", "mealType": ["side", "snack"], "servings": 4, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🧀",
+    "tip": "Save the whey: it's lovely in bread dough or smoothies.",
+    "tags": ["homemade", "budget"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "milk", "qty": 1, "unit": "l", "note": "full cream" },
+      { "item": "lemon", "qty": 2, "unit": "whole", "note": "juiced (about ¼ cup)" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the milk in a large pot over medium-low heat, stirring now and then, until it just simmers. Don't let it boil.",
+      "Turn the heat to low and slowly stir in the lemon juice. Keep stirring gently for a few minutes as curds form and the whey turns clear.",
+      "Line a colander with a double layer of muslin or a clean Chux cloth over a bowl and pour in the curds.",
+      "Tie up the cloth and hang it to drip for about an hour, then squeeze out the last of the whey.",
+      "Mix in the salt, cover and chill for at least 2 hours to firm up."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ayib (Ethiopian Fresh Cheese)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ayib_(Ethiopian_Fresh_Cheese)", "revision": 4522196 }
+  },
+  {
+    "id": "boerewors-wb", "name": "Boerewors (Skinless South African Sausage Coil)",
+    "description": "The spiced farmer's sausage of every South African braai, here shaped into a coil without casings, scented with toasted coriander and nutmeg.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🌭",
+    "tip": "Don't prick it while it cooks. Turn it with tongs and keep it juicy and slightly pink.",
+    "tags": ["bbq", "party", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "ground-coriander", "qty": 1, "unit": "tbsp", "note": "toasted in a dry pan" },
+      { "item": "beef-mince", "qty": 600, "unit": "g", "note": "coarse" },
+      { "item": "lamb-mince", "qty": 300, "unit": "g" },
+      { "item": "pork-mince", "qty": 300, "unit": "g", "note": "fatty" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "malt-vinegar", "qty": 60, "unit": "ml" }
+    ],
+    "steps": [
+      "Toast the ground coriander in a dry pan over low heat until fragrant and slightly darker.",
+      "Mix all the meat with the spices and vinegar thoroughly with your hands.",
+      "Cover and chill for 2 hours so the flavours blend.",
+      "On a sheet of baking paper, roll the mixture into a long 3 cm-thick sausage and curl it into a flat coil. Chill for 30 minutes to firm up.",
+      "Slide the coil onto a hot oiled barbecue plate or pan and cook for 8 to 10 minutes a side, turning carefully with two spatulas, until browned but still juicy."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Boerewors (South African Sausage)", "url": "https://en.wikibooks.org/wiki/Cookbook:Boerewors_(South_African_Sausage)", "revision": 4583539, "extra": "Made skinless with minced beef, lamb and pork in place of cubed beef, mutton, veal and back fat stuffed into casings; brandy and cloves left out; quantities reduced" }
+  },
+  {
+    "id": "zambian-braai-skewers-wb", "name": "Zambian Braai Beef Skewers",
+    "description": "Beef chunks marinated in lemon, garlic, cumin and paprika, then charred over hot coals.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 10, "difficulty": "easy", "spice": 2, "emoji": "🍢",
+    "tip": "Marinate overnight if you can, and soak wooden skewers for 30 minutes so they don't burn.",
+    "tags": ["bbq", "party", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "beef-rump", "qty": 900, "unit": "g", "note": "in 3 cm cubes" }
+    ],
+    "steps": [
+      "Mix the onion, garlic, oil, lemon juice, spices and salt into a marinade.",
+      "Toss the beef in it, cover and chill for at least 1 hour, ideally overnight.",
+      "Heat the barbecue to medium-high. Thread the beef onto skewers.",
+      "Grill for 8 to 10 minutes, turning often, until charred outside and done how you like it.",
+      "Rest for a few minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Braai (Zambian Barbecue)", "url": "https://en.wikibooks.org/wiki/Cookbook:Braai_(Zambian_Barbecue)", "revision": 4510027, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "chicken-black-eyed-pea-stew-wb", "name": "Chicken and Black-Eyed Pea Stew",
+    "description": "A spicy, curried one-pot meal of chicken, black-eyed peas, rice and tomato, with a hit of lemon at the end.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 55, "difficulty": "easy", "spice": 2, "emoji": "🍲",
+    "tip": "Brown rice gives the best texture here, as it holds its shape through the long simmer.",
+    "tags": ["one-pot", "comfort", "healthy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "black-eyed-peas", "qty": 2, "unit": "cup", "note": "tinned, drained" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stick, chopped with leaves" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "brown-rice", "qty": 1, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 500, "unit": "ml" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "chicken-drumsticks", "qty": 450, "unit": "g", "note": "or 2 chicken legs" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "chopped", "optional": true },
+      { "item": "curry-powder", "qty": 2, "unit": "tsp" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" }
+    ],
+    "steps": [
+      "Sauté the onion, carrot and celery in the oil for 5 minutes.",
+      "Add the garlic, ginger, salt and pepper and cook 2 minutes more.",
+      "Stir in the rice, then add the stock and tomatoes and bring to the boil.",
+      "Add the black-eyed peas and chicken, cook 5 minutes, then turn down and simmer covered for 30 to 40 minutes, until the rice is soft and the chicken cooked.",
+      "Mix the curry powder into the lemon juice, stir it in with the chilli and cook 10 minutes more. Serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken and Black-eyed Pea Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_and_Black-eyed_Pea_Stew", "revision": 4518586 }
+  },
+  {
+    "id": "peanut-chickpea-stew-wb", "name": "Peanut Chickpea and Zucchini Stew",
+    "description": "A warming vegetable curry of chickpeas, zucchini, capsicum and tomato, made rich and nutty with peanut butter.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🥜",
+    "tip": "Crunchy peanut butter gives it a lovely texture. Serve over rice.",
+    "tags": ["budget", "healthy", "one-pot"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 2, "unit": "can", "note": "drained" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "zucchini", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "minced" },
+      { "item": "peanut-butter", "qty": 4, "unit": "tbsp", "note": "crunchy, unsweetened" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "coriander", "qty": 2, "unit": "tbsp", "note": "chopped, to serve", "optional": true }
+    ],
+    "steps": [
+      "Simmer the onions in the stock until softened.",
+      "Add the zucchini, tomatoes, capsicum, chilli and garlic and cook for 10 to 15 minutes, until soft.",
+      "Stir in the chickpeas, peanut butter and spices and simmer 5 to 10 minutes more.",
+      "Scatter with coriander and serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chickpea Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Chickpea_Stew", "revision": 4518592, "extra": "Tinned chickpeas used; soy sauce left out" }
+  },
+  {
+    "id": "dibi-lamb-wb", "name": "Dibi (Senegalese Grilled Lamb)",
+    "description": "Dakar's smoky street-food lamb, marinated in mustard, onion, garlic and warm spices, then grilled and piled with onions.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🍖",
+    "tip": "Baste with leftover marinade during the first few minutes of grilling for extra flavour.",
+    "tags": ["bbq", "street-food", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "dijon-mustard", "qty": 2, "unit": "tbsp" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "water", "qty": 60, "unit": "ml" },
+      { "item": "lamb-leg", "qty": 700, "unit": "g", "note": "in chunks" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "sliced, to serve", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix the oil, garlic, onion, mustard, spices, thyme, salt and pepper, then stir in the lemon juice and water to make a thick marinade.",
+      "Toss the lamb in it and chill for at least 2 hours, or overnight.",
+      "Heat a barbecue to medium-high and thread the lamb onto skewers if you like.",
+      "Grill for 10 to 15 minutes, turning and basting with marinade early on, until done to your liking.",
+      "Rest for a few minutes, then serve with sliced onion, tomatoes, hot sauce and chips or bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Dibi (Senegalese Grilled Meat)", "url": "https://en.wikibooks.org/wiki/Cookbook:Dibi_(Senegalese_Grilled_Meat)", "revision": 4637535 }
+  },
+  {
+    "id": "east-african-beef-pilau-wb", "name": "East African Beef Pilau",
+    "description": "Fragrant Swahili-coast rice cooked in rich beef broth with cumin, cardamom, cinnamon and caramelised onions.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 75, "difficulty": "medium", "spice": 0, "emoji": "🍚",
+    "tip": "Fry the onions until deep brown for a darker, richer pilau. Serve with kachumbari (tomato, onion and coriander salad).",
+    "tags": ["one-pot", "family", "spiced"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 250, "unit": "g", "note": "cubed" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "crushed, divided" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "grated" },
+      { "item": "brown-onion", "qty": 3, "unit": "whole", "note": "1 grated, 2 finely chopped" },
+      { "item": "water", "qty": 1.2, "unit": "l" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1.5, "unit": "tsp" },
+      { "item": "cinnamon-sticks", "qty": 2, "unit": "whole" },
+      { "item": "ground-turmeric", "qty": 1.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1.5, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "white-rice", "qty": 400, "unit": "g", "note": "basmati, washed and soaked 10 minutes" },
+      { "item": "salt", "qty": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Simmer the beef with the water, ginger, half the garlic, 1 tsp salt, grated tomato and grated onion until tender, about 45 minutes. Lift out the meat and keep the broth.",
+      "Heat the oil in a heavy saucepan and fry the cumin, cardamom, pepper and cinnamon until they sizzle.",
+      "Add the chopped onions and fry until golden or caramelised. Stir in the turmeric and ground coriander for a couple of minutes, then the rest of the garlic and some coriander.",
+      "Add the beef and stir for 2 minutes, then pour in about 750 ml of the broth (top up with water) and bring to a simmer. Season well.",
+      "Stir in the drained rice and boil for 3 minutes, then cover and cook on medium, stirring once or twice, until the liquid is absorbed.",
+      "Turn to low and steam for 5 minutes. Scatter with coriander and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "East African Beef Pilaf", "url": "https://en.wikibooks.org/wiki/Cookbook:East_African_Beef_Pilaf", "revision": 4518798, "extra": "Cloves left out" }
+  },
+  {
+    "id": "cape-malay-fish-biryani-wb", "name": "Cape Malay Fish Biryani",
+    "description": "A South African celebration dish: spice-marinated fried fish layered with lentils, potatoes, golden onions and fragrant rice, then steamed.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 75, "cookMins": 45, "difficulty": "hard", "spice": 2, "emoji": "🍛",
+    "tip": "Fry the fish in separate fresh oil and don't add that oil to the biryani. The onion oil and butter give the flavour.",
+    "tags": ["celebration", "weekend-project", "seafood"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "garlic", "qty": 8, "unit": "clove" },
+      { "item": "red-chilli", "qty": 3, "unit": "whole" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp", "note": "divided" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "ground-turmeric", "qty": 1.5, "unit": "tsp", "note": "divided" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tsp" },
+      { "item": "white-fish", "qty": 1, "unit": "kg", "note": "firm fillets, in large pieces" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "basmati" },
+      { "item": "red-lentils", "qty": 1, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "grated" },
+      { "item": "vegetable-oil", "qty": 250, "unit": "ml", "note": "for frying, divided" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "or ghee" },
+      { "item": "potatoes", "qty": 8, "unit": "whole", "note": "small, halved and fried until golden" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "grated" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "cinnamon-sticks", "qty": 1, "unit": "whole" },
+      { "item": "plain-yoghurt", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Pound the garlic and red chillies to a paste and mix in the coriander, 1 tsp cumin, lemon juice, 1 tsp turmeric, 1 tsp salt, 1 tsp oil and the tomato paste. Rub over the fish and chill for 1 hour.",
+      "Boil the rice and the lentils separately until just cooked, and drain.",
+      "Fry the onions in 100 ml oil until golden. Lift out, keeping the oil. Fry the potatoes in that oil until golden.",
+      "In fresh oil, fry the fish until golden. Mix the yoghurt, grated tomato, remaining spices, green chillies and most of the fried onion, and dip the fish in it.",
+      "Pour the onion oil and half the butter into a large heavy pot. Layer half the lentils, then the fish and its sauce, the rest of the lentils, the potatoes and finally the rice. Top with the reserved onion and remaining butter.",
+      "Sprinkle over ¼ cup water, cover tightly and heat until it sizzles, then steam on low for 30 to 40 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fish Biryani", "url": "https://en.wikibooks.org/wiki/Cookbook:Fish_Biryani", "revision": 4612001, "extra": "Method tidied, oil reduced, ghee replaced with butter" }
+  },
+  {
+    "id": "nkatenkwan-wb", "name": "Nkatenkwan (Ghanaian Peanut Soup)",
+    "description": "Ghana's beloved groundnut soup: chicken simmered with blended tomato, onion, ginger and chilli, enriched with peanut butter, with okra.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 70, "difficulty": "easy", "spice": 2, "emoji": "🥜",
+    "tip": "Simmer the peanut sauce on its own until the oil rises to the top. That's when it's ready to join the soup.",
+    "tags": ["comfort", "one-pot", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-drumsticks", "qty": 1.4, "unit": "kg", "note": "or bone-in pieces" },
+      { "item": "red-chilli", "qty": 4, "unit": "whole" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "ends trimmed" },
+      { "item": "garlic", "qty": 3, "unit": "clove" },
+      { "item": "ginger", "qty": 3, "unit": "slice" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "large, cored" },
+      { "item": "chicken-stock", "qty": 1, "unit": "l" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "peanut-butter", "qty": 0.5, "unit": "cup", "note": "unsweetened" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "okra", "qty": 10, "unit": "whole", "note": "pods" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Put the chicken, whole onions, whole tomatoes, garlic, ginger, bay leaves, chillies and stock in a pot. Bring to the boil, then simmer until the chicken is tender, about 30 minutes.",
+      "Meanwhile mix the peanut butter with ½ cup water in another pot, then gradually add the rest of the water over high heat. Simmer for about 20 minutes, until the oil rises.",
+      "Lift the softened onions, tomatoes, garlic, ginger and chillies out of the soup, blend until smooth and stir back in. Simmer 5 minutes.",
+      "Stir in the peanut sauce and simmer 15 minutes more.",
+      "Add the trimmed okra for the last 5 to 10 minutes. Season and serve with rice balls, fufu or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ghanaian Peanut Soup (Nkatenkwan)", "url": "https://en.wikibooks.org/wiki/Cookbook:Ghanaian_Peanut_Soup_(Nkatenkwan)", "revision": 4518412, "extra": "Kpakpo shito peppers replaced with red chillies" }
+  },
+  {
+    "id": "hamli-spinach-stew-wb", "name": "Hamli (Ethiopian Spiced Spinach)",
+    "description": "A vibrant side of spinach wilted down with onion, garlic, ginger, turmeric and warm spices.",
+    "cuisine": "African", "mealType": ["side", "dinner"], "servings": 4, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🥬",
+    "tip": "Part of a classic Ethiopian vegetarian platter with misir wat and shiro on injera.",
+    "tags": ["healthy", "budget", "quick"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "spinach", "qty": 900, "unit": "g", "note": "washed and chopped" },
+      { "item": "vegetable-stock", "qty": 250, "unit": "ml" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion in the oil over medium heat.",
+      "Stir in the garlic, ginger, spices and salt to coat the onion.",
+      "Add the spinach, cover and cook for 10 to 15 minutes, stirring now and then, until wilted and tender.",
+      "Add the stock and cook 5 to 10 minutes more. Adjust the salt.",
+      "Rest a few minutes, scatter with coriander and serve with injera or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Hamli (Ethiopian Spinach Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Hamli_(Ethiopian_Spinach_Stew)", "revision": 4518626, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "inguday-tibs-wb", "name": "Inguday Tibs (Ethiopian Mushroom Stir-Fry)",
+    "description": "Mushrooms sautéed with onion, garlic, ginger and berbere, brightened with lemon.",
+    "cuisine": "African", "mealType": ["dinner", "side"], "servings": 3, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 2, "emoji": "🍄",
+    "tip": "Don't crowd the pan, so the mushrooms brown rather than steam.",
+    "tags": ["quick", "healthy", "vegetarian"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "berbere", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp" },
+      { "item": "mushrooms", "qty": 450, "unit": "g", "note": "sliced" },
+      { "item": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion in the oil over medium heat.",
+      "Add the garlic and ginger for a minute, then the spices, salt and pepper.",
+      "Add the mushrooms and cook for 5 to 7 minutes until tender and browned.",
+      "Drizzle with soy sauce and lemon juice and toss.",
+      "Scatter with parsley and serve with injera or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Inguday Tibs (Ethiopian Mushroom Stir-Fry)", "url": "https://en.wikibooks.org/wiki/Cookbook:Inguday_Tibs_(Ethiopian_Mushroom_Stir-Fry)", "revision": 4510143, "extra": "Cayenne left out (berbere brings the heat)" }
+  },
+  {
+    "id": "injera-wb", "name": "Injera (Ethiopian Teff Flatbread)",
+    "description": "Ethiopia's spongy, sour, pancake-like flatbread, full of tiny holes for scooping up stews.",
+    "cuisine": "African", "mealType": ["side", "baking"], "servings": 6, "prepMins": 10, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🫓",
+    "tip": "Don't flip it. Cook on one side only, until the top is covered in holes and the edges lift.",
+    "tags": ["make-ahead", "staple"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "teff-flour", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 375, "unit": "ml", "note": "warm" },
+      { "item": "salt", "qty": 1, "unit": "pinch" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tsp", "note": "for the pan" }
+    ],
+    "steps": [
+      "Mix the teff flour, warm water and salt in a bowl.",
+      "Cover loosely and leave to ferment for at least 12 hours, until bubbles appear on the surface.",
+      "Heat a large flat non-stick pan until a drop of water sizzles, then wipe it with a tiny bit of oil.",
+      "Pour the batter in a thin spiral from the centre outwards, a little thicker than a crêpe.",
+      "Cook without flipping until the surface is full of holes, has changed colour all over and the edges lift. Slide out and repeat."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Injera (Ethiopian Teff Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Injera_(Ethiopian_Teff_Flatbread)", "revision": 4630269 }
+  },
+  {
+    "id": "inyama-y-isugi-wb", "name": "Inyama y'Isugi (Rwandan Grilled Pork)",
+    "description": "Pork chops rubbed with a warm paste of garlic, ginger, paprika and cumin and grilled until juicy and smoky.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 2, "emoji": "🥩",
+    "tip": "Let the pork rest for a few minutes before slicing so it stays juicy.",
+    "tags": ["bbq", "quick", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "pork-loin", "qty": 900, "unit": "g", "note": "chops or loin steaks" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "to serve", "optional": true }
+    ],
+    "steps": [
+      "Heat a grill or barbecue to medium-high.",
+      "Mix the oil, garlic, ginger, spices, salt and pepper to a paste and rub all over the pork.",
+      "Grill 4 to 5 minutes a side, basting with any leftover paste, until just cooked (63°C).",
+      "Rest for a few minutes, then slice into strips and serve with a squeeze of lemon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Inyama y'Isugi (Rwandan Grilled Pork)", "url": "https://en.wikibooks.org/wiki/Cookbook:Inyama_y%27Isugi_(Rwandan_Grilled_Pork)", "revision": 4510144, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "kedjenou-chicken-wb", "name": "Kedjenou (Ivorian Pot-Braised Chicken)",
+    "description": "Chicken sealed in a pot with tomatoes, capsicum, onion, ginger and thyme and braised in its own juices, no added water.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 60, "difficulty": "easy", "spice": 2, "emoji": "🍗",
+    "tip": "Don't open the lid. Shake the pot a couple of times instead, so nothing sticks.",
+    "tags": ["one-pot", "family", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "cut into medium pieces" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "thyme", "qty": 4, "unit": "sprig" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "spring-onion", "qty": 3, "unit": "whole", "note": "chopped" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "tomato", "qty": 6, "unit": "whole", "note": "chopped" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "finely chopped", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Trim the chicken and pat dry. Season with salt, pepper, garlic, ginger, thyme, smoked paprika, half the spring onion and half the onion. Chill for at least 2 hours.",
+      "Heat the oven to 180°C.",
+      "Put the tomatoes, capsicums, chilli, bay leaves and the rest of the onions in a wide, deep casserole. Add the chicken and cover tightly.",
+      "Bake for about an hour, shaking the pot once or twice without lifting the lid, until the chicken is cooked through.",
+      "Serve with rice or attiéké (cassava couscous)."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kedjenou Chicken (Chicken and Vegetable Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kedjenou_Chicken_(Chicken_and_Vegetable_Stew)", "revision": 4518633, "extra": "Made with one chicken; stock cube and some vegetables left out; habanero replaced with red chilli" }
+  },
+  {
+    "id": "key-wat-wb", "name": "Key Wat (Ethiopian Red Beef Stew)",
+    "description": "Tender beef slow-simmered in a deep red, berbere-spiced onion sauce. Rich, warming and made for injera.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 120, "difficulty": "easy", "spice": 3, "emoji": "🌶️",
+    "tip": "Cook the onions slowly until very soft before adding the spices. They melt into the sauce and thicken it.",
+    "tags": ["slow-cook", "spicy", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 500, "unit": "g", "note": "in cubes" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "or niter kibbeh" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "berbere", "qty": 1, "unit": "tbsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "ginger", "qty": 0.5, "unit": "tsp", "note": "grated" },
+      { "item": "ground-turmeric", "qty": 0.25, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Melt the butter in a large pot over medium heat and soften the onions.",
+      "Add the garlic for a minute, then stir in all the spices and salt.",
+      "Add the beef and cook, stirring, until browned all over.",
+      "Pour in the stock to cover, then cover and simmer on low for 1½ to 2 hours until the beef is tender.",
+      "Adjust the seasoning and serve scattered with coriander, with injera or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Key Wat (Ethiopian Red Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Key_Wat_(Ethiopian_Red_Stew)", "revision": 4518635 }
+  },
+  {
+    "id": "liberian-greens-stew-wb", "name": "Liberian Greens and Capsicum Stew",
+    "description": "Tender greens simmered with tomato, sweet capsicums, garlic and paprika. A hearty, healthy Liberian staple.",
+    "cuisine": "African", "mealType": ["dinner", "side"], "servings": 4, "prepMins": 15, "cookMins": 40, "difficulty": "easy", "spice": 1, "emoji": "🥬",
+    "tip": "Add smoked fish or chicken to turn it into a full main meal.",
+    "tags": ["healthy", "budget", "one-pot"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "kale", "qty": 1, "unit": "bunch", "note": "or collard greens, chopped" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil.",
+      "Add the tomato and capsicums and cook until soft.",
+      "Add the greens, paprika, chilli and salt and stir to coat.",
+      "Pour in the stock, cover and simmer on low for 30 to 40 minutes, until tender.",
+      "Adjust the seasoning and serve with rice or bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Liberian Collard Greens Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Liberian_Collard_Greens_Stew", "revision": 4518641, "extra": "Collard greens can be replaced with kale" }
+  },
+  {
+    "id": "liberian-fried-fish-wb", "name": "Liberian Buttermilk Fried Fish",
+    "description": "Whole fish or fillets dipped in buttermilk and spiced flour and fried until crisp outside and tender inside.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "Great with fried plantain and a fresh pepper sauce.",
+    "tags": ["crispy", "seafood", "family"], "diet": [],
+    "ingredients": [
+      { "item": "white-fish", "qty": 900, "unit": "g", "note": "snapper, tilapia or any firm fish" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "paprika", "qty": 0.5, "unit": "tsp" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "very finely grated" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "buttermilk", "qty": 125, "unit": "ml" },
+      { "item": "vegetable-oil", "qty": 500, "unit": "ml", "note": "for frying" }
+    ],
+    "steps": [
+      "Pat the fish dry. Mix the flour with the salt, pepper, paprika and chilli. Stir the garlic into the buttermilk.",
+      "Dip each piece of fish in buttermilk, let the excess drip off, then press into the seasoned flour.",
+      "Heat 2–3 cm of oil in a deep frying pan until a cube of bread sizzles and browns.",
+      "Fry in batches, 3 to 4 minutes a side, until golden and cooked through.",
+      "Drain on paper towel and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Liberian Fried Fish", "url": "https://en.wikibooks.org/wiki/Cookbook:Liberian_Fried_Fish", "revision": 4511462, "extra": "Garlic and onion powder replaced with fresh garlic" }
+  },
+  {
+    "id": "liberian-pepper-soup-wb", "name": "Liberian Pepper Soup",
+    "description": "A fiery, restorative broth of chicken and fish with ginger, chilli, plantain and carrot.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 3, "emoji": "🌶️",
+    "tip": "The cure-all soup in Liberia. Dial the chilli down by seeding the peppers.",
+    "tags": ["spicy", "comfort", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp", "note": "or palm oil" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "hot, finely chopped" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "chicken-drumsticks", "qty": 450, "unit": "g" },
+      { "item": "chicken-stock", "qty": 1.2, "unit": "l" },
+      { "item": "white-fish", "qty": 450, "unit": "g", "note": "steaks or fillets" },
+      { "item": "plantain", "qty": 1, "unit": "whole", "note": "peeled and sliced" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a large pot and soften the onion, garlic and ginger.",
+      "Add the chillies and bay leaf for a few minutes.",
+      "Add the chicken and brown lightly, then pour in the stock and simmer, covered, for 20 to 25 minutes until cooked.",
+      "Add the fish and simmer 5 to 10 minutes.",
+      "Add the plantain and carrot and simmer 5 to 7 minutes more, until tender. Season and rest a few minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Liberian Pepper Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Liberian_Pepper_Soup", "revision": 4518431, "extra": "Scotch bonnets replaced with hot red chillies" }
+  },
+  {
+    "id": "lumanda-okra-stew-wb", "name": "Lumanda (Zambian Okra and Tomato Stew)",
+    "description": "Fresh okra simmered with tomato, onion, chilli and warm spices, traditionally eaten with nshima.",
+    "cuisine": "African", "mealType": ["side", "dinner"], "servings": 4, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 2, "emoji": "🫑",
+    "tip": "Serve with stiff maize porridge (nshima), polenta or rice.",
+    "tags": ["healthy", "budget", "quick"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "okra", "qty": 2, "unit": "cup", "note": "sliced" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion, garlic and chilli in the oil.",
+      "Stir in the spices for a minute or two.",
+      "Add the okra and tomato, season and stir well.",
+      "Cover and simmer on low for 15 to 20 minutes, stirring now and then, until the okra is tender.",
+      "Rest a few minutes before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Lumanda (Zambian Okra Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Lumanda_(Zambian_Okra_Stew)", "revision": 4518642 }
+  },
+  {
+    "id": "somali-maraq-wb", "name": "Maraq (Somali Spiced Lamb and Vegetable Soup)",
+    "description": "A fragrant Horn of Africa broth of lamb, potato, carrot and zucchini warmed with cumin, coriander and turmeric.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 80, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Serve the Somali way with rice, flatbread, lime wedges and a banana on the side.",
+    "tags": ["comfort", "one-pot", "healthy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "lamb-leg", "qty": 500, "unit": "g", "note": "or beef or chicken, in pieces" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 0.25, "unit": "tsp", "note": "for a xawaash-style warmth", "optional": true },
+      { "item": "water", "qty": 1.5, "unit": "l" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "cubed" },
+      { "item": "zucchini", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "optional": true },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a large pot and cook the onion until soft and golden, then add the garlic for a minute.",
+      "Add the tomatoes and cook until soft, then stir in the spices and salt.",
+      "Add the meat and stir to coat, cooking 5 to 7 minutes until lightly browned.",
+      "Pour in the water, bring to the boil, then simmer for 45 to 60 minutes.",
+      "Add the carrots, potatoes, zucchini and chilli and simmer 20 to 25 minutes more, until tender.",
+      "Adjust the seasoning and scatter with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Maraq", "url": "https://en.wikibooks.org/wiki/Cookbook:Maraq", "revision": 4679503 }
+  },
+  {
+    "id": "genfo-wb", "name": "Genfo (Ethiopian Toasted Flour Porridge)",
+    "description": "A thick, smooth Ethiopian breakfast porridge of toasted flour, served with a well of spiced butter and a drizzle of honey.",
+    "cuisine": "African", "mealType": ["breakfast"], "servings": 2, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥣",
+    "tip": "Traditionally it's shaped into a mound with a well in the middle for the butter and berbere.",
+    "tags": ["comfort", "budget", "breakfast"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "wholemeal-flour", "qty": 1, "unit": "cup", "note": "or barley flour, toasted in a dry pan until nutty" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "warmed with a pinch of cardamom and fenugreek if you like" },
+      { "item": "honey", "qty": 1, "unit": "tbsp", "note": "to serve" },
+      { "item": "berbere", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "pinch", "optional": true }
+    ],
+    "steps": [
+      "Toast the flour in a dry pan, stirring, until it smells nutty and darkens slightly. Cool.",
+      "Whisk the flour and water together in a saucepan until smooth.",
+      "Cook over medium heat, stirring constantly, for 10 to 15 minutes until thick and porridge-like with no lumps.",
+      "Stir in the salt and most of the butter.",
+      "Serve in bowls with the rest of the butter in a well in the middle, drizzled with honey and sprinkled with berbere or cinnamon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Genfo (Ethiopian Porridge)", "url": "https://en.wikibooks.org/wiki/Cookbook:Genfo_(Ethiopian_Porridge)", "revision": 4517855, "extra": "Roasted barley flour can be replaced with toasted wholemeal flour; niter kibbeh with butter" }
+  },
+  {
+    "id": "mbahal-kebb-wb", "name": "Mbahal Kebb (Gambian Peanut Chicken Skewers)",
+    "description": "Chicken marinated in a spicy peanut, tomato and onion paste, then grilled until smoky and caramelised.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 20, "difficulty": "easy", "spice": 2, "emoji": "🍢",
+    "tip": "Marinate overnight for the deepest flavour. Serve with rice or couscous.",
+    "tags": ["bbq", "party", "make-ahead"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "peanut-butter", "qty": 1, "unit": "cup", "note": "unsweetened" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "chicken-thigh", "qty": 900, "unit": "g", "note": "in chunks" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Mix everything except the chicken and parsley into a thick marinade.",
+      "Coat the chicken well, cover and chill for at least 2 hours, ideally overnight.",
+      "Heat a grill to medium-high and thread the chicken onto soaked skewers.",
+      "Grill, turning often, for 15 to 20 minutes until charred and cooked through.",
+      "Scatter with parsley and serve with rice or couscous."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mbahal Kebb (Gambian Chicken Skewers)", "url": "https://en.wikibooks.org/wiki/Cookbook:Mbahal_Kebb_(Gambian_Chicken_Skewers)", "revision": 4506412, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "moin-moin-wb", "name": "Moin Moin (Nigerian Steamed Bean Pudding)",
+    "description": "A silky steamed savoury pudding of blended black-eyed peas, capsicum, chilli and onion, often studded with boiled egg.",
+    "cuisine": "African", "mealType": ["side", "lunch", "breakfast"], "servings": 6, "prepMins": 40, "cookMins": 50, "difficulty": "medium", "spice": 2, "emoji": "🫘",
+    "tip": "Rub the soaked beans between your palms to slip the skins off. The smoother the blend, the silkier the moin moin.",
+    "tags": ["make-ahead", "party"], "diet": ["dairy-free", "gluten-free", "vegetarian"],
+    "ingredients": [
+      { "item": "black-eyed-peas", "qty": 3, "unit": "cup", "note": "tinned and drained, or dried, soaked and skinned" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "hot" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "vegetable-stock", "qty": 250, "unit": "ml", "note": "warm" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "hard-boiled, quartered", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Blend the beans, capsicum, chilli and onion with enough stock to make a smooth, thick batter.",
+      "Stir in the oil and salt.",
+      "Grease ramekins or small foil cups and half-fill with batter, pushing a piece of egg into each.",
+      "Cover each with foil and steam over simmering water for 45 to 50 minutes, until set (a knife comes out clean).",
+      "Rest a few minutes, then turn out and serve with rice, pap or bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Moin Moin (Nigerian Bean Pudding)", "url": "https://en.wikibooks.org/wiki/Cookbook:Moin_Moin_(Nigerian_Bean_Pudding)", "revision": 4573228, "extra": "Steamed method; stock used in place of seasoning cubes; fish and meat left out" }
+  },
+  {
+    "id": "nigerian-bean-porridge-wb", "name": "Nigerian Bean Porridge (Ewa)",
+    "description": "Soft, creamy black-eyed peas simmered with onion and finished with a fried tomato, chilli and smoked fish sauce.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 60, "difficulty": "easy", "spice": 2, "emoji": "🫘",
+    "tip": "Serve with fried ripe plantain (dodo) for the classic combination.",
+    "tags": ["budget", "comfort", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "black-eyed-peas", "qty": 4, "unit": "cup", "note": "tinned and drained, or 2 cups dried" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, chopped" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp", "note": "or palm oil" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "tomato", "qty": 3, "unit": "whole" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "hot" },
+      { "item": "smoked-fish", "qty": 150, "unit": "g", "note": "flaked", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the beans with half the onion, half the oil and the stock until very soft and most of the liquid has gone (about 20 minutes for tinned, 1 hour for dried). Mash a little.",
+      "Blend the tomatoes and chillies with the rest of the onion.",
+      "Fry the blend in the remaining oil for 5 to 7 minutes with the smoked fish and salt.",
+      "Stir the sauce into the beans and cook 5 minutes more.",
+      "Serve with fried plantain or bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigerian Bean Porridge", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigerian_Bean_Porridge", "revision": 4515514, "extra": "Crayfish and bouillon left out; amounts filled in" }
+  },
+  {
+    "id": "nigerian-egg-pepper-soup-wb", "name": "Nigerian Egg Pepper Soup",
+    "description": "A quick, warming spiced broth of capsicum and tomato with ribbons of egg swirled through.",
+    "cuisine": "African", "mealType": ["lunch", "dinner"], "servings": 2, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 2, "emoji": "🥚",
+    "tip": "Pour the eggs in slowly and stir gently so they form soft ribbons.",
+    "tags": ["quick", "budget", "comfort"], "diet": ["vegetarian", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "beaten" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil until golden.",
+      "Add the capsicums and tomatoes and cook a few minutes until soft.",
+      "Add the stock and spices, season and bring to a gentle simmer.",
+      "Slowly pour in the eggs, stirring gently, and cook a minute or two until set.",
+      "Scatter with parsley and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigerian Egg Pepper Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigerian_Egg_Pepper_Soup", "revision": 4518467, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "nigerian-suya-wb", "name": "Nigerian Suya (Spicy Peanut Beef Skewers)",
+    "description": "Thin beef slices coated in yaji, a fiery peanut and ginger spice, grilled over high heat and served with raw onion and tomato.",
+    "cuisine": "African", "mealType": ["dinner", "snack"], "servings": 6, "prepMins": 20, "cookMins": 10, "difficulty": "easy", "spice": 3, "emoji": "🍢",
+    "tip": "Freeze the beef for 30 minutes first so it slices paper-thin.",
+    "tags": ["bbq", "street-food", "spicy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-rump", "qty": 1, "unit": "kg", "note": "thinly sliced" },
+      { "item": "peanuts", "qty": 0.5, "unit": "cup", "note": "roasted, finely ground" },
+      { "item": "chilli-powder", "qty": 2, "unit": "tsp" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "finely grated" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "finely grated" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "red-onion", "qty": 1, "unit": "whole", "note": "sliced, to serve" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "sliced, to serve" }
+    ],
+    "steps": [
+      "Mix the ground peanuts, chilli, ginger, garlic, paprika and salt into a spice rub (yaji). Keep a little aside.",
+      "Toss the beef with the oil, then the spice rub, and leave for 30 minutes.",
+      "Thread onto soaked skewers.",
+      "Grill over very high heat 3 to 4 minutes a side until charred.",
+      "Sprinkle with the reserved yaji and serve with onion and tomato."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigerian suya", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigerian_suya", "revision": 4634633, "extra": "Yaji made from scratch; stock cube left out" }
+  },
+  {
+    "id": "nigerian-sweet-potato-porridge-wb", "name": "Nigerian Potato and Sweet Potato Porridge (Asaro-Style)",
+    "description": "Chunks of sweet potato and potato simmered in a red pepper and tomato sauce until thick, soft and partly mashed.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 20, "cookMins": 40, "difficulty": "easy", "spice": 2, "emoji": "🍠",
+    "tip": "Mash some pieces into the sauce and leave others chunky. That's the porridge texture.",
+    "tags": ["comfort", "budget", "one-pot"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "sweet-potato", "qty": 3, "unit": "whole", "note": "peeled, in chunks" },
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "peeled, in chunks" },
+      { "item": "red-chilli", "qty": 3, "unit": "whole", "note": "hot" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp", "note": "or palm oil" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "curry-powder", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-stock", "qty": 750, "unit": "ml" },
+      { "item": "spinach", "qty": 1, "unit": "handful", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Blend the chillies, capsicum, half the onion, garlic and ginger until mostly smooth.",
+      "Fry the rest of the onion in the oil, add the tomato paste and curry powder for a minute, then add the blended pepper and fry 5 minutes.",
+      "Add the potatoes, sweet potatoes and stock, season and simmer, covered, for 20 to 25 minutes until very soft.",
+      "Mash some of the pieces into the sauce to thicken it.",
+      "Stir through the spinach, if using, and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigerian Yam and Potato Porridge", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigerian_Yam_and_Potato_Porridge", "revision": 4517859, "extra": "Yam replaced with potato; peppered cow skin, crayfish and seasoning cubes left out" }
+  },
+  {
+    "id": "salata-hara-wb", "name": "Salata Hara (Libyan Spicy Pepper Salad)",
+    "description": "A fiery chopped salad of roasted red capsicum, green capsicum, chilli, tomato and onion in a cumin-lemon dressing.",
+    "cuisine": "African", "mealType": ["side"], "servings": 4, "prepMins": 25, "cookMins": 15, "difficulty": "easy", "spice": 2, "emoji": "🌶️",
+    "tip": "Brilliant with grilled lamb or fish.",
+    "tags": ["fresh", "make-ahead", "bbq-side"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-capsicum", "qty": 2, "unit": "whole", "note": "roasted, peeled and finely chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "green-chilli", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, finely chopped" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "minced" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Roast the red capsicums under a hot grill until blackened, cover to steam, then peel and chop.",
+      "Combine all the vegetables and the garlic in a bowl.",
+      "Whisk the lemon juice, oil, cumin, chilli powder, salt and pepper and toss through.",
+      "Chill for at least 30 minutes and scatter with parsley to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salata Hara (Libyan Spicy Salad)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salata_Hara_(Libyan_Spicy_Salad)", "revision": 4518162 }
+  },
+  {
+    "id": "tapalapa-wb", "name": "Tapalapa (Gambian Bread Rolls)",
+    "description": "Soft, slightly chewy Gambian bread loaves, the everyday bread for sandwiches and mopping up stews.",
+    "cuisine": "African", "mealType": ["baking", "side"], "servings": 8, "prepMins": 30, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥖",
+    "tip": "Knead well, 10 to 15 minutes, for a light, springy loaf.",
+    "tags": ["baking", "bread", "beginner"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "water", "qty": 300, "unit": "ml", "note": "warm" }
+    ],
+    "steps": [
+      "Mix the flour, yeast, salt and sugar, then add the oil and water and stir to a soft dough.",
+      "Knead for 10 to 15 minutes until smooth and elastic. Cover and rise until doubled, about 1 hour.",
+      "Divide into 8 and shape into small long loaves on a lined tray. Rise 30 minutes. Heat the oven to 200°C.",
+      "Slash the tops and bake 20 to 25 minutes until golden and hollow-sounding."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tapalapa (Gambian Bread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Tapalapa_(Gambian_Bread)", "revision": 4505047 }
+  },
+  {
+    "id": "tchakpalo-stew-wb", "name": "Tchakpalo (Togolese Peanut Beef Stew)",
+    "description": "A warming Togolese stew of beef, capsicum, carrot and tomato thickened with peanut butter and spiced with ginger and nutmeg.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 75, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Serve with rice or fufu.",
+    "tags": ["comfort", "one-pot", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "beef-chuck", "qty": 500, "unit": "g", "note": "in chunks (or chicken)" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "red-capsicum", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "beef-stock", "qty": 500, "unit": "ml" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "item": "peanut-butter", "qty": 2, "unit": "tbsp" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.5, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onions and garlic in the oil, then brown the beef all over.",
+      "Add the tomatoes and capsicums and cook a few minutes.",
+      "Stir in the tomato paste mixed with a little water, then the ginger, coriander, nutmeg, carrots and stock.",
+      "Stir in the peanut butter, season, cover and simmer for about an hour until the beef is tender.",
+      "Scatter with parsley and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tchakpolo (Togolese Meat and Vegetable Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Tchakpolo_(Togolese_Meat_and_Vegetable_Stew)", "revision": 4518690, "extra": "Cloves left out" }
+  },
+  {
+    "id": "beef-tibs-wb", "name": "Tibs (Ethiopian Sizzling Beef)",
+    "description": "Quick-sautéed beef with onion, garlic, berbere and butter, finished with lemon. Ethiopia's favourite celebration fry-up.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 3, "prepMins": 10, "cookMins": 15, "difficulty": "easy", "spice": 2, "emoji": "🥩",
+    "tip": "Keep the heat high so the meat sears rather than stews.",
+    "tags": ["quick", "spicy"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "beef-rump", "qty": 500, "unit": "g", "note": "bite-sized pieces (or lamb)" },
+      { "item": "berbere", "qty": 1, "unit": "tbsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced, plus wedges" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oil over medium-high heat and cook the onion until it starts to brown, then the garlic for a minute.",
+      "Add the beef and sear until browned all over.",
+      "Sprinkle in the berbere, paprika, cumin, salt and pepper and toss.",
+      "Add the lemon juice and butter and cook a minute or two until glossy.",
+      "Scatter with coriander and serve with injera and lemon wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tibs (Ethiopian Sauteed Meat and Vegetables)", "url": "https://en.wikibooks.org/wiki/Cookbook:Tibs_(Ethiopian_Sauteed_Meat_and_Vegetables)", "revision": 4510280 }
+  },
+  {
+    "id": "wali-wa-nazi-wb", "name": "Wali wa Nazi (Swahili Coconut Rice)",
+    "description": "Fragrant, creamy rice cooked in coconut milk, the everyday rice of the Swahili coast for curries, beans and grilled fish.",
+    "cuisine": "African", "mealType": ["side"], "servings": 6, "prepMins": 25, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🥥",
+    "tip": "Don't stir while it cooks or it turns sticky. Let it rest before fluffing.",
+    "tags": ["side", "easy"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "basmati, washed and soaked 20 minutes" },
+      { "item": "coconut-milk", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Bring the coconut milk, water and salt to a gentle boil.",
+      "Add the drained rice and stir once.",
+      "Cover tightly and cook on low for 20 to 25 minutes until the liquid is absorbed.",
+      "Rest off the heat for 5 to 10 minutes, then fluff with a fork."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Wali Wa Nazi", "url": "https://en.wikibooks.org/wiki/Cookbook:Wali_Wa_Nazi", "revision": 4638517 }
+  },
+  {
+    "id": "zambian-beans-rice-wb", "name": "Zambian Beans and Rice",
+    "description": "A wholesome everyday Zambian plate of soft beans simmered with tomato, onion, garlic and chilli, served with rice.",
+    "cuisine": "African", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 40, "difficulty": "easy", "spice": 1, "emoji": "🫘",
+    "tip": "Tinned beans make this a weeknight meal. Dried beans need soaking overnight and about 1½ hours.",
+    "tags": ["budget", "healthy", "one-pot"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "chopped", "optional": true },
+      { "item": "canned-kidney-beans", "qty": 2, "unit": "can", "note": "drained, or black-eyed peas" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil.",
+      "Add the tomato and chilli and cook until soft and slightly reduced.",
+      "Add the beans and water, season and simmer covered for 20 to 25 minutes, stirring now and then.",
+      "Meanwhile cook the rice.",
+      "Serve the beans and rice together or side by side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zambian Beans and Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:Zambian_Beans_and_Rice", "revision": 4534248, "extra": "Tinned beans used in place of dried" }
+  },
+  {
+    "id": "zambian-beef-stew-wb", "name": "Zambian Beef and Vegetable Stew",
+    "description": "Tender beef simmered with potato, carrot, capsicum and tomato in a gently spiced broth, traditionally served with nshima.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 90, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Serve with polenta cooked stiff, the closest thing to nshima.",
+    "tags": ["comfort", "one-pot", "family"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "beef-chuck", "qty": 450, "unit": "g", "note": "bite-sized pieces" },
+      { "item": "vegetable-stock", "qty": 500, "unit": "ml" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "potatoes", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil, then brown the beef on all sides.",
+      "Pour in the stock and bring to a simmer.",
+      "Add the vegetables and spices and season.",
+      "Simmer, covered, for 1 to 1½ hours until the beef is tender.",
+      "Serve with nshima, polenta or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zambian Beef Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Zambian_Beef_Stew", "revision": 4518701, "extra": "Cayenne reduced and replaced with chilli powder" }
+  },
+  {
+    "id": "zambian-fish-stew-wb", "name": "Zambian Fish and Capsicum Stew",
+    "description": "Firm white fish gently simmered in a spiced tomato and capsicum sauce, ready in half an hour.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 2, "emoji": "🐟",
+    "tip": "Place the fish in gently and don't stir too much, so it stays in nice chunks.",
+    "tags": ["quick", "healthy", "seafood"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "chopped", "optional": true },
+      { "item": "white-fish", "qty": 450, "unit": "g", "note": "firm, in pieces" },
+      { "item": "vegetable-stock", "qty": 250, "unit": "ml", "note": "or fish stock" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil.",
+      "Add the tomato, capsicums and chilli and cook until tender.",
+      "Pour in the stock and bring to a simmer.",
+      "Nestle in the fish, sprinkle with the spices and salt, cover and simmer 15 to 20 minutes until it flakes.",
+      "Serve with nshima or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zambian Fish Stew", "url": "https://en.wikibooks.org/wiki/Cookbook:Zambian_Fish_Stew", "revision": 4518703, "extra": "Cayenne replaced with chilli powder" }
+  },
+  {
+    "id": "zambian-veg-stir-fry-wb", "name": "Zambian Vegetable Stir-Fry",
+    "description": "A colourful, crunchy stir-fry of carrot, three capsicums, cabbage and pumpkin leaves or spinach with a splash of soy.",
+    "cuisine": "African", "mealType": ["side", "dinner"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🥕",
+    "tip": "Pumpkin leaves (chibwabwa) are traditional. Spinach or silverbeet works well instead.",
+    "tags": ["quick", "healthy", "vegetarian"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "julienned" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "thinly sliced" },
+      { "item": "cabbage", "qty": 1, "unit": "cup", "note": "shredded" },
+      { "item": "spinach", "qty": 1, "unit": "cup", "note": "chopped, or pumpkin leaves" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a wok over medium-high heat and stir-fry the onion and garlic until fragrant.",
+      "Add the carrot and capsicums and stir-fry a few minutes until just tender-crisp.",
+      "Add the cabbage and greens and stir-fry a few minutes more.",
+      "Season, drizzle with soy and sesame oil and serve straight away."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Zambian Vegetable Stir-Fry", "url": "https://en.wikibooks.org/wiki/Cookbook:Zambian_Vegetable_Stir-Fry", "revision": 4494307, "extra": "Optional masau left out; yellow capsicum merged with the others" }
+  },
+  {
+    "id": "ewa-agoyin-wb", "name": "Ewa Agoyin (Mashed Beans with Smoky Pepper Sauce)",
+    "description": "Lagos street food: very soft mashed beans topped with a dark, slow-fried, smoky chilli and onion sauce.",
+    "cuisine": "African", "mealType": ["breakfast", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 50, "difficulty": "easy", "spice": 3, "emoji": "🫘",
+    "tip": "Fry the sauce slowly until it's almost black. That's where the deep, smoky flavour comes from.",
+    "tags": ["street-food", "budget", "spicy"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "black-eyed-peas", "qty": 4, "unit": "cup", "note": "tinned and drained, or dried and soaked" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "chilli-flakes", "qty": 2, "unit": "tbsp", "note": "or 8 dried chillies, ground" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "vegetable-oil", "qty": 125, "unit": "ml", "note": "or palm oil" },
+      { "item": "ginger", "qty": 1, "unit": "tsp", "note": "grated" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "grated" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the beans in the water until extremely soft, then mash to a thick porridge. Season with salt.",
+      "Fry the onion in the oil until soft, then add the chilli, ginger and garlic.",
+      "Keep frying slowly over low heat, stirring, for 20 to 30 minutes until dark, thick and smoky. Season.",
+      "Spoon the hot sauce over the beans and serve with bread or fried plantain."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nigerian Ewa Agoyin", "url": "https://en.wikibooks.org/wiki/Cookbook:Nigerian_Ewa_Agoyin", "revision": 4682734, "extra": "Crayfish, locust beans and seasoning cube left out; oil reduced" }
+  },
+  {
+    "id": "domoda-wb", "name": "Domoda (Gambian Peanut Stew with Vegetables)",
+    "description": "The Gambia's national dish: beef or chicken in a rich, creamy peanut and tomato sauce with potato, carrot and cabbage.",
+    "cuisine": "African", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 60, "difficulty": "easy", "spice": 1, "emoji": "🥜",
+    "tip": "Add the peanut butter gradually with the stock so the sauce stays smooth.",
+    "tags": ["comfort", "one-pot", "family"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "beef-chuck", "qty": 500, "unit": "g", "note": "bite-sized (or chicken)" },
+      { "item": "tomato-paste", "qty": 1, "unit": "tbsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "peanut-butter", "qty": 1, "unit": "cup", "note": "natural, unsweetened" },
+      { "item": "beef-stock", "qty": 1, "unit": "l" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "sliced" },
+      { "item": "potatoes", "qty": 2, "unit": "whole", "note": "cubed" },
+      { "item": "cabbage", "qty": 0.5, "unit": "whole", "note": "small, chopped" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "to serve" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soften the onion and garlic in the oil, then brown the meat.",
+      "Stir in the tomato paste, chilli and paprika for a minute.",
+      "Add the peanut butter and gradually pour in the stock, stirring, to make a smooth sauce.",
+      "Simmer 30 minutes, then add the carrots, potatoes and cabbage and simmer 20 to 25 minutes more until tender.",
+      "Season and serve over rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Domoda (Gambian Peanut Stew)", "url": "https://en.wikibooks.org/wiki/Cookbook:Domoda_(Gambian_Peanut_Stew)", "revision": 4525131, "extra": "Cayenne replaced with chilli powder" }
   }
 ]

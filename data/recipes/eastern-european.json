@@ -445,5 +445,90 @@
       "Pipe decorations onto the cooled biscuits and let set."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Honey Gingerbread Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Honey_Gingerbread_Cookies", "revision": 4517021 }
+  },
+  {
+    "id": "chicken-dill-soup-wb", "name": "Clear Chicken, Carrot and Dill Soup",
+    "description": "A simple, clear and soothing chicken soup with tender thigh meat, carrot, celery and lots of fresh dill.",
+    "cuisine": "Eastern European", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 10, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍲",
+    "tip": "Skim off the foam as the water comes to the boil for a beautifully clear broth.",
+    "tags": ["comfort", "healthy", "one-pot"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "chicken-thigh", "qty": 600, "unit": "g", "note": "boneless" },
+      { "item": "water", "qty": 1.5, "unit": "l" },
+      { "item": "chicken-stock", "qty": 500, "unit": "ml" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "in bite-sized chunks" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "sticks, sliced" },
+      { "item": "dill", "qty": 1, "unit": "bunch", "note": "finely chopped" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Put the chicken in a pot of cold water and bring to the boil, skimming off the foam as it rises.",
+      "Lift out the chicken and chop it into bite-sized pieces, then return it to the pot.",
+      "Add the carrot, celery, dill and stock and bring back to a simmer.",
+      "Simmer for at least 30 minutes, ideally an hour.",
+      "Salt lightly to taste and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chicken Soup I", "url": "https://en.wikibooks.org/wiki/Cookbook:Chicken_Soup_I", "revision": 4523937, "extra": "Amounts filled in, as the page gives none" }
+  },
+  {
+    "id": "quick-beef-stroganoff-wb", "name": "20-Minute Beef Stroganoff",
+    "description": "A weeknight shortcut: beef strips and mushrooms in a creamy paprika sauce over buttery egg noodles.",
+    "cuisine": "Eastern European", "mealType": ["dinner"], "servings": 4, "prepMins": 5, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "Keep the sauce at a gentle simmer once the sour cream goes in. A hard boil makes it split.",
+    "tags": ["quick", "comfort", "family"], "diet": [],
+    "ingredients": [
+      { "item": "egg-noodles", "qty": 230, "unit": "g", "note": "wide" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "mushrooms", "qty": 230, "unit": "g", "note": "sliced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "beef-rump", "qty": 450, "unit": "g", "note": "in thin strips" },
+      { "item": "beef-stock", "qty": 250, "unit": "ml" },
+      { "item": "cornflour", "qty": 1, "unit": "tbsp" },
+      { "item": "milk", "qty": 60, "unit": "ml" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "minced" },
+      { "item": "paprika", "qty": 0.5, "unit": "tsp" },
+      { "item": "sour-cream", "qty": 125, "unit": "ml" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cook the noodles following the packet directions, then drain.",
+      "Meanwhile, heat the oil in a deep frying pan over medium-high heat and brown the beef strips quickly. Lift them out.",
+      "Add the mushrooms and onion to the pan and cook until the onion is soft, about 3 minutes.",
+      "Mix the cornflour into the milk, then add it to the pan with the stock and the beef. Season with salt and pepper and stir well.",
+      "Turn down to a simmer and stir in the garlic, paprika and sour cream. Heat gently without letting it boil.",
+      "Serve the sauce over the noodles, scattered with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "20-Minute Beef Stroganoff", "url": "https://en.wikibooks.org/wiki/Cookbook:20-Minute_Beef_Stroganoff", "revision": 4629559, "extra": "Packet beef tips and canned soup replaced with fresh beef, stock and cornflour" }
+  },
+  {
+    "id": "slovak-nut-roll-wb", "name": "Orechovník (Slovak Walnut Roll)",
+    "description": "A Christmas favourite across Central Europe: soft, rich yeast dough rolled in spirals around a sweet walnut filling.",
+    "cuisine": "Eastern European", "mealType": ["baking", "dessert"], "servings": 18, "prepMins": 45, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🥐",
+    "tip": "Slice thin once completely cool. It keeps well wrapped for a week.",
+    "tags": ["christmas", "baking", "gift"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "milk", "qty": 250, "unit": "ml", "note": "lukewarm, for the dough" },
+      { "item": "white-sugar", "qty": 200, "unit": "g", "note": "60 g for the dough, 140 g for the filling" },
+      { "item": "butter", "qty": 140, "unit": "g", "note": "110 g melted for the dough, 30 g for brushing" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "2 for the dough, 1 for glazing" },
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "walnuts", "qty": 300, "unit": "g", "note": "finely ground" },
+      { "item": "evaporated-milk", "qty": 125, "unit": "ml", "note": "warm, for the filling and a dash for the glaze" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest" }
+    ],
+    "steps": [
+      "Dissolve the yeast in the milk and leave until foamy. Stir in 60 g sugar, 110 g melted butter and the salt, cool slightly, then mix in 2 eggs.",
+      "Gradually work the liquid into the flour and knead to a smooth, non-sticky dough. Cover and rise for about 2 hours until doubled.",
+      "Mix the walnuts, 140 g sugar, most of the evaporated milk, vanilla and lemon zest into a spreadable filling.",
+      "Knock back the dough and divide into 3. Roll each into a rectangle, spread with filling and roll up into a log. Rise on a lined tray for 1 hour.",
+      "Heat the oven to 180°C. Brush with the remaining egg beaten with a dash of evaporated milk and bake 35 to 40 minutes until golden.",
+      "Brush with melted butter while hot and cool before slicing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Nut Roll", "url": "https://en.wikibooks.org/wiki/Cookbook:Nut_Roll", "revision": 4658403, "extra": "Shortening replaced with butter; made as 3 rolls; ingredient amounts filled in, as the page's list was empty" }
   }
 ]

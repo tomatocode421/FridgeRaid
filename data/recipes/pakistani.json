@@ -265,5 +265,106 @@
       "Drain on a rack or paper towel and serve hot."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Puri (Indian Fried Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Puri_(Indian_Fried_Flatbread)", "revision": 4503536 }
+  },
+  {
+    "id": "pakistani-prawn-curry-wb", "name": "Prawn and Potato Masala Curry",
+    "description": "Juicy prawns and potatoes in a rich onion-tomato masala fragrant with cardamom, cinnamon, garam masala and nutmeg.",
+    "cuisine": "Pakistani", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 45, "difficulty": "medium", "spice": 2, "emoji": "🦐",
+    "tip": "Sear the prawns for just 2 minutes and add them back at the very end, so they stay tender.",
+    "tags": ["curry", "seafood"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 125, "unit": "ml" },
+      { "item": "prawns", "qty": 1, "unit": "kg", "note": "peeled, tails off" },
+      { "item": "tomato", "qty": 500, "unit": "g", "note": "chopped" },
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "thinly sliced" },
+      { "item": "potatoes", "qty": 3, "unit": "whole", "note": "small cubes" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "cinnamon-sticks", "qty": 2, "unit": "whole" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "crushed" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "garam-masala", "qty": 1, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Sear the prawns in a tablespoon of oil for 2 minutes, just until pink. Set aside.",
+      "Fry the onions in the rest of the oil over high heat for 8 to 10 minutes until light golden.",
+      "Add the tomatoes, garlic, ginger, chilli powder, turmeric, salt, cardamom and cinnamon. Cover and cook over medium heat for 10 to 15 minutes until saucy.",
+      "Add the potatoes and 1 cup water and cook 15 minutes until tender.",
+      "Uncover and cook on high until the oil separates, then stir in the cumin, pepper, garam masala and nutmeg.",
+      "Return the prawns to warm through and scatter with coriander."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Prawn Curry", "url": "https://en.wikibooks.org/wiki/Cookbook:Prawn_Curry", "revision": 4517559, "extra": "Oil halved; cloves and mace left out" }
+  },
+  {
+    "id": "punjabi-cholley-wb", "name": "Punjabi Cholley (Chickpea Curry)",
+    "description": "A simple North Indian and Pakistani chickpea curry with onion, tomato, garam masala and turmeric, eaten with puri, roti or rice.",
+    "cuisine": "Pakistani", "mealType": ["dinner", "breakfast"], "servings": 4, "prepMins": 10, "cookMins": 30, "difficulty": "easy", "spice": 1, "emoji": "🫘",
+    "tip": "Mash a few chickpeas into the sauce to make it thicker.",
+    "tags": ["budget", "vegetarian", "curry"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-chickpeas", "qty": 2, "unit": "can", "note": "drained (or 250 g dried, soaked and cooked)" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "minced" },
+      { "item": "garam-masala", "qty": 1, "unit": "tbsp" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "coriander", "qty": 1, "unit": "handful" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil and toast the coriander and cumin for a few seconds.",
+      "Add the onion and fry until golden, then the garlic and garam masala.",
+      "Add the tomatoes and turmeric and cook until soft.",
+      "Add the chickpeas, water and salt and simmer 15 to 20 minutes until thick.",
+      "Scatter with coriander and serve with puri, roti or rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cholley (Chickpea Curry)", "url": "https://en.wikibooks.org/wiki/Cookbook:Cholley_(Chickpea_Curry)", "revision": 4515532, "extra": "Tinned chickpeas used; whole seeds replaced with ground spices; turmeric reduced" }
+  },
+  {
+    "id": "katchi-chicken-biryani-wb", "name": "Kachchi Chicken Biryani",
+    "description": "Raw yoghurt-and-mint-marinated chicken layered with par-cooked spiced rice and slow-steamed together, so the meat cooks in the rice.",
+    "cuisine": "Pakistani", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 75, "difficulty": "hard", "spice": 2, "emoji": "🍛",
+    "tip": "Marinate for at least 4 hours. The long, sealed steaming is what cooks the raw chicken through, so don't rush it.",
+    "tags": ["celebration", "weekend-project", "make-ahead"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "brown-onion", "qty": 4, "unit": "whole", "note": "large, thinly sliced and fried golden" },
+      { "item": "plain-yoghurt", "qty": 2, "unit": "cup" },
+      { "item": "green-chilli", "qty": 5, "unit": "whole", "note": "3 chopped, 2 whole" },
+      { "item": "mint", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "butter", "qty": 150, "unit": "g", "note": "30 g for the marinade, 120 g for the layering" },
+      { "item": "garam-masala", "qty": 2, "unit": "tsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "chicken-thigh", "qty": 900, "unit": "g", "note": "bone-in pieces" },
+      { "item": "ground-cardamom", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "white-rice", "qty": 2.75, "unit": "cup", "note": "basmati" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "saffron", "qty": 1, "unit": "pinch", "note": "soaked in 3 tbsp warm milk" },
+      { "item": "milk", "qty": 3, "unit": "tbsp" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "chopped" },
+      { "item": "salt", "qty": 3, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix most of the fried onions, the yoghurt, chopped chillies, mint, 30 g butter, garam masala, 1½ tsp salt, garlic and ginger. Add the chicken and marinate for 4 to 5 hours.",
+      "Boil the rice in plenty of water with the cardamom, cumin, pepper, oil and remaining salt until about 70% cooked. Drain.",
+      "Spread a thin layer of rice in a heavy pot, add the chicken and marinade, then the rest of the rice.",
+      "Dot with the remaining butter, pour over the lemon juice and saffron milk, and push in the whole chillies. Scatter with coriander, the reserved onions and a pinch of garam masala.",
+      "Seal the lid tightly (with foil) and cook on high for 5 minutes, then on the lowest heat for 50 to 60 minutes until the chicken is cooked through.",
+      "Gently fold and serve with raita."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Katchi Biryani", "url": "https://en.wikibooks.org/wiki/Cookbook:Katchi_Biryani", "revision": 4523281, "extra": "Ghee replaced with butter; black cumin with cumin; quantities and timings filled in" }
   }
 ]

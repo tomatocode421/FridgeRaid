@@ -8,9 +8,14 @@ Live at **https://tomatocode421.github.io/FridgeRaid/**. Open it once with inter
 
 **Publishing an update:** commit, then `git push`. GitHub Pages republishes within a minute or two. Phones pick up the new version quietly the next time the app is opened with internet, and show it the time after. If you rename or delete files, also bump `VERSION` in `sw.js`, and add any new `js/` file to its offline list (the validator checks this).
 
+## Calories
+
+Every recipe shows estimated calories, protein, fat and carbs per serve. They are worked out in the app from the ingredient list using rough per-100 g values in `data/nutrition.json` (optional ingredients are left out, deep-frying oil is mostly ignored). Check the sums with `tools
+utrition-report.ps1`.
+
 ## Recipe and photo sources
 
-The library has 605 recipes across 37 cuisines. 459 are adapted from the **Wikibooks Cookbook** (CC BY-SA 4.0), and the
+The library has 792 recipes across 37 cuisines. 646 are adapted from the **Wikibooks Cookbook** (CC BY-SA 4.0), and the
 rest are being moved over to open-licence versions bit by bit. Photos come from **Wikimedia Commons** and Creative Commons photos on Flickr (found through Openverse). See [CREDITS.md](CREDITS.md). To add more:
 
 ```powershell

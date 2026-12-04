@@ -1111,5 +1111,270 @@
       "Rest under foil 15 minutes, then carve and serve with the crackling and pan juices."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roast Pork", "url": "https://en.wikibooks.org/wiki/Cookbook:Roast_Pork", "revision": 4505563 }
+  },
+  {
+    "id": "eggs-connaught-wb", "name": "Eggs Connaught (Prawn-Stuffed Eggs)",
+    "description": "An elegant 1960s London starter: halved boiled eggs piped with a buttery, paprika-spiked yolk and prawn filling.",
+    "cuisine": "British", "mealType": ["snack", "lunch"], "servings": 4, "prepMins": 30, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🥚",
+    "tip": "A lovely Easter or Christmas starter. Make the filling ahead and pipe it just before serving.",
+    "tags": ["party", "make-ahead", "starter"], "diet": [],
+    "ingredients": [
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "hard-boiled" },
+      { "item": "milk", "qty": 125, "unit": "ml" },
+      { "item": "brown-onion", "qty": 1, "unit": "slice" },
+      { "item": "black-pepper", "qty": 6, "unit": "whole", "note": "peppercorns" },
+      { "item": "butter", "qty": 100, "unit": "g", "note": "divided" },
+      { "item": "plain-flour", "qty": 1, "unit": "tbsp" },
+      { "item": "cream-cheese", "qty": 80, "unit": "g" },
+      { "item": "paprika", "qty": 1, "unit": "tsp", "note": "plus extra to dust" },
+      { "item": "prawns", "qty": 115, "unit": "g", "note": "cooked, peeled" },
+      { "item": "rocket", "qty": 1, "unit": "handful", "note": "or watercress" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the milk with the onion and peppercorns until steaming, then cover and leave to infuse.",
+      "Melt 30 g butter, stir in the flour, then strain in the milk and bring to the boil, stirring, for 1 minute. Season, cover the surface with buttered paper and cool completely.",
+      "Cream the rest of the butter. Halve the eggs, push the yolks through a sieve and beat them with the butter, cream cheese, paprika and cold sauce.",
+      "Finely chop half the prawns, stir them in and season.",
+      "Arrange the egg whites in a circle on a platter and pipe or spoon in the filling.",
+      "Scatter over the remaining prawns, dust with paprika and pile the rocket in the middle. Serve with buttered brown bread."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Eggs Connaught", "url": "https://en.wikibooks.org/wiki/Cookbook:Eggs_Connaught", "revision": 4522421, "extra": "Demi-sel cheese replaced with cream cheese, watercress with rocket; mace left out" }
+  },
+  {
+    "id": "english-muffins-wb", "name": "Homemade English Muffins",
+    "description": "Chewy, nooky griddle-cooked breakfast muffins with a polenta crust. Split, toast and butter.",
+    "cuisine": "British", "mealType": ["breakfast", "baking"], "servings": 16, "prepMins": 30, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🧇",
+    "tip": "Split them with a fork rather than a knife to keep all the little nooks for butter.",
+    "tags": ["baking", "breakfast", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 250, "unit": "ml", "note": "warm" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 40, "unit": "g", "note": "melted" },
+      { "item": "water", "qty": 250, "unit": "ml", "note": "warm" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "plain-flour", "qty": 5, "unit": "cup" },
+      { "item": "polenta", "qty": 0.5, "unit": "cup", "note": "for dusting" }
+    ],
+    "steps": [
+      "Combine the milk, sugar, salt and butter.",
+      "Sprinkle the yeast into the warm water in a large bowl and stir to dissolve. Stir in the milk mixture and 3 cups flour and beat until smooth.",
+      "Add enough of the remaining flour to make a stiff dough, then knead for about 2 minutes. Cover in a greased bowl and rise until doubled, about an hour.",
+      "Punch down and halve. On a bench thickly sprinkled with polenta, pat each half 1 cm thick and cut into 7–8 cm rounds.",
+      "Space them on trays, cover and rise until doubled, about 30 minutes.",
+      "Cook on a lightly greased medium-hot griddle or frying pan, polenta side down, about 10 minutes a side until well browned. Cool on racks, then split and toast."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "English Muffins", "url": "https://en.wikibooks.org/wiki/Cookbook:English_Muffins", "revision": 4658437, "extra": "Margarine replaced with butter; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "liver-and-onions-wb", "name": "Liver and Onions with Mash",
+    "description": "A thrifty British classic: quickly seared floured liver, soft sweet onions and a pan gravy over buttery mash.",
+    "cuisine": "British", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🧅",
+    "tip": "Cook the liver for barely a minute a side so it stays pink and tender. Overcooking makes it tough.",
+    "tags": ["budget", "classic", "comfort"], "diet": [],
+    "ingredients": [
+      { "item": "potatoes", "qty": 1, "unit": "kg" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "large, thinly sliced" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "frozen-peas", "qty": 2, "unit": "cup", "note": "or other green vegetables" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "butter", "qty": 40, "unit": "g" },
+      { "item": "milk", "qty": 60, "unit": "ml" },
+      { "item": "beef-liver", "qty": 500, "unit": "g", "note": "or lamb's liver, sliced" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "water", "qty": 250, "unit": "ml", "note": "for the gravy" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Boil the potatoes until tender. Meanwhile fry the onions gently in half the oil until soft and golden.",
+      "Cook the peas. Mash the drained potatoes with the butter and milk and keep covered.",
+      "Lift the onions out, squeezing the oil back into the pan. Turn the heat up high and add the rest of the oil.",
+      "Season the flour, dust the liver slices and fry quickly, about a minute a side, so they stay pink inside. Don't crowd the pan. Plate them up.",
+      "Return the onions to the pan, add the water and Worcestershire and scrape up the floury bits to make a quick gravy.",
+      "Serve the liver on the mash with the onion gravy and peas."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Liver and Onions", "url": "https://en.wikibooks.org/wiki/Cookbook:Liver_and_Onions", "revision": 4524000 }
+  },
+  {
+    "id": "mincemeat-tart-wb", "name": "Christmas Mincemeat Tart",
+    "description": "A big open shortcrust tart filled with quick homemade spiced fruit mincemeat of apple, raisins, citrus and brandy.",
+    "cuisine": "British", "mealType": ["dessert", "baking"], "servings": 8, "prepMins": 30, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🥧",
+    "tip": "The mincemeat keeps in the fridge for months, so make extra for mince pies.",
+    "tags": ["christmas", "baking", "make-ahead"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sultanas", "qty": 250, "unit": "g", "note": "or raisins and currants" },
+      { "item": "apple", "qty": 2, "unit": "whole", "note": "green, peeled and grated" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "cold, grated (in place of suet)" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest and juice" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "brown-sugar", "qty": 100, "unit": "g" },
+      { "item": "mixed-spice", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "dry-sherry", "qty": 3, "unit": "tbsp", "note": "or brandy" },
+      { "item": "puff-pastry", "qty": 2, "unit": "sheet", "note": "shortcrust if you can find it" },
+      { "item": "milk", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Mix the dried fruit, apple, butter, zests, lemon juice, sugar, spices and sherry. Leave for at least an hour (or weeks in a jar in the fridge).",
+      "Heat the oven to 200°C. Line a 23 cm tart tin with one pastry sheet.",
+      "Spread in the mincemeat.",
+      "Cut the second sheet into strips and weave a lattice over the top. Brush with milk.",
+      "Bake for 30 to 35 minutes until golden. Serve warm with cream or custard."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mincemeat Tart", "url": "https://en.wikibooks.org/wiki/Cookbook:Mincemeat_Tart", "revision": 4523269, "extra": "Quick small-batch mincemeat: suet replaced with butter, candied peel with fresh zest" }
+  },
+  {
+    "id": "classic-sponge-cake-wb", "name": "Easy Jam Sponge Cake",
+    "description": "A light, buttery all-in-one British sponge sandwiched with jam and dusted with icing sugar.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 8, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "The longer you cream the butter and sugar, the lighter the cake.",
+    "tags": ["baking", "afternoon-tea", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "self-raising-flour", "qty": 115, "unit": "g" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "caster-sugar", "qty": 115, "unit": "g" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "soft" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "strawberry-jam", "qty": 3, "unit": "tbsp" },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and grease two 18 cm sandwich tins.",
+      "Cream the butter and sugar until pale and fluffy, then beat in the eggs and vanilla.",
+      "Sift in the flour and baking powder from a height and fold in, keeping as much air as possible.",
+      "Divide between the tins and bake 18 to 20 minutes until golden and springy.",
+      "Cool, sandwich with jam and dust with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sponge Cake I", "url": "https://en.wikibooks.org/wiki/Cookbook:Sponge_Cake_I", "revision": 4516957, "extra": "Oven temperature lowered slightly; buttercream optional and left out" }
+  },
+  {
+    "id": "walnut-sticky-toffee-pudding-wb", "name": "Walnut Sticky Toffee Pudding (No Dates)",
+    "description": "A dense, gooey, spiced brown-sugar sponge with toasted walnuts, drowned in hot toffee sauce. No dates needed.",
+    "cuisine": "British", "mealType": ["dessert"], "servings": 9, "prepMins": 15, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍮",
+    "tip": "Poke holes in the warm cake and pour over half the sauce so it soaks right in.",
+    "tags": ["comfort", "pub-classic", "winter"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1.5, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.75, "unit": "tsp" },
+      { "item": "mixed-spice", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "60 g for the cake, 55 g for the sauce" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "walnuts", "qty": 1, "unit": "cup", "note": "toasted, chopped" },
+      { "item": "milk", "qty": 125, "unit": "ml" },
+      { "item": "thickened-cream", "qty": 250, "unit": "ml" },
+      { "item": "white-sugar", "qty": 0.66, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and butter a 20 cm square tin.",
+      "Sift the flour, baking powder, bicarb and spices together.",
+      "Cream 60 g butter with the brown sugar and eggs, then mix in the dry ingredients and milk just until blended. Stir in the walnuts.",
+      "Pour into the tin and bake about 25 minutes, until a skewer comes out clean.",
+      "For the sauce, boil half the cream with the white sugar and 55 g butter, stirring, until it turns a deep caramel, then whisk in the rest of the cream.",
+      "Pour half the sauce over the warm pudding and serve the rest on the side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sticky Toffee Pudding (without dates)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sticky_Toffee_Pudding_(without_dates)", "revision": 4587460, "extra": "Cloves replaced with mixed spice; milk added to loosen the batter" }
+  },
+  {
+    "id": "simple-white-bread-wb", "name": "Simple Homemade White Bread",
+    "description": "A big, honest crusty white loaf from just flour, water, yeast and salt.",
+    "cuisine": "British", "mealType": ["baking"], "servings": 16, "prepMins": 20, "cookMins": 55, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Use bread flour for a softer, bouncier crumb.",
+    "tags": ["baking", "bread", "beginner"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "water", "qty": 600, "unit": "ml", "note": "lukewarm" },
+      { "item": "dried-yeast", "qty": 10, "unit": "g" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp", "note": "or honey" },
+      { "item": "plain-flour", "qty": 1, "unit": "kg", "note": "bread flour if you have it" },
+      { "item": "salt", "qty": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix half the water with the yeast and sugar.",
+      "Make a well in the flour, pour in the yeast water and salt, and knead, adding more water until you have a soft but not sticky dough.",
+      "Leave to rise for about 1 hour.",
+      "Knock back, shape into a loaf and rise 45 minutes more. Heat the oven to 200°C.",
+      "Bake 50 to 60 minutes until deep golden and hollow-sounding."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "White Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:White_Bread", "revision": 4658363, "extra": "Water quantity filled in" }
+  },
+  {
+    "id": "mushy-peas-wb", "name": "Mushy Peas",
+    "description": "Britain's soft, sweet, bright green pea mash, the essential partner for fish and chips.",
+    "cuisine": "British", "mealType": ["side"], "servings": 4, "prepMins": 5, "cookMins": 25, "difficulty": "easy", "spice": 0, "emoji": "🟢",
+    "tip": "Dried marrowfat peas soaked overnight with bicarb are traditional. Green split peas work too.",
+    "tags": ["side", "classic", "budget"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "split-peas", "qty": 250, "unit": "g", "note": "green, or dried marrowfat peas" },
+      { "item": "bicarb-soda", "qty": 2, "unit": "tsp" },
+      { "item": "water", "qty": 1, "unit": "l", "note": "for soaking, plus more for cooking" },
+      { "item": "white-sugar", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Soak the peas overnight in 2 to 3 times their volume of water with the bicarb.",
+      "Drain and rinse, then cover with fresh water in a saucepan and add the sugar.",
+      "Bring to the boil and simmer about 20 minutes, stirring to break them up.",
+      "Add water or reduce to your preferred consistency and season."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mushy Peas", "url": "https://en.wikibooks.org/wiki/Cookbook:Mushy_Peas", "revision": 4512548 }
+  },
+  {
+    "id": "rainbow-layer-cake-wb", "name": "Rainbow Layer Cake",
+    "description": "Six vivid layers of vanilla sponge stacked with buttercream: a showstopping birthday cake.",
+    "cuisine": "British", "mealType": ["dessert", "baking"], "servings": 24, "prepMins": 60, "cookMins": 75, "difficulty": "hard", "spice": 0, "emoji": "🌈",
+    "tip": "Use gel food colourings (red, orange, yellow, green, blue, purple) for the brightest layers without thinning the batter.",
+    "tags": ["birthday", "celebration", "baking"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 1175, "unit": "g", "note": "675 g for the cake, 500 g for the icing" },
+      { "item": "caster-sugar", "qty": 675, "unit": "g" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tbsp", "note": "divided" },
+      { "item": "eggs", "qty": 10, "unit": "whole", "note": "large" },
+      { "item": "self-raising-flour", "qty": 675, "unit": "g" },
+      { "item": "baking-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "icing-sugar", "qty": 1, "unit": "kg" },
+      { "item": "milk", "qty": 3, "unit": "tbsp" },
+      { "item": "hundreds-and-thousands", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and line six 20 cm tins (or bake in batches).",
+      "Beat 675 g butter, the sugar and 1 tbsp vanilla until fluffy, then the eggs two at a time. Fold in the flour and baking powder.",
+      "Divide into 6 bowls and colour each a different rainbow colour with gel colouring.",
+      "Bake two layers at a time for about 25 minutes until a skewer comes out clean. Cool on racks.",
+      "Beat 500 g butter until soft, then the icing sugar, milk and remaining vanilla.",
+      "Stack the layers with icing between, cover the whole cake and decorate with sprinkles."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Rainbow Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Rainbow_Cake", "revision": 4587451, "extra": "Food colouring described in the steps rather than listed as an ingredient" }
+  },
+  {
+    "id": "crown-cupcakes-wb", "name": "Coronation Crown Cupcakes",
+    "description": "Light vanilla cupcakes with the tops cut into 'crown' points, set on swirls of purple buttercream and decorated with sweets.",
+    "cuisine": "British", "mealType": ["baking", "dessert"], "servings": 12, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "👑",
+    "tip": "A fun party project for kids. Any coloured sweets work as the 'jewels'.",
+    "tags": ["party", "kid-friendly", "baking"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 320, "unit": "g", "note": "160 g soft for the cakes, 160 g for the buttercream" },
+      { "item": "caster-sugar", "qty": 150, "unit": "g" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "self-raising-flour", "qty": 140, "unit": "g" },
+      { "item": "milk", "qty": 3, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "icing-sugar", "qty": 310, "unit": "g" },
+      { "item": "hundreds-and-thousands", "qty": 2, "unit": "tbsp", "note": "or small sweets, to decorate" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C and line a 12-hole muffin tin with cases.",
+      "Beat 160 g butter with the sugar until creamy, beat in the eggs, fold in the flour, then the milk and vanilla.",
+      "Spoon into the cases and bake 18 to 20 minutes until golden. Cool.",
+      "Beat the remaining butter until light, then beat in the icing sugar (and purple colouring if you like).",
+      "Cut the domed top off each cake, cut each top into 4 wedges and set them upright in a swirl of buttercream on each cake like a crown.",
+      "Decorate with sprinkles or sweets."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Coronet Cupcakes", "url": "https://en.wikibooks.org/wiki/Cookbook:Coronet_Cupcakes", "revision": 4587479, "extra": "Margarine replaced with butter; gem sweets and gold spray simplified to sprinkles" }
   }
 ]

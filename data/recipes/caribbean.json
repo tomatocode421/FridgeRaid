@@ -586,5 +586,74 @@
       "Season and serve with chopped coriander, and rice on the side."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sancocho (Dominican Meat and Vegetable Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sancocho_(Dominican_Meat_and_Vegetable_Soup)", "revision": 4525169 }
+  },
+  {
+    "id": "arroz-con-maiz-wb", "name": "Arroz con Maíz (Puerto Rican Rice with Corn)",
+    "description": "Golden rice cooked in a garlicky blended sofrito with sausage, corn, olives and a splash of wine.",
+    "cuisine": "Caribbean", "mealType": ["dinner", "side"], "servings": 8, "prepMins": 25, "cookMins": 35, "difficulty": "medium", "spice": 0, "emoji": "🍚",
+    "tip": "The sofrito freezes well in ice-cube trays, so make a double batch for next time.",
+    "tags": ["one-pot", "family", "batch-cook"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "for the sofrito" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "for the sofrito" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "for the sofrito" },
+      { "item": "garlic", "qty": 8, "unit": "clove" },
+      { "item": "coriander", "qty": 1, "unit": "bunch" },
+      { "item": "tomato", "qty": 2, "unit": "whole" },
+      { "item": "olive-oil", "qty": 60, "unit": "ml" },
+      { "item": "paprika", "qty": 2, "unit": "tsp", "note": "for colour, in place of annatto" },
+      { "item": "kalamata-olives", "qty": 12, "unit": "whole", "note": "or green olives, sliced" },
+      { "item": "capers", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "ground-coriander", "qty": 1, "unit": "tsp" },
+      { "item": "sausages", "qty": 3, "unit": "whole", "note": "frankfurts, sliced" },
+      { "item": "corn", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "white-rice", "qty": 3, "unit": "cup", "note": "medium grain, not rinsed" },
+      { "item": "chicken-stock", "qty": 500, "unit": "ml" },
+      { "item": "white-wine", "qty": 250, "unit": "ml" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Make the sofrito: blitz the onion, capsicums, garlic, coriander and tomatoes in a blender until smooth.",
+      "Heat the oil and paprika in a heavy pot over high heat. Brown the sliced sausages.",
+      "Add 1½ cups of the sofrito (freeze any extra), the olives, capers, cumin, ground coriander, bay leaves, salt and pepper. Cook until it sizzles rather than bubbles, about 5 minutes.",
+      "Stir in the rice until every grain is coated, then add the wine, corn and enough stock to cover the rice by two finger-widths.",
+      "Boil without stirring until the liquid drops to the level of the rice. Give it one big stir, cover, turn the heat to low and cook for about 20 minutes, until the rice is tender.",
+      "Fluff up and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Arroz con Maiz (Rice with Corn)", "url": "https://en.wikibooks.org/wiki/Cookbook:Arroz_con_Maiz_(Rice_with_Corn)", "revision": 4599105, "extra": "Sofrito simplified to easy-to-find ingredients; annatto replaced with paprika and Vienna sausages with frankfurts" }
+  },
+  {
+    "id": "arroz-con-pollo-wb", "name": "Arroz con Pollo (Chicken and Rice)",
+    "description": "Latin America's beloved one-pot of browned chicken, saffron-yellow rice, capsicum, tomato and peas.",
+    "cuisine": "Caribbean", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍗",
+    "tip": "No saffron? A teaspoon of turmeric gives the same sunny colour.",
+    "tags": ["one-pot", "family", "comfort"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "about 1.5 kg, cut into pieces" },
+      { "item": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "paprika", "qty": 2, "unit": "tsp" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "chicken-stock", "qty": 1.4, "unit": "l" },
+      { "item": "saffron", "qty": 1, "unit": "pinch" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "medium or long grain" },
+      { "item": "frozen-peas", "qty": 1, "unit": "cup" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Season the chicken with salt and pepper. Heat the oil in a large deep pan and brown the chicken all over. Lift it out.",
+      "Fry the garlic briefly, then add the onion, capsicum, tomatoes and paprika and cook until the vegetables are soft.",
+      "Return the chicken, add the coriander, stock and saffron and bring to a rolling boil.",
+      "Stir in the rice, cover and simmer over medium-low heat until the rice is cooked and the liquid absorbed, about 25 minutes. Add a splash more water if it dries out first.",
+      "Scatter the peas over the top, cover for a few minutes to warm them through, then serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Arroz con Pollo (Rice and Chicken)", "url": "https://en.wikibooks.org/wiki/Cookbook:Arroz_con_Pollo_(Rice_and_Chicken)", "revision": 4513920 }
   }
 ]

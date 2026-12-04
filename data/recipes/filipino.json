@@ -386,5 +386,35 @@
       "Cook the spaghetti, toss with sauce and pile on the cheese."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Filipino-style Spaghetti", "url": "https://en.wikibooks.org/wiki/Cookbook:Filipino-style_Spaghetti", "revision": 4511941 }
+  },
+  {
+    "id": "kare-kare-wb", "name": "Kare-Kare (Filipino Beef and Peanut Stew)",
+    "description": "Fall-apart braised beef in a thick, golden peanut and toasted-rice sauce with green beans and bok choy, served with shrimp paste.",
+    "cuisine": "Filipino", "mealType": ["dinner"], "servings": 6, "prepMins": 20, "cookMins": 150, "difficulty": "medium", "spice": 0, "emoji": "🥜",
+    "tip": "The sauce is mild on purpose. The salty shrimp paste on the side does the seasoning, so add it bite by bite.",
+    "tags": ["celebration", "slow-cook", "comfort"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-short-ribs", "qty": 1, "unit": "kg", "note": "or oxtail" },
+      { "item": "water", "qty": 1.5, "unit": "l" },
+      { "item": "paprika", "qty": 2, "unit": "tsp", "note": "for colour, in place of annatto" },
+      { "item": "green-beans", "qty": 450, "unit": "g", "note": "in 8 cm lengths" },
+      { "item": "bok-choy", "qty": 3, "unit": "whole", "note": "halved" },
+      { "item": "garlic", "qty": 1, "unit": "whole", "note": "head, chopped" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "peanuts", "qty": 1, "unit": "cup", "note": "roasted and ground (or ½ cup peanut butter)" },
+      { "item": "white-rice", "qty": 0.5, "unit": "cup", "note": "toasted in a dry pan and ground" },
+      { "item": "fish-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "shrimp-paste", "qty": 2, "unit": "tbsp", "note": "to serve" }
+    ],
+    "steps": [
+      "Simmer the beef in the water until very tender, about 2 hours. Keep the broth.",
+      "Blanch the beans and bok choy briefly in boiling water and set aside.",
+      "In a large pot, sauté the garlic and onion in the oil until soft. Stir in the paprika.",
+      "Add about 4 cups of the beef broth and boil for 5 minutes, then stir in the ground peanuts and ground rice.",
+      "Bring back to the boil, stirring, until thick, then add the beef and vegetables. Loosen with more broth if needed. It should be thick, not watery. Season with fish sauce.",
+      "Serve with steamed rice and shrimp paste on the side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Kare-Kare (Oxtail and Vegetables in Peanut Sauce)", "url": "https://en.wikibooks.org/wiki/Cookbook:Kare-Kare_(Oxtail_and_Vegetables_in_Peanut_Sauce)", "revision": 4629624, "extra": "Some vegetables swapped for bok choy; banana blossom left out; annatto replaced with paprika" }
   }
 ]

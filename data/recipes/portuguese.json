@@ -25,5 +25,31 @@
       "Bake for about 20 minutes until lightly browned. Top with olives, sliced egg and parsley."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá)", "url": "https://en.wikibooks.org/wiki/Cookbook:Salt_Cod_and_Potato_Casserole_(Bacalhau_%C3%A0_Gomes_de_S%C3%A1)", "revision": 4517424 }
+  },
+  {
+    "id": "portuguese-sweet-rolls-wb", "name": "Portuguese Sweet Rolls",
+    "description": "Soft, pillowy, slightly sweet lemon-scented dinner rolls. An easy first yeast-bread project.",
+    "cuisine": "Portuguese", "mealType": ["baking", "side"], "servings": 16, "prepMins": 30, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Tent with foil if they brown too fast. They should stay soft and golden.",
+    "tags": ["baking", "bread", "beginner"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "butter", "qty": 60, "unit": "g", "note": "soft" },
+      { "item": "milk", "qty": 180, "unit": "ml", "note": "warm" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "2 for the dough, 1 for glazing" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Stir the flour, salt, sugar, yeast and butter together.",
+      "Mix the milk, 2 eggs, lemon zest and vanilla, pour in and mix until the dough comes together, then knead until smooth and soft.",
+      "Cover and rise until doubled, about 1½ hours.",
+      "Divide into 16 balls and space them on a lined tray. Cover and rise again until puffy. Heat the oven to 180°C.",
+      "Brush with the remaining beaten egg and bake 18 to 20 minutes, until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Portuguese Sweet Rolls", "url": "https://en.wikibooks.org/wiki/Cookbook:Portuguese_Sweet_Rolls", "revision": 4658398, "extra": "Potato flour left out; ingredient amounts filled in, as the page's list was empty" }
   }
 ]

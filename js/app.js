@@ -7,6 +7,8 @@ import { formatQty, formatMins, escapeHtml as h } from './format.js';
 import { markTimers, startTimer, initTimers, anyRunning, formatDuration } from './timers.js';
 import { icon } from './icons.js';
 import { dishSvg } from './illustrate.js';
+import { nutritionFor } from './nutrition.js';
+import { chefArt } from './art.js';
 
 const DEFAULT_FILTERS = { meal: '', cuisine: '', maxTime: 0, difficulty: '', scale: '', diet: '', maxSpice: -1 };
 const CAT_EMOJI = {
@@ -159,6 +161,7 @@ function viewOf(hash) {
   if (hash.startsWith('recipe-')) return 'recipe';
   if (hash.startsWith('cook-')) return 'cook';
   if (hash.startsWith('collection-')) return 'collection';
+  if (hash === 'welcome') return 'welcome';
   if (hash === 'meals' || hash === 'recipes' || hash === 'credits' || hash === 'saved') return hash;
   return 'kitchen';
 }
@@ -172,6 +175,9 @@ function route() {
   state.hash = hash;
   if (!isDetail(view)) state.backTo = '#' + hash; // where the recipe's Back button returns to
   document.body.classList.toggle('cooking', view === 'cook');
+  document.body.classList.toggle('rd-mode', view === 'recipe');
+  document.body.classList.toggle('onboard', view === 'welcome');
+  document.body.dataset.view = view === 'collection' || view === 'credits' ? 'recipes' : view;
 
   const tab = view === 'collection' || view === 'credits' ? 'recipes'
     : isDetail(view) ? (/#(recipes|collection-)/.test(state.backTo) ? 'recipes' : state.backTo === '#saved' ? 'saved' : 'meals')
@@ -192,6 +198,7 @@ function route() {
     else if (view === 'collection') renderCollection(hash.slice('collection-'.length));
     else if (view === 'recipe') renderRecipe(hash.slice('recipe-'.length));
     else if (view === 'cook') renderCook(hash.slice('cook-'.length));
+    else if (view === 'welcome') renderWelcome();
     else renderPantry();
     window.scrollTo({ top: cameBack && state.scrollFor[hash] ? state.scrollFor[hash] : 0, behavior: 'instant' });
     document.body.classList.remove('hide-top');
@@ -284,19 +291,38 @@ function haveMeter(r, m) {
       <span class="meter-bar"><span style="width:${pct}%"></span></span><span class="meter-txt">${have}/${need}</span></span>`;
 }
 
+/** Rough calories etc. per serve (see js/nutrition.js), or null. */
+const nut = (r) => nutritionFor(r, state.data.nutrition);
+const kcalText = (r) => { const n = nut(r); return n ? `${n.kcal} kcal` : ''; };
+/** The little coloured chips under a card title: calories, time, difficulty. */
+function cardChips(r) {
+  const k = kcalText(r);
+  return `<span class="pchips">
+      ${k ? `<span class="pc pc-kcal">${icon('flame')} ${k}</span>` : ''}
+      <span class="pc pc-time">${icon('clock')} ${formatMins(totalMins(r))}</span>
+      <span class="pc pc-lvl lvl-${h(r.difficulty || 'easy')}">${h(cap(r.difficulty || 'easy'))}</span>
+    </span>`;
+}
+const dietTag = (r) => ((r.diet || []).includes('vegan') ? 'Vegan' : (r.diet || []).includes('vegetarian') ? 'Veg' : '');
+
 function pcard(r, m, { notes = false, meter = false } = {}) {
   let badge = '';
   if (m && m.missing.length === 0) badge = `<span class="badge ready">${icon('check')} Ready</span>`;
   else if (m && m.missing.length === 1) badge = '<span class="badge short">1 short</span>';
-  return `<a class="pcard" href="${recipeHref(r.id)}">
-      <span class="ptile" style="--tile:${tileVar(r.cuisine)}">
-        ${picture(r)}${badge}${heartBtn(r)}${timeChip(r)}
+  else if (dietTag(r)) badge = `<span class="badge tag">${icon('leaf')} ${dietTag(r)}</span>`;
+  else if (totalMins(r) <= 30) badge = `<span class="badge tag">${icon('bolt')} Quick</span>`;
+  else if ((r.tags || []).includes('comfort')) badge = `<span class="badge tag">${icon('flame')} Comfort</span>`;
+  else badge = `<span class="badge tag">${icon('serves')} Classic</span>`;
+  return `<a class="pcard" href="${recipeHref(r.id)}" style="--tile:${tileVar(r.cuisine)}">
+      <span class="ptile">
+        ${picture(r)}${badge}${heartBtn(r)}
         ${r.spice ? `<span class="heat" aria-label="${h(state.data.vocab.spiceRatings[r.spice])}">${icon('chilli').repeat(r.spice)}</span>` : ''}
       </span>
       <span class="pbody">
-        <span class="pkicker">${h(r.cuisine)}${r.difficulty ? ` <span class="dot">·</span> ${h(cap(r.difficulty))}` : ''}</span>
         <span class="ptitle">${h(r.name)}</span>
-        ${meter ? haveMeter(r, m) : `<span class="pmeta"><span>${icon('serves')} Serves ${r.servings}</span>${(r.diet || []).includes('vegan') ? '<span class="vtag">Vegan</span>' : (r.diet || []).includes('vegetarian') ? '<span class="vtag">Veg</span>' : ''}</span>`}
+        <span class="psub">${h(r.cuisine)} ${h(r.mealType[0] || '')}${r.description ? ` · ${h(r.description)}` : ''}</span>
+        ${cardChips(r)}
+        ${meter ? haveMeter(r, m) : ''}
         ${notes ? noteLines(m) : ''}
       </span>
     </a>`;
@@ -312,7 +338,7 @@ function ocard(r, m) {
         ${ready ? `<span class="badge ready">${icon('check')} Ready</span>` : ''}
         <span class="ocard-kicker">${h(r.cuisine)}</span>
         <span class="ocard-title">${h(r.name)}</span>
-        <span class="ocard-meta">${icon('clock')} ${formatMins(totalMins(r))} <span class="dot">·</span> ${h(cap(r.difficulty || 'easy'))}</span>
+        <span class="ocard-meta">${icon('clock')} ${formatMins(totalMins(r))}${kcalText(r) ? ` <span class="dot">·</span> ${kcalText(r)}` : ''}</span>
       </span>
     </a>`;
 }
@@ -362,7 +388,7 @@ function heroCarousel(list, kickers) {
         <span class="hero-kicker">${h(kickers[i] || kickers[kickers.length - 1])}</span>
         <span class="hero-title">${h(r.name)}</span>
         <span class="hero-desc">${h(r.description || '')}</span>
-        <span class="hero-meta"><span>${icon('clock')} ${formatMins(totalMins(r))}</span><span>${icon('serves')} Serves ${r.servings}</span><span>${h(r.cuisine)}</span></span>
+        <span class="hero-meta"><span>${icon('clock')} ${formatMins(totalMins(r))}</span>${kcalText(r) ? `<span>${icon('flame')} ${kcalText(r)}</span>` : ''}<span>${h(r.cuisine)}</span></span>
       </span>
     </a>`).join('');
   return `<section class="hero-carousel" aria-label="Featured recipes">
@@ -432,6 +458,34 @@ function collectionBanner(c, list, tone = 'tomato') {
 }
 
 // =====================================================================
+// WELCOME (first visit): three friendly slides, then into the kitchen
+// =====================================================================
+const WELCOME = [
+  { title: '<span class="hl-a">Cook</span> <span class="hl-b">smarter</span> <span class="hl-c">not</span> <span class="hl-d">harder</span>', text: () => `Quick and easy recipes from ${state.data.vocab.cuisines.length} cuisines, many ready in under 30 minutes.` },
+  { title: 'Raid <span class="hl-b">your</span> <span class="hl-a">fridge</span>', text: () => "Tell me what's in the fridge and I'll show you what you can cook right now, or what's one ingredient short." },
+  { title: 'Know <span class="hl-c">what</span> <span class="hl-d">you eat</span>', text: () => `Every one of the ${state.data.recipes.length} recipes shows calories, protein, fat and carbs per serve.` },
+];
+function renderWelcome() {
+  document.title = 'Welcome · Fridge Raid';
+  const i = Math.min(state.welcomeStep || 0, WELCOME.length - 1);
+  const s = WELCOME[i];
+  app.innerHTML = `
+    <section class="welcome" aria-label="Welcome">
+      <button type="button" class="welcome-skip" data-action="welcome-done">Skip</button>
+      <div class="welcome-art">${chefArt()}</div>
+      <div class="welcome-text" ${state.welcomeAnim ? 'data-anim="1"' : ''}>
+        <h1>${s.title}</h1>
+        <p>${h(s.text())}</p>
+      </div>
+      <footer class="welcome-foot">
+        <span class="welcome-dots" aria-hidden="true">${WELCOME.map((_, n) => `<span class="${n === i ? 'on' : ''}"></span>`).join('')}</span>
+        <button type="button" class="welcome-next" data-action="${i === WELCOME.length - 1 ? 'welcome-done' : 'welcome-next'}">${i === WELCOME.length - 1 ? "let's cook" : 'next'} <span aria-hidden="true">→</span></button>
+      </footer>
+    </section>`;
+  state.welcomeAnim = false;
+}
+
+// =====================================================================
 // MY KITCHEN SCREEN
 // =====================================================================
 function nameCardHtml() {
@@ -453,14 +507,11 @@ function renderPantry() {
   document.title = 'Fridge Raid';
   const m = mealMoment();
   const who = state.cook ? `, ${h(state.cook)}` : '';
-  const ask = m.meal === 'dinner' ? `What's for dinner tonight${who}?` : `${m.hello}${who}! What's in the fridge?`;
-  // banner photos: dishes you could cook right now (falls back to today's featured recipes)
-  const ready = matchRecipes(state.data.recipes, matchCtx(), state.filters).now.map((m) => m.recipe).filter(photoOf);
-  const bg = [...ready.slice(0, 3), ...featuredList(3)].filter((r, i, a) => a.indexOf(r) === i).slice(0, 3);
+  const ask = m.meal === 'dinner' ? `What's for <span class="hl-a">dinner</span> tonight${who}?` : `${m.hello}${who}! What's in the <span class="hl-c">fridge?</span>`;
   app.innerHTML = `
     <div class="narrow">
-      <section class="kitchen-hero">
-        <div class="kh-pics" aria-hidden="true">${bg.map((r) => `<span>${picture(r)}</span>`).join('')}</div>
+      <section class="kitchen-hero kh-art">
+        <div class="kh-illo" aria-hidden="true">${chefArt()}</div>
         <div class="kh-text">
           <span class="date-kicker">${h(new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' }))}</span>
           <h1>${ask}</h1>
@@ -908,6 +959,7 @@ function sortRecipes(list, statuses) {
   const by = {
     az: (a, b) => a.name.localeCompare(b.name),
     quick: (a, b) => totalMins(a) - totalMins(b) || a.name.localeCompare(b.name),
+    light: (a, b) => (nut(a)?.kcal ?? 9999) - (nut(b)?.kcal ?? 9999) || a.name.localeCompare(b.name),
     cuisine: (a, b) => a.cuisine.localeCompare(b.cuisine) || a.name.localeCompare(b.name),
     ready: (a, b) => statuses.get(a.id).missing.length - statuses.get(b.id).missing.length || a.name.localeCompare(b.name),
   }[state.rsort] || ((a, b) => a.name.localeCompare(b.name));
@@ -931,9 +983,10 @@ function renderRecipes() {
   app.innerHTML = `
     <div class="greeting page-head">
       <span class="date-kicker">${h(new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' }))}</span>
-      <h1>Recipes</h1>
+      <h1>Cook <span class="hl-a">smarter</span> <span class="hl-b">not</span> <span class="hl-c">harder</span></h1>
       <p>${recipes.length} recipes from ${cuisineCount} cuisines · <a href="#credits">Credits</a></p>
     </div>
+    ${mealBubbles()}
     <div class="search-wrap" style="margin-top:12px">
       <label class="sr-only" for="rq">Search recipes</label>
       <input id="rq" class="search-input" type="search" autocomplete="off" spellcheck="false"
@@ -953,12 +1006,35 @@ function renderRecipes() {
   renderRecipesBody();
 }
 
-function sortBar(count) {
-  return `<div class="toolbar">
-      <span class="result-count">${plural(count, 'recipe')}</span>
+/** Round photo buttons for each kind of meal along the top of Recipes (tap one to see just those). */
+const BUBBLES = [['', 'All'], ['breakfast', 'Breakfast'], ['lunch', 'Lunch'], ['dinner', 'Dinner'], ['dessert', 'Desserts'], ['baking', 'Baking'], ['snack', 'Snacks'], ['side', 'Sides'], ['drink', 'Drinks']];
+function mealBubbles() {
+  const { recipes } = state.data;
+  const day = Math.floor(Date.now() / 86400000);
+  return `<div class="bubbles" role="group" aria-label="Kind of meal">${BUBBLES.map(([m, label], i) => {
+    const pool = recipes.filter((r) => photoOf(r) && (!m || r.mealType[0] === m));
+    const pic = pool.length ? pool[(day + i * 7) % pool.length] : null;
+    const on = state.rtab === 'all' && state.rmeal === m;
+    return `<button type="button" class="bubble" data-action="rmeal" data-meal="${m}" aria-pressed="${on}">
+        <span class="bubble-img" style="--tile:var(--t${i % 8})">${pic ? picture(pic) : icon(MEAL_ICON[m] || 'bowl')}</span>
+        <span class="bubble-name">${label}</span>
+      </button>`;
+  }).join('')}</div>`;
+}
+
+const MEAL_PLURAL = { breakfast: 'breakfasts', lunch: 'lunches', dinner: 'dinners', dessert: 'desserts', baking: 'bakes', snack: 'snacks', side: 'sides', drink: 'drinks' };
+function sortBar(count, noun = 'recipes') {
+  return `<div class="count-head">
+      <h2><b>${count}</b> ${count === 1 ? noun.replace(/(ches|s)$/, (s) => (s === 'ches' ? 'ch' : '')) : noun}</h2>
+      <span class="layout-btns" role="group" aria-label="Layout">
+        <button type="button" data-action="layout" data-layout="grid" aria-pressed="${state.layout === 'grid'}" aria-label="Grid">${icon('grid')}</button>
+        <button type="button" data-action="layout" data-layout="list" aria-pressed="${state.layout !== 'grid'}" aria-label="Big cards">${icon('list')}</button>
+      </span>
+    </div>
+    <div class="toolbar">
       <label class="sr-only" for="rsort">Sort recipes</label>
       <select id="rsort" class="sort-select" data-rsort>
-        ${[['ready', 'Ready to cook first'], ['az', 'A to Z'], ['quick', 'Quickest first'], ['cuisine', 'By cuisine']]
+        ${[['ready', 'Ready to cook first'], ['az', 'A to Z'], ['quick', 'Quickest first'], ['light', 'Fewest calories'], ['cuisine', 'By cuisine']]
           .map(([v, t]) => `<option value="${v}" ${state.rsort === v ? 'selected' : ''}>${t}</option>`).join('')}
       </select>
     </div>`;
@@ -1015,11 +1091,8 @@ function renderRecipesBody() {
 
   // Every recipe
   const list = sortRecipes(state.rmeal ? recipes.filter((r) => r.mealType.includes(state.rmeal)) : recipes, statuses);
-  const chips = [['', 'All'], ...vocab.mealTypes.map((m) => [m, `${icon(MEAL_ICON[m] || 'bowl')} ${cap(m)}`])]
-    .map(([v, t]) => `<button class="chip ${state.rmeal === v ? 'chip-on' : ''}" data-action="rmeal" data-meal="${v}" aria-pressed="${state.rmeal === v}">${t}</button>`).join('');
   body.innerHTML = `
-    <div class="chip-scroll" role="group" aria-label="Meal type" style="margin-top:12px">${chips}</div>
-    ${sortBar(list.length)}
+    ${sortBar(list.length, state.rmeal ? MEAL_PLURAL[state.rmeal] : 'recipes')}
     <div class="pgrid">${list.map((r) => pcard(r, statuses.get(r.id))).join('')}</div>`;
 }
 
@@ -1195,60 +1268,113 @@ function renderRecipe(id) {
       <p>${m.missing.length ? `${icon('cart')} Still need: ${m.missing.map((x) => h(name(x.item))).join(', ')}` : `${icon('check')} ${m.swaps.length ? `With ${plural(m.swaps.length, 'easy swap')}. ` : ''}Let's cook!`}</p>
     </div>`;
   app.innerHTML = `
-    <article class="recipe site-recipe mag-recipe">
-      <figure class="r-hero">
+    <article class="rd" data-rid="${h(r.id)}">
+      <figure class="rd-hero">
         ${picture(r, { hero: true })}
-        <button class="float-btn back" data-action="back" aria-label="Back">${icon('back')}</button>
-        ${heartBtn(r, 'float')}
+        <button class="rd-float left" data-action="back" aria-label="Back">${icon('back')}</button>
+        ${heartBtn(r, 'rd-float right')}
       </figure>
-      <div class="r-sheet">
-        <nav class="crumbs" aria-label="Breadcrumb">
-          <a href="#recipes">Recipes</a><span aria-hidden="true">/</span>
-          <a href="#collection-cuisine-${slug(r.cuisine)}">${h(r.cuisine)}</a>
-        </nav>
-        <header class="r-head">
-          <h1>${h(r.name)}</h1>
-          <p class="desc">${h(r.description || '')}</p>
-          ${(r.diet || []).length ? `<div class="tagline">${(r.diet || []).map((d) => `<span class="diet">${icon('leaf')} ${h(cap(d))}</span>`).join('')}</div>` : ''}
+      <div class="rd-body">
+        <header class="rd-head">
+          <h1>${h(r.name)}${kcalText(r) ? `<span class="rd-kcal">, ${kcalText(r)}</span>` : ''}</h1>
+          <p class="rd-byline"><a href="#collection-cuisine-${slug(r.cuisine)}">${h(r.cuisine)}</a> • ${r.source ? h(r.source.site || 'Wikibooks Cookbook') : 'Fridge Raid kitchen'}</p>
         </header>
-        <div class="stat-tiles">
-          <div>${icon('clock')}<b>${formatMins(totalMins(r))}</b><span>Total time</span></div>
-          <div>${icon('serves')}<b>${serves}</b><span>Serves</span></div>
-          <div>${icon('chef')}<b>${cap(r.difficulty)}</b><span>Level</span></div>
-          <div>${icon(r.spice ? 'chilli' : 'pot')}<b>${r.spice ? h(vocab.spiceRatings[r.spice]) : formatMins(r.cookMins)}</b><span>${r.spice ? 'Heat' : 'Cooking'}</span></div>
+        <div class="rd-stats">
+          <div><span>Total time</span><b>${formatMins(totalMins(r))}</b></div>
+          <div><span>Cook time</span><b>${formatMins(r.cookMins)}</b></div>
+          <div><span>Serves</span><b>${serves}</b></div>
         </div>
-        <p class="time-split">${icon('clock')} Prep ${formatMins(r.prepMins)} <span class="dot">·</span> Cook ${formatMins(r.cookMins)}</p>
+        <div class="rd-actions r-actions">
+          <a class="rd-btn" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')}<span>Cook</span></a>
+          <button type="button" class="rd-btn heart ${isSaved(r.id) ? 'on' : ''}" data-action="save" data-id="${h(r.id)}" aria-pressed="${isSaved(r.id)}" aria-label="${isSaved(r.id) ? 'Remove from saved' : 'Save recipe'}">${icon('bookmark')}<span>Save</span></button>
+          <button type="button" class="rd-btn" data-action="share">${icon('share')}<span>Share</span></button>
+        </div>
+        ${nutritionCard(r, serves)}
+        ${r.description ? `<p class="rd-desc">${h(r.description)}</p>` : ''}
+        <div class="rd-tags">
+          <span>${icon('chef')} ${h(cap(r.difficulty || 'easy'))}</span>
+          <span>${icon('clock')} Prep ${formatMins(r.prepMins)}</span>
+          ${r.spice ? `<span>${icon('chilli')} ${h(vocab.spiceRatings[r.spice])}</span>` : ''}
+          ${(r.diet || []).map((d) => `<span>${icon('leaf')} ${h(cap(d))}</span>`).join('')}
+        </div>
         ${matchBar}
-        <div class="r-actions">
-          <a class="btn btn-primary start-cook" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Start cooking</a>
-          <a class="btn btn-ghost" href="#method-${encodeURIComponent(r.id)}" data-action="jump-method">Jump to method</a>
+        <div class="recipe-layout">
+          <section class="rd-card r-ingredients">
+            <h2>Ingredients</h2>
+            ${scaler}
+            ${spiceControl}
+            <p class="hint" style="margin:4px 0 6px">Tick ingredients off as you get them out.
+              ${tickCount ? `<button class="link-btn" data-action="untick" style="min-height:auto">Untick all</button>` : ''}</p>
+            <ul class="ing-list">${ingredientLines(r, info)}</ul>
+          </section>
+          <section class="rd-card r-method" id="method">
+            <h2>Method</h2>
+            ${scale !== 1 ? `<p class="hint" style="margin-top:0">Amounts written in the steps are for the original ${r.servings} serves. Use the ingredient list for your ${serves}.</p>` : ''}
+            <ol class="steps">${r.steps.map((s, i) => `<li><span class="step-n" aria-hidden="true">${i + 1}</span><div><h3>Step ${i + 1}</h3><span>${stepHtml(r, s, i)}</span></div></li>`).join('')}</ol>
+            ${r.tip ? `<aside class="tip"><b>${icon('sparkle')} Recipe tip</b>${h(r.tip)}</aside>` : ''}
+          </section>
         </div>
         ${photoCredit(r)}
+        ${sourceCredit(r)}
+        ${related.length ? `<section class="row-sec related"><div class="row-head"><div><span class="row-kicker">More like this</span><h2>You might also like</h2></div></div><div class="hscroll tall">${related.map((x) => ocard(x, statuses.get(x.id))).join('')}</div></section>` : ''}
       </div>
-      <div class="recipe-layout">
-        <aside class="r-ingredients">
-          <h2>Ingredients</h2>
-          ${scaler}
-          ${spiceControl}
-          <p class="hint" style="margin:4px 0 6px">Tick ingredients off as you get them out.
-            ${tickCount ? `<button class="link-btn" data-action="untick" style="min-height:auto">Untick all</button>` : ''}</p>
-          <ul class="ing-list">${ingredientLines(r, info)}</ul>
-        </aside>
-        <section class="r-method" id="method">
-          <h2>Method</h2>
-          ${scale !== 1 ? `<p class="hint" style="margin-top:0">Amounts written in the steps are for the original ${r.servings} serves. Use the ingredient list for your ${serves}.</p>` : ''}
-          <ol class="steps">${r.steps.map((s, i) => `<li><span class="step-n" aria-hidden="true">${i + 1}</span><div><h3>Step ${i + 1}</h3><span>${stepHtml(r, s, i)}</span></div></li>`).join('')}</ol>
-          ${r.tip ? `<aside class="tip"><b>${icon('sparkle')} Recipe tip</b>${h(r.tip)}</aside>` : ''}
-        </section>
-      </div>
-      ${sourceCredit(r)}
-      ${related.length ? `<section class="row-sec related"><div class="row-head"><div><span class="row-kicker">More like this</span><h2>You might also like</h2></div></div><div class="hscroll tall">${related.map((x) => ocard(x, statuses.get(x.id))).join('')}</div></section>` : ''}
       <div class="sticky-cta">
-        <div><b>${h(r.name)}</b><span>${formatMins(totalMins(r))} · Serves ${serves}</span></div>
-        <a class="btn btn-primary" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Start cooking</a>
+        <div><b>${h(r.name)}</b><span>${formatMins(totalMins(r))}${kcalText(r) ? ` · ${kcalText(r)}` : ''}</span></div>
+        <a class="btn btn-primary" href="#cook-${encodeURIComponent(r.id)}">${icon('chef')} Cook</a>
       </div>
     </article>`;
   afterRender();
+  tintRecipe(r);
+}
+
+/** The "520 kcal" card with protein / fat / carbs boxes (per serve, rough estimate). */
+function nutritionCard(r) {
+  const n = nut(r);
+  if (!n) return '';
+  return `<section class="rd-nutri" aria-label="Nutrition per serve">
+      <div class="rd-nutri-top"><b>${n.kcal}<small> kcal</small></b><span>per serve · estimate</span></div>
+      <div class="rd-nutri-boxes">
+        <div><span>protein</span><b>${n.protein} g</b></div>
+        <div><span>fat</span><b>${n.fat} g</b></div>
+        <div><span>carbs</span><b>${n.carbs} g</b></div>
+      </div>
+    </section>`;
+}
+
+/** Colour the recipe page from its photo (like a magazine app): a deep tint of the dish's main colour. */
+const tintCache = new Map();
+function tintRecipe(r) {
+  const el = app.querySelector('.rd');
+  if (!el) return;
+  const apply = (c) => { if (c) { el.style.setProperty('--rd-h', c.h); el.style.setProperty('--rd-s', c.s + '%'); document.body.style.setProperty('--rd-h', c.h); document.body.style.setProperty('--rd-s', c.s + '%'); } };
+  if (tintCache.has(r.id)) return apply(tintCache.get(r.id));
+  const img = el.querySelector('.rd-hero img.photo');
+  if (!img) return apply({ h: 28, s: 30 });
+  const read = () => {
+    try {
+      const c = document.createElement('canvas');
+      c.width = c.height = 24;
+      const g = c.getContext('2d', { willReadFrequently: true });
+      g.drawImage(img, 0, 0, 24, 24);
+      const d = g.getImageData(0, 0, 24, 24).data;
+      let x = 0, y = 0, wsum = 0;
+      for (let i = 0; i < d.length; i += 4) {
+        const R = d[i] / 255, G = d[i + 1] / 255, B = d[i + 2] / 255;
+        const max = Math.max(R, G, B), min = Math.min(R, G, B), l = (max + min) / 2, ch = max - min;
+        if (ch < 0.08 || l < 0.1 || l > 0.92) continue; // skip greys, shadows and highlights
+        let hue = max === R ? ((G - B) / ch) % 6 : max === G ? (B - R) / ch + 2 : (R - G) / ch + 4;
+        hue *= 60;
+        const w = ch; // vivid pixels count more
+        x += Math.cos(hue * Math.PI / 180) * w; y += Math.sin(hue * Math.PI / 180) * w; wsum += w;
+      }
+      const hue = wsum ? Math.round(((Math.atan2(y, x) * 180 / Math.PI) + 360) % 360) : 28;
+      const sat = wsum ? Math.round(Math.min(45, 18 + (Math.hypot(x, y) / wsum) * 40)) : 20;
+      const col = { h: hue, s: sat };
+      tintCache.set(r.id, col);
+      apply(col);
+    } catch (e) { apply({ h: 28, s: 30 }); }
+  };
+  if (img.complete && img.naturalWidth) read(); else img.addEventListener('load', read, { once: true });
 }
 
 // ---------- credits (required by the recipe and photo licences) ----------
@@ -1557,10 +1683,15 @@ app.addEventListener('click', (e) => {
       state.rtab = btn.dataset.tab;
       persist();
       document.querySelectorAll('[data-action="rtab"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === state.rtab)));
+      document.querySelectorAll('[data-action="rmeal"]').forEach((b) => b.setAttribute('aria-pressed', String(state.rtab === 'all' && b.dataset.meal === state.rmeal)));
       renderRecipesBody(); fadeIn("rbody");
       break;
     case 'rmeal':
       state.rmeal = btn.dataset.meal;
+      state.rtab = 'all';
+      persist();
+      document.querySelectorAll('[data-action="rmeal"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.meal === state.rmeal)));
+      document.querySelectorAll('[data-action="rtab"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === state.rtab)));
       renderRecipesBody(); fadeIn("rbody");
       break;
     case 'spice':
@@ -1591,6 +1722,31 @@ app.addEventListener('click', (e) => {
         if (!on && card && !reduceMotion()) { card.classList.add('leaving'); setTimeout(() => { renderSaved(); afterRender(); }, 240); }
         else { renderSaved(); afterRender(); }
       }
+      break;
+    }
+    case 'welcome-next':
+      state.welcomeStep = (state.welcomeStep || 0) + 1;
+      state.welcomeAnim = true;
+      buzz(6);
+      renderWelcome();
+      break;
+    case 'welcome-done':
+      save('welcomed', true);
+      state.welcomeStep = 0;
+      location.hash = '#kitchen';
+      break;
+    case 'layout':
+      state.layout = btn.dataset.layout;
+      save('layout', state.layout);
+      document.body.classList.toggle('layout-grid', state.layout === 'grid');
+      document.querySelectorAll('[data-action="layout"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.layout === state.layout)));
+      buzz(6);
+      break;
+    case 'share': {
+      const r = state.data.recipeById.get(state.currentRecipe);
+      const url = location.href;
+      if (navigator.share) navigator.share({ title: r.name, text: `${r.name}, a recipe from Fridge Raid`, url }).catch(() => {});
+      else navigator.clipboard?.writeText(url).then(() => toast('Link copied'), () => toast("Couldn't copy the link"));
       break;
     }
     case 'back':
@@ -1670,7 +1826,7 @@ async function init() {
   state.askedName = !!load('askedName', false);
   const rv = load('recipesView', {});
   if (rv && ['collections', 'all'].includes(rv.rtab)) state.rtab = rv.rtab;
-  if (rv && ['ready', 'az', 'quick', 'cuisine'].includes(rv.rsort)) state.rsort = rv.rsort;
+  if (rv && ['ready', 'az', 'quick', 'light', 'cuisine'].includes(rv.rsort)) state.rsort = rv.rsort;
   // old-style links (#/meals) from the first version still work
   if (location.hash.startsWith('#/')) {
     const [, v, p] = location.hash.split('/');
@@ -1691,6 +1847,10 @@ async function init() {
     else if (e.key === 'ArrowLeft') cookMove(-1);
     else if (e.key === 'Escape') location.hash = recipeHref(state.cookRecipe);
   });
+  state.layout = load('layout', 'list') === 'grid' ? 'grid' : 'list';
+  document.body.classList.toggle('layout-grid', state.layout === 'grid');
+  // first visit: say hello before showing the kitchen
+  if (!load('welcomed', false) && !location.hash.slice(1)) history.replaceState(null, '', '#welcome');
   registerOffline();
   document.fonts?.ready.then(() => moveNavInk()); // fonts can shift the tab widths slightly
   renderKitchenOf();

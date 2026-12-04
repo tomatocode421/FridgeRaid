@@ -795,5 +795,248 @@
       "Ladle the soup into bowls and top with salsa and sour cream."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Black Bean Soup with Tomato-Tomatillo Salsa", "url": "https://en.wikibooks.org/wiki/Cookbook:Black_Bean_Soup_with_Tomato-Tomatillo_Salsa", "revision": 4518352, "extra": "Tomatillos and epazote left out; tinned beans offered" }
+  },
+  {
+    "id": "beef-bean-burritos-wb", "name": "Beef, Bean and Rice Burritos",
+    "description": "Big flour tortillas wrapped tight around spiced beef, smashed beans, rice, cheese and salsa, plus the fold that stops them falling apart.",
+    "cuisine": "Mexican", "mealType": ["dinner", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🌯",
+    "tip": "Make a small diagonal tuck before the final roll. It locks the bottom flap in so nothing escapes.",
+    "tags": ["family", "freezer-friendly", "kid-friendly"], "diet": [],
+    "ingredients": [
+      { "item": "tortillas", "qty": 4, "unit": "whole", "note": "large" },
+      { "item": "white-rice", "qty": 1, "unit": "cup" },
+      { "item": "beef-mince", "qty": 400, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "ground-cumin", "qty": 2, "unit": "tsp" },
+      { "item": "smoked-paprika", "qty": 1, "unit": "tsp" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "canned-black-beans", "qty": 1, "unit": "can", "note": "drained" },
+      { "item": "tasty-cheese", "qty": 1, "unit": "cup", "note": "grated" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "lettuce", "qty": 1, "unit": "handful", "note": "shredded" },
+      { "item": "sour-cream", "qty": 4, "unit": "tbsp", "optional": true },
+      { "item": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Rinse the rice until the water runs clear, then simmer with 2 cups water, covered, on the lowest heat for 15 minutes. Rest, lid on, for 5 minutes.",
+      "Brown the beef and onion in the oil, breaking up the mince. Drain any excess fat, then stir in the spices and a pinch of salt.",
+      "Warm the beans with a splash of water and roughly mash them.",
+      "Warm the tortillas in a dry pan or wrapped in foil in the oven.",
+      "Lay a tortilla flat and pile beans, rice, beef, cheese, tomato, lettuce and sour cream in the middle, leaving a wide border.",
+      "Fold the bottom flap up, fold one side over the filling and tuck it under, make a small diagonal fold to lock it, then roll up. Repeat and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Burrito", "url": "https://en.wikibooks.org/wiki/Cookbook:Burrito", "revision": 4642284, "extra": "One filling combination chosen and amounts filled in; tinned beans used in place of dried" }
+  },
+  {
+    "id": "bean-chalupas-wb", "name": "Crispy Bean Chalupas",
+    "description": "Flat, crunchy fried tortillas spread with refried beans, grilled with cheese and onion, then piled with lettuce and tomato.",
+    "cuisine": "Mexican", "mealType": ["lunch", "dinner", "snack"], "servings": 6, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🌮",
+    "tip": "Test the oil with a scrap of tortilla first. It should bubble hard straight away, or the shells go soggy.",
+    "tags": ["quick", "kid-friendly", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 250, "unit": "ml", "note": "for shallow-frying" },
+      { "item": "tortillas", "qty": 12, "unit": "whole", "note": "corn tortillas" },
+      { "item": "canned-kidney-beans", "qty": 3, "unit": "can", "note": "mashed as refried beans" },
+      { "item": "feta", "qty": 225, "unit": "g", "note": "crumbled (or queso fresco or tasty cheese)" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "finely chopped" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "large, chopped" },
+      { "item": "lettuce", "qty": 3, "unit": "cup", "note": "shredded" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Mash the beans with a splash of water, the cumin and salt in a pan over low heat until thick and spreadable.",
+      "Heat 1 cm of oil in a small frying pan. Fry each tortilla flat on both sides until very crisp, then drain on paper towel.",
+      "Spread each with a thin layer of beans, top with cheese and a spoonful of onion.",
+      "Grill on a tray until the cheese melts and bubbles. Watch closely: they burn fast.",
+      "Top with lettuce and tomato and serve straight away."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chalupa", "url": "https://en.wikibooks.org/wiki/Cookbook:Chalupa", "revision": 4518118, "extra": "Refried beans made from tinned beans; queso fresco can be swapped for feta. Corn tortillas are gluten-free; flour ones are not" }
+  },
+  {
+    "id": "chilaquiles-wb", "name": "Chilaquiles with Egg",
+    "description": "Mexico's favourite breakfast: crisp-fried tortilla pieces scrambled with egg and tossed in a smoky chilli-tomato salsa, topped with cheese.",
+    "cuisine": "Mexican", "mealType": ["breakfast", "lunch"], "servings": 2, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 2, "emoji": "🍳",
+    "tip": "Day-old tortillas fry crisper. Make extra salsa: it keeps a week in the fridge.",
+    "tags": ["brunch", "leftovers"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "in place of tomatillos" },
+      { "item": "lime", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp", "note": "or 4 dried árbol chillies, toasted" },
+      { "item": "garlic", "qty": 1, "unit": "clove" },
+      { "item": "water", "qty": 125, "unit": "ml" },
+      { "item": "vegetable-oil", "qty": 250, "unit": "ml", "note": "for frying" },
+      { "item": "tortillas", "qty": 4, "unit": "whole", "note": "corn, day-old, cut into squares" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "brown-onion", "qty": 0.25, "unit": "whole", "note": "diced" },
+      { "item": "feta", "qty": 50, "unit": "g", "note": "crumbled" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Char the tomatoes and garlic in a dry heavy pan until blistered all over, about 15 minutes, toasting the chilli for the last few seconds.",
+      "Blend with the water, lime juice, salt and pepper until very smooth.",
+      "Heat the oil in a frying pan and fry the tortilla pieces until chestnut brown. Pour off most of the oil.",
+      "Crack in the eggs and scramble them through the tortillas. Season and tip onto a plate.",
+      "Fry the onion in a little oil until soft, add about 1 cup of the salsa and simmer for a minute or two, thinning with water if needed.",
+      "Return the tortilla and egg, toss for a minute to soak up the sauce, and serve topped with cheese."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chilaquiles", "url": "https://en.wikibooks.org/wiki/Cookbook:Chilaquiles", "revision": 4511728, "extra": "Tomatillos replaced with tomato and lime, árbol chillies with chilli flakes" }
+  },
+  {
+    "id": "chicken-nachos-green-sauce-wb", "name": "Roast Chicken Nachos with Green Chilli Cheese Sauce",
+    "description": "A big tray of corn chips layered with shredded roast chicken and a tangy green chilli cheese sauce, topped with fresh tomato salsa.",
+    "cuisine": "Mexican", "mealType": ["dinner", "snack"], "servings": 6, "prepMins": 25, "cookMins": 25, "difficulty": "easy", "spice": 2, "emoji": "🧀",
+    "tip": "A barbecue chicken from the shops makes this a 30-minute meal.",
+    "tags": ["party", "sharing", "family"], "diet": [],
+    "ingredients": [
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "in place of tomatillos" },
+      { "item": "green-chilli", "qty": 3, "unit": "whole", "note": "2 for the sauce, 1 for the salsa" },
+      { "item": "brown-onion", "qty": 0.5, "unit": "whole", "note": "quartered" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "coriander", "qty": 1, "unit": "bunch", "note": "divided" },
+      { "item": "lime", "qty": 3, "unit": "whole", "note": "juiced, divided" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "plain-flour", "qty": 60, "unit": "ml" },
+      { "item": "chicken-stock", "qty": 500, "unit": "ml" },
+      { "item": "tasty-cheese", "qty": 4, "unit": "cup", "note": "grated (Monterey Jack if you can)" },
+      { "item": "corn-chips", "qty": 450, "unit": "g" },
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "roasted, meat shredded" },
+      { "item": "cherry-tomatoes", "qty": 250, "unit": "g", "note": "halved" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "sour-cream", "qty": 0.5, "unit": "cup", "optional": true },
+      { "item": "avocado", "qty": 1, "unit": "whole", "note": "mashed, to serve", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the capsicum, 2 chillies, onion and garlic in water for 10 to 15 minutes until soft. Drain and blend with a handful of coriander, 1 lime's juice, cumin and a splash of water to a coarse green salsa. Season.",
+      "Melt the butter, stir in the flour for a minute, then whisk in the stock and simmer until thick. Stir in the cheese until melted, then the green salsa.",
+      "Mix the tomatoes, spring onion, remaining chilli and coriander and the rest of the lime juice for a quick salsa. Season.",
+      "Heat the oven to 200°C. Layer chips, chicken and cheese sauce on a big tray and bake for 10 minutes until hot.",
+      "Top with the fresh salsa, sour cream and avocado."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Roasted Chicken Nachos With Green Chili-Cheese Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Roasted_Chicken_Nachos_With_Green_Chili-Cheese_Sauce", "revision": 4515039, "extra": "Tomatillos replaced with green capsicum and lime; jalapeños with green chillies; finished in the oven" }
+  },
+  {
+    "id": "steak-enchiladas-wb", "name": "Chipotle Steak Enchiladas with Cheese Sauce",
+    "description": "Smoky chipotle-lime marinated steak rolled in corn tortillas, baked under a creamy cheese sauce and a tangy green chilli sauce.",
+    "cuisine": "Mexican", "mealType": ["dinner"], "servings": 6, "prepMins": 30, "cookMins": 30, "difficulty": "medium", "spice": 2, "emoji": "🌯",
+    "tip": "Slice the steak as thinly as possible across the grain for tender bites.",
+    "tags": ["family", "make-ahead", "bbq"], "diet": [],
+    "ingredients": [
+      { "item": "beef-rump", "qty": 800, "unit": "g", "note": "or skirt steak" },
+      { "item": "olive-oil", "qty": 60, "unit": "ml" },
+      { "item": "lime", "qty": 3, "unit": "whole", "note": "juiced" },
+      { "item": "smoked-paprika", "qty": 2, "unit": "tsp", "note": "plus 1 tsp chilli powder, in place of chipotles in adobo" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.5, "unit": "tsp" },
+      { "item": "green-chilli", "qty": 4, "unit": "whole", "note": "minced" },
+      { "item": "malt-vinegar", "qty": 60, "unit": "ml" },
+      { "item": "tortillas", "qty": 12, "unit": "whole", "note": "corn" },
+      { "item": "butter", "qty": 40, "unit": "g" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "milk", "qty": 500, "unit": "ml" },
+      { "item": "tasty-cheese", "qty": 150, "unit": "g", "note": "grated (Monterey Jack if you can)" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Blend the oil, lime juice, smoked paprika, chilli powder, cumin, salt and pepper. Marinate the steak for at least 1 hour.",
+      "Grill or sear the steak very hot, about 2 minutes a side for medium-rare. Rest under foil, then slice thinly.",
+      "Blend the green chillies with the vinegar, then simmer until reduced by a third.",
+      "Melt the butter, whisk in the flour, then the milk, and simmer until thick. Stir in the cheese until smooth.",
+      "Heat the oven to 180°C. Warm the tortillas, fill with steak and a little cheese sauce, roll and pack into a baking dish.",
+      "Pour over the rest of the cheese sauce, drizzle with the green chilli sauce and bake 15 to 20 minutes until bubbling."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Steak Enchiladas", "url": "https://en.wikibooks.org/wiki/Cookbook:Steak_Enchiladas", "revision": 4517671, "extra": "Quantities reduced; chipotles in adobo replaced with smoked paprika and chilli; serranos with green chillies; milk added to the cheese sauce" }
+  },
+  {
+    "id": "tres-leches-cake-wb", "name": "Tres Leches Cake (Three-Milk Cake)",
+    "description": "A light vanilla sponge soaked overnight in condensed milk, evaporated milk and cream, then topped with whipped cream.",
+    "cuisine": "Mexican", "mealType": ["dessert"], "servings": 12, "prepMins": 25, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Poke lots of holes all over the warm cake so the milks soak right through.",
+    "tags": ["make-ahead", "celebration", "crowd"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 5, "unit": "whole", "note": "separated" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup" },
+      { "item": "milk", "qty": 80, "unit": "ml" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "sweetened-condensed-milk", "qty": 1, "unit": "can" },
+      { "item": "evaporated-milk", "qty": 1, "unit": "can" },
+      { "item": "thickened-cream", "qty": 550, "unit": "ml", "note": "250 ml for soaking, 300 ml whipped for the top" },
+      { "item": "icing-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "pinch", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 175°C and grease a 23 × 33 cm baking dish. Mix the flour and baking powder.",
+      "Beat the yolks with ¾ cup sugar until pale, then stir in the milk, vanilla and flour.",
+      "Whip the whites to soft peaks, add the rest of the sugar and beat to stiff peaks. Fold into the batter.",
+      "Bake 25 to 30 minutes until golden and springy. Poke holes all over.",
+      "Mix the condensed milk, evaporated milk and 250 ml cream and pour slowly over the warm cake. Cover and chill overnight.",
+      "Whip the remaining cream with the icing sugar, spread over and dust with cinnamon."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Tres Leches Cake II", "url": "https://en.wikibooks.org/wiki/Cookbook:Tres_Leches_Cake_II", "revision": 4516966, "extra": "Packet cake mix replaced with a scratch sponge and whipped topping with whipped cream" }
+  },
+  {
+    "id": "mexican-red-rice-wb", "name": "Mexican Red Rice Pilaf",
+    "description": "Toasted rice simmered in a tomato and oregano broth with whole chillies. A bold side for tacos and grilled meats.",
+    "cuisine": "Mexican", "mealType": ["side"], "servings": 6, "prepMins": 10, "cookMins": 35, "difficulty": "easy", "spice": 1, "emoji": "🍚",
+    "tip": "Toast the rice in butter until golden before adding the liquid. It keeps the grains separate.",
+    "tags": ["side", "family"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "rinsed and dried" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "tomato-paste", "qty": 0.75, "unit": "cup" },
+      { "item": "chicken-stock", "qty": 3.25, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "juiced (in place of tequila)" },
+      { "item": "bay-leaves", "qty": 3, "unit": "whole" },
+      { "item": "red-chilli", "qty": 2, "unit": "whole", "note": "whole, pricked" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Melt the butter in a large pot and cook the rice, stirring, until golden.",
+      "Mix the stock, tomato paste, lime juice, oregano, salt and pepper and pour over the rice. Bring to the boil.",
+      "Add the bay leaves and chillies.",
+      "Cover and cook on low, stirring once or twice, for about 25 minutes until tender.",
+      "Remove the bay leaves and chillies and serve warm."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mexican Rice Pilaf", "url": "https://en.wikibooks.org/wiki/Cookbook:Mexican_Rice_Pilaf", "revision": 4512966, "extra": "Tequila replaced with extra stock and lime; habaneros with red chillies" }
+  },
+  {
+    "id": "new-mexico-pork-tamales-wb", "name": "New Mexico Pork and Chicken Tamales",
+    "description": "Spiced masa dough wrapped around a chilli pork and chicken filling in corn husks, then steamed until tender.",
+    "cuisine": "Mexican", "mealType": ["dinner", "lunch"], "servings": 12, "prepMins": 120, "cookMins": 90, "difficulty": "hard", "spice": 2, "emoji": "🫔",
+    "tip": "A tamale-making afternoon is best as a group activity. They freeze beautifully.",
+    "tags": ["weekend-project", "freezer-friendly", "christmas"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "pork-shoulder", "qty": 1, "unit": "cup", "note": "cooked and shredded" },
+      { "item": "chicken-breast", "qty": 1, "unit": "cup", "note": "cooked and shredded" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "chilli-powder", "qty": 4, "unit": "tbsp", "note": "1 for the filling, 3 for the masa" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "ground-cumin", "qty": 5, "unit": "tsp", "note": "2 for the filling, 3 for the masa" },
+      { "item": "corn-husks", "qty": 50, "unit": "whole", "note": "dried, soaked 2 hours" },
+      { "item": "masa-harina", "qty": 900, "unit": "g" },
+      { "item": "paprika", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tbsp" },
+      { "item": "coconut-oil", "qty": 1.5, "unit": "cup", "note": "or lard, soft" },
+      { "item": "chicken-stock", "qty": 2, "unit": "l", "note": "warm" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Simmer the shredded meats with the tomatoes, oil, 1 tbsp chilli powder, half the garlic and 2 tsp cumin until thick. Cool.",
+      "Soak the corn husks in warm water for at least 2 hours.",
+      "Mix the masa harina with the paprika, remaining chilli, cumin, garlic and salt. Rub in the fat until like tiny peas, then beat in the stock a cup at a time until it's like soft peanut butter.",
+      "Spread 2 tbsp masa over the wide end of a drained husk, add a spoonful of filling down the middle, fold the sides over, then fold up the narrow end.",
+      "Stand the tamales upright, open end up, in a steamer basket. Cover with damp husks and steam for about 1½ hours, until the masa pulls away from the husk.",
+      "Rest 10 minutes before unwrapping."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "New Mexico Pork Tamales", "url": "https://en.wikibooks.org/wiki/Cookbook:New_Mexico_Pork_Tamales", "revision": 4511987, "extra": "Tinned chilli con carne replaced with tomatoes and spices; shortening with coconut oil or lard; garlic powder with fresh garlic" }
   }
 ]

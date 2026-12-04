@@ -702,5 +702,147 @@
       "Add the bean sprouts, soy, salt, sugar and pepper and toss briefly. Serve topped with fried onion."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Stir Fried Seafood with Noodles", "url": "https://en.wikibooks.org/wiki/Cookbook:Stir_Fried_Seafood_with_Noodles", "revision": 4525512, "extra": "Salt and sugar reduced; fishballs optional" }
+  },
+  {
+    "id": "plain-baozi-wb", "name": "Fluffy Steamed Buns (Baozi)",
+    "description": "Soft, pillowy Chinese steamed buns, perfect plain for breakfast or alongside braised meats.",
+    "cuisine": "Chinese", "mealType": ["breakfast", "side", "baking"], "servings": 12, "prepMins": 30, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "A second slow rise in the fridge gives a finer, more tender crumb.",
+    "tags": ["baking", "make-ahead", "freezer-friendly"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "dried-yeast", "qty": 2, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "water", "qty": 300, "unit": "ml", "note": "warm" },
+      { "item": "plain-flour", "qty": 500, "unit": "g" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tsp" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Stir the yeast and 1 tbsp sugar into 1 cup of the warm water and leave for 15 minutes until frothy.",
+      "Mix the flour, salt and remaining sugar, then pour in the yeast mixture and enough of the remaining water to make a ragged dough.",
+      "Knead for 5 to 10 minutes until smooth and springy. Roll in a sesame-oiled bowl, cover and leave to double, 1 to 1½ hours.",
+      "Punch down, flatten into a disc, sprinkle with the baking powder and knead again until smooth.",
+      "Divide into 12 balls and set each on a square of baking paper. Cover and rest for 20 minutes.",
+      "Steam over boiling water for 12 to 15 minutes. Don't lift the lid for the first 10."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baozi (Steamed Yeasted Dumplings)", "url": "https://en.wikibooks.org/wiki/Cookbook:Baozi_(Steamed_Yeasted_Dumplings)", "revision": 4658355, "extra": "Made as plain buns; amounts filled in" }
+  },
+  {
+    "id": "bbq-pork-fried-rice-wb", "name": "BBQ Pork Fried Rice",
+    "description": "Sweet, sticky oven-roasted pork tossed through garlicky, chilli-flecked egg fried rice.",
+    "cuisine": "Chinese", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 40, "cookMins": 25, "difficulty": "easy", "spice": 2, "emoji": "🍚",
+    "tip": "Day-old rice fries best, because it's dry enough to go fluffy instead of clumping.",
+    "tags": ["leftovers", "family", "stir-fry"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-loin", "qty": 750, "unit": "g", "note": "boneless, cut into bite-sized pieces" },
+      { "item": "bbq-sauce", "qty": 50, "unit": "ml" },
+      { "item": "soy-sauce", "qty": 4, "unit": "tbsp", "note": "divided" },
+      { "item": "hoisin-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "garlic", "qty": 6, "unit": "clove", "note": "minced" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "red-chilli", "qty": 3, "unit": "whole", "note": "minced" },
+      { "item": "spring-onion", "qty": 6, "unit": "whole", "note": "in 2 cm pieces" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "beaten" },
+      { "item": "white-rice", "qty": 1, "unit": "kg", "note": "cooked and cold" },
+      { "item": "oyster-sauce", "qty": 1.5, "unit": "tbsp" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "sliced, to serve", "optional": true },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "sliced, to serve", "optional": true }
+    ],
+    "steps": [
+      "Mix the barbecue sauce, 1 tbsp soy sauce, hoisin and sugar. Toss the pork in it, cover and chill for 25 minutes.",
+      "Heat the oven to 200°C. Spread the pork on a lined tray and roast for 20 minutes, until sticky and cooked.",
+      "Heat both oils in a wok over high heat. Stir-fry the garlic, ginger, chilli and spring onion for 1 minute.",
+      "Push to one side, pour in the eggs and scramble lightly, then add the rice and toss until hot.",
+      "Add the pork, remaining soy sauce and oyster sauce and toss well. Season with salt.",
+      "Serve hot with cucumber and tomato on the side."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "BBQ Pork Fried Rice", "url": "https://en.wikibooks.org/wiki/Cookbook:BBQ_Pork_Fried_Rice", "revision": 4523798, "extra": "Salt and oil reduced; stock powder and jalapeño left out" }
+  },
+  {
+    "id": "cantonese-crispy-chicken-wb", "name": "Cantonese Crispy-Skin Chicken",
+    "description": "A Hong Kong banquet favourite: five-spice poached chicken glazed and fried until the skin shatters, served with Sichuan pepper salt.",
+    "cuisine": "Chinese", "mealType": ["dinner"], "servings": 4, "prepMins": 30, "cookMins": 60, "difficulty": "hard", "spice": 1, "emoji": "🍗",
+    "tip": "The drier the skin before frying, the crisper it gets. Leave the glazed chicken uncovered in the fridge for a few hours or overnight.",
+    "tags": ["weekend-project", "banquet", "crispy"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "sichuan-pepper", "qty": 3, "unit": "tbsp" },
+      { "item": "whole-chicken", "qty": 1, "unit": "whole", "note": "small" },
+      { "item": "five-spice", "qty": 2, "unit": "tbsp" },
+      { "item": "ginger", "qty": 3, "unit": "slice", "note": "crushed" },
+      { "item": "spring-onion", "qty": 2, "unit": "whole" },
+      { "item": "white-vinegar", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 60, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for deep-frying" }
+    ],
+    "steps": [
+      "Toast the salt and Sichuan peppercorns in a dry pan until barely smoking, then grind to a fine pepper salt.",
+      "Bring a pot of water big enough to cover the chicken to the boil. Tie the five-spice, ginger and spring onions in a cloth, add to the water and simmer for 15 minutes.",
+      "Lower in the chicken, turn down the heat and poach gently for 20 minutes. Lift out and pat dry.",
+      "Heat the vinegar and sugar until dissolved and brush the syrup all over the chicken, inside and out. Leave uncovered until very dry.",
+      "Heat the oil to 175°C and deep-fry the chicken about 10 minutes a side, until deep brown and cooked through.",
+      "Chop into pieces with a cleaver and serve with the pepper salt for dipping."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cantonese Crispy Fried Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:Cantonese_Crispy_Fried_Chicken", "revision": 4507020, "extra": "MSG and prawn crackers left out" }
+  },
+  {
+    "id": "crispy-fried-corn-wb", "name": "Crispy Fried Corn",
+    "description": "Sweet corn kernels dusted in seasoned flour and flash-fried until golden and crunchy, a street snack from China.",
+    "cuisine": "Chinese", "mealType": ["snack", "side"], "servings": 4, "prepMins": 10, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🌽",
+    "tip": "A great first deep-frying project. It takes less than 2 minutes per batch.",
+    "tags": ["snack", "kid-friendly", "crispy"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "corn", "qty": 2, "unit": "can", "note": "drained and patted dry, or frozen and thawed" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "cornflour", "qty": 3, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "five-spice", "qty": 0.25, "unit": "tsp", "optional": true },
+      { "item": "vegetable-oil", "qty": 750, "unit": "ml", "note": "for deep-frying" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Warm the corn gently, then toss with the beaten egg to coat lightly.",
+      "Mix the flours with salt, pepper and five-spice.",
+      "Lift the corn from the egg and toss in the flour until well coated.",
+      "Heat the oil to about 180°C and fry the corn in batches until golden, under 2 minutes.",
+      "Drain, sprinkle with a little salt and serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fried Corn", "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Corn", "revision": 4605285, "extra": "Amounts filled in; MSG left out" }
+  },
+  {
+    "id": "bbq-pork-buns-wb", "name": "Steamed BBQ Pork Buns",
+    "description": "Fluffy steamed yeast buns filled with sweet-savoury barbecue pork, a yum cha favourite.",
+    "cuisine": "Chinese", "mealType": ["lunch", "snack"], "servings": 12, "prepMins": 45, "cookMins": 15, "difficulty": "medium", "spice": 0, "emoji": "🥟",
+    "tip": "Leftover char siu or roast pork is perfect for the filling. Buns freeze well; re-steam from frozen.",
+    "tags": ["yum-cha", "freezer-friendly", "weekend"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "pork-shoulder", "qty": 225, "unit": "g", "note": "cooked and shredded (or char siu)" },
+      { "item": "bbq-sauce", "qty": 0.5, "unit": "cup" },
+      { "item": "soy-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "hoisin-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 4, "unit": "tbsp", "note": "1 for the filling, 3 for the dough" },
+      { "item": "five-spice", "qty": 0.25, "unit": "tsp" },
+      { "item": "sesame-oil", "qty": 0.25, "unit": "tsp" },
+      { "item": "water", "qty": 375, "unit": "ml", "note": "warm" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp", "note": "1 for the filling, 2 for the dough" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Blitz the pork with the barbecue sauce, soy, hoisin, 1 tbsp sugar, 1 tbsp oil, five-spice and sesame oil until finely chopped.",
+      "Stir the yeast and 1 tbsp sugar into the warm water and leave 15 minutes.",
+      "Mix in the remaining sugar, flour, 2 tbsp oil, baking powder and salt and knead for 10 minutes. Rise 1½ hours.",
+      "Punch down, divide into 12 and roll each into a 15 cm circle. Spoon filling into the middle and pleat the edges together to seal.",
+      "Sit each on a square of baking paper, rise 1 hour until doubled, then steam for 15 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Steamed Buns with BBQ Pork", "url": "https://en.wikibooks.org/wiki/Cookbook:Steamed_Buns_with_BBQ_Pork", "revision": 4512779, "extra": "Teriyaki and chilli-garlic sauce replaced with hoisin" }
   }
 ]

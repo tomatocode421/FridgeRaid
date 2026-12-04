@@ -375,5 +375,32 @@
       "Cut into cubes and roll in icing sugar mixed with a little cornflour. Store airtight at room temperature."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Turkish Delight", "url": "https://en.wikibooks.org/wiki/Cookbook:Turkish_Delight", "revision": 4587329, "extra": "Lemon juice used in place of cream of tartar" }
+  },
+  {
+    "id": "pistachio-baklava-wb", "name": "Pistachio Baklava",
+    "description": "Dozens of crisp, buttery filo layers packed with cinnamon pistachios and soaked in honey-lemon syrup.",
+    "cuisine": "Turkish", "mealType": ["dessert", "baking"], "servings": 30, "prepMins": 60, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🥮",
+    "tip": "Pour cool syrup over hot baklava (or hot over cool) so it soaks in without going soggy.",
+    "tags": ["baking", "celebration", "gift"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "white-sugar", "qty": 3, "unit": "cup" },
+      { "item": "water", "qty": 1.5, "unit": "cup" },
+      { "item": "cinnamon-sticks", "qty": 2, "unit": "whole" },
+      { "item": "honey", "qty": 0.5, "unit": "cup" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "juiced" },
+      { "item": "pistachios", "qty": 500, "unit": "g", "note": "shelled" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "filo-pastry", "qty": 1, "unit": "pack", "note": "about 450 g, thawed" },
+      { "item": "butter", "qty": 400, "unit": "g", "note": "melted" }
+    ],
+    "steps": [
+      "Boil the sugar, water, honey, cinnamon sticks and lemon juice until slightly syrupy (about 10 minutes). Cool and remove the cinnamon.",
+      "Chop the pistachios finely with the ground cinnamon (not to a powder).",
+      "Heat the oven to 180°C and butter a baking tin about the size of the filo sheets.",
+      "Layer 8 sheets of filo, brushing each with butter. Scatter with a thin layer of nuts, then add 2 buttered sheets and more nuts; repeat until the nuts are used. Finish with 8 buttered sheets.",
+      "Cut into diamonds right through, and bake 50 to 60 minutes until deep golden.",
+      "Pour the cool syrup over the hot baklava and leave to soak for several hours before serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baklava with Pistachio Nuts", "url": "https://en.wikibooks.org/wiki/Cookbook:Baklava_with_Pistachio_Nuts", "revision": 4587363, "extra": "Quantities reduced" }
   }
 ]

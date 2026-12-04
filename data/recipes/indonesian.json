@@ -400,5 +400,67 @@
       "Finish the parcel on a hot grill or barbecue for a few minutes for smoky flavour."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pepes Ikan (Indonesian Steamed Fish)", "url": "https://en.wikibooks.org/wiki/Cookbook:Pepes_Ikan_(Indonesian_Steamed_Fish)", "revision": 4520355, "extra": "Macadamias used for candlenuts; salam leaves left out" }
+  },
+  {
+    "id": "acar-campur-wb", "name": "Acar Campur (Indonesian Pickled Vegetables)",
+    "description": "Crunchy carrot, cauliflower, cucumber and cabbage in a sweet-sour turmeric and chilli pickle, finished with peanuts.",
+    "cuisine": "Indonesian", "mealType": ["side"], "servings": 8, "prepMins": 25, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🥒",
+    "tip": "Keeps a week in the fridge and brightens up fried rice, satay or curry.",
+    "tags": ["make-ahead", "side"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "seeded" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "quartered" },
+      { "item": "garlic", "qty": 2, "unit": "clove" },
+      { "item": "shrimp-paste", "qty": 1, "unit": "tsp" },
+      { "item": "macadamias", "qty": 4, "unit": "whole" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "white-vinegar", "qty": 2, "unit": "cup" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "white-sugar", "qty": 60, "unit": "g" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "in sticks" },
+      { "item": "cauliflower", "qty": 0.5, "unit": "whole", "note": "small florets" },
+      { "item": "cucumber", "qty": 1, "unit": "whole", "note": "seeded, cubed" },
+      { "item": "cabbage", "qty": 1, "unit": "cup", "note": "in pieces" },
+      { "item": "peanuts", "qty": 1, "unit": "cup", "note": "roasted, crushed" },
+      { "item": "salt", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Blend the chilli, onion, garlic, shrimp paste, macadamias and turmeric to a paste.",
+      "Fry the paste in the oil for 2 minutes, then add the vinegar, water, sugar and salt. Boil, then simmer for 10 minutes.",
+      "Blanch each vegetable for 1 minute, refresh in cold water and drain well.",
+      "Add the vegetables to the pickling sauce, bring back to the boil and cook 5 minutes. Don't overcook: they should stay crunchy.",
+      "Cool, stir in most of the peanuts and scatter the rest on top to serve."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Mixed Pickled Vegetables (Acar Campur)", "url": "https://en.wikibooks.org/wiki/Cookbook:Mixed_Pickled_Vegetables_(Acar_Campur)", "revision": 4630339 }
+  },
+  {
+    "id": "sayur-asem-wb", "name": "Sayur Asem (Sundanese Sour Vegetable Soup)",
+    "description": "A light, tangy tamarind broth full of green beans, corn, zucchini and peanuts, a West Javan favourite alongside fried chicken or fish.",
+    "cuisine": "Indonesian", "mealType": ["side", "lunch"], "servings": 4, "prepMins": 15, "cookMins": 20, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Add the vegetables in order of cooking time: peanuts and corn first, quick greens last.",
+    "tags": ["healthy", "light", "budget"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "red-chilli", "qty": 1, "unit": "whole" },
+      { "item": "eschalot", "qty": 2, "unit": "whole" },
+      { "item": "shrimp-paste", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 1.2, "unit": "l" },
+      { "item": "tamarind", "qty": 2, "unit": "tbsp", "note": "paste" },
+      { "item": "galangal", "qty": 4, "unit": "slice" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "peanuts", "qty": 50, "unit": "g", "note": "raw" },
+      { "item": "corn", "qty": 1, "unit": "whole", "note": "cob, cut into rounds" },
+      { "item": "zucchini", "qty": 1, "unit": "whole", "note": "in chunks (in place of chayote)" },
+      { "item": "green-beans", "qty": 100, "unit": "g", "note": "in short lengths" },
+      { "item": "palm-sugar", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Grind the chilli, shallots, shrimp paste and salt to a smooth paste.",
+      "Bring the water to the boil and stir in the paste, tamarind, galangal and bay leaves.",
+      "Add the peanuts and corn and simmer 10 minutes, then the zucchini and beans for 5 minutes more.",
+      "Season with palm sugar and more salt to taste. It should be sour, slightly sweet and savoury."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sayur Asem (Indonesian Tamarind Vegetable Soup)", "url": "https://en.wikibooks.org/wiki/Cookbook:Sayur_Asem_(Indonesian_Tamarind_Vegetable_Soup)", "revision": 4518511, "extra": "Chayote, jackfruit and melinjo replaced with zucchini; salam leaves with bay leaves" }
   }
 ]

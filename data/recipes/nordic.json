@@ -142,5 +142,112 @@
       "Chill at least 1 hour."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chokladboll (Swedish Chocolate Balls)", "url": "https://en.wikibooks.org/wiki/Cookbook:Chokladboll_(Swedish_Chocolate_Balls)", "revision": 4618912 }
+  },
+  {
+    "id": "creamy-salmon-spaghetti-wb", "name": "Creamy Salmon and Dill Spaghetti",
+    "description": "Spaghetti in a silky white wine and cream sauce with flakes of salmon, fresh dill and a little mustard kick.",
+    "cuisine": "Nordic", "mealType": ["dinner"], "servings": 2, "prepMins": 5, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍝",
+    "tip": "Go easy on salt if you use smoked salmon. It's already salty.",
+    "tags": ["quick", "date-night", "seafood"], "diet": [],
+    "ingredients": [
+      { "item": "spaghetti", "qty": 250, "unit": "g" },
+      { "item": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "small, chopped" },
+      { "item": "salmon", "qty": 250, "unit": "g", "note": "fresh or smoked, chopped" },
+      { "item": "white-wine", "qty": 125, "unit": "ml" },
+      { "item": "thickened-cream", "qty": 250, "unit": "ml" },
+      { "item": "sour-cream", "qty": 1, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp", "note": "or grated horseradish" },
+      { "item": "dill", "qty": 1, "unit": "tbsp", "note": "chopped, plus sprigs to serve" },
+      { "item": "lemon", "qty": 0.5, "unit": "whole", "note": "sliced, to serve" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Cook the spaghetti in salted water until al dente.",
+      "Meanwhile soften the onion in the oil for 2 minutes, add the salmon and cook 3 minutes.",
+      "Add the wine and bubble for a minute, then stir in the cream, sour cream and mustard.",
+      "Simmer until thickened, then stir in the dill and season.",
+      "Toss with the spaghetti and serve with lemon and dill."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salmon Spaghetti", "url": "https://en.wikibooks.org/wiki/Cookbook:Salmon_Spaghetti", "revision": 4525167, "extra": "Crème fraîche replaced with sour cream; horseradish can be swapped for Dijon" }
+  },
+  {
+    "id": "baked-salmon-rice-sauce-wb", "name": "Baked Salmon with Rice and Spicy Cream Sauce",
+    "description": "A simple Scandi weeknight plate: oven-baked salmon, jasmine rice, carrot salad and peas with a quick hot-sauce crème fraîche.",
+    "cuisine": "Nordic", "mealType": ["dinner"], "servings": 2, "prepMins": 10, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "A great first 'proper dinner' for beginner cooks.",
+    "tags": ["quick", "healthy", "beginner"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "salmon", "qty": 250, "unit": "g", "note": "fillet" },
+      { "item": "white-rice", "qty": 300, "unit": "ml", "note": "jasmine" },
+      { "item": "water", "qty": 575, "unit": "ml" },
+      { "item": "sour-cream", "qty": 100, "unit": "ml", "note": "or crème fraîche" },
+      { "item": "sriracha", "qty": 50, "unit": "ml", "note": "or your favourite hot sauce" },
+      { "item": "carrot", "qty": 1, "unit": "whole", "note": "grated" },
+      { "item": "frozen-peas", "qty": 100, "unit": "g" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 170°C.",
+      "Rinse the rice, add the water, cover and bring to the boil, then simmer on low for 20 minutes.",
+      "Bake the salmon on a lined tray for 15 to 20 minutes, until it flakes.",
+      "Cook the peas. Mix the sour cream with the hot sauce.",
+      "Serve the salmon with rice, grated carrot, peas and the sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Salmon with Rice and Sauce", "url": "https://en.wikibooks.org/wiki/Cookbook:Salmon_with_Rice_and_Sauce", "revision": 4494430 }
+  },
+  {
+    "id": "smorgastarta-wb", "name": "Smörgåstårta (Swedish Sandwich Cake)",
+    "description": "A Swedish party showstopper: layers of bread and creamy prawn and egg filling, 'iced' and decorated like a cake.",
+    "cuisine": "Nordic", "mealType": ["lunch", "snack"], "servings": 12, "prepMins": 60, "cookMins": 10, "difficulty": "medium", "spice": 0, "emoji": "🥪",
+    "tip": "Make it the day before so the layers set, then decorate just before serving.",
+    "tags": ["party", "make-ahead", "celebration"], "diet": [],
+    "ingredients": [
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "hard-boiled" },
+      { "item": "prawns", "qty": 1, "unit": "kg", "note": "cooked, shell on" },
+      { "item": "cottage-cheese", "qty": 450, "unit": "ml" },
+      { "item": "mayonnaise", "qty": 400, "unit": "ml" },
+      { "item": "sour-cream", "qty": 100, "unit": "ml" },
+      { "item": "white-bread", "qty": 2, "unit": "whole", "note": "unsliced loaves" },
+      { "item": "dill", "qty": 1, "unit": "bunch" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Peel the prawns. Keep a third for decorating and chop the rest.",
+      "Mix 100 ml mayonnaise with the sour cream for the 'icing' and chill.",
+      "Mix the remaining mayonnaise with the cottage cheese, chopped prawns, chopped egg and some dill. Season.",
+      "Slice the loaves lengthways into 1 cm slices (discard crusts). Lay two slices side by side, spread with filling and repeat to make three layers of filling and four of bread.",
+      "Cover the top and sides with the icing and decorate with prawns, egg, lemon and dill. Chill until serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sandwich Layer-Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Sandwich_Layer-Cake", "revision": 4518280 }
+  },
+  {
+    "id": "prinsesstarta-wb", "name": "Prinsesstårta (Swedish Princess Cake)",
+    "description": "A dome of sponge, jam, vanilla custard and mountains of whipped cream wrapped in pale green marzipan.",
+    "cuisine": "Nordic", "mealType": ["dessert"], "servings": 10, "prepMins": 60, "cookMins": 15, "difficulty": "hard", "spice": 0, "emoji": "👑",
+    "tip": "A bought sponge saves time. Shape the cream into a high dome before draping over the marzipan.",
+    "tags": ["celebration", "dinner-party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sponge-cake", "qty": 1, "unit": "whole", "note": "round, cut into 3 layers" },
+      { "item": "thickened-cream", "qty": 700, "unit": "ml", "note": "200 ml for the custard, 500 ml whipped" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "yolks only" },
+      { "item": "cornflour", "qty": 2, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "strawberry-jam", "qty": 3, "unit": "tbsp" },
+      { "item": "marzipan", "qty": 300, "unit": "g", "note": "tinted pale green" },
+      { "item": "icing-sugar", "qty": 1, "unit": "tbsp", "note": "to dust" }
+    ],
+    "steps": [
+      "Whisk 200 ml cream, the yolks, cornflour and sugar in a bowl over simmering water until thick and just bubbling. Cool, then stir in the vanilla.",
+      "Spread the bottom sponge layer with jam, add the second layer and spread with the vanilla custard, then top with the last layer.",
+      "Whip the remaining cream and pile it on top, shaping it into a high, smooth dome.",
+      "Roll the marzipan into a thin circle and drape over the cake, smoothing the sides and trimming the base.",
+      "Dust with icing sugar and chill until serving."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Princess Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Princess_Cake", "revision": 4587423 }
   }
 ]

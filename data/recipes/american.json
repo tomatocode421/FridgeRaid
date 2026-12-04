@@ -1882,5 +1882,830 @@
       "Bake covered at 180°C for 45 minutes, uncover for 15 minutes, then rest 15 minutes."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Ricotta Lasagne", "url": "https://en.wikibooks.org/wiki/Cookbook:Ricotta_Lasagne", "revision": 4605247, "extra": "Sugar and salt reduced; standard oven temperature" }
+  },
+{
+    "id": "baby-back-ribs-wb", "name": "Oven-Smoked Baby Back Ribs",
+    "description": "Fall-off-the-bone pork ribs with a sweet, smoky rub, slow-cooked and glazed with a tangy molasses barbecue sauce.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 380, "difficulty": "medium", "spice": 2, "emoji": "🍖",
+    "tip": "Pull off the thin silvery membrane on the bone side before rubbing: the ribs turn out more tender.",
+    "tags": ["bbq", "weekend-project", "party"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "pork-ribs", "qty": 2, "unit": "kg", "note": "2 racks baby back ribs" },
+      { "item": "smoked-paprika", "qty": 60, "unit": "ml" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "crushed" },
+      { "item": "chilli-powder", "qty": 2, "unit": "tbsp" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp" },
+      { "item": "tomato-paste", "qty": 1.5, "unit": "cup" },
+      { "item": "molasses", "qty": 60, "unit": "ml" },
+      { "item": "brown-sugar", "qty": 0.5, "unit": "cup", "note": "divided" },
+      { "item": "apple-cider-vinegar", "qty": 60, "unit": "ml" },
+      { "item": "water", "qty": 1, "unit": "cup" },
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tbsp", "note": "cracked" }
+    ],
+    "steps": [
+      "Mix ¼ cup brown sugar with the chilli powder, chilli flakes, half the paprika, salt and pepper. Rub over the meaty side of the ribs, rub in the garlic and chill for at least 1 hour.",
+      "For the sauce, bring the tomato paste, molasses, remaining sugar and paprika, vinegar and water to the boil, then simmer until reduced by half.",
+      "Heat the oven to 100°C. Put the ribs on a rack in a roasting tin, cover tightly with foil and cook for 6 hours, brushing with sauce every hour.",
+      "Uncover, brush the meaty side generously with sauce and grill under a hot grill until browned and sticky.",
+      "Cut into single ribs and serve with the rest of the sauce."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Baby Back Ribs", "url": "https://en.wikibooks.org/wiki/Cookbook:Baby_Back_Ribs", "revision": 4599169, "extra": "Oven method only; wood chips left out, smoked paprika used for smokiness, garlic powder replaced with fresh garlic and some water added to the sauce" }
+  },
+  {
+    "id": "banana-cake-wb", "name": "Buttermilk Banana Cake",
+    "description": "A tender, cinnamon-scented round cake that's the best use for overripe bananas.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 10, "prepMins": 15, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍌",
+    "tip": "The spottier the bananas, the sweeter and more banana-y the cake.",
+    "tags": ["baking", "kid-friendly", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1.5, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 115, "unit": "g", "note": "softened" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1.5, "unit": "tsp" },
+      { "item": "banana", "qty": 3, "unit": "whole", "note": "ripe, mashed" },
+      { "item": "buttermilk", "qty": 125, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the oven to 175°C. Grease and flour a 23 cm round cake tin.",
+      "Whisk the flour, baking powder, bicarb, salt and cinnamon together.",
+      "Cream the butter and sugar until pale and fluffy. Beat in the eggs one at a time, then the vanilla, then the mashed banana.",
+      "Fold in the dry ingredients in three lots, alternating with the buttermilk, mixing just until combined.",
+      "Spread in the tin and bake for 45 to 50 minutes, until a skewer comes out clean.",
+      "Cool in the tin for 10 minutes, then on a rack. Dust with icing sugar or spread with cream cheese icing."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Banana Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Banana_Cake", "revision": 4587493 }
+  },
+  {
+    "id": "beef-croquettes-wb", "name": "Beef Croquettes",
+    "description": "Slow-cooked shredded beef bound in a rich gravy, rolled in crumbs and fried until crisp and golden.",
+    "cuisine": "American", "mealType": ["dinner", "snack"], "servings": 8, "prepMins": 60, "cookMins": 500, "difficulty": "hard", "spice": 0, "emoji": "🥩",
+    "tip": "Chill the beef and gravy overnight. It has to be cold and firm to roll neatly.",
+    "tags": ["weekend-project", "party", "make-ahead"], "diet": [],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1.5, "unit": "kg" },
+      { "item": "beef-stock", "qty": 1.3, "unit": "l" },
+      { "item": "bay-leaves", "qty": 4, "unit": "whole" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tbsp" },
+      { "item": "butter", "qty": 115, "unit": "g" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup", "note": "plus extra for dredging" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "beaten" },
+      { "item": "breadcrumbs", "qty": 2, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1, "unit": "l", "note": "for deep-frying" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Put the beef, stock, bay leaves, onion, Worcestershire and some pepper in a slow cooker and cook on low overnight, until falling apart.",
+      "Chill the broth so the fat sets, then lift it off. Shred the meat with two forks.",
+      "Melt the butter in a deep frying pan, stir in the flour and cook to a light brown roux. Slowly whisk in about 1 litre of the broth to make a very thick gravy. Season.",
+      "Mix enough gravy into the beef to bind it (keep the rest to serve), then chill for a few hours or overnight.",
+      "Roll into 4 cm balls. Coat each in flour, then egg, then breadcrumbs.",
+      "Deep-fry at 175°C until golden. Serve hot with the remaining gravy and mashed potato."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Beef Croquettes", "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_Croquettes", "revision": 4513590, "extra": "Stock cubes and dried onion replaced with stock and fresh onion" }
+  },
+  {
+    "id": "american-biscuits-wb", "name": "Fluffy American Biscuits",
+    "description": "Tall, light Southern-style scones with a soft centre, great with butter and honey or split for a breakfast sandwich.",
+    "cuisine": "American", "mealType": ["breakfast", "baking"], "servings": 10, "prepMins": 15, "cookMins": 12, "difficulty": "easy", "spice": 0, "emoji": "🥐",
+    "tip": "Handle the dough as little as possible and press the cutter straight down without twisting so they rise tall.",
+    "tags": ["baking", "quick", "brunch"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 4, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 80, "unit": "g", "note": "cold, cubed" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "milk", "qty": 160, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the oven to 230°C.",
+      "Sift the dry ingredients into a bowl and rub in the butter until it looks like coarse crumbs.",
+      "Beat the egg into the milk, add to the flour and mix with a fork just until the dough holds together.",
+      "Turn out onto a floured bench and knead lightly a few times.",
+      "Pat out 2 cm thick and cut rounds with a floured cutter.",
+      "Bake on a tray for 12 minutes, until risen and golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Biscuits I", "url": "https://en.wikibooks.org/wiki/Cookbook:Biscuits_I", "revision": 4679879, "extra": "Shortening replaced with butter; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "southern-braised-greens-wb", "name": "Southern-Style Braised Greens",
+    "description": "Tender braised greens with bacon, onion and a splash of vinegar, a soul-food classic made with kale.",
+    "cuisine": "American", "mealType": ["side"], "servings": 6, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🥬",
+    "tip": "Use just enough water to keep the greens off the bottom of the pot, or they'll taste watery.",
+    "tags": ["healthy", "budget"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "kale", "qty": 1, "unit": "kg", "note": "or silverbeet, washed and chopped" },
+      { "item": "bacon", "qty": 4, "unit": "slice", "note": "chopped (or a ham hock)" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "sliced" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tsp", "optional": true },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "chilli-flakes", "qty": 0.5, "unit": "tsp", "optional": true },
+      { "item": "apple-cider-vinegar", "qty": 60, "unit": "ml" },
+      { "item": "water", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Strip the tough stems from the greens (or chop them small) and cut the leaves into bite-sized pieces.",
+      "Fry the bacon in a large pot until the fat runs, then add the onion and cook until soft.",
+      "Add the water and bring to the boil, then add the greens in batches, letting each lot wilt.",
+      "Add the salt, sugar, pepper, chilli and vinegar.",
+      "Simmer for about 20 minutes, until tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Boiled Collard Greens", "url": "https://en.wikibooks.org/wiki/Cookbook:Boiled_Collard_Greens", "revision": 4504835, "extra": "Collard greens replaced with kale or silverbeet, smoked pork neck with bacon" }
+  },
+  {
+    "id": "brown-butter-toffee-cookies-wb", "name": "Brown Butter Toffee Choc Chip Cookies",
+    "description": "Big, chewy, caramel-deep cookies studded with homemade toffee shards and dark chocolate, finished with flaky salt.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 18, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍪",
+    "tip": "Resting the dough (up to 48 hours) deepens the toffee flavour, but even an hour in the fridge helps.",
+    "tags": ["baking", "weekend-project", "gift"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 340, "unit": "g", "note": "90 g for the toffee, 250 g for the dough" },
+      { "item": "brown-sugar", "qty": 410, "unit": "g", "note": "140 g for the toffee, 270 g for the dough" },
+      { "item": "salt", "qty": 3, "unit": "tsp", "note": "divided" },
+      { "item": "ice", "qty": 4, "unit": "whole" },
+      { "item": "white-sugar", "qty": 160, "unit": "g" },
+      { "item": "instant-coffee", "qty": 2, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 350, "unit": "g" },
+      { "item": "dark-chocolate", "qty": 170, "unit": "g", "note": "chopped" }
+    ],
+    "steps": [
+      "For the toffee, melt 90 g butter with 140 g brown sugar and 1 tsp salt and cook, stirring, until it reaches 150°C (a drop snaps in cold water). Pour onto a lined tray and freeze for 30 minutes.",
+      "Melt the 250 g butter and keep cooking until dark brown and nutty. Off the heat, add the ice cubes one at a time to cool it.",
+      "Mix the white sugar, 270 g brown sugar, coffee, 2 tsp salt and bicarb. Beat in the brown butter, then the eggs and vanilla, then fold in the flour.",
+      "Smash the toffee into bits and fold it in with the chocolate. Scoop onto a lined tray and chill for 1 to 48 hours.",
+      "Heat the oven to 165°C. Bake spaced well apart on lined trays for 18 to 20 minutes, until golden.",
+      "Sprinkle with flaky salt and cool on the trays."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Brown Butter Toffee Chocolate Chip Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Brown_Butter_Toffee_Chocolate_Chip_Cookies", "revision": 4587476 }
+  },
+  {
+    "id": "carrot-cookies-wb", "name": "Golden Carrot Cookies with Orange Icing",
+    "description": "Soft, cakey cookies coloured gold by carrot and topped with a tangy orange buttercream. They taste of orange, not carrot.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 36, "prepMins": 25, "cookMins": 10, "difficulty": "easy", "spice": 0, "emoji": "🍪",
+    "tip": "A sneaky way to get vegies into a lunchbox treat.",
+    "tags": ["baking", "kid-friendly", "lunchbox"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 265, "unit": "g", "note": "softened: 225 g for the cookies, 40 g for the icing" },
+      { "item": "white-sugar", "qty": 0.75, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "carrot", "qty": 1, "unit": "cup", "note": "cooked and mashed" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "desiccated-coconut", "qty": 0.75, "unit": "cup" },
+      { "item": "icing-sugar", "qty": 1.5, "unit": "cup" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "zest and 2 tbsp juice" }
+    ],
+    "steps": [
+      "Heat the oven to 200°C and line baking trays.",
+      "Beat the butter until soft, then beat in the sugar, then the eggs and vanilla.",
+      "Stir in the carrot, then the flour, salt and baking powder, then the coconut.",
+      "Drop rounded teaspoons onto the trays, spaced apart, and bake for 8 to 10 minutes, until golden and springy.",
+      "Cool on the trays briefly, then on a rack.",
+      "Beat the icing butter with the icing sugar, orange zest and juice until smooth and soft, and spread on the cooled cookies."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Carrot Cookies", "url": "https://en.wikibooks.org/wiki/Cookbook:Carrot_Cookies", "revision": 4675627, "extra": "Ingredient amounts filled in, as the page's list was empty; orange extract replaced with zest" }
+  },
+  {
+    "id": "vegan-choc-mousse-cake-wb", "name": "Vegan Chocolate Mousse Cake",
+    "description": "A light 'wacky cake' sponge split and filled with silky chocolate-tofu mousse, with an optional fudgy walnut sauce.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 10, "prepMins": 25, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Blend the tofu mousse until completely smooth. Nobody will guess it's tofu.",
+    "tags": ["baking", "party"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 200, "unit": "g" },
+      { "item": "cocoa-powder", "qty": 40, "unit": "g" },
+      { "item": "bicarb-soda", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 225, "unit": "g" },
+      { "item": "water", "qty": 300, "unit": "ml" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "vanilla-extract", "qty": 3, "unit": "tsp", "note": "divided" },
+      { "item": "white-vinegar", "qty": 2, "unit": "tbsp" },
+      { "item": "dark-chocolate", "qty": 170, "unit": "g", "note": "dairy-free" },
+      { "item": "firm-tofu", "qty": 170, "unit": "g", "note": "silken if you can find it" },
+      { "item": "walnuts", "qty": 40, "unit": "g", "note": "chopped", "optional": true },
+      { "item": "desiccated-coconut", "qty": 1, "unit": "pinch", "note": "to garnish" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and line a 20 cm round tin.",
+      "Mix the flour, cocoa, bicarb, salt and sugar. In another bowl mix the water, oil and 2 tsp vanilla.",
+      "Pour the liquid into the dry ingredients and whisk with a fork, then stir in the vinegar. It will fizz.",
+      "Pour into the tin and bake for 25 to 30 minutes. Cool completely.",
+      "Melt the chocolate, then blend it with the tofu and the rest of the vanilla until creamy.",
+      "Slice the cake in half horizontally, spread the mousse over the bottom half and replace the top. Chill until the mousse sets, then scatter with walnuts and coconut."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Mousse Cake (Vegan)", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Mousse_Cake_(Vegan)", "revision": 4523467, "extra": "Optional walnut sauce simplified to chopped walnuts" }
+  },
+  {
+    "id": "cream-wafers-wb", "name": "Cream Wafers (Buttercream Sandwich Biscuits)",
+    "description": "Tiny, flaky, sugar-crusted cream pastry rounds sandwiched with soft vanilla buttercream. Perfect for afternoon tea.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 30, "prepMins": 50, "cookMins": 10, "difficulty": "medium", "spice": 0, "emoji": "🍪",
+    "tip": "Freeze the rolled dough sheet before cutting so the rounds keep their shape.",
+    "tags": ["baking", "afternoon-tea", "gift"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 285, "unit": "g", "note": "225 g in pieces for the dough, 60 g softened for the filling" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 80, "unit": "ml" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup", "note": "for coating" },
+      { "item": "icing-sugar", "qty": 1, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "milk", "qty": 1, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Blend the butter pieces into the flour, then add the cream and mix gently just until the dough holds. Don't overmix.",
+      "Roll between sheets of baking paper to 3 mm thick and freeze flat for at least 20 minutes.",
+      "Heat the oven to 190°C. Cut 3–4 cm rounds from the frozen dough, dip both sides in sugar and lay on an unlined tray.",
+      "Prick each a few times with a fork and bake for 7 to 9 minutes, until puffed and just golden. Cool on a rack.",
+      "Beat the filling butter, icing sugar, vanilla and a little milk until smooth, then sandwich the rounds in pairs."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cream Wafers", "url": "https://en.wikibooks.org/wiki/Cookbook:Cream_Wafers", "revision": 4658366, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "glazed-yeast-doughnuts-wb", "name": "Glazed Yeast Doughnuts",
+    "description": "Light, fluffy fried yeast doughnuts dipped hot into a buttery vanilla glaze.",
+    "cuisine": "American", "mealType": ["baking", "dessert", "breakfast"], "servings": 18, "prepMins": 40, "cookMins": 20, "difficulty": "medium", "spice": 0, "emoji": "🍩",
+    "tip": "Keep the oil at 175°C. Too hot and they brown before cooking through; too cool and they soak up oil.",
+    "tags": ["baking", "weekend-project", "party"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 1.5, "unit": "cup", "note": "scalded and cooled to lukewarm" },
+      { "item": "dried-yeast", "qty": 14, "unit": "g" },
+      { "item": "water", "qty": 160, "unit": "ml", "note": "80 ml warm for the yeast, 4 tbsp hot for the glaze" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "butter", "qty": 160, "unit": "g", "note": "80 g melted for the dough, 80 g for the glaze" },
+      { "item": "plain-flour", "qty": 5, "unit": "cup" },
+      { "item": "vegetable-oil", "qty": 1.5, "unit": "l", "note": "for frying" },
+      { "item": "icing-sugar", "qty": 2, "unit": "cup" },
+      { "item": "vanilla-extract", "qty": 1.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Sprinkle the yeast over the warm water and leave for 5 minutes.",
+      "Mix the yeast, milk, sugar, salt, eggs, melted butter and 2 cups flour for a few minutes, then beat in the rest of the flour ½ cup at a time until the dough leaves the bowl. Knead for 5 minutes.",
+      "Cover in a greased bowl and leave in a warm place until doubled.",
+      "Roll out 1 cm thick and cut with a floured doughnut cutter. Cover loosely and let rise again until doubled.",
+      "Melt the glaze butter, stir in the icing sugar and vanilla, then thin with hot water a spoonful at a time.",
+      "Fry the doughnuts in 175°C oil until golden on both sides, drain on a rack, then dip in the glaze while hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Doughnuts (Yeasted)", "url": "https://en.wikibooks.org/wiki/Cookbook:Doughnuts_(Yeasted)", "revision": 4658447, "extra": "Shortening replaced with butter; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "easy-batter-bread-wb", "name": "Easy No-Knead Batter Bread",
+    "description": "A soft, tender white sandwich loaf made from a beaten batter instead of a kneaded dough. About half an hour of hands-on work.",
+    "cuisine": "American", "mealType": ["baking"], "servings": 16, "prepMins": 30, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Don't let the second rise go past the top of the tins, or the loaves can collapse in the oven.",
+    "tags": ["baking", "beginner", "bread"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 125, "unit": "ml", "note": "lukewarm" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "soft" },
+      { "item": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "buttermilk", "qty": 375, "unit": "ml", "note": "warm, or hot water" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix the lukewarm water, white sugar and yeast and leave until frothy.",
+      "In a large bowl mix the butter, brown sugar, salt and warm buttermilk, then add the yeast mixture.",
+      "Add 2 cups flour and beat with an electric mixer on low for 1 minute, then medium for 3 minutes.",
+      "Stir in the remaining flour a little at a time until the batter pulls away from the bowl. Cover and leave to double, 45 to 60 minutes.",
+      "Stir down with about 25 strokes, divide between two greased loaf tins and smooth with wet fingers. Cover and rise just to the tops of the tins, about 25 minutes.",
+      "Bake at 190°C for 30 to 40 minutes, until browned and hollow-sounding. Cool on a rack."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Easy Batter Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Easy_Batter_Bread", "revision": 4658430, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "edible-cookie-dough-wb", "name": "Edible Cookie Dough",
+    "description": "Sweet, buttery brown-sugar cookie dough that's safe to eat by the spoonful: the flour is heat-treated and there are no eggs.",
+    "cuisine": "American", "mealType": ["dessert", "snack"], "servings": 4, "prepMins": 10, "cookMins": 5, "difficulty": "easy", "spice": 0, "emoji": "🥄",
+    "tip": "Stir in choc chips or sprinkles, or roll into balls and dip in melted chocolate.",
+    "tags": ["no-bake", "kid-friendly", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 140, "unit": "g" },
+      { "item": "butter", "qty": 110, "unit": "g", "note": "softened" },
+      { "item": "brown-sugar", "qty": 180, "unit": "g" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "milk", "qty": 2, "unit": "tbsp" },
+      { "item": "milk-chocolate", "qty": 60, "unit": "g", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Spread the flour on a lined tray and bake for 5 minutes to make it safe to eat (or microwave in 20-second bursts, stirring, until it reaches 75°C). Cool.",
+      "Cream the butter and sugar until light and fluffy, then beat in the vanilla and salt.",
+      "Mix in the flour until crumbly, then add the milk gradually to make a soft dough. Stir in chocolate if using.",
+      "Eat as is or serve with ice cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Edible Cookie Dough", "url": "https://en.wikibooks.org/wiki/Cookbook:Edible_Cookie_Dough", "revision": 4523351 }
+  },
+  {
+    "id": "english-pea-salad-wb", "name": "Old-Fashioned Pea Salad",
+    "description": "A retro, creamy family-gathering salad of sweet peas, chopped egg, onion and mayonnaise.",
+    "cuisine": "American", "mealType": ["side"], "servings": 4, "prepMins": 10, "cookMins": 5, "difficulty": "easy", "spice": 0, "emoji": "🥗",
+    "tip": "Blanch the onion for a few seconds if you like a gentler flavour.",
+    "tags": ["quick", "picnic", "make-ahead"], "diet": ["vegetarian", "gluten-free", "dairy-free"],
+    "ingredients": [
+      { "item": "frozen-peas", "qty": 2, "unit": "cup", "note": "cooked and cooled" },
+      { "item": "mayonnaise", "qty": 2, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "tbsp", "note": "finely chopped", "optional": true },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "hard-boiled" },
+      { "item": "parsley", "qty": 1, "unit": "sprig", "note": "chopped, to serve", "optional": true },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Put the cooled peas in a bowl.",
+      "Chop the egg into small pieces. Mash the yolk into the mayonnaise if you like it extra creamy.",
+      "Fold the egg, onion and mayonnaise through the peas and season.",
+      "Chill for at least 30 minutes and serve cold, sprinkled with parsley."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "English Pea Salad", "url": "https://en.wikibooks.org/wiki/Cookbook:English_Pea_Salad", "revision": 4518131, "extra": "Tinned peas replaced with frozen" }
+  },
+  {
+    "id": "four-in-one-pizza-wb", "name": "Four-in-One Pizza",
+    "description": "One big tray pizza split into four corners (barbecue chicken, margherita, Hawaiian and chorizo), so everyone gets their favourite.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 22, "difficulty": "easy", "spice": 0, "emoji": "🍕",
+    "tip": "A cross of cheddar down the middle keeps the toppings in their own corners.",
+    "tags": ["kid-friendly", "family", "party"], "diet": [],
+    "ingredients": [
+      { "item": "pizza-dough", "qty": 1, "unit": "pack" },
+      { "item": "polenta", "qty": 1, "unit": "tbsp", "optional": true },
+      { "item": "olive-oil", "qty": 2, "unit": "tsp" },
+      { "item": "tasty-cheese", "qty": 0.5, "unit": "cup", "note": "grated" },
+      { "item": "mozzarella", "qty": 1.5, "unit": "cup", "note": "grated" },
+      { "item": "red-onion", "qty": 1, "unit": "tbsp", "note": "chopped" },
+      { "item": "bbq-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "chicken-breast", "qty": 0.5, "unit": "cup", "note": "cooked, shredded" },
+      { "item": "parmesan", "qty": 1, "unit": "tbsp", "note": "grated" },
+      { "item": "tomato", "qty": 1, "unit": "whole", "note": "Roma, sliced" },
+      { "item": "basil", "qty": 6, "unit": "whole", "note": "leaves" },
+      { "item": "tomato-paste", "qty": 2, "unit": "tbsp", "note": "or pizza sauce" },
+      { "item": "ham", "qty": 2, "unit": "slice", "note": "quartered" },
+      { "item": "pineapple", "qty": 0.25, "unit": "cup", "note": "chopped, drained" },
+      { "item": "chorizo", "qty": 0.5, "unit": "whole", "note": "thinly sliced (or pepperoni)" }
+    ],
+    "steps": [
+      "Heat the oven to 220°C. Oil a large tray and dust with polenta.",
+      "Press the dough out to about 30 × 35 cm, brush with oil and bake for 6 to 8 minutes.",
+      "Sprinkle the cheddar in a cross to divide the base into quarters.",
+      "Top each quarter: barbecue sauce, chicken and red onion; tomato slices and parmesan; sauce, ham and pineapple; sauce and chorizo.",
+      "Scatter the mozzarella over everything and bake 10 to 14 minutes until bubbling.",
+      "Add the basil to the margherita corner and cut each quarter into 4 squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Four in One Pizza", "url": "https://en.wikibooks.org/wiki/Cookbook:Four_in_One_Pizza", "revision": 4605271, "extra": "Pepperoni swapped for chorizo and Canadian bacon for ham" }
+  },
+  {
+    "id": "fudge-brownies-wb", "name": "Dark Fudge Brownies",
+    "description": "Dense, intensely chocolatey cocoa brownies with a crackly top and a fudgy middle.",
+    "cuisine": "American", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 10, "cookMins": 26, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "Pull them out when a skewer still has moist crumbs. They firm up as they cool.",
+    "tags": ["baking", "one-bowl", "crowd"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 110, "unit": "g" },
+      { "item": "butter", "qty": 110, "unit": "g", "note": "unsalted" },
+      { "item": "white-sugar", "qty": 280, "unit": "g" },
+      { "item": "eggs", "qty": 2, "unit": "whole", "note": "large, cold" },
+      { "item": "cocoa-powder", "qty": 170, "unit": "g" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oven to 160°C and line a 20 cm square tin with foil or baking paper, leaving overhang.",
+      "Melt the butter over low heat and stir in the sugar until dissolved. Stir in the cocoa, take off the heat and add the vanilla and salt.",
+      "Whisk the eggs and stir them in well.",
+      "Add the flour and stir until even, then give it at least 50 more strokes.",
+      "Spread in the tin and bake for about 26 minutes. Cool before lifting out and cutting."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fudge Brownies", "url": "https://en.wikibooks.org/wiki/Cookbook:Fudge_Brownies", "revision": 4630848 }
+  },
+  {
+    "id": "herb-bubble-bread-wb", "name": "Parmesan Herb Bubble Bread",
+    "description": "Pull-apart balls of soft dough rolled in garlicky parmesan herb butter and baked together in a loaf tin.",
+    "cuisine": "American", "mealType": ["baking", "side"], "servings": 8, "prepMins": 30, "cookMins": 30, "difficulty": "easy", "spice": 0, "emoji": "🧄",
+    "tip": "Made for sharing: just pull off a bubble at a time. Use a bread machine's dough setting if you have one.",
+    "tags": ["baking", "party", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 120, "unit": "ml", "note": "warm" },
+      { "item": "milk", "qty": 120, "unit": "ml", "note": "warm" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole", "note": "beaten" },
+      { "item": "butter", "qty": 90, "unit": "g", "note": "30 g soft for the dough, 60 g melted for the herb coating" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "plain-flour", "qty": 2.5, "unit": "cup", "note": "bread flour if you have it" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "parmesan", "qty": 0.25, "unit": "cup", "note": "grated" },
+      { "item": "garlic", "qty": 1, "unit": "clove", "note": "crushed" },
+      { "item": "dried-thyme", "qty": 0.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Mix the water, milk, salt, egg, soft butter, sugar, flour and yeast into a soft dough and knead for 8 to 10 minutes until smooth (or use a bread machine on the dough setting). Cover and let rise until doubled.",
+      "Mix the melted butter, paprika, parmesan, garlic and thyme in a small bowl.",
+      "Heat the oven to 180°C and grease a loaf tin.",
+      "Divide the dough into 12 to 16 balls, roll each in the herb butter and pile them into the tin.",
+      "Cover and rise until doubled, about 30 minutes.",
+      "Bake for 25 to 30 minutes, until brown."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Herb Bubble Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Herb_Bubble_Bread", "revision": 4523250, "extra": "Hand-kneading option added; garlic and onion powder and savory replaced with fresh garlic and thyme" }
+  },
+  {
+    "id": "chocolate-caramel-torte-wb", "name": "Chocolate Torte with Caramel and Pecans",
+    "description": "A light, cracked-top chocolate torte drizzled with chocolate glaze and cinnamon caramel and scattered with pecans.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 10, "prepMins": 30, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🍫",
+    "tip": "The torte sinks and cracks as it cools. That's the look, and the sauces fill the gaps.",
+    "tags": ["dinner-party", "baking"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dark-chocolate", "qty": 200, "unit": "g", "note": "170 g for the torte, 30 g for the glaze" },
+      { "item": "butter", "qty": 135, "unit": "g", "note": "divided" },
+      { "item": "plain-flour", "qty": 0.5, "unit": "cup" },
+      { "item": "eggs", "qty": 4, "unit": "whole", "note": "separated" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "icing-sugar", "qty": 1, "unit": "cup" },
+      { "item": "water", "qty": 2, "unit": "tbsp", "note": "boiling" },
+      { "item": "brown-sugar", "qty": 1, "unit": "cup" },
+      { "item": "thickened-cream", "qty": 125, "unit": "ml" },
+      { "item": "golden-syrup", "qty": 60, "unit": "ml" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "pecans", "qty": 0.5, "unit": "cup", "note": "chopped" }
+    ],
+    "steps": [
+      "Heat the oven to 165°C and grease a 23 cm springform tin.",
+      "Melt 170 g chocolate with 115 g butter, cool 5 minutes, then stir in the flour and the egg yolks.",
+      "Whisk the egg whites until foamy, then beat in the sugar a spoonful at a time to soft peaks. Fold in the chocolate mixture.",
+      "Spread in the tin and bake for 35 to 40 minutes, until the top looks dry and cracked. Cool.",
+      "For the glaze, melt the remaining chocolate with 1 tsp butter, then beat in the icing sugar and boiling water to a drizzling consistency. For the caramel, boil the brown sugar, cream, golden syrup, cinnamon and remaining butter, then simmer 5 minutes.",
+      "Drizzle the torte with glaze and caramel and scatter with pecans."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Indulgent Chocolate Torte", "url": "https://en.wikibooks.org/wiki/Cookbook:Indulgent_Chocolate_Torte", "revision": 4587341, "extra": "Corn syrup replaced with golden syrup; chocolate curls left out" }
+  },
+  {
+    "id": "no-knead-raisin-bread-wb", "name": "Easy Cinnamon Raisin Bread",
+    "description": "A soft, cinnamon-swirled raisin loaf made from a beaten batter, so there's no kneading. Brilliant toasted with butter.",
+    "cuisine": "American", "mealType": ["baking", "breakfast"], "servings": 16, "prepMins": 30, "cookMins": 40, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Toss the raisins in a little flour first so they don't all sink to the bottom.",
+    "tags": ["baking", "bread", "breakfast"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 125, "unit": "ml", "note": "lukewarm" },
+      { "item": "white-sugar", "qty": 0.5, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "soft" },
+      { "item": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "buttermilk", "qty": 375, "unit": "ml", "note": "warm" },
+      { "item": "ground-cinnamon", "qty": 2, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 4, "unit": "cup" },
+      { "item": "sultanas", "qty": 1, "unit": "cup", "note": "or raisins" }
+    ],
+    "steps": [
+      "Mix the water, white sugar and yeast and leave until foamy.",
+      "In a large bowl combine the butter, brown sugar, salt and buttermilk, then add the yeast mixture.",
+      "Mix the cinnamon into 2 cups flour, add to the bowl and beat on low for 1 minute, then medium for 3 minutes.",
+      "Stir in the floured raisins, then the rest of the flour a little at a time until the batter pulls from the bowl. Cover and leave to double, about 45 to 60 minutes.",
+      "Stir down, divide between two greased loaf tins, smooth with wet fingers and rise just to the tops of the tins.",
+      "Bake at 190°C for 30 to 40 minutes, until browned and hollow-sounding. Cool on a rack."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Easy No-knead Raisin Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Easy_No-knead_Raisin_Bread", "revision": 4658432, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "no-knead-bread-wb", "name": "Overnight No-Knead Crusty Bread",
+    "description": "The famous four-ingredient bread: time does the work, then it bakes in a hot covered pot for a blistered crust and open, chewy crumb.",
+    "cuisine": "American", "mealType": ["baking", "side"], "servings": 10, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Any heavy lidded casserole dish works. Heat it in the oven for 30 minutes before the dough goes in.",
+    "tags": ["baking", "bread", "beginner"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 3, "unit": "cup", "note": "bread flour if you have it" },
+      { "item": "dried-yeast", "qty": 0.25, "unit": "tsp" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "water", "qty": 400, "unit": "ml", "note": "lukewarm" }
+    ],
+    "steps": [
+      "Mix the flour, yeast and salt, add the water and stir to a shaggy, sticky dough. Cover and leave at warm room temperature for 12 to 18 hours.",
+      "When the surface is dotted with bubbles, turn onto a floured bench, fold it over on itself twice, cover and rest 15 minutes.",
+      "Shape quickly into a ball and set seam side down on a well-floured tea towel. Cover and rise for 2 hours.",
+      "Heat the oven to 230°C with a lidded cast-iron pot inside for 30 minutes.",
+      "Tip the dough into the hot pot seam side up, cover and bake 30 minutes, then uncover and bake 15 to 20 minutes until deep brown. Cool on a rack."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "No-Knead Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:No-Knead_Bread", "revision": 4658402, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "no-knead-oat-bread-wb", "name": "No-Knead Oat and Molasses Bread",
+    "description": "A soft, slightly sweet round loaf of oats, molasses and egg that's simply stirred, risen and baked.",
+    "cuisine": "American", "mealType": ["baking", "breakfast"], "servings": 12, "prepMins": 20, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Great camping bread: bake it in a Dutch oven over coals, 5 below and 11 on the lid.",
+    "tags": ["baking", "bread", "beginner"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "water", "qty": 375, "unit": "ml", "note": "boiling" },
+      { "item": "rolled-oats", "qty": 1, "unit": "cup" },
+      { "item": "butter", "qty": 60, "unit": "g" },
+      { "item": "molasses", "qty": 80, "unit": "ml" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "dried-yeast", "qty": 14, "unit": "g" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "plain-flour", "qty": 5.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Pour the boiling water over the oats, butter and molasses. Add the salt and cool to lukewarm.",
+      "Stir in the yeast, then the eggs.",
+      "Gradually mix in the flour until well blended.",
+      "Scrape into a well-greased round tin or Dutch oven and leave to double, about 2 hours.",
+      "Bake at 180°C for about 1 hour, until browned and hollow-sounding."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "No-Knead Oatmeal Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:No-Knead_Oatmeal_Bread", "revision": 4658368, "extra": "Shortening replaced with butter; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "honey-pancakes-wb", "name": "Fluffy Honey Pancakes",
+    "description": "Light, lightly sweet pancakes stacked high and drizzled with honey and toasted sesame seeds.",
+    "cuisine": "American", "mealType": ["breakfast", "dessert"], "servings": 4, "prepMins": 10, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🥞",
+    "tip": "Flip when bubbles pop and stay open on the surface.",
+    "tags": ["brunch", "kid-friendly", "quick"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "milk", "qty": 2, "unit": "cup" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "butter", "qty": 30, "unit": "g", "note": "melted, plus a little for the pan" },
+      { "item": "honey", "qty": 4, "unit": "tbsp", "note": "to drizzle" },
+      { "item": "sesame-seeds", "qty": 1, "unit": "tbsp", "note": "toasted", "optional": true }
+    ],
+    "steps": [
+      "Whisk the flour, baking powder, salt and sugar.",
+      "Whisk the milk, eggs and melted butter, then whisk into the dry ingredients until smooth.",
+      "Heat a lightly buttered frying pan over medium heat and pour in ¼ cup batter per pancake.",
+      "Cook until bubbles form, flip and cook 1 to 2 minutes more until golden.",
+      "Stack, drizzle with honey and scatter with sesame seeds."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pancakes with Honey", "url": "https://en.wikibooks.org/wiki/Cookbook:Pancakes_with_Honey", "revision": 4522838 }
+  },
+  {
+    "id": "plain-bagels-wb", "name": "Homemade Plain Bagels",
+    "description": "Chewy, glossy, boiled-then-baked bagels: better than the bakery and surprisingly easy.",
+    "cuisine": "American", "mealType": ["breakfast", "baking"], "servings": 12, "prepMins": 40, "cookMins": 50, "difficulty": "medium", "spice": 0, "emoji": "🥯",
+    "tip": "Sprinkle with sesame or poppy seeds right after boiling, while they're still damp.",
+    "tags": ["baking", "bread", "brunch"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 4, "unit": "cup", "note": "bread flour if you have it" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "water", "qty": 375, "unit": "ml", "note": "warm, plus a big pot for boiling" },
+      { "item": "white-sugar", "qty": 4, "unit": "tbsp", "note": "3 for the dough, 1 for the boiling water" },
+      { "item": "salt", "qty": 1, "unit": "tbsp" },
+      { "item": "sesame-seeds", "qty": 2, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Mix 1½ cups flour with the yeast. Mix the water, 3 tbsp sugar and salt, add and beat for 3 minutes, then work in enough flour for a stiff dough.",
+      "Knead until smooth and elastic, 8 to 10 minutes. Cover and rest 15 minutes.",
+      "Cut into 12, shape into balls and poke a hole through each, stretching it into an even ring. Cover and rise 20 minutes.",
+      "Bring a big pot of water to the boil with 1 tbsp sugar, then turn to a simmer. Heat the oven to 190°C.",
+      "Simmer the bagels 4 or 5 at a time for 7 minutes, turning once. Drain and add seeds if you like.",
+      "Bake on a greased tray for 30 to 35 minutes until golden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Plain Bagels", "url": "https://en.wikibooks.org/wiki/Cookbook:Plain_Bagels", "revision": 4658399, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "quick-oat-bread-wb", "name": "Quick Yoghurt Oat Bread (No Yeast)",
+    "description": "A tender, wholesome loaf of oats, yoghurt and honey that's mixed in minutes and baked straight away.",
+    "cuisine": "American", "mealType": ["baking", "breakfast"], "servings": 10, "prepMins": 10, "cookMins": 50, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Best slightly warm, toasted with butter and jam.",
+    "tags": ["baking", "quick", "beginner"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "wholemeal-flour", "qty": 1.5, "unit": "cup" },
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "rolled-oats", "qty": 1, "unit": "cup" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "honey", "qty": 60, "unit": "ml" },
+      { "item": "milk", "qty": 180, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the oven to 190°C and butter a 23 × 13 cm loaf tin.",
+      "Combine the flours, baking powder, salt and bicarb.",
+      "In another bowl mix the oats, yoghurt, egg, oil and honey, then stir in the milk.",
+      "Pour over the flour and stir gently just until no flour is visible.",
+      "Bake 40 to 50 minutes until a skewer comes out clean, covering with foil near the end if it browns too much. Cool 15 minutes in the tin."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Quick Oat Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Quick_Oat_Bread", "revision": 4658389, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "seafood-gumbo-wb", "name": "Louisiana Seafood Gumbo",
+    "description": "A deep, dark-roux stew of prawns, fish and smoky sausage with the 'holy trinity' of onion, celery and capsicum, plus okra.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 8, "prepMins": 30, "cookMins": 90, "difficulty": "hard", "spice": 2, "emoji": "🦐",
+    "tip": "The dark roux is the soul of gumbo. Stir constantly and stop at a deep reddish brown. If it burns, start again.",
+    "tags": ["weekend-project", "seafood", "crowd"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 180, "unit": "ml" },
+      { "item": "plain-flour", "qty": 0.75, "unit": "cup" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "chopped" },
+      { "item": "celery", "qty": 3, "unit": "whole", "note": "sticks, chopped" },
+      { "item": "green-capsicum", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "garlic", "qty": 4, "unit": "clove", "note": "minced" },
+      { "item": "okra", "qty": 250, "unit": "g", "note": "sliced", "optional": true },
+      { "item": "prawns", "qty": 750, "unit": "g", "note": "peeled; simmer the shells in 1.5 L water for stock" },
+      { "item": "water", "qty": 1.5, "unit": "l", "note": "for the prawn stock" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "dried-thyme", "qty": 1, "unit": "tsp" },
+      { "item": "bay-leaves", "qty": 2, "unit": "whole" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "parsley", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "chorizo", "qty": 2, "unit": "whole", "note": "or smoked sausage, sliced" },
+      { "item": "white-fish", "qty": 300, "unit": "g", "note": "in chunks (in place of oysters)" },
+      { "item": "spring-onion", "qty": 4, "unit": "whole", "note": "chopped" },
+      { "item": "white-rice", "qty": 2, "unit": "cup", "note": "to serve" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the prawn shells in the water for 20 minutes, then strain to make stock.",
+      "Heat the oil in a large heavy pot and whisk in the flour. Cook over medium heat, stirring constantly, for about 20 minutes until very dark reddish brown.",
+      "Stir in the onion, celery, capsicum, garlic and okra and cook 10 to 15 minutes.",
+      "Slowly whisk in the prawn stock, then add the herbs, chilli powder, salt, pepper and parsley. Simmer 15 minutes.",
+      "Add the sausage and simmer 30 to 40 minutes more.",
+      "Add the fish and prawns at the end and simmer just until cooked. Serve over rice topped with spring onion."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Seafood Gumbo", "url": "https://en.wikibooks.org/wiki/Cookbook:Seafood_Gumbo", "revision": 4514119, "extra": "Ingredient amounts filled in; oysters and crawfish replaced with fish, andouille with chorizo" }
+  },
+  {
+    "id": "spiced-pumpkin-sweet-potato-soup-wb", "name": "Spiced Pumpkin and Sweet Potato Soup",
+    "description": "A light, velvety soup of pumpkin and sweet potato warmed with curry, cumin and nutmeg and lifted with lime.",
+    "cuisine": "American", "mealType": ["lunch", "dinner"], "servings": 6, "prepMins": 15, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🎃",
+    "tip": "A swirl of yoghurt and some toasted pepitas on top make it special.",
+    "tags": ["healthy", "freezer-friendly", "budget"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 15, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "cup", "note": "chopped" },
+      { "item": "plain-flour", "qty": 3, "unit": "tbsp" },
+      { "item": "curry-powder", "qty": 0.5, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 0.25, "unit": "tsp" },
+      { "item": "ground-nutmeg", "qty": 0.25, "unit": "tsp" },
+      { "item": "garlic", "qty": 2, "unit": "clove", "note": "crushed" },
+      { "item": "sweet-potato", "qty": 1, "unit": "cup", "note": "peeled and cubed" },
+      { "item": "pumpkin", "qty": 450, "unit": "g", "note": "peeled and cubed" },
+      { "item": "vegetable-stock", "qty": 1.5, "unit": "l" },
+      { "item": "milk", "qty": 1, "unit": "cup" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "juiced" },
+      { "item": "salt", "qty": 0.25, "unit": "tsp" }
+    ],
+    "steps": [
+      "Melt the butter and sauté the onion for 3 to 4 minutes. Add the garlic, flour and spices for 1 minute.",
+      "Add the sweet potato, pumpkin, stock and salt, bring to the boil, then simmer partly covered for 20 to 25 minutes until soft.",
+      "Cool 10 minutes, then blend until smooth.",
+      "Return to the pan, stir in the milk and heat through for 5 minutes.",
+      "Off the heat, stir in the lime juice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Spiced Pumpkin Soup", "url": "https://en.wikibooks.org/wiki/Cookbook:Spiced_Pumpkin_Soup", "revision": 4523308, "extra": "Tinned pumpkin purée replaced with fresh pumpkin" }
+  },
+  {
+    "id": "chocolate-marble-bundt-wb", "name": "Chocolate Orange Marble Bundt Cake",
+    "description": "A tender orange-scented bundt cake with a ribbon of dark chocolate through the middle and a glossy chocolate glaze.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 14, "prepMins": 25, "cookMins": 60, "difficulty": "medium", "spice": 0, "emoji": "🍫",
+    "tip": "Great for Valentine's Day or any celebration. Decorate with a few chocolate hearts.",
+    "tags": ["baking", "celebration", "crowd"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "dark-chocolate", "qty": 300, "unit": "g", "note": "150 g for the cake, 150 g for the glaze" },
+      { "item": "plain-flour", "qty": 450, "unit": "g" },
+      { "item": "baking-powder", "qty": 2.5, "unit": "tsp" },
+      { "item": "bicarb-soda", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "butter", "qty": 180, "unit": "g", "note": "soft" },
+      { "item": "white-sugar", "qty": 400, "unit": "g" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "eggs", "qty": 3, "unit": "whole" },
+      { "item": "milk", "qty": 240, "unit": "ml" },
+      { "item": "sour-cream", "qty": 120, "unit": "ml" },
+      { "item": "golden-syrup", "qty": 60, "unit": "ml" },
+      { "item": "thickened-cream", "qty": 120, "unit": "ml" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C and grease and flour a bundt tin. Mix the flour, baking powder, bicarb and salt. Melt 150 g chocolate and cool.",
+      "Beat the butter, sugar and orange zest until fluffy, then the eggs one at a time.",
+      "Mix the milk and sour cream, then add alternately with the flour to the butter mixture, beating until smooth.",
+      "Stir 1 cup of batter into the melted chocolate. Spoon half the plain batter into the tin, then all the chocolate batter, then the rest of the plain batter.",
+      "Bake 55 to 60 minutes until a skewer comes out clean. Cool on a rack.",
+      "Melt the remaining chocolate with the golden syrup and cream, stir until glossy and pour over the cake."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Valentine's Day Chocolate Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Valentine%27s_Day_Chocolate_Cake", "revision": 4525785, "extra": "Shortening replaced with butter, chocolate hearts with dark chocolate and corn syrup with golden syrup" }
+  },
+  {
+    "id": "honey-wholemeal-bread-wb", "name": "Soft Wholemeal Sandwich Bread",
+    "description": "Two soft, slightly sweet wholemeal loaves made with brown sugar and milk. The everyday sandwich loaf.",
+    "cuisine": "American", "mealType": ["baking"], "servings": 24, "prepMins": 30, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍞",
+    "tip": "Go easy on extra flour: never more than 6 cups, or the bread turns dry.",
+    "tags": ["baking", "bread", "freezer-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "brown-sugar", "qty": 0.5, "unit": "cup", "note": "plus 1 tbsp for the yeast" },
+      { "item": "water", "qty": 125, "unit": "ml", "note": "warm" },
+      { "item": "dried-yeast", "qty": 14, "unit": "g" },
+      { "item": "wholemeal-flour", "qty": 6, "unit": "cup", "note": "divided" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "milk", "qty": 500, "unit": "ml", "note": "warm" }
+    ],
+    "steps": [
+      "Dissolve 1 tbsp sugar in the warm water, add the yeast and leave until foamy.",
+      "Mix the remaining sugar, 4 cups flour and the salt, then add the yeast, oil and milk.",
+      "Work in more flour ¼ cup at a time and knead until firm and springy.",
+      "Rise in a greased, covered bowl for about an hour until doubled.",
+      "Punch down, halve, shape into loaves and put in greased tins. Rise another hour. Heat the oven to 190°C.",
+      "Bake 30 to 35 minutes until browned and hollow-sounding."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Whole Wheat Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Whole_Wheat_Bread", "revision": 4658365, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "choc-chip-rolls-wb", "name": "Chocolate Chip Scone Rolls",
+    "description": "Lightly sweet scone-dough rolls wrapped around melting chocolate chips. Somewhere between a biscuit and dessert.",
+    "cuisine": "American", "mealType": ["baking", "snack"], "servings": 10, "prepMins": 15, "cookMins": 15, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "Best eaten warm on the day they're made.",
+    "tags": ["baking", "quick", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 1, "unit": "cup" },
+      { "item": "wholemeal-flour", "qty": 1, "unit": "cup" },
+      { "item": "baking-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "vegetable-oil", "qty": 60, "unit": "ml" },
+      { "item": "milk", "qty": 180, "unit": "ml" },
+      { "item": "dark-chocolate", "qty": 100, "unit": "g", "note": "chips or chopped" }
+    ],
+    "steps": [
+      "Heat the oven to 210°C and grease a tray.",
+      "Mix the dry ingredients, then stir in the oil and milk.",
+      "Knead lightly on a floured bench and roll into a log. Cut into 8 to 12 pieces.",
+      "Press each piece flat, sprinkle with chocolate and roll up to enclose it.",
+      "Bake 13 to 15 minutes until golden. Serve fresh."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Chip Rolls", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Chip_Rolls", "revision": 4658450, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "pineapple-upside-down-cake-wb", "name": "Pineapple Upside-Down Cake",
+    "description": "A retro classic: buttery brown-sugar caramel and pineapple rings baked under a tender vanilla cake, then flipped.",
+    "cuisine": "American", "mealType": ["dessert", "baking"], "servings": 10, "prepMins": 15, "cookMins": 45, "difficulty": "easy", "spice": 0, "emoji": "🍍",
+    "tip": "Turn it out while still warm so the caramel doesn't stick.",
+    "tags": ["retro", "baking", "family"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 140, "unit": "g", "note": "60 g melted for the topping, 80 g soft for the cake" },
+      { "item": "brown-sugar", "qty": 0.66, "unit": "cup" },
+      { "item": "pineapple", "qty": 2, "unit": "cup", "note": "8 rings plus 1 cup crushed (tinned is fine)" },
+      { "item": "plain-flour", "qty": 1.33, "unit": "cup" },
+      { "item": "white-sugar", "qty": 1, "unit": "cup" },
+      { "item": "milk", "qty": 0.75, "unit": "cup" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "baking-powder", "qty": 1.5, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C. Pour the melted butter into a 23 cm round tin, sprinkle with brown sugar and arrange the pineapple rings on top.",
+      "Beat the soft butter, sugar and egg, then mix in the flour, salt and baking powder alternately with the milk.",
+      "Fold in the crushed pineapple and spread the batter over the rings.",
+      "Bake 40 to 45 minutes until a skewer comes out clean.",
+      "Cool 5 minutes, then turn out onto a plate."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pineapple Upside-Down Cake I", "url": "https://en.wikibooks.org/wiki/Cookbook:Pineapple_Upside-Down_Cake_I", "revision": 4522805, "extra": "Shortening replaced with butter; method written, as the page has none" }
+  },
+  {
+    "id": "slow-cooker-sweet-beef-wb", "name": "Slow Cooker Sweet and Tangy Beef",
+    "description": "Chunks of beef slow-cooked in a sweet, tangy, mustardy chilli-tomato sauce until fork-tender.",
+    "cuisine": "American", "mealType": ["dinner"], "servings": 8, "prepMins": 20, "cookMins": 210, "difficulty": "easy", "spice": 1, "emoji": "🥩",
+    "tip": "Serve with mashed potato and honey-glazed carrots.",
+    "tags": ["slow-cook", "family", "make-ahead"], "diet": [],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "beef-chuck", "qty": 1.5, "unit": "kg", "note": "in chunks" },
+      { "item": "butter", "qty": 20, "unit": "g" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "chopped" },
+      { "item": "white-vinegar", "qty": 1.5, "unit": "tbsp" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "dijon-mustard", "qty": 1.5, "unit": "tbsp" },
+      { "item": "salt", "qty": 0.75, "unit": "tsp" },
+      { "item": "water", "qty": 180, "unit": "ml" },
+      { "item": "sweet-chilli-sauce", "qty": 0.5, "unit": "cup" },
+      { "item": "tomato-sauce", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Brown the beef in the oil over high heat on all sides, then transfer to the slow cooker.",
+      "Melt the butter in the same pan and fry the onion until translucent.",
+      "Add the vinegar, sugar, mustard, salt, water and sauces and simmer 10 minutes.",
+      "Pour over the beef and stir.",
+      "Cook on low for 3 to 3½ hours (or longer for chuck), until tender."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sweet Beef", "url": "https://en.wikibooks.org/wiki/Cookbook:Sweet_Beef", "revision": 4615133, "extra": "Bottled chilli sauce replaced with tomato sauce and sweet chilli sauce; dry mustard with Dijon" }
   }
 ]

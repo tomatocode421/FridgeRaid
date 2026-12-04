@@ -117,5 +117,130 @@
       "Slice the haloumi and fry in the oil over medium-high heat for 2 minutes on each side until golden. Pour over the honey mix and toss for 30 seconds until sticky.",
       "Warm the tortillas. Fill with lettuce, sliced tomato and cucumber, haloumi, yoghurt and mint, and roll up."
     ]
+  },
+  {
+    "id": "asian-grilled-salmon-wb", "name": "Asian Grilled Salmon",
+    "description": "Salmon fillets marinated in soy, ginger, garlic and curry, then grilled with crisp skin and fresh herbs.",
+    "cuisine": "Fusion", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 10, "difficulty": "easy", "spice": 1, "emoji": "🐟",
+    "tip": "Marinate for 1 to 4 hours, no longer, or the soy starts to cure the fish.",
+    "tags": ["bbq", "healthy", "quick"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "soy-sauce", "qty": 80, "unit": "ml" },
+      { "item": "rice-vinegar", "qty": 3, "unit": "tbsp" },
+      { "item": "chilli-flakes", "qty": 1, "unit": "tsp" },
+      { "item": "curry-powder", "qty": 2, "unit": "tsp" },
+      { "item": "ginger", "qty": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "garlic", "qty": 5, "unit": "clove", "note": "minced" },
+      { "item": "olive-oil", "qty": 60, "unit": "ml" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "black-pepper", "qty": 1, "unit": "tsp" },
+      { "item": "red-curry-paste", "qty": 1.5, "unit": "tbsp" },
+      { "item": "salmon", "qty": 4, "unit": "whole", "note": "skin-on fillets" },
+      { "item": "basil", "qty": 1, "unit": "handful", "note": "shredded" },
+      { "item": "coriander", "qty": 1, "unit": "handful", "note": "chopped" },
+      { "item": "lime", "qty": 1, "unit": "whole", "note": "wedges, to serve", "optional": true }
+    ],
+    "steps": [
+      "Blend everything except the salmon and fresh herbs until smooth. Pour over the salmon in a bag or dish, coat well and refrigerate for 1 to 4 hours.",
+      "Heat a barbecue or chargrill pan until very hot and oil the grill. Lift the salmon out of the marinade and discard the rest.",
+      "Grill skin side up first, 3 to 5 minutes a side, turning 90° halfway for grill marks.",
+      "Cover loosely with foil and rest for 5 minutes.",
+      "Serve scattered with basil and coriander, with lime wedges."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Asian Grilled Salmon", "url": "https://en.wikibooks.org/wiki/Cookbook:Asian_Grilled_Salmon", "revision": 4508839 }
+  },
+  {
+    "id": "bean-and-rice-bake-wb", "name": "Slow-Baked Beans and Rice",
+    "description": "A hands-off, curry-spiced bake of rice, chickpeas and chunky vegetables cooked low and slow in red wine.",
+    "cuisine": "Fusion", "mealType": ["dinner"], "servings": 4, "prepMins": 20, "cookMins": 120, "difficulty": "easy", "spice": 1, "emoji": "🍲",
+    "tip": "Swap half the wine for stock if you'd like it lighter.",
+    "tags": ["one-pot", "make-ahead", "budget"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "olive-oil", "qty": 80, "unit": "ml" },
+      { "item": "curry-powder", "qty": 1, "unit": "tbsp" },
+      { "item": "white-rice", "qty": 1, "unit": "cup", "note": "basmati" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "in chunks" },
+      { "item": "tomato", "qty": 3, "unit": "whole", "note": "in large chunks" },
+      { "item": "carrot", "qty": 3, "unit": "whole", "note": "in chunks" },
+      { "item": "zucchini", "qty": 1, "unit": "whole", "note": "in chunks" },
+      { "item": "red-capsicum", "qty": 1, "unit": "whole", "note": "in chunks" },
+      { "item": "canned-chickpeas", "qty": 1, "unit": "can", "note": "or black beans, drained" },
+      { "item": "garlic", "qty": 6, "unit": "clove" },
+      { "item": "paprika", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "dried-oregano", "qty": 1, "unit": "tsp" },
+      { "item": "red-wine", "qty": 750, "unit": "ml" },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oven to 150°C.",
+      "Heat 1 tbsp of the oil in a saucepan, stir in the curry powder and rice and fry for about 5 minutes, stirring, until lightly toasted.",
+      "Put the vegetables, garlic and spices in a lidded baking dish. Stir in the rice, chickpeas and half the wine, making sure some rice is on top.",
+      "Drizzle with the rest of the oil and add more wine or water until everything is just submerged.",
+      "Cover and bake for about 2 hours, checking now and then, until the rice is soft. Season and serve hot."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bean and Rice Bake", "url": "https://en.wikibooks.org/wiki/Cookbook:Bean_and_Rice_Bake", "revision": 4517518 }
+  },
+  {
+    "id": "california-curry-chicken-wb", "name": "California-Style Chicken Curry",
+    "description": "A big, mild and creamy restaurant-style curry of chicken and potatoes in a coconut, yoghurt and tomato sauce.",
+    "cuisine": "Fusion", "mealType": ["dinner"], "servings": 4, "prepMins": 15, "cookMins": 25, "difficulty": "easy", "spice": 1, "emoji": "🍛",
+    "tip": "Stir in a little mashed potato at the end to thicken the sauce: it's the original's secret trick.",
+    "tags": ["curry", "family", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "diced" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced" },
+      { "item": "chicken-thigh", "qty": 450, "unit": "g", "note": "cubed" },
+      { "item": "potatoes", "qty": 6, "unit": "whole", "note": "small, quartered and boiled" },
+      { "item": "curry-powder", "qty": 3, "unit": "tbsp", "note": "mild" },
+      { "item": "chilli-powder", "qty": 1, "unit": "tsp" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp" },
+      { "item": "ground-cumin", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cardamom", "qty": 1, "unit": "tsp" },
+      { "item": "ground-turmeric", "qty": 1, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 0.25, "unit": "tsp" },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "coconut-milk", "qty": 1, "unit": "can" },
+      { "item": "water", "qty": 2, "unit": "cup" },
+      { "item": "plain-yoghurt", "qty": 1, "unit": "cup" },
+      { "item": "canned-tomatoes", "qty": 1, "unit": "can" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "salt", "unit": "to taste" },
+      { "item": "black-pepper", "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a large pot and fry the onion and garlic for 1 minute.",
+      "Add the chicken and stir-fry for 5 minutes, then add the cooked potatoes.",
+      "Add all the spices and the bay leaf, stir to coat and cook for 5 minutes more.",
+      "Add the coconut milk, water, yoghurt, tomatoes and butter. Stir well, bring to a simmer and cook for 10 to 15 minutes.",
+      "Mash a couple of potato pieces into the sauce to thicken it. Season and serve with rice or naan."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "California Curry Chicken", "url": "https://en.wikibooks.org/wiki/Cookbook:California_Curry_Chicken", "revision": 4615131, "extra": "Instant potato flakes replaced with mashed potato; garlic and mustard powder left out; water reduced" }
+  },
+  {
+    "id": "yeasted-sponge-cake-wb", "name": "Yeasted Vanilla Sponge Cake",
+    "description": "A soft, springy sponge risen with yeast and baked slowly in a water bath, with no egg-whipping needed.",
+    "cuisine": "Fusion", "mealType": ["baking", "dessert"], "servings": 9, "prepMins": 10, "cookMins": 65, "difficulty": "easy", "spice": 0, "emoji": "🍰",
+    "tip": "Start in a cold oven. The slow warm-up gives the yeast time to rise.",
+    "tags": ["baking", "beginner"], "diet": ["vegetarian", "dairy-free"],
+    "ingredients": [
+      { "item": "eggs", "qty": 5, "unit": "whole" },
+      { "item": "white-sugar", "qty": 90, "unit": "g" },
+      { "item": "vegetable-oil", "qty": 90, "unit": "g" },
+      { "item": "soy-milk", "qty": 20, "unit": "ml", "note": "or milk" },
+      { "item": "plain-flour", "qty": 150, "unit": "g", "note": "sifted" },
+      { "item": "dried-yeast", "qty": 8, "unit": "g", "note": "instant" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "water", "qty": 500, "unit": "ml", "note": "hot, for the water bath" }
+    ],
+    "steps": [
+      "Beat the eggs, then mix in the sugar, oil, milk and vanilla.",
+      "Sift in the flour and mix just until combined, then mix in the yeast.",
+      "Pour into a lined 20 cm square tin and stand it in a larger tray in a cold oven.",
+      "Pour 1–2 cm of hot water into the tray, set the oven to 150°C and bake about 65 minutes, until a skewer comes out clean.",
+      "Cool, turn out and cut into squares."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Yeasted Vanilla Sponge Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Yeasted_Vanilla_Sponge_Cake", "revision": 4516973 }
   }
 ]

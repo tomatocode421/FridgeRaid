@@ -157,5 +157,59 @@
       "Bake at 200°C for about 30 minutes until golden."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "French Canadian Shepherd's Pie (Pâté Chinois)", "url": "https://en.wikibooks.org/wiki/Cookbook:French_Canadian_Shepherd%27s_Pie_(P%C3%A2t%C3%A9_Chinois)", "revision": 4522381 }
+  },
+  {
+    "id": "quick-cinnamon-buns-wb", "name": "Quick Cinnamon Buns (No Yeast)",
+    "description": "Soft, swirly cinnamon-sugar buns made with a quick scone dough, baked snug together and drizzled with icing.",
+    "cuisine": "Canadian", "mealType": ["baking", "breakfast"], "servings": 8, "prepMins": 20, "cookMins": 20, "difficulty": "easy", "spice": 0, "emoji": "🌀",
+    "tip": "Roll the log as tightly as you can for lots of swirls.",
+    "tags": ["baking", "quick", "brunch"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "baking-powder", "qty": 4, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 120, "unit": "g", "note": "80 g cold for the dough, 40 g melted for the filling" },
+      { "item": "milk", "qty": 220, "unit": "ml", "note": "180 ml for the dough, 2 tbsp for the icing" },
+      { "item": "brown-sugar", "qty": 0.5, "unit": "cup" },
+      { "item": "white-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tbsp" },
+      { "item": "icing-sugar", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat the oven to 210°C. Butter a small baking dish.",
+      "Mix the flour, baking powder and salt and rub in the cold butter. Stir in the milk with a knife until the dough is soft and slightly sticky, then knead briefly until springy.",
+      "Roll out to a 23 × 30 cm rectangle and brush with melted butter, leaving a small border.",
+      "Mix the sugars and cinnamon, sprinkle over and press down. Roll up tightly from the long side, trim the ends and cut into 8.",
+      "Pack the buns into the dish so they touch and bake for 15 to 20 minutes, until golden.",
+      "Cool a little, then whisk the icing sugar and milk and drizzle over."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Cinnamon Bun", "url": "https://en.wikibooks.org/wiki/Cookbook:Cinnamon_Bun", "revision": 4658444, "extra": "Shortening replaced with butter; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "maple-baked-beans-wb", "name": "Québécois Maple Baked Beans",
+    "description": "White beans slow-baked with maple syrup, onion, mustard and bacon until thick, glossy and sweet.",
+    "cuisine": "Canadian", "mealType": ["side", "breakfast"], "servings": 8, "prepMins": 20, "cookMins": 240, "difficulty": "easy", "spice": 0, "emoji": "🍁",
+    "tip": "Keep the bean cooking water. You'll need it to keep the beans saucy as they bake.",
+    "tags": ["batch-cook", "make-ahead", "comfort"], "diet": ["gluten-free"],
+    "ingredients": [
+      { "item": "canned-cannellini", "qty": 4, "unit": "can", "note": "drained (or 2½ cups dried, soaked and simmered)" },
+      { "item": "water", "qty": 750, "unit": "ml" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely diced" },
+      { "item": "maple-syrup", "qty": 250, "unit": "ml" },
+      { "item": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tsp" },
+      { "item": "black-pepper", "qty": 0.5, "unit": "tsp" },
+      { "item": "salt", "qty": 1, "unit": "tsp" },
+      { "item": "bacon", "qty": 6, "unit": "slice", "note": "finely sliced" }
+    ],
+    "steps": [
+      "Heat the oven to 165°C.",
+      "Mix the onion, salt, pepper, mustard, maple syrup and 625 ml water.",
+      "Scatter the bacon over the base of a casserole dish, add the beans and pour over the maple mixture.",
+      "Cover and bake for 3 hours, adding the rest of the water at the 2½-hour mark if it looks dry.",
+      "Melt the butter with the brown sugar, pour over the beans and bake uncovered until the liquid is thick and glossy, about 20 minutes."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Maple Beans", "url": "https://en.wikibooks.org/wiki/Cookbook:Maple_Beans", "revision": 4615153, "extra": "Tinned cannellini beans offered in place of dried; dry mustard replaced with Dijon" }
   }
 ]

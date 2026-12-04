@@ -390,5 +390,117 @@
       "Cover the sides with cream and press on grated chocolate. Pipe cream rosettes on top and finish with cherries and more chocolate."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Black Forest Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Black_Forest_Cake", "revision": 4535456, "extra": "Imperial measures converted; assembly steps condensed; oven temperature for the cake added" }
+  },
+  {
+    "id": "vegan-choc-coconut-cake-wb", "name": "Vegan Chocolate Traybake with Coconut",
+    "description": "A big, moist dairy-free chocolate slab cake with apple or berries baked in, topped with melted dark chocolate and coconut.",
+    "cuisine": "German", "mealType": ["baking", "dessert"], "servings": 24, "prepMins": 25, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "Check your dark chocolate's label: most good dark chocolate is dairy-free.",
+    "tags": ["baking", "party", "crowd"], "diet": ["vegetarian", "vegan", "dairy-free"],
+    "ingredients": [
+      { "item": "coconut-oil", "qty": 200, "unit": "g", "note": "soft" },
+      { "item": "white-sugar", "qty": 400, "unit": "g" },
+      { "item": "desiccated-coconut", "qty": 75, "unit": "g", "note": "plus extra to top" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "soy-milk", "qty": 950, "unit": "ml", "note": "divided" },
+      { "item": "plain-flour", "qty": 900, "unit": "g" },
+      { "item": "baking-powder", "qty": 40, "unit": "g" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp" },
+      { "item": "ground-cinnamon", "qty": 1, "unit": "tsp" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "cocoa-powder", "qty": 100, "unit": "g" },
+      { "item": "apple", "qty": 2, "unit": "whole", "note": "small, diced (or 500 g berries)" },
+      { "item": "dark-chocolate", "qty": 200, "unit": "g" }
+    ],
+    "steps": [
+      "Beat the coconut oil, sugar, coconut and lemon zest for several minutes, adding 250 ml soy milk gradually, until creamy.",
+      "Sift the flour, baking powder, cinnamon, salt and cocoa together. Heat the oven to 200°C and line a large roasting tin.",
+      "Add the creamed mixture, vanilla, remaining soy milk and the apple to the dry ingredients and stir briefly until smooth. Don't overmix.",
+      "Spread in the tin and bake for 20 minutes, then turn the oven off and leave the cake inside for 15 minutes more. Cool.",
+      "Melt the chocolate over simmering water, spread it over the cake and sprinkle with coconut while it's still soft."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Cake with Coconut Topping (Vegan)", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Cake_with_Coconut_Topping_(Vegan)", "revision": 4629250, "extra": "Margarine replaced with coconut oil and soy flour with more plain flour" }
+  },
+  {
+    "id": "homemade-sauerkraut-wb", "name": "Homemade Sauerkraut",
+    "description": "Tangy, crunchy, naturally fermented cabbage made with nothing but cabbage, salt and time.",
+    "cuisine": "German", "mealType": ["side"], "servings": 20, "prepMins": 30, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🥬",
+    "tip": "Keep the cabbage under its brine and let gas out twice a day. Taste after 1 week; most people like it at 2 to 4 weeks.",
+    "tags": ["fermented", "make-ahead", "budget"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "cabbage", "qty": 2.5, "unit": "kg", "note": "1 large" },
+      { "item": "salt", "qty": 2.5, "unit": "tbsp", "note": "non-iodised" }
+    ],
+    "steps": [
+      "Clean a 3-litre jar or crock well. Quarter and core the cabbage, then slice it finely.",
+      "Bruise the cabbage with a rolling pin if you like, then pack it into the jar in layers, sprinkling salt between each.",
+      "Press down hard so juice rises over the cabbage, leaving 1 cm at the top. Top up with a little chlorine-free water if needed.",
+      "Cover with a cloth (don't seal), stand the jar on a plate and leave somewhere cool and steady.",
+      "Twice a day poke down with a long spoon to release gas and return any overflow juice. When it tastes right, seal and refrigerate."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Sauerkraut I", "url": "https://en.wikibooks.org/wiki/Cookbook:Sauerkraut_I", "revision": 4525170 }
+  },
+  {
+    "id": "german-stollen-wb", "name": "Christmas Stollen",
+    "description": "Germany's rich Christmas fruit bread, studded with rum-soaked fruit and almonds, brushed with butter and buried in icing sugar.",
+    "cuisine": "German", "mealType": ["baking", "dessert"], "servings": 16, "prepMins": 60, "cookMins": 45, "difficulty": "medium", "spice": 0, "emoji": "🍞",
+    "tip": "Wrap tightly and keep for a week before cutting. The flavour deepens beautifully.",
+    "tags": ["christmas", "baking", "gift"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "sultanas", "qty": 150, "unit": "g", "note": "or mixed raisins and currants" },
+      { "item": "canned-cherries", "qty": 50, "unit": "g", "note": "drained and chopped (or glacé cherries)" },
+      { "item": "dry-sherry", "qty": 3, "unit": "tbsp", "note": "or rum or brandy" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "white-sugar", "qty": 60, "unit": "g" },
+      { "item": "water", "qty": 60, "unit": "ml", "note": "warm" },
+      { "item": "plain-flour", "qty": 450, "unit": "g" },
+      { "item": "almonds", "qty": 60, "unit": "g", "note": "slivered" },
+      { "item": "milk", "qty": 125, "unit": "ml", "note": "lukewarm" },
+      { "item": "lemon", "qty": 1, "unit": "whole", "note": "zest" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "eggs", "qty": 1, "unit": "whole" },
+      { "item": "butter", "qty": 150, "unit": "g", "note": "100 g softened for the dough, 50 g melted for brushing" },
+      { "item": "icing-sugar", "qty": 60, "unit": "g", "note": "to coat" }
+    ],
+    "steps": [
+      "Soak the dried fruit and cherries in the sherry for at least 1 hour. Stir the yeast and 1 tsp sugar into the warm water and leave 15 minutes.",
+      "Mix the remaining sugar into the milk with the lemon zest. Put the flour and salt in a bowl, add the yeast, milk, egg and softened butter and knead until smooth.",
+      "Knead in the fruit and almonds. Cover in a buttered bowl and rise for 2 hours until doubled.",
+      "Knock back, roll to a 30 × 20 cm rectangle, brush with melted butter and fold one long side over, not quite to the edge, to make the classic stollen shape. Rise 30 minutes. Heat the oven to 190°C.",
+      "Bake 40 to 45 minutes until golden. Brush with the rest of the melted butter while hot and dredge thickly with icing sugar."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Stollen", "url": "https://en.wikibooks.org/wiki/Cookbook:Stollen", "revision": 4658381, "extra": "Candied peel replaced with lemon zest; ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "marzipan-cream-cake-wb", "name": "Marzipan Cream Torte",
+    "description": "A German almond sponge split and layered with jam and marzipan whipped cream, wrapped in marzipan and studded with almonds.",
+    "cuisine": "German", "mealType": ["dessert"], "servings": 12, "prepMins": 60, "cookMins": 30, "difficulty": "hard", "spice": 0, "emoji": "🍰",
+    "tip": "Chill the filled cake for a few hours before covering so the cream sets firm.",
+    "tags": ["celebration", "baking"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "butter", "qty": 75, "unit": "g", "note": "melted and cooled" },
+      { "item": "white-sugar", "qty": 140, "unit": "g" },
+      { "item": "vanilla-extract", "qty": 1, "unit": "tsp" },
+      { "item": "eggs", "qty": 4, "unit": "whole" },
+      { "item": "plain-flour", "qty": 100, "unit": "g" },
+      { "item": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "item": "almond-meal", "qty": 100, "unit": "g" },
+      { "item": "strawberry-jam", "qty": 3, "unit": "tbsp" },
+      { "item": "marzipan", "qty": 425, "unit": "g", "note": "75 g for the filling, 350 g to cover" },
+      { "item": "water", "qty": 3, "unit": "tbsp" },
+      { "item": "thickened-cream", "qty": 800, "unit": "ml" },
+      { "item": "almonds", "qty": 50, "unit": "g", "note": "chopped, toasted" },
+      { "item": "icing-sugar", "qty": 50, "unit": "g" },
+      { "item": "milk-chocolate", "qty": 50, "unit": "g", "note": "melted, to drizzle" }
+    ],
+    "steps": [
+      "Heat the oven to 180°C and line a 26 cm springform tin. Beat the eggs until frothy, sprinkle in the sugar and vanilla and beat 2 minutes.",
+      "Stir in the flour, baking powder and almond meal on low, then the melted butter. Bake 30 minutes. Cool and cut horizontally into 3 layers.",
+      "Spread the bottom layer with jam and top with the middle layer.",
+      "Beat 75 g marzipan with the water until smooth, then whip with 600 ml cream until stiff. Spread most over the cake, top with the last layer and the rest of the cream. Chill.",
+      "Knead the remaining marzipan with the icing sugar, roll out and cover the cake. Press almonds onto the sides.",
+      "Decorate with the remaining cream (whipped) and drizzle with chocolate."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Marzipan Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Marzipan_Cake", "revision": 4516933, "extra": "Pectin cream stabiliser and creamer left out; method condensed" }
   }
 ]

@@ -355,5 +355,73 @@
       "Pour over the ice and drink straight away."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Egg Soda", "url": "https://en.wikibooks.org/wiki/Cookbook:Egg_Soda", "revision": 4516705 }
+  },
+  {
+    "id": "bo-bia-wb", "name": "Bò Bía (Vietnamese Sausage and Egg Rolls)",
+    "description": "Fresh rice-paper rolls packed with sweet Chinese sausage, omelette ribbons, stir-fried veg and herbs, with a peanut-hoisin dip.",
+    "cuisine": "Vietnamese", "mealType": ["lunch", "snack"], "servings": 3, "prepMins": 40, "cookMins": 25, "difficulty": "medium", "spice": 0, "emoji": "🌯",
+    "tip": "Dip the rice paper for just 2 seconds. It keeps softening as you fill it.",
+    "tags": ["fresh", "party", "no-oven"], "diet": ["dairy-free"],
+    "ingredients": [
+      { "item": "rice-paper", "qty": 9, "unit": "sheet" },
+      { "item": "chinese-sausage", "qty": 3, "unit": "whole" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "prawns", "qty": 100, "unit": "g", "note": "cooked, chopped (in place of dried shrimp)" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "in matchsticks (in place of jicama)" },
+      { "item": "wombok", "qty": 0.25, "unit": "whole", "note": "finely shredded" },
+      { "item": "garlic", "qty": 3, "unit": "clove", "note": "minced, divided" },
+      { "item": "lettuce", "qty": 1, "unit": "handful" },
+      { "item": "basil", "qty": 1, "unit": "handful", "note": "Thai basil if you can" },
+      { "item": "peanuts", "qty": 3, "unit": "tbsp", "note": "crushed" },
+      { "item": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "item": "hoisin-sauce", "qty": 5, "unit": "tbsp" },
+      { "item": "water", "qty": 5, "unit": "tbsp" },
+      { "item": "peanut-butter", "qty": 1, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "sliced, to serve", "optional": true },
+      { "item": "salt", "unit": "to taste" }
+    ],
+    "steps": [
+      "Simmer the sausages in water for 10 minutes, rinse, cool and slice thinly on the diagonal.",
+      "Beat the eggs with a pinch each of salt and sugar. Fry into two thin omelettes in an oiled pan, cool, roll up and cut into strips.",
+      "Heat 1 tbsp oil and fry 1 tsp garlic until fragrant, then stir-fry the carrot and wombok with a pinch of salt until soft and sweet, 8 to 10 minutes.",
+      "For the dip, fry the rest of the garlic in the remaining oil until golden, then add the hoisin, water, peanut butter and sugar and simmer for 1 to 2 minutes until thick.",
+      "Dip a rice paper in warm water for 2 seconds and lay it flat. Add lettuce and basil, then some veg, sausage, omelette, prawns and peanuts. Fold in the sides and roll up tightly.",
+      "Serve with the dip, topped with chilli and more peanuts."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Bò bía", "url": "https://en.wikibooks.org/wiki/Cookbook:B%C3%B2_b%C3%ADa", "revision": 4632281, "extra": "Jicama replaced with carrot and wombok, dried shrimp with cooked prawns" }
+  },
+  {
+    "id": "bun-bo-hue-wb", "name": "Bún Bò Huế (Spicy Lemongrass Beef Noodle Soup)",
+    "description": "Huế's fiery, fragrant noodle soup: thick rice noodles in a lemongrass and chilli beef broth with tender beef shin and fresh herbs.",
+    "cuisine": "Vietnamese", "mealType": ["dinner", "lunch"], "servings": 6, "prepMins": 30, "cookMins": 150, "difficulty": "hard", "spice": 3, "emoji": "🍜",
+    "tip": "A spoonful of chilli oil on top and plenty of lime makes it sing.",
+    "tags": ["noodles", "spicy", "weekend-project"], "diet": ["dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "beef-chuck", "qty": 1, "unit": "kg", "note": "beef shin, thinly sliced" },
+      { "item": "ham-hock", "qty": 1, "unit": "whole", "note": "in place of pig's feet" },
+      { "item": "water", "qty": 3, "unit": "l" },
+      { "item": "lemongrass", "qty": 4, "unit": "whole", "note": "2 bashed for the broth, 2 finely chopped for the chilli oil" },
+      { "item": "brown-onion", "qty": 2, "unit": "whole", "note": "1 for the broth, 1 finely chopped to serve" },
+      { "item": "shrimp-paste", "qty": 2, "unit": "tbsp", "note": "stirred into a cup of water, left to settle" },
+      { "item": "fish-sauce", "qty": 3, "unit": "tbsp" },
+      { "item": "white-sugar", "qty": 1, "unit": "tbsp" },
+      { "item": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "item": "chilli-flakes", "qty": 2, "unit": "tbsp" },
+      { "item": "paprika", "qty": 1, "unit": "tbsp", "note": "for colour" },
+      { "item": "rice-vermicelli", "qty": 1, "unit": "kg", "note": "thick round rice noodles" },
+      { "item": "coriander", "qty": 1, "unit": "bunch" },
+      { "item": "bean-sprouts", "qty": 2, "unit": "cup" },
+      { "item": "lime", "qty": 3, "unit": "whole", "note": "wedges" }
+    ],
+    "steps": [
+      "Simmer the ham hock and halved onion in the water for 1½ hours, skimming. Add 2 bashed lemongrass stalks and the beef and simmer 45 minutes more until tender.",
+      "Pour the clear liquid off the settled shrimp paste water into the broth (discard the sediment). Season with fish sauce and sugar.",
+      "Fry the chopped lemongrass in the oil until fragrant, then stir in the chilli flakes and paprika off the heat to make the chilli oil. Stir some into the broth.",
+      "Cook the noodles and divide between bowls.",
+      "Add beef slices and ham, ladle over the hot broth and top with chopped onion and coriander.",
+      "Serve with bean sprouts, lime and more chilli oil."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Vietnamese Rice Noodle and Beef Soup (Bún bò Huế)", "url": "https://en.wikibooks.org/wiki/Cookbook:Vietnamese_Rice_Noodle_and_Beef_Soup_(B%C3%BAn_b%C3%B2_Hu%E1%BA%BF)", "revision": 4509883, "extra": "Pig's feet replaced with ham hock; banana blossom left out; chilli oil method added" }
   }
 ]

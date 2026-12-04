@@ -748,5 +748,68 @@
       "Brush with beaten egg, prick with a fork and bake at 180°C for about 30 minutes until golden."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pan de Jamón", "url": "https://en.wikibooks.org/wiki/Cookbook:Pan_de_Jam%C3%B3n", "revision": 4587210 }
+  },
+  {
+    "id": "ensalada-de-fruta-wb", "name": "Ensalada de Fruta (Uruguayan Christmas Fruit Salad)",
+    "description": "A big summer bowl of chopped fresh and tinned fruit drowned in chilled orange soda: Uruguay's festive dessert.",
+    "cuisine": "South American", "mealType": ["dessert"], "servings": 8, "prepMins": 20, "cookMins": 0, "difficulty": "easy", "spice": 0, "emoji": "🍑",
+    "tip": "Add the soda right before serving so it stays fizzy, and serve with a slotted spoon.",
+    "tags": ["summer", "christmas", "no-cook"], "diet": ["vegetarian", "vegan", "dairy-free", "gluten-free"],
+    "ingredients": [
+      { "item": "canned-peaches", "qty": 1, "unit": "can", "note": "in juice, chopped" },
+      { "item": "pineapple", "qty": 1, "unit": "cup", "note": "chopped, or a small tin in juice" },
+      { "item": "canned-cherries", "qty": 200, "unit": "g", "note": "or fresh, pitted" },
+      { "item": "apple", "qty": 1, "unit": "whole", "note": "red" },
+      { "item": "orange", "qty": 1, "unit": "whole", "note": "large" },
+      { "item": "peaches", "qty": 1, "unit": "whole", "note": "or nectarine" },
+      { "item": "banana", "qty": 1, "unit": "whole", "note": "large" },
+      { "item": "passionfruit", "qty": 2, "unit": "whole" },
+      { "item": "strawberries", "qty": 250, "unit": "g" },
+      { "item": "orange-soda", "qty": 1.25, "unit": "l", "note": "chilled" }
+    ],
+    "steps": [
+      "Tip the tinned fruit and its juice into a large bowl.",
+      "Wash the fresh fruit and cut everything into small pieces, adding it to the bowl. Scoop in the passionfruit pulp.",
+      "Chill well.",
+      "Just before serving, mix gently and pour over the chilled orange soda."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Fruit Salad with Orange Soda (Ensalada de Fruta)", "url": "https://en.wikibooks.org/wiki/Cookbook:Fruit_Salad_with_Orange_Soda_(Ensalada_de_Fruta)", "revision": 4663031, "extra": "Grapes and plums left out" }
+  },
+  {
+    "id": "surinamese-pastei-wb", "name": "Pastei (Surinamese Chicken Pot Pie)",
+    "description": "A golden, flaky Surinamese pot pie packed with tender chicken, peas, carrot, tomato, pickles and boiled egg in a savoury sauce.",
+    "cuisine": "South American", "mealType": ["dinner"], "servings": 6, "prepMins": 45, "cookMins": 75, "difficulty": "medium", "spice": 1, "emoji": "🥧",
+    "tip": "Serve with plain white rice, the way it's eaten in Suriname, especially at birthdays and celebrations.",
+    "tags": ["comfort", "celebration", "family"], "diet": [],
+    "ingredients": [
+      { "item": "butter", "qty": 300, "unit": "g", "note": "200 g for the pastry, 100 g for the filling" },
+      { "item": "plain-flour", "qty": 275, "unit": "g" },
+      { "item": "water", "qty": 200, "unit": "ml", "note": "cold" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 1.5, "unit": "tsp" },
+      { "item": "chicken-thigh", "qty": 700, "unit": "g", "note": "bone-in pieces" },
+      { "item": "brown-onion", "qty": 1, "unit": "whole", "note": "large, finely chopped" },
+      { "item": "red-chilli", "qty": 1, "unit": "whole", "note": "or capsicum", "optional": true },
+      { "item": "bay-leaves", "qty": 1, "unit": "whole" },
+      { "item": "ground-allspice", "qty": 0.5, "unit": "tsp" },
+      { "item": "frozen-peas", "qty": 1, "unit": "cup" },
+      { "item": "carrot", "qty": 2, "unit": "whole", "note": "diced" },
+      { "item": "tomato", "qty": 2, "unit": "whole", "note": "large, chopped" },
+      { "item": "celery", "qty": 1, "unit": "whole", "note": "stick, chopped" },
+      { "item": "pickles", "qty": 3, "unit": "whole", "note": "chopped" },
+      { "item": "tomato-sauce", "qty": 2, "unit": "tbsp" },
+      { "item": "worcestershire-sauce", "qty": 1, "unit": "tsp", "optional": true },
+      { "item": "dijon-mustard", "qty": 1, "unit": "tbsp", "note": "or piccalilli" },
+      { "item": "eggs", "qty": 3, "unit": "whole", "note": "hard-boiled, sliced, plus 1 beaten to glaze (optional)" }
+    ],
+    "steps": [
+      "For the pastry, cream 200 g butter, beating in the cold water little by little. Sift in 250 g flour, the baking powder and 1 tsp salt and mix to a dough that doesn't stick to your finger (add more flour if needed). Chill.",
+      "Simmer the chicken with water to cover, the bay leaf, allspice and ½ tsp salt for 30 minutes. Cool, then pull the meat off the bones and keep 1 cup of the stock.",
+      "Melt 100 g butter, soften the onion and chilli, then add the carrot, celery and tomatoes and cook 10 minutes. Stir in the chicken, peas, pickles, tomato sauce, Worcestershire, mustard and the reserved stock thickened with 2 tbsp flour. Simmer until thick.",
+      "Heat the oven to 180°C. Roll out half the pastry and line a buttered pie dish. Fill with half the chicken, a layer of sliced egg, then the rest of the filling.",
+      "Cover with the remaining pastry, seal the edges, cut a steam hole and brush with beaten egg if you like.",
+      "Bake 40 to 45 minutes until deep golden. Rest 10 minutes and serve with rice."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Surinamese Chicken Pot Pie (Pastei)", "url": "https://en.wikibooks.org/wiki/Cookbook:Surinamese_Chicken_Pot_Pie_(Pastei)", "revision": 4517120, "extra": "Tinned peas and carrots replaced with frozen peas and fresh carrot; butter in the filling reduced; sauce thickened with flour" }
   }
 ]

@@ -182,5 +182,32 @@
       "Build it in order: rice, burger patty, eggs, then gravy over the top."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Loco Moco (Rice with Egg and Hamburger)", "url": "https://en.wikibooks.org/wiki/Cookbook:Loco_Moco_(Rice_with_Egg_and_Hamburger)", "revision": 4512955, "extra": "A simple pan gravy written in" }
+  },
+  {
+    "id": "pineapple-banana-bread-wb", "name": "Pineapple Banana Coconut Loaf",
+    "description": "A moist, tropical quick bread of banana and pineapple with a crunchy coconut top.",
+    "cuisine": "Pacific Islander", "mealType": ["baking", "dessert"], "servings": 10, "prepMins": 15, "cookMins": 60, "difficulty": "easy", "spice": 0, "emoji": "🍍",
+    "tip": "If the batter looks wet (fruit varies), add a spoonful or two more flour.",
+    "tags": ["baking", "lunchbox", "kid-friendly"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "banana", "qty": 1, "unit": "whole", "note": "ripe, mashed" },
+      { "item": "pineapple", "qty": 1, "unit": "cup", "note": "finely chopped, drained" },
+      { "item": "plain-flour", "qty": 2, "unit": "cup" },
+      { "item": "white-sugar", "qty": 0.66, "unit": "cup" },
+      { "item": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "item": "salt", "qty": 0.5, "unit": "tsp" },
+      { "item": "butter", "qty": 80, "unit": "g", "note": "melted" },
+      { "item": "eggs", "qty": 2, "unit": "whole" },
+      { "item": "milk", "qty": 80, "unit": "ml" },
+      { "item": "desiccated-coconut", "qty": 3, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Mash the banana and mix in the pineapple.",
+      "Combine the flour, sugar, baking powder and salt. Heat the oven to 175°C and line a 20 × 10 cm loaf tin.",
+      "Add the butter, eggs, milk and fruit to the dry ingredients and beat well.",
+      "Pour into the tin and sprinkle with coconut.",
+      "Bake about 60 minutes until a skewer comes out clean."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Pineapple Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Pineapple_Bread", "revision": 4658390, "extra": "Ingredient amounts filled in, as the page's list was empty" }
   }
 ]

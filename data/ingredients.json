@@ -341,5 +341,18 @@
   { "id": "urad-dal", "name": "Urad dal", "aliases": ["black lentils", "black gram", "whole urad"], "category": "grain", "staple": false },
   { "id": "vine-leaves", "name": "Vine leaves", "aliases": ["grape leaves", "dolma leaves"], "category": "canned", "staple": false },
   { "id": "walnuts", "name": "Walnuts", "aliases": ["walnut halves", "walnut pieces"], "category": "nuts", "staple": false },
-  { "id": "asparagus", "name": "Asparagus", "aliases": ["asparagus spears"], "category": "produce", "staple": false }
+  { "id": "asparagus", "name": "Asparagus", "aliases": ["asparagus spears"], "category": "produce", "staple": false },
+  { "id": "chinese-sausage", "name": "Chinese sausage", "aliases": ["lap cheong", "lap chong", "lạp xưởng"], "category": "meat", "staple": false },
+  { "id": "black-eyed-peas", "name": "Black-eyed peas", "aliases": ["black eyed beans", "cowpeas", "tinned black-eyed peas"], "category": "canned", "staple": false },
+  { "id": "soy-milk", "name": "Soy milk", "aliases": ["soya milk", "soymilk"], "category": "drink", "staple": false },
+  { "id": "orange-soda", "name": "Orange soda", "aliases": ["fanta", "orange soft drink", "orange fizzy drink"], "category": "drink", "staple": false },
+  { "id": "moong-dal", "name": "Moong dal", "aliases": ["mung dal", "split mung beans", "yellow mung lentils", "hulled mung beans"], "category": "grain", "staple": false },
+  { "id": "teff-flour", "name": "Teff flour", "aliases": ["teff"], "category": "baking", "staple": false },
+  { "id": "beef-liver", "name": "Liver", "aliases": ["lamb liver", "lambs fry", "calf liver", "ox liver", "beef liver"], "category": "meat", "staple": false },
+  { "id": "rabbit", "name": "Rabbit", "aliases": ["whole rabbit", "rabbit pieces"], "category": "meat", "staple": false },
+  { "id": "flattened-rice", "name": "Flattened rice (poha)", "aliases": ["poha", "pohe", "beaten rice", "rice flakes"], "category": "grain", "staple": false },
+  { "id": "marzipan", "name": "Marzipan", "aliases": ["almond paste"], "category": "baking", "staple": false },
+  { "id": "kataifi-pastry", "name": "Kataifi pastry", "aliases": ["kadaif", "kadayif", "shredded filo"], "category": "frozen", "staple": false },
+  { "id": "masa-harina", "name": "Masa harina", "aliases": ["masa flour", "corn masa", "maseca"], "category": "baking", "staple": false },
+  { "id": "corn-husks", "name": "Corn husks", "aliases": ["dried corn husks", "tamale husks"], "category": "pantry", "staple": false }
 ]

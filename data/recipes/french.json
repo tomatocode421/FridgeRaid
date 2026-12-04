@@ -703,5 +703,76 @@
       "Cut into wedges, grind over more pepper and serve hot. Repeat with the rest."
     ],
     "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Socca (Italian Chickpea Flatbread)", "url": "https://en.wikibooks.org/wiki/Cookbook:Socca_(Italian_Chickpea_Flatbread)", "revision": 4501211 }
+  },
+  {
+    "id": "creme-brulee-wb", "name": "Crème Brûlée",
+    "description": "Silky vanilla baked custard under a crackable sheet of caramelised sugar.",
+    "cuisine": "French", "mealType": ["dessert"], "servings": 6, "prepMins": 15, "cookMins": 40, "difficulty": "medium", "spice": 0, "emoji": "🍮",
+    "tip": "No blowtorch? Put the sugared custards very close under a blazing-hot grill and watch them like a hawk.",
+    "tags": ["dinner-party", "make-ahead", "classic"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "thickened-cream", "qty": 600, "unit": "ml" },
+      { "item": "vanilla-extract", "qty": 2, "unit": "tsp", "note": "or 1 vanilla bean" },
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "yolks only" },
+      { "item": "caster-sugar", "qty": 100, "unit": "g", "note": "plus 6 tbsp white sugar for the tops" },
+      { "item": "white-sugar", "qty": 6, "unit": "tbsp", "note": "for the caramel" }
+    ],
+    "steps": [
+      "Heat the oven to 150°C and stand six ramekins in a deep roasting tin.",
+      "Heat the cream with the vanilla until steaming, then take off the heat.",
+      "Whisk the yolks and caster sugar together gently, then slowly whisk in the hot cream without making it frothy.",
+      "Strain into the ramekins and pour hot water into the tin halfway up their sides.",
+      "Bake for 35 to 40 minutes, until set at the edges but still a little wobbly in the middle. Cool, then chill for at least 3 hours.",
+      "Just before serving, sprinkle each with 1 tbsp sugar and caramelise with a blowtorch until amber. Leave a minute to harden."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Crème Brûlée", "url": "https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Br%C3%BBl%C3%A9e", "revision": 4222669, "extra": "The page describes the technique; quantities written for a standard recipe" }
+  },
+  {
+    "id": "easy-french-bread-wb", "name": "Easy French Bread Sticks",
+    "description": "Two crusty, golden home-baked French loaves, made crackly by brushing with water as they bake.",
+    "cuisine": "French", "mealType": ["baking", "side"], "servings": 12, "prepMins": 30, "cookMins": 35, "difficulty": "easy", "spice": 0, "emoji": "🥖",
+    "tip": "Brushing the loaves with water three times during baking is the secret to a thin, crisp crust.",
+    "tags": ["baking", "bread", "classic"], "diet": ["vegetarian"],
+    "ingredients": [
+      { "item": "milk", "qty": 250, "unit": "ml" },
+      { "item": "butter", "qty": 30, "unit": "g" },
+      { "item": "dried-yeast", "qty": 7, "unit": "g" },
+      { "item": "water", "qty": 250, "unit": "ml", "note": "warm" },
+      { "item": "salt", "qty": 2, "unit": "tsp" },
+      { "item": "plain-flour", "qty": 5.5, "unit": "cup" },
+      { "item": "polenta", "qty": 1, "unit": "tbsp", "note": "for the tray" }
+    ],
+    "steps": [
+      "Heat the milk and butter until steaming, then cool to lukewarm.",
+      "Sprinkle the yeast over the warm water and leave for 5 minutes. Stir in the milk mixture and salt.",
+      "Add flour until the dough is thick, then knead until springy and smooth, about 10 minutes.",
+      "Leave in a greased, covered bowl until doubled, about an hour. Heat the oven to 220°C.",
+      "Punch down and halve. Roll each half into a 25 × 35 cm oblong and roll up tightly from the long side. Place on a greased tray dusted with polenta and slash the tops diagonally.",
+      "Brush with water and bake 10 minutes, then turn down to 190°C. Brush again and bake 10 minutes, then brush once more and bake 10 to 15 minutes until golden. Cool on racks."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Easy French Bread", "url": "https://en.wikibooks.org/wiki/Cookbook:Easy_French_Bread", "revision": 4658431, "extra": "Ingredient amounts filled in, as the page's list was empty" }
+  },
+  {
+    "id": "chocolate-orbit-cake-wb", "name": "Chocolate Orbit Cake (Flourless)",
+    "description": "A dense, fudgy, four-ingredient chocolate cake baked in a water bath, somewhere between cheesecake and ganache.",
+    "cuisine": "French", "mealType": ["dessert", "baking"], "servings": 12, "prepMins": 15, "cookMins": 85, "difficulty": "easy", "spice": 0, "emoji": "🍫",
+    "tip": "The top bakes up cratered like an asteroid, which is how it got its name. Cover it with cocoa or whipped cream.",
+    "tags": ["baking", "dinner-party", "make-ahead"], "diet": ["vegetarian", "gluten-free"],
+    "ingredients": [
+      { "item": "butter", "qty": 280, "unit": "g", "note": "cubed" },
+      { "item": "dark-chocolate", "qty": 280, "unit": "g", "note": "chopped" },
+      { "item": "white-sugar", "qty": 200, "unit": "g" },
+      { "item": "eggs", "qty": 6, "unit": "whole", "note": "large" },
+      { "item": "cocoa-powder", "qty": 1, "unit": "tbsp", "note": "to dust", "optional": true }
+    ],
+    "steps": [
+      "Heat the oven to 175°C. Line the base of a deep 23 cm cake tin with baking paper.",
+      "Melt the butter and chocolate together gently until smooth.",
+      "Briefly whisk the sugar and eggs in a large bowl, then drizzle in the chocolate, whisking until smooth. Don't beat in air.",
+      "Pour into the tin and cover tightly with foil. Stand the tin in a larger ovenproof dish and pour boiling water halfway up its sides.",
+      "Bake for 75 to 90 minutes, until set and the surface is nearly dry.",
+      "Lift out of the water, cool, then chill. Turn out and dust with cocoa, or serve with whipped cream."
+    ],
+    "source": { "site": "Wikibooks Cookbook", "authors": "Wikibooks contributors", "licence": "CC BY-SA 4.0", "title": "Chocolate Orbit Cake", "url": "https://en.wikibooks.org/wiki/Cookbook:Chocolate_Orbit_Cake", "revision": 4610184, "extra": "Ingredient amounts filled in, as the page's list was empty" }
   }
 ]
