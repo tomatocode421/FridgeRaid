@@ -21,3 +21,5 @@ The photos were resized for phones; otherwise they are unchanged.
 ## Everything else
 
 The rest of the app (code, icons, illustrations and the recipes without a `source` entry) was written for this project.
+
+The app icon uses a crop of the "Pavlova" photo by William Brawley (CC BY 2.0), the same photo shown on the Pavlova recipe.

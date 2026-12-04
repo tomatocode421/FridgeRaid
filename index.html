@@ -6,6 +6,7 @@
   <meta name="description" content="Tell it what's in your fridge and get home-cooked meal ideas. Works offline.">
   <meta name="theme-color" content="#f6f3ee">
   <title>Fridge Raid</title>
+  <script>try { var t = JSON.parse(localStorage.getItem("fridgeraid.v1.theme")); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" href="icons/favicon-32.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -26,6 +27,7 @@
     <div class="topbar-inner">
       <a class="brand" href="#kitchen"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6M9 10h4"/></svg></span><span class="brand-text">Fridge Raid</span></a>
       <span class="kitchen-of" id="kitchen-of"></span>
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="Colour theme"></button>
     </div>
   </header>
 

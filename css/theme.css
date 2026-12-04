@@ -50,6 +50,17 @@
   }
 }
 
+  :root[data-theme="dark"] {
+    --bench: #131211; --paper: #1d1c1a; --paper-2: #272522; --ink: #f4f0ea; --ink-soft: #a7a097; --rule: #2f2c29;
+    --tomato: #ff8a66; --tomato-ink: #1d0f09; --tomato-soft: #3d241b; --basil: #86d69f; --basil-soft: #1f3324;
+    --saffron: #f5c35c; --saffron-soft: #3a2f17; --placeholder: #262420; --dark: #2b2927; --solid: #f4f0ea; --solid-ink: #161412;
+    --t0: #3b2b23; --t1: #21352a; --t2: #3a3420; --t3: #1f2e3d; --t4: #2e2640; --t5: #3b2530; --t6: #2e3624; --t7: #352d24;
+    --c-kcal: #45391a; --c-kcal-ink: #ffdf86; --c-time: #1f3a27; --c-time-ink: #9fe2b2; --c-easy: #1e3247; --c-easy-ink: #a9cdf7;
+    --c-med: #462b1c; --c-med-ink: #ffbf96; --c-hard: #462231; --c-hard-ink: #ffa9c2;
+    --shadow: none; --shadow-lift: 0 18px 34px -18px rgba(0, 0, 0, .8);
+  }
+
+
 /* ---------- type ---------- */
 body { font-family: var(--font-body); letter-spacing: -.005em; }
 h1, h2, h3, .ptitle, .brand-text, .greeting h1, .page-title, .hero-title, .ocard-title, .cbanner-title, .circle-name, .sticky-cta b, #staples-details > summary {
@@ -280,6 +291,12 @@ body.rd-mode .timers .timer { background: rgba(255, 255, 255, .16); color: #fff;
     --art-line: #f08a72; --art-pot: #0e0d0c; --art-apron: #f3e6d6; --art-shadow: rgba(240, 138, 114, .16);
   }
 }
+
+  :root[data-theme="dark"] {
+    --page-kitchen: #1a1813; --page-meals: #17151c; --page-recipes: #141912; --page-saved: #1b1417; --page-welcome: #1a1813;
+    --art-line: #f08a72; --art-pot: #0e0d0c; --art-apron: #f3e6d6; --art-shadow: rgba(240, 138, 114, .16);
+  }
+
 body[data-view="kitchen"] { --bench: var(--page-kitchen); }
 body[data-view="meals"] { --bench: var(--page-meals); }
 body[data-view="recipes"] { --bench: var(--page-recipes); }
@@ -294,6 +311,7 @@ body { background: var(--bench); transition: background-color .4s ease; }
 .nav-ink { background: #fff; }
 .nav-pill a.active .nav-icon { color: var(--dark) !important; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .nav-pill a.active .nav-icon { color: #161412 !important; } }
+ :root[data-theme="dark"] .nav-pill a.active .nav-icon { color: #161412 !important; } 
 
 /* ---------- welcome slides ---------- */
 body.onboard .topbar, body.onboard .nav { display: none; }
@@ -323,6 +341,7 @@ body.onboard { padding-bottom: 0; }
 /* ---------- home banner: the chef instead of a dark photo ---------- */
 .kitchen-hero.kh-art { background: color-mix(in srgb, #fff 55%, var(--page-kitchen)); box-shadow: var(--shadow); overflow: visible; color: var(--ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .kitchen-hero.kh-art { background: var(--paper); } }
+ :root[data-theme="dark"] .kitchen-hero.kh-art { background: var(--paper); } 
 .kh-illo { display: grid; place-items: center; padding: 18px 18px 0; }
 .kh-illo .chef-art { width: min(100%, 330px); }
 .kh-art .kh-text { padding: 6px 18px 20px; }
@@ -366,6 +385,7 @@ body:not(.layout-grid) .pgrid .pc-lvl { display: inline-flex; }
 .pc-kcal { background: rgba(255, 255, 255, .88); color: var(--ink); }
 .pc-kcal .icon { color: #e8572f; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pc-kcal { background: rgba(255, 255, 255, .1); color: var(--ink); } :root:not([data-theme="light"]) .ptile .badge { background: rgba(20, 18, 16, .78); } }
+ :root[data-theme="dark"] .pc-kcal { background: rgba(255, 255, 255, .1); color: var(--ink); } :root[data-theme="dark"] .ptile .badge { background: rgba(20, 18, 16, .78); } 
 
 /* recipe page method steps (the old .mag-recipe layout no longer applies) */
 .rd .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 22px; counter-reset: none; }
@@ -390,3 +410,14 @@ body.rd-mode .nav-pill {
 /* the Cook button is already in the big action row, so no second floating bar */
 .rd .sticky-cta { display: none !important; }
 body:has(.sticky-cta) { padding-bottom: calc(var(--nav-h) + var(--nav-gap) + env(safe-area-inset-bottom, 0px) + 28px); }
+
+/* ---------- light / dark switch in the top bar ---------- */
+.theme-btn {
+  margin-left: 8px; width: 40px; height: 40px; flex: 0 0 auto; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; font-size: 1.25rem; color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 80%, transparent); box-shadow: var(--shadow);
+  transition: transform .18s var(--ease-out, ease), background-color .2s ease;
+}
+.theme-btn:active { transform: scale(.9) rotate(-20deg); }
+.kitchen-of:empty + .theme-btn { margin-left: auto; }
+html { transition: background-color .3s ease; }

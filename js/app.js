@@ -1883,6 +1883,35 @@ function moveNavInk() {
 }
 window.addEventListener('resize', () => { requestAnimationFrame(moveNavInk); });
 
+// ---------- light / dark mode (button in the top bar: Auto → Light → Dark) ----------
+const THEMES = {
+  auto: { icon: 'contrast', label: 'Matches your phone', next: 'light' },
+  light: { icon: 'sun', label: 'Light mode', next: 'dark' },
+  dark: { icon: 'moon', label: 'Dark mode', next: 'auto' },
+};
+function currentTheme() { const t = load('theme', 'auto'); return THEMES[t] ? t : 'auto'; }
+function applyTheme(t = currentTheme()) {
+  const root = document.documentElement;
+  if (t === 'auto') root.removeAttribute('data-theme'); else root.dataset.theme = t;
+  const dark = t === 'dark' || (t === 'auto' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#131211' : '#f6f3ee');
+  const btn = document.getElementById('theme-btn');
+  if (btn) {
+    btn.innerHTML = icon(THEMES[t].icon);
+    btn.setAttribute('aria-label', `Colour theme: ${THEMES[t].label}. Tap to change.`);
+    btn.title = THEMES[t].label;
+  }
+}
+applyTheme();
+window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change', () => applyTheme());
+document.getElementById('theme-btn')?.addEventListener('click', () => {
+  const next = THEMES[currentTheme()].next;
+  save('theme', next);
+  applyTheme(next);
+  buzz(8);
+  toast(THEMES[next].label);
+});
+
 /** A tiny buzz on phones that support it (Android), for taps that change something. */
 function buzz(pattern = 8) {
   try { navigator.vibrate?.(pattern); } catch (e) { /* not supported */ }
