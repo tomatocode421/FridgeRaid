@@ -61,10 +61,10 @@ function Draw-Icon([int]$size, [string]$file, [bool]$fullBleed, [float]$plateSca
   $g.Dispose(); $bmp.Dispose()
 }
 
-Draw-Icon 512 'icon-512.png' $false 0.74
-Draw-Icon 192 'icon-192.png' $false 0.74
-Draw-Icon 512 'icon-maskable-512.png' $true 0.6     # Android crops maskable icons, so keep the plate inside the safe zone
-Draw-Icon 180 'apple-touch-icon.png' $true 0.72     # iOS rounds the corners itself
-Draw-Icon 32 'favicon-32.png' $false 0.86
+Draw-Icon 512 'icon-512-v2.png' $false 0.74
+Draw-Icon 192 'icon-192-v2.png' $false 0.74
+Draw-Icon 512 'icon-maskable-512-v2.png' $true 0.6     # Android crops maskable icons, so keep the plate inside the safe zone
+Draw-Icon 180 'apple-touch-icon-v2.png' $true 0.72     # iOS rounds the corners itself
+Draw-Icon 32 'favicon-32-v2.png' $false 0.86
 $photo.Dispose()
 "icons written to $out"

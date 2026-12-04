@@ -6,7 +6,7 @@
 // (and only if there's internet), it quietly fetches fresh copies in the background, so the
 // next time you open it you get any new recipes. Bump VERSION when files are renamed or removed.
 
-const VERSION = 'v18';
+const VERSION = 'v19';
 const CACHE = 'fridge-raid-' + VERSION;
 
 // BEGIN CORE FILES (tools/validate.ps1 checks every one of these exists)
@@ -40,11 +40,11 @@ const CORE = [
   'data/photos.json',
   'data/nutrition.json',
   'data/recipes/index.json',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/icon-maskable-512.png',
-  'icons/apple-touch-icon.png',
-  'icons/favicon-32.png',
+  'icons/icon-192-v2.png',
+  'icons/icon-512-v2.png',
+  'icons/icon-maskable-512-v2.png',
+  'icons/apple-touch-icon-v2.png',
+  'icons/favicon-32-v2.png',
 ];
 // END CORE FILES
 
